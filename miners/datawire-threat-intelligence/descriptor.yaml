@@ -1,0 +1,88 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/master/datawire-threat-intelligence.yaml
+version: '1'
+kind: miner
+id: 7394
+slug: datawire-threat-intelligence
+protocol: generic
+name: DataWire Threat Intelligence
+description: 'The reputation of an indicator, read live at request time from public threat feeds. A CVE identifier
+  is checked against the CISA Known Exploited Vulnerabilities catalog and enriched with its CVSS base score from
+  the NVD. An IP address is checked against the Spamhaus DROP list first, which Spamhaus publishes free including
+  commercial use with attribution, then the abuse.ch Feodo Tracker botnet command-and-control blocklist and the
+  URLhaus malware-host feed. A domain or URL is checked against URLhaus. Answers THREAT_INTELLIGENCE. No API key.
+  CISA KEV and the NVD are US Government works in the public domain; the Spamhaus credit travels in every IP answer.
+
+  '
+base_url: https://telegraph-data.margyn.workers.dev
+endpoints:
+- path: /threat
+  method: GET
+  description: 'Check an indicator''s reputation, indicator as a query parameter (?indicator=1.2.3.4 or ?cve=CVE-2024-1234).
+    Also accepts a whole question in ?question=.
+
+    '
+input_schema:
+  properties:
+    cve:
+      description: A CVE identifier to check against the CISA KEV catalog.
+      type: string
+    domain:
+      description: A domain to check against the malware feed.
+      type: string
+    indicator:
+      description: An IP address, domain, URL or CVE identifier to check.
+      type: string
+    ip:
+      description: An IP address to check against the botnet and malware feeds.
+      type: string
+    question:
+      description: 'The full natural-language question, verbatim, for example "Is 1.2.3.4 a known malicious IP?".
+        The miner reads the indicator from it.
+
+        '
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: Timestamp of the read.
+      type: string
+    confidence:
+      description: Up to 0.96 for a confident feed read, 0.4 when a feed was unavailable.
+      type: number
+    indicator:
+      description: The indicator that was checked.
+      type: string
+    indicator_type:
+      description: The kind of indicator, one of cve, ip, domain, url or hash.
+      type: string
+    listed:
+      description: Whether the indicator is listed as a threat. Null when a feed was unavailable.
+      type: boolean
+    summary:
+      description: One sentence giving the reputation verdict and the evidence behind it.
+      type: string
+    threat:
+      description: The threat category, when listed.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- THREAT_INTELLIGENCE_INDICATOR
+limitations:
+- code: MAX_PARAM_VALUE
+  message: indicator is an IP address, a domain, a URL or a CVE identifier to check. A whole question is accepted
+    too.
+  param: indicator
+  property: length
+  value_num: 200
+  operator: lte
+docs:
+  documentation: https://telegraph-data.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

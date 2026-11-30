@@ -1,0 +1,72 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-trustwire-miner/main/trustwire-content-moderation.yaml
+version: '1'
+kind: miner
+id: 7423
+slug: trustwire-content-moderation
+protocol: generic
+name: TrustWire Content Moderation
+description: 'Content moderation for a user message, answered by a language model at request time. Send the message
+  or the whole question and the miner classifies it against a standard safety policy, leading with Allowed or Flagged
+  and the most relevant category, then a short reason and whether it should be allowed. The answer is produced with
+  MiniMax under a commercial plan held by the operator, so this miner is not keyless. Serves the CONTENT_MODERATION
+  intent.
+
+  '
+base_url: https://telegraph-trust.margyn.workers.dev
+endpoints:
+- path: /moderate
+  method: GET
+  description: 'Moderate one message, the message as a query parameter (?text=...). Also accepts a whole question
+    in ?question= or ?query= or the message in ?message=.
+
+    '
+input_schema:
+  properties:
+    message:
+      description: The user message to moderate, if supplied on its own.
+      type: string
+    question:
+      description: 'The full natural-language question, verbatim, for example ''Moderate this message and say whether
+        it should be allowed or flagged: "..."''. The miner reads the message from it, so passing the whole question
+        works as well as passing the message on its own.
+
+        '
+      type: string
+    text:
+      description: The user message to moderate against the safety policy.
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: Timestamp the answer was produced.
+      type: string
+    confidence:
+      description: 0.96 for a direct model answer, lower when the answer is degraded.
+      type: number
+    summary:
+      description: The verdict followed by a short reason and whether it should be allowed.
+      type: string
+    verdict:
+      description: The verdict the answer leads with, Allowed or Flagged with a category.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- CONTENT_MODERATION_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: text is the message to moderate or the whole question. A single passage, not a batch.
+  param: text
+  property: length
+  value_num: 8000
+  operator: lte
+docs:
+  documentation: https://telegraph-trust.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

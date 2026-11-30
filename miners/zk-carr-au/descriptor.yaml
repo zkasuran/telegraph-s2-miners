@@ -1,0 +1,78 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/97bcf52b7d03ed6aec1ee0a047927abf235c1489/s2/zk-carr-au.yaml
+version: '1'
+kind: miner
+id: 732084
+slug: zk-carr-au
+protocol: generic
+name: ZK Australia Post Corroborated Letter Network
+description: Source-backed Australia Post national letter-network coverage using the July 2026 ACCC report and exact
+  GeoNames postcodes corroborated by ABS ASGS2021 postal areas. Dated geography, literal source records, attribution
+  and policy quotation are supplied. This is country-level letters coverage, not individual address delivery, disruptions,
+  express or parcel-product acceptance.
+base_url: https://telegraph-s2-carr.margyn.workers.dev
+endpoints:
+- path: /serviceability
+  method: GET
+  description: Check published Australia Post national letter-network coverage. Supply the actual carrier and an
+    exact four-digit Australian postcode. Australia Post, AusPost and Australian Postal Corporation are accepted;
+    explicit express, parcel, origin, date and shipment context need separate evidence. Codes must be listed in
+    GeoNames and independently present in ABS ASGS2021 geographic postal areas. Returns carrier, area, serviceable
+    Boolean and ordinary-letter service with literal geographic records and licensed policy evidence. Missing, uncorroborated,
+    external-territory and expired snapshot entries abstain with HTTP422 and no Boolean. Never truncate an address,
+    remove a shipment constraint or substitute this carrier for another.
+input_schema:
+  properties:
+    area:
+      maxLength: 256
+      minLength: 1
+      type: string
+    carrier:
+      maxLength: 256
+      minLength: 1
+      type: string
+  required:
+  - carrier
+  - area
+  type: object
+output_schema:
+  properties:
+    area:
+      type: string
+    as_of:
+      type: string
+    carrier:
+      type: string
+    postcode_crosscheck:
+      type: object
+    postcode_source:
+      type: object
+    serviceable:
+      type: boolean
+    services:
+      items:
+        type: string
+      type: array
+    source:
+      type: object
+    summary:
+      type: string
+  required:
+  - carrier
+  - area
+  - serviceable
+  - services
+  - summary
+  - source
+  - postcode_source
+  - postcode_crosscheck
+  - as_of
+  type: object
+signal_mapping:
+  label_field: serviceable
+  reason_field: summary
+supported_intents:
+- CARRIER_SERVICEABILITY_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

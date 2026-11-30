@@ -1,0 +1,72 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/b57729abd7d113f0046ed8faec9124c4c9e8b1c5/s2/zk-regr-ci2.yaml
+version: '1'
+kind: miner
+id: 731077
+slug: zk-regr-ci2
+protocol: generic
+name: ZK Public CI Evidence Verifier
+description: Verify source-backed GitHub Actions outcomes for a repository, exact commit, pull request, or run.
+  Public run pages are the default keyless source; an explicit comparable baseline establishes workflow-outcome
+  regressions. Every result reports evidence scope, source URLs and observation time.
+base_url: https://telegraph-s2-regr-ci2.margyn.workers.dev
+endpoints:
+- path: /verify
+  method: GET
+  description: 'Pass the canonical change string verbatim. Accepts github.com Actions run URLs, commit URLs, pull-request
+    URLs, owner/repo@SHA, or owner/repo and repository URLs. For comparison use baseline_run_URL -> current_run_URL,
+    with same repository/workflow/branch push runs and attempt 1. Public run pages are the default: no magic phrase
+    is needed. A repository-only query resolves its public default-branch HEAD and checks matching exact-SHA push
+    workflows on the first Actions page. Commit/PR queries check the exact resolved SHA; REST quota fallback covers
+    only exact-SHA default-branch push workflows visible on the public first page. Reports workflow outcomes and
+    actual public annotations, not invented assertion names or software causality. An unsupported or incomplete
+    request yields an inconclusive verdict and no scored boolean.'
+input_schema:
+  properties:
+    change:
+      maxLength: 16000
+      minLength: 1
+      type: string
+  required:
+  - change
+  type: object
+output_schema:
+  properties:
+    as_of:
+      type:
+      - string
+      - 'null'
+    failing_tests:
+      items:
+        type: object
+      type: array
+    regression_found:
+      description: Scoped source-backed result, omitted when inconclusive.
+      type: boolean
+    source:
+      type:
+      - string
+      - 'null'
+    summary:
+      type: string
+    verdict:
+      enum:
+      - pass
+      - fail
+      - inconclusive
+      type: string
+  required:
+  - verdict
+  - failing_tests
+  - summary
+  - source
+  - as_of
+  type: object
+signal_mapping:
+  label_field: verdict
+  reason_field: summary
+supported_intents:
+- REGRESSION_VERIFY_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

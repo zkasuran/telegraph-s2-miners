@@ -1,0 +1,73 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-taskwire-miner/main/taskwire-task-completion.yaml
+version: '1'
+kind: miner
+id: 7427
+slug: taskwire-task-completion
+protocol: generic
+name: TaskWire Task Completion
+description: 'TASK_COMPLETION answers for multi-step task queries, produced by a language model at request time.
+  A query is either a question about what makes an agent effective at completing multi-step tasks or itself a concrete
+  task to complete end to end. Send the question or the task and the miner returns a direct answer to the effectiveness
+  question or the full sequence of steps that completes the task from preparation through execution to a verified
+  final result. The answer is produced with MiniMax under a commercial plan held by the operator, so this miner
+  is not keyless. Serves the TASK_COMPLETION intent.
+
+  '
+base_url: https://telegraph-task.margyn.workers.dev
+endpoints:
+- path: /task-complete
+  method: GET
+  description: 'Complete one task, the task as a query parameter (?task=...). Also accepts a whole question in ?question=
+    or ?query= or the goal in ?goal=.
+
+    '
+input_schema:
+  properties:
+    goal:
+      description: The goal to complete, an alternative name for the task.
+      type: string
+    question:
+      description: 'The full natural-language question, verbatim, for example ''Outline the steps to migrate a PostgreSQL
+        database to MySQL.''. The miner reads the task from it, so passing the whole question works as well as passing
+        the task on its own.
+
+        '
+      type: string
+    task:
+      description: The task to complete, if supplied on its own.
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: Timestamp the answer was produced.
+      type: string
+    confidence:
+      description: 0.95 for a direct model answer, lower when the answer is degraded.
+      type: number
+    headline:
+      description: The first sentence of the answer, a short label for a reader.
+      type: string
+    summary:
+      description: The finished result or the full sequence of steps that completes the task.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- TASK_COMPLETION_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: task is the task to complete or the whole question. A single task, not a batch.
+  param: task
+  property: length
+  value_num: 8000
+  operator: lte
+docs:
+  documentation: https://telegraph-task.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

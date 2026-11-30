@@ -1,0 +1,71 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/195ed572941a926a00e6a17332dd700d4099c2e8/s2/zk-event-id-g75.yaml
+version: '1'
+kind: miner
+id: 752075
+slug: zk-event-id-g75
+protocol: generic
+name: ZK Source-Checked Event Identity
+description: Resolve supported complete public event propositions with source evidence. Preserve every participant,
+  edition, date, negation and condition. Namespaced openligadb:<matchID> identifiers resolve only independently
+  corroborated archived finished Bundesliga fixtures. Unknown or conflicting identities return HTTP 404 and unresolved,
+  never an invented NO.
+base_url: https://telegraph-trade.margyn.workers.dev
+endpoints:
+- path: /event-outcome
+  method: GET
+  description: Copy the entire original event or question into event verbatim. This can be a complete textual proposition,
+    a namespaced openligadb:<matchID>, or a JSON string containing string-valued event/event_name, date/event_date,
+    and event_id/match_id, optionally in params. Every selector must agree. Structured objects must contain only
+    these selectors or textual aliases question/query/q. Duplicate members and unsupported criteria abstain.
+input_schema:
+  properties:
+    event:
+      description: Complete original event input, including every criterion and negation.
+      type: string
+  required:
+  - event
+  type: object
+output_schema:
+  properties:
+    event:
+      type: string
+    outcome:
+      enum:
+      - 'yes'
+      - 'no'
+      - unresolved
+      type: string
+    resolved:
+      type: boolean
+    resolved_at:
+      type:
+      - string
+      - 'null'
+    resolved_yes:
+      description: Explicit Boolean for a resolved proposition; absent on not-found.
+      type: boolean
+    sources:
+      items:
+        type: string
+      type: array
+    winner:
+      type:
+      - string
+      - 'null'
+  required:
+  - event
+  - resolved
+  - outcome
+  - sources
+  type: object
+signal_mapping:
+  label_field: outcome
+  reason_field: summary
+supported_intents:
+- EVENT_OUTCOME_RESOLUTION_GENERAL
+docs:
+  documentation: https://telegraph-trade.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

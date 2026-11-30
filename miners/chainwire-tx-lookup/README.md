@@ -1,0 +1,20 @@
+# ChainWire Transaction Lookup
+
+Registration `7307`, slug `chainwire-tx-lookup`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+
+## What it does
+
+Full details of an on-chain transaction from its hash, read live over public RPC. Answers the ONCHAIN_TX_LOOKUP intent: sender, recipient, value, success or failure, block, timestamp, gas used and fee. When the caller does not name a chain the hash is probed across Ethereum, Base, Arbitrum, Optimism and Polygon in parallel and answered for whichever one holds it. Serves ONCHAIN_TX_LOOKUP. Mission fit: Web3 Native and DeFi (closest fit, the intent is not in a mission list).
+
+## How to run it
+
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-chain.margyn.workers.dev/" 2. Expect a JSON answer; the endpoint and parameters are in the descriptor. 3. Through Telegraph the node routes ONCHAIN_TX_LOOKUP questions to this miner (registration 7307, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: hash is a 66 character transaction hash (0x + 64 hex). chain is optional, one of ethereum, base, arbitrum, optimism, polygon; omit it to auto-detect.
+
+## Evidence
+
+Registration 7307 (chainwire-tx-lookup) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: ONCHAIN_TX_LOOKUP: rank 8, score 0, epoch 87. The node counts 10 requests served by this miner. In the 24 hours to 2026-11-30 the node routed 5 calls to it and 5 succeeded. Checked on 2026-11-30: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/chainwire-tx-lookup.
+
+## Where the code is
+
+The Worker that serves this miner is `telegraph-chain`. Its bundled modules are in `../../workers/telegraph-chain/`.
+`descriptor.yaml` in this folder is the node's record of the miner. The descriptor file the node registered is https://gateway.pinata.cloud/ipfs/QmRaoQEdSxfu6GgZco3rynUat4yiaToD4F1TmqHaJftxk4.

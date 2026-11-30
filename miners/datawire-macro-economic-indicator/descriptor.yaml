@@ -1,0 +1,87 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/master/datawire-macro-economic-indicator.yaml
+version: '1'
+kind: miner
+id: 7390
+slug: datawire-macro-economic-indicator
+protocol: generic
+name: DataWire Macro Economic Indicator
+description: 'A national macroeconomic figure for a named country, read live from World Bank Open Data at request
+  time and returned as one natural sentence: the indicator, its most recent value and the year it is for. Covers
+  GDP, GDP growth, GDP per capita, inflation, unemployment, population, government debt and similar series. Answers
+  MACRO_ECONOMIC_INDICATOR. No API key. World Bank Open Data is CC BY 4.0, which permits commercial use with attribution.
+
+  '
+base_url: https://telegraph-data.margyn.workers.dev
+endpoints:
+- path: /macro
+  method: GET
+  description: 'One macroeconomic indicator for one country, as query parameters (?indicator=GDP&country=United
+    States). Also accepts a whole question in ?question=.
+
+    '
+input_schema:
+  properties:
+    country:
+      description: Country name or ISO code, for example the United States, China, Germany or USA.
+      type: string
+    indicator:
+      description: Macroeconomic series to report, for example GDP, GDP growth, inflation, unemployment or population.
+      type: string
+    question:
+      description: 'The full natural-language question, verbatim, for example "What is the current inflation rate
+        in Germany?". The miner reads the indicator and the country from it, so passing the whole question works
+        as well as naming them.
+
+        '
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: Timestamp of the read.
+      type: string
+    confidence:
+      description: 0.95 for a direct World Bank read, lower when the series is not reported.
+      type: number
+    country:
+      description: The country the figure is for.
+      type: string
+    country_code:
+      description: ISO3 country code.
+      type: string
+    indicator:
+      description: The World Bank indicator name the answer reports.
+      type: string
+    indicator_code:
+      description: The World Bank indicator code, for example NY.GDP.MKTP.CD.
+      type: string
+    summary:
+      description: One sentence giving the indicator, the value and the year for the country.
+      type: string
+    value:
+      description: The most recent observed value of the indicator.
+      type: number
+    year:
+      description: The year the value is for.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- MACRO_ECONOMIC_INDICATOR_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: indicator names a series such as GDP, inflation or unemployment and country names a nation such as the
+    United States, China or Germany. A whole question is accepted too.
+  param: indicator
+  property: length
+  value_num: 120
+  operator: lte
+docs:
+  documentation: https://telegraph-data.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

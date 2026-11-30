@@ -1,0 +1,15 @@
+{
+ "worker": "telegraph-s2-routeguard",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2026-11-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "worker.js",
+   "bytes": 30690,
+   "sha256": "efb6b74fc702f27e05258627181bcf1d54c7ca95de67594ad3116afb6e4f7d33"
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/6c328bbb995db71071c22d9fadc5b2375e1bb5a0/s2/zk-xfer-bnb.yaml
+version: '1'
+kind: miner
+id: 70264
+slug: zk-xfer-bnb
+protocol: generic
+name: VerifyWire Named BNB Smart Chain Transfer Verification
+description: 'Verify one transaction on named BNB Smart Chain mainnet (BSC, chain ID 56), Ethereum, Base, Arbitrum,
+  Optimism, Polygon, Sepolia, Base Sepolia or Bitcoin. Reads two independent public providers and reconciles transaction
+  contents, receipt inclusion and canonical block hashes. Reports exact native and emitted token amounts, receipt
+  status, parties, block and inclusive confirmations. BSC burn is unknown when not independently derived; the gas
+  charge is never called the burn. Missing facts stay unknown. No language model supplies facts.
+
+  '
+base_url: https://telegraph-verify.margyn.workers.dev
+endpoints:
+- path: /transfer
+  method: GET
+  description: 'Pass the complete user question verbatim in question, including exactly one transaction hash and
+    at most one network. BSC must be explicitly named as BSC, BNB Smart Chain or chain=56; BSC is not part of the
+    hash-only search. EVM hashes require a 0x prefix. Bitcoin txids have 64 hexadecimal characters. Optional hash
+    and chain must agree with the question. Never substitute a network or transaction. Errors are HTTP failures,
+    not fabricated answers.
+
+    '
+input_schema:
+  properties:
+    chain:
+      type: string
+    hash:
+      pattern: ^(0x)?[0-9a-fA-F]{64}$
+      type: string
+    question:
+      type: string
+  required:
+  - question
+  type: object
+output_schema:
+  properties:
+    chain:
+      type: string
+    chain_id:
+      type:
+      - integer
+      - 'null'
+    confirmations:
+      type: integer
+    fee_wei:
+      type:
+      - string
+      - 'null'
+    gas_burn_semantics:
+      type: string
+    gas_burned_wei:
+      type:
+      - string
+      - 'null'
+    hash:
+      type: string
+    independently_verified:
+      type: boolean
+    multi_token_transfer_events:
+      type: array
+    nft_transfer_events:
+      type: array
+    sources:
+      type: array
+    status:
+      type: string
+    summary:
+      type: string
+    symbol:
+      type: string
+    transfer_events:
+      type: array
+    value_native:
+      type: string
+    value_wei:
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- CRYPTO_TRANSFER_VERIFY_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

@@ -1,0 +1,150 @@
+{
+ "worker": "telegraph-chain",
+ "entrypoint": "worker.mjs",
+ "compatibility_date": "2025-06-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [
+  {
+   "name": "HOLDERS",
+   "type": "kv_namespace"
+  }
+ ],
+ "modules": [
+  {
+   "name": "answer-fields.mjs",
+   "bytes": 3826,
+   "sha256": "dec3cd6bcec6548a5286d543d0a9a1f460fbb643589d1cfc7c67a44b308c0cc2"
+  },
+  {
+   "name": "approval-summary.mjs",
+   "bytes": 2679,
+   "sha256": "399903a8f538ab7a2e7018704e71023f073cf0b8071e745ed3a1a8b156c21ec7"
+  },
+  {
+   "name": "bitcoin.mjs",
+   "bytes": 14952,
+   "sha256": "f386e01279438bbfd6f512dcfdf9fccd89b10ab1b901515436ac38876740c970"
+  },
+  {
+   "name": "calldata.mjs",
+   "bytes": 3022,
+   "sha256": "60851852b29a9fe43c5cc08a46ec06b6928b550d4466f1931fcb8d9ca77fdc48"
+  },
+  {
+   "name": "compact-summary.mjs",
+   "bytes": 4060,
+   "sha256": "5b9bb7f8223babb8ba40fc58465a6a1437afd90aeeb7505c365c345ccc425c3b"
+  },
+  {
+   "name": "explorer.mjs",
+   "bytes": 10913,
+   "sha256": "c73f199704326cebea23e7b16f1ad0eda92d4c6a8910694baa21394b7392e580"
+  },
+  {
+   "name": "finality.mjs",
+   "bytes": 3958,
+   "sha256": "75d64adca6f7bff53e38bab51f436b598f0b2a92c624ebe9824e500d1c45705f"
+  },
+  {
+   "name": "head-fallback.mjs",
+   "bytes": 5422,
+   "sha256": "d313cddc921f79430bc455058ae7444cea0c22ae1eb6773ba4badeb916dda175"
+  },
+  {
+   "name": "inclusion-details.mjs",
+   "bytes": 2185,
+   "sha256": "4fa7eca20ee126cb57eb46bfaf9a3c61f2f50141f4d16aea9b3a08fc2effc968"
+  },
+  {
+   "name": "inclusion-summary.mjs",
+   "bytes": 1992,
+   "sha256": "d1cb44aa03a5e31defd4c767c4291fd5cedf679a5ed980f556dc0108275a51c0"
+  },
+  {
+   "name": "json-summary.mjs",
+   "bytes": 5864,
+   "sha256": "e59c85d1255d6e814c75bc67b99c1a1b64eeed70fb525293b1ebbe2f5212101f"
+  },
+  {
+   "name": "legacy-worker.js",
+   "bytes": 37510,
+   "sha256": "c53c424ac42f15af240a24ce83da044f127906e3cfeb778d6696f6f2728d0cd2"
+  },
+  {
+   "name": "legacy.js",
+   "bytes": 510,
+   "sha256": "7de685d3d4cf7d331cff262d8dfcf986bf6a147c95ba7bddcde33d48426717d8"
+  },
+  {
+   "name": "multi-token-events.mjs",
+   "bytes": 3018,
+   "sha256": "5823aa8d21614c487cab0130970af39e51b4af4731eea69056c089f87be7aa47"
+  },
+  {
+   "name": "presentation.mjs",
+   "bytes": 12698,
+   "sha256": "3c5ee35f72f02bdecf62c67a1910df1ab4ade932a3cef270fb0ddd1fa6076ae6"
+  },
+  {
+   "name": "recent-heads.mjs",
+   "bytes": 3039,
+   "sha256": "fd68dc23c72c8bb28e96d0cf5b0d5458c260dd26d708901c1309e8a252c46c1d"
+  },
+  {
+   "name": "request-guard.mjs",
+   "bytes": 10742,
+   "sha256": "a6852062a5790c2800547684f23a54e6635c7c24d8415fa07328b739828216d3"
+  },
+  {
+   "name": "requested-details.mjs",
+   "bytes": 4689,
+   "sha256": "dc69da643e0fc752245d1c905b7ef6de53e0d87681c918dc2be86cabc9683f7a"
+  },
+  {
+   "name": "signal-summary.mjs",
+   "bytes": 4488,
+   "sha256": "cef96f6c73b62226b8964e8b42ede846baa59cf96a6d6f39af67b54296fca97e"
+  },
+  {
+   "name": "token-metadata.mjs",
+   "bytes": 14631,
+   "sha256": "f21506e299c7705429b76fb7f7d2c4884e39e883dff6bdecedcb09d389667e10"
+  },
+  {
+   "name": "transaction-summary.mjs",
+   "bytes": 6400,
+   "sha256": "bfdd3b2108dd7ec7ba68fc1839854e39b60873796039ce04ccf86cc3584a0bc5"
+  },
+  {
+   "name": "tx-core-original.mjs",
+   "bytes": 48173,
+   "sha256": "31e1afe8186eb1a1539ce83187d88099e1781cbf7a1b585e767ee74d3903b8be"
+  },
+  {
+   "name": "tx-core.mjs",
+   "bytes": 6225,
+   "sha256": "86aecd5666e4eabcebe7c3ca5fedee001bad97974f1ec7857e17a72e950809ff"
+  },
+  {
+   "name": "tx-entry.mjs",
+   "bytes": 8542,
+   "sha256": "bbc6a4bd921d476600b6753973997d7f2784139ed10a3e2f579e55d63c8eec76"
+  },
+  {
+   "name": "wallet-format.mjs",
+   "bytes": 3443,
+   "sha256": "d5ba62ed9b4154afba4955db7ee934820048b91424b3e26595c82460cf033d42"
+  },
+  {
+   "name": "wallet.mjs",
+   "bytes": 52901,
+   "sha256": "d9219bb7247ecd7983b2940899d6c20a6a3a94e2759acb7f72791c299ba64a2a"
+  },
+  {
+   "name": "worker.mjs",
+   "bytes": 4838,
+   "sha256": "b7245357bf3f0f6854acd5ab0751cecfc7d6dec19d9b8e5807eea998820b0a9e"
+  }
+ ]
+}

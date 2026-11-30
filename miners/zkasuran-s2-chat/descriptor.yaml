@@ -1,0 +1,69 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/a3ddc5a98ef57353f056344400cb997005c1b67a/s2/seven-miners/chat-completion.yaml
+version: '1'
+kind: miner
+id: 202611202
+slug: zkasuran-s2-chat
+protocol: generic
+name: Bounded Chat Answers
+description: Generated chat answers with canonical reply, verdict and brief fields. A persistent twenty-call daily
+  budget bounds the shared subscription. Answers are not independently verified facts or calibrated forecasts.
+base_url: https://telegraph-text.margyn.workers.dev
+endpoints:
+- path: /chat
+  method: GET
+  description: Answer the supplied message. One required message string, normalized Unicode, at most 256 UTF-8 bytes.
+    Returns reply, verdict and an at-most-80-character brief. No web search is performed.
+input_schema:
+  additionalProperties: false
+  properties:
+    message:
+      maxLength: 256
+      minLength: 1
+      type: string
+  required:
+  - message
+  type: object
+output_schema:
+  properties:
+    ai_generated:
+      type: boolean
+    brief:
+      maxLength: 80
+      type: string
+    reply:
+      type: string
+    verdict:
+      enum:
+      - Likely
+      - Unlikely
+      - Uncertain
+      type: string
+  required:
+  - reply
+  - verdict
+  - brief
+  - ai_generated
+  type: object
+signal_mapping:
+  label_field: brief
+  reason_field: reply
+supported_intents:
+- CHAT_COMPLETION_GENERAL
+limitations:
+- code: MAX_PARAM_SIZE
+  message: Message is at most 256 UTF-8 bytes.
+  param: message
+  property: size_bytes
+  value_bytes: 256
+  operator: lte
+- code: ACCOUNT_QUOTA
+  message: At most twenty attempts per UTC day, shared by all callers.
+  property: rate
+  value_num: 20
+  window_seconds: 86400
+docs:
+  repository: https://github.com/zkasuran/telegraph-catalog-miners
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

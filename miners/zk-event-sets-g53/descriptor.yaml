@@ -1,0 +1,74 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/78dac025514a858c8f3a41439d01731d10cc11d1/s2/zk-event-sets-g53.yaml
+version: '1'
+kind: miner
+id: 752053
+slug: zk-event-sets-g53
+protocol: generic
+name: ZK Source-Verified Event and Set Outcomes
+description: 'Resolve supported complete public event propositions from fetched and attributed source records. Covers
+  existing verified event archives and eight 2024/2025 Wimbledon/French Open singles finals with full-final set
+  counts, straight sets and individual set winners. Preserve edition, division, finalists, negation and all conditions.
+  Unsupported events or conditions return unresolved.
+
+  '
+base_url: https://telegraph-trade.margyn.workers.dev
+endpoints:
+- path: /event-outcome
+  method: GET
+  description: 'Copy the entire original event proposition verbatim into the event query parameter; preserve negation,
+    participants, edition and every condition. Never reduce it to a topic or search query. Outcome is yes/no/unresolved;
+    resolved_yes is absent for unsupported resolutions.
+
+    '
+input_schema:
+  properties:
+    event:
+      type: string
+  required:
+  - event
+  type: object
+output_schema:
+  properties:
+    event:
+      type: string
+    outcome:
+      enum:
+      - 'yes'
+      - 'no'
+      - unresolved
+      type: string
+    resolved:
+      type: boolean
+    resolved_at:
+      type:
+      - string
+      - 'null'
+    resolved_yes:
+      description: Omitted when unresolved; never default to false.
+      type: boolean
+    sources:
+      items:
+        type: string
+      type: array
+    summary:
+      type: string
+    winner:
+      type:
+      - string
+      - 'null'
+  required:
+  - event
+  - outcome
+  - resolved
+  - sources
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: outcome
+  reason_field: summary
+supported_intents:
+- EVENT_OUTCOME_RESOLUTION_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

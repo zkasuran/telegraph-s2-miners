@@ -1,0 +1,73 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/c86c8930fc736c7f59a83ade72726c44b6c1b55d/s2/zk-carr.yaml
+version: '1'
+kind: miner
+id: 732063
+slug: zk-carr
+protocol: generic
+name: ZK Chunghwa Post Domestic Express Coverage
+description: Source-backed Taiwan domestic-express coverage from Chunghwa Post open dataset 20017. Answers literal
+  full-area coverage and complete whole-street inclusions or exclusions. Product-scoped; other carriers, partial
+  postcodes, holiday rules, house-number restrictions and shipment acceptance need separate evidence.
+base_url: https://telegraph-s2-carr.margyn.workers.dev
+endpoints:
+- path: /serviceability
+  method: GET
+  description: 'Check Chunghwa Post domestic-express delivery coverage in Taiwan. carrier must name Chunghwa Post
+    (中華郵政), optionally specifying domestic express (國內快捷). Positive coverage establishes this known service only.
+    A negative exclusion requires the product explicitly: Chunghwa Post domestic express or 中華郵政國內快捷; an express
+    exclusion never means all postal services are absent. area must be a three-digit Taiwan district code, a unique
+    Chinese county/city and district, or that county/district followed by a complete street name explicitly listed
+    in the coverage feed. Examples: 100, 新北市板橋區, 臺北市士林區大亨路. Returns serviceable Boolean, available domestic-express
+    service, literal source evidence, attribution and retrieval time. Unresolved restrictions or unsupported carriers
+    return HTTP 422 without a Boolean. This is published area coverage, not weight, hazardous-goods, lane or date-specific
+    shipment acceptance. Do not route unrelated carrier questions here.'
+input_schema:
+  properties:
+    area:
+      maxLength: 256
+      minLength: 1
+      type: string
+    carrier:
+      maxLength: 256
+      minLength: 1
+      type: string
+  required:
+  - carrier
+  - area
+  type: object
+output_schema:
+  properties:
+    area:
+      type: string
+    as_of:
+      type: string
+    carrier:
+      type: string
+    serviceable:
+      type: boolean
+    services:
+      items:
+        type: string
+      type: array
+    source:
+      type: object
+    summary:
+      type: string
+  required:
+  - carrier
+  - area
+  - serviceable
+  - services
+  - summary
+  - source
+  - as_of
+  type: object
+signal_mapping:
+  label_field: serviceable
+  reason_field: summary
+supported_intents:
+- CARRIER_SERVICEABILITY_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

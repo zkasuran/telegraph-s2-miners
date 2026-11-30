@@ -1,0 +1,103 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://gateway.pinata.cloud/ipfs/QmYg2XYHmBZ54RTKhdNVAwynZRhhVonQ79Ai1iQve7VwvV
+version: '1'
+kind: miner
+id: 7333
+slug: netwire-ip-geolocation
+protocol: generic
+name: NetWire IP Geolocation
+description: 'Geolocation of an IPv4 or IPv6 address, read live at request time from two keyless public providers,
+  ipwho.is and ip-api.com, raced so the first to answer wins and one being slow never blocks the other. Answers
+  the IP_GEOLOCATION intent with the country, region, city, latitude and longitude, timezone, network operator and
+  ASN. No API key, latitude and longitude kept at the source''s full precision, nothing cached that can go stale.
+
+  '
+base_url: https://telegraph-net.margyn.workers.dev
+endpoints:
+- path: /ip-geolocate
+  method: GET
+  description: 'Geolocation for one address, the address as a query parameter (?ip=8.8.8.8). Also accepts a whole
+    question in ?query=.
+
+    '
+- path: /ip-geolocate/{ip}
+  method: GET
+  description: 'Same answer with the address in the path. An unsubstituted template resolves to 8.8.8.8 rather than
+    erroring.
+
+    '
+input_schema:
+  properties:
+    ip:
+      description: The IPv4 or IPv6 address to locate, for example 8.8.8.8.
+      type: string
+    question:
+      description: 'The full natural-language question, verbatim, for example "Where is 8.8.8.8 located?". The miner
+        reads the address from it, so passing the whole question works as well as naming the address.
+
+        '
+      type: string
+  required:
+  - ip
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: ISO 8601 timestamp of the read.
+      type: string
+    asn:
+      description: Autonomous System Number of the network.
+      type: integer
+    city:
+      description: City of the address.
+      type: string
+    confidence:
+      description: 0.97 for a direct geolocation read.
+      type: number
+    country:
+      description: Country of the address.
+      type: string
+    ip:
+      description: The address the answer refers to.
+      type: string
+    isp:
+      description: Internet service provider for the address.
+      type: string
+    latitude:
+      description: Latitude in decimal degrees at full source precision.
+      type: number
+    longitude:
+      description: Longitude in decimal degrees at full source precision.
+      type: number
+    org:
+      description: Organisation that operates the address.
+      type: string
+    region:
+      description: Region or state of the address.
+      type: string
+    summary:
+      description: One sentence on the location and operator, then a Readings block with every value.
+      type: string
+    timezone:
+      description: IANA timezone of the address.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- IP_GEOLOCATION_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: ip is an IPv4 or IPv6 address such as 8.8.8.8 or 2001:4860:4860::8888. A whole question is accepted too,
+    the address is read from it.
+  param: ip
+  property: length
+  value_num: 45
+  operator: lte
+docs:
+  documentation: https://telegraph-net.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

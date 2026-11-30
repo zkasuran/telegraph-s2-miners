@@ -1,0 +1,93 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://gateway.pinata.cloud/ipfs/QmSdjvLP6vAcRhRkcDkdp3fhGqPGWtFXYttEiVHDEpS53C
+version: '1'
+kind: miner
+id: 7304
+slug: skywire-weather-check
+protocol: generic
+name: SkyWire Current Weather
+description: 'Current conditions for a named place, read live from the open-meteo API at request time and returned
+  as one natural sentence: temperature, sky, feels-like, humidity and wind. Answers the WEATHER_CHECK intent for
+  anywhere open-meteo can geocode. No API key, nothing cached that can go stale.
+
+  '
+base_url: https://telegraph-sky.margyn.workers.dev
+endpoints:
+- path: /weather
+  method: GET
+  description: 'Current weather for one place, location as a query parameter (?location=London). Also accepts a
+    whole question in ?query=.
+
+    '
+- path: /weather/{location}
+  method: GET
+  description: 'Same answer with the place in the path. An unsubstituted template resolves to London rather than
+    erroring.
+
+    '
+input_schema:
+  properties:
+    location:
+      description: Place name to report current weather for, for example London or Tokyo.
+      type: string
+    question:
+      description: 'The full natural-language question, verbatim, for example "What is the weather in Paris right
+        now?". The miner reads the place from it and answers current conditions, so passing the whole question works
+        as well as naming the place.
+
+        '
+      type: string
+  required:
+  - location
+  type: object
+output_schema:
+  properties:
+    apparent_temperature_c:
+      description: Feels-like temperature in degrees Celsius.
+      type: number
+    condition:
+      description: Sky condition in words, for example clear, partly cloudy, light rain.
+      type: string
+    confidence:
+      description: 0.95 for a direct open-meteo read.
+      type: number
+    country:
+      description: Country of the resolved place.
+      type: string
+    location:
+      description: Canonical place name the answer refers to.
+      type: string
+    observed_at:
+      description: Timestamp of the observation from open-meteo.
+      type: string
+    relative_humidity_percent:
+      description: Relative humidity percentage.
+      type: integer
+    summary:
+      description: One sentence giving temperature, condition, feels-like, humidity and wind.
+      type: string
+    temperature_c:
+      description: Current air temperature in degrees Celsius.
+      type: number
+    wind_speed_kmh:
+      description: Wind speed in km/h.
+      type: number
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- WEATHER_CHECK_TEMPERATURE
+limitations:
+- code: MAX_PARAM_VALUE
+  message: location is a place name such as London, Paris, Tokyo or "New York". A whole question is accepted too.
+  param: location
+  property: length
+  value_num: 80
+  operator: lte
+docs:
+  documentation: https://telegraph-sky.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

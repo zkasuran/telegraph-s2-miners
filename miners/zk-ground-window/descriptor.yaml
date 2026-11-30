@@ -1,0 +1,78 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/3bdb17f5a72fc16b8bc9f7cf3876458bf79b7707/s2/zk-ground-window.yaml
+version: '1'
+kind: miner
+id: 70851
+slug: zk-ground-window
+protocol: generic
+name: Source-Verified FedEx Ground Window
+description: 'Returns the published FedEx Ground service-level business-day range, with Wikipedia CC BY-SA attribution
+  and a carrier-documentation cross-check. Covers contiguous-US routes and routes to or from Alaska and Hawaii.
+  Explicit US state or verified city/state routes are supported. These are general service estimates, not shipment
+  tracking, ZIP-pair quotes or verification of a promised arrival date. Unsupported scopes fail without an invented
+  window. Uses keyless public sources and no language model.
+
+  '
+base_url: https://telegraph-ship.margyn.workers.dev
+endpoints:
+- path: /delivery-window-verify
+  method: GET
+  description: 'Published service-level window only. Carrier must be FedEx Ground or FEDEX_GROUND. Route must name
+    both endpoints separated by '' to ''. Each endpoint is contiguous United States, Alaska, Hawaii, or an explicit
+    US state/city-state-country such as ''New York City, NY, US''. City names must occur in GeoNames cities15000
+    in the stated state. A claim, guaranteed delivery date, other service or unknown place is rejected.
+
+    '
+input_schema:
+  properties:
+    carrier:
+      enum:
+      - FedEx Ground
+      - FEDEX_GROUND
+      type: string
+    route:
+      type: string
+  required:
+  - carrier
+  - route
+  type: object
+output_schema:
+  properties:
+    as_of:
+      type: string
+    carrier:
+      type: string
+    data_license:
+      type: string
+    is_estimate:
+      type: boolean
+    route:
+      type: string
+    source:
+      type: string
+    summary:
+      type: string
+    transit_days_max:
+      type: number
+    transit_days_min:
+      type: number
+  required:
+  - carrier
+  - route
+  - transit_days_max
+  - transit_days_min
+  - is_estimate
+  - as_of
+  - source
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: source
+supported_intents:
+- DELIVERY_WINDOW_VERIFY_GENERAL
+docs:
+  website: https://en.wikipedia.org/wiki/FedEx_Ground
+  documentation: https://developer.fedex.com/api/en-us/catalog/ship/v1/docs.html
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

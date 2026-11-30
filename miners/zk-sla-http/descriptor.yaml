@@ -1,0 +1,76 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/a77fb5a4ec484cfffeadd43e4e6e0be420d72335/s2/zk-sla-http.yaml
+version: '1'
+kind: miner
+id: 781347
+slug: zk-sla-http
+protocol: generic
+name: Exact Public HTTP Monitoring Availability
+description: 'Source-verified availability estimates for eight explicitly named HTTP monitor scopes: GitHub, Instagram,
+  TikTok, YouTube, Telegram and AWS homepages, Google''s DNS levonk.com A-query URL, and Discord''s unauthenticated
+  gateway endpoint. Uses levonk/status ODbL-licensed source-rounded daily incident minutes, with revision, source
+  time, window, accepted HTTP statuses, uncertainty bounds and attribution. A homepage accepting redirects is not
+  proof of all product operations. No customer SLA target or contractual compliance is inferred.'
+base_url: https://telegraph-ship.margyn.workers.dev
+endpoints:
+- path: /sla-compliance
+  method: GET
+  description: Copy service and period exactly. The eight named scopes are individual public HTTP monitors, not
+    entire providers. Supports last N days (1-365), whole-day elapsed-duration equivalents normalized by the worker,
+    completed YYYY-MM source-calendar months and YYYY-MM-DD/YYYY-MM-DD date intervals with an exclusive end date.
+    Dates must fit the monitor's verified history and retained daily database. Ambiguous allocation returns a range
+    and null uptime_pct; unsupported scopes or dates fail without an invented value.
+input_schema:
+  properties:
+    period:
+      type: string
+    service:
+      enum:
+      - GitHub homepage
+      - Instagram homepage
+      - TikTok homepage
+      - YouTube homepage
+      - Telegram homepage
+      - AWS homepage
+      - Google DNS levonk.com A query
+      - Discord gateway endpoint
+      type: string
+  required:
+  - service
+  - period
+  type: object
+output_schema:
+  properties:
+    data_license:
+      type: string
+    period:
+      type: string
+    service:
+      type: string
+    source:
+      type: string
+    source_as_of:
+      type: string
+    source_revision:
+      type: string
+    summary:
+      type: string
+    uptime_pct:
+      maximum: 100
+      minimum: 0
+      type:
+      - number
+      - 'null'
+  required:
+  - service
+  - period
+  - summary
+  type: object
+signal_mapping:
+  label_field: verdict
+  reason_field: summary
+supported_intents:
+- SLA_COMPLIANCE_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

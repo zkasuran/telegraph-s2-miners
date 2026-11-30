@@ -1,0 +1,1236 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "primary_license": "CC-BY-4.0",
+  "secondary_license": "CC-BY-SA-4.0",
+  "commit": "98d8d7ca498d546acf9e45c76bd80e9c422615e6",
+  "built_at": "2026-11-03T07:30:39.942340+00:00",
+  "races": [
+    {
+      "title": "2024 Bahrain Grand Prix",
+      "year": 2024,
+      "round": 1,
+      "date": "2024-03-02",
+      "podium": [
+        "Max Verstappen",
+        "Sergio Pérez",
+        "Carlos Sainz Jr."
+      ],
+      "participant_ids": [
+        "max-verstappen",
+        "sergio-perez",
+        "carlos-sainz-jr",
+        "charles-leclerc",
+        "george-russell",
+        "lando-norris",
+        "lewis-hamilton",
+        "oscar-piastri",
+        "fernando-alonso",
+        "lance-stroll",
+        "guanyu-zhou",
+        "kevin-magnussen",
+        "daniel-ricciardo",
+        "yuki-tsunoda",
+        "alexander-albon",
+        "nico-hulkenberg",
+        "esteban-ocon",
+        "pierre-gasly",
+        "valtteri-bottas",
+        "logan-sargeant"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/01-bahrain/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/01-bahrain/race-results.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1324431872"
+      ],
+      "checked_at": "2026-11-03T07:29:00.900375+00:00",
+      "source_revision": 1324431872,
+      "evidence": {
+        "f1db_podium": [
+          "max-verstappen",
+          "sergio-perez",
+          "carlos-sainz-jr"
+        ],
+        "wikipedia_podium": [
+          "Max Verstappen",
+          "Sergio Pérez",
+          "Carlos Sainz Jr."
+        ],
+        "date": "2024-03-02"
+      }
+    },
+    {
+      "title": "2024 Saudi Arabian Grand Prix",
+      "year": 2024,
+      "round": 2,
+      "date": "2024-03-09",
+      "podium": [
+        "Max Verstappen",
+        "Sergio Pérez",
+        "Charles Leclerc"
+      ],
+      "participant_ids": [
+        "max-verstappen",
+        "sergio-perez",
+        "charles-leclerc",
+        "oscar-piastri",
+        "fernando-alonso",
+        "george-russell",
+        "oliver-bearman",
+        "lando-norris",
+        "lewis-hamilton",
+        "nico-hulkenberg",
+        "alexander-albon",
+        "kevin-magnussen",
+        "esteban-ocon",
+        "logan-sargeant",
+        "yuki-tsunoda",
+        "daniel-ricciardo",
+        "valtteri-bottas",
+        "guanyu-zhou",
+        "lance-stroll",
+        "pierre-gasly"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/02-saudi-arabia/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/02-saudi-arabia/race-results.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1371643089"
+      ],
+      "checked_at": "2026-11-03T07:29:01.829628+00:00",
+      "source_revision": 1371643089,
+      "evidence": {
+        "f1db_podium": [
+          "max-verstappen",
+          "sergio-perez",
+          "charles-leclerc"
+        ],
+        "wikipedia_podium": [
+          "Max Verstappen",
+          "Sergio Pérez",
+          "Charles Leclerc"
+        ],
+        "date": "2024-03-09"
+      }
+    },
+    {
+      "title": "2024 Australian Grand Prix",
+      "year": 2024,
+      "round": 3,
+      "date": "2024-03-24",
+      "podium": [
+        "Carlos Sainz Jr.",
+        "Charles Leclerc",
+        "Lando Norris"
+      ],
+      "participant_ids": [
+        "carlos-sainz-jr",
+        "charles-leclerc",
+        "lando-norris",
+        "oscar-piastri",
+        "sergio-perez",
+        "lance-stroll",
+        "yuki-tsunoda",
+        "fernando-alonso",
+        "nico-hulkenberg",
+        "kevin-magnussen",
+        "alexander-albon",
+        "daniel-ricciardo",
+        "pierre-gasly",
+        "valtteri-bottas",
+        "guanyu-zhou",
+        "esteban-ocon",
+        "george-russell",
+        "lewis-hamilton",
+        "max-verstappen"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/03-australia/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/03-australia/race-results.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1371787815"
+      ],
+      "checked_at": "2026-11-03T07:29:04.471795+00:00",
+      "source_revision": 1371787815,
+      "evidence": {
+        "f1db_podium": [
+          "carlos-sainz-jr",
+          "charles-leclerc",
+          "lando-norris"
+        ],
+        "wikipedia_podium": [
+          "Carlos Sainz Jr.",
+          "Charles Leclerc",
+          "Lando Norris"
+        ],
+        "date": "2024-03-24"
+      }
+    },
+    {
+      "title": "2024 Japanese Grand Prix",
+      "year": 2024,
+      "round": 4,
+      "date": "2024-04-07",
+      "podium": [
+        "Max Verstappen",
+        "Sergio Pérez",
+        "Carlos Sainz Jr."
+      ],
+      "participant_ids": [
+        "max-verstappen",
+        "sergio-perez",
+        "carlos-sainz-jr",
+        "charles-leclerc",
+        "lando-norris",
+        "fernando-alonso",
+        "george-russell",
+        "oscar-piastri",
+        "lewis-hamilton",
+        "yuki-tsunoda",
+        "nico-hulkenberg",
+        "lance-stroll",
+        "kevin-magnussen",
+        "valtteri-bottas",
+        "esteban-ocon",
+        "pierre-gasly",
+        "logan-sargeant",
+        "guanyu-zhou",
+        "daniel-ricciardo",
+        "alexander-albon"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/04-japan/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/04-japan/race-results.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1371787918"
+      ],
+      "checked_at": "2026-11-03T07:29:07.093354+00:00",
+      "source_revision": 1371787918,
+      "evidence": {
+        "f1db_podium": [
+          "max-verstappen",
+          "sergio-perez",
+          "carlos-sainz-jr"
+        ],
+        "wikipedia_podium": [
+          "Max Verstappen",
+          "Sergio Pérez",
+          "Carlos Sainz Jr."
+        ],
+        "date": "2024-04-07"
+      }
+    },
+    {
+      "title": "2024 Chinese Grand Prix",
+      "year": 2024,
+      "round": 5,
+      "date": "2024-04-21",
+      "podium": [
+        "Max Verstappen",
+        "Lando Norris",
+        "Sergio Pérez"
+      ],
+      "participant_ids": [
+        "max-verstappen",
+        "lando-norris",
+        "sergio-perez",
+        "charles-leclerc",
+        "carlos-sainz-jr",
+        "george-russell",
+        "fernando-alonso",
+        "oscar-piastri",
+        "lewis-hamilton",
+        "nico-hulkenberg",
+        "esteban-ocon",
+        "alexander-albon",
+        "pierre-gasly",
+        "guanyu-zhou",
+        "lance-stroll",
+        "kevin-magnussen",
+        "logan-sargeant",
+        "daniel-ricciardo",
+        "yuki-tsunoda",
+        "valtteri-bottas"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/05-china/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/05-china/race-results.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1371788080"
+      ],
+      "checked_at": "2026-11-03T07:29:09.805405+00:00",
+      "source_revision": 1371788080,
+      "evidence": {
+        "f1db_podium": [
+          "max-verstappen",
+          "lando-norris",
+          "sergio-perez"
+        ],
+        "wikipedia_podium": [
+          "Max Verstappen",
+          "Lando Norris",
+          "Sergio Pérez"
+        ],
+        "date": "2024-04-21"
+      }
+    },
+    {
+      "title": "2024 Miami Grand Prix",
+      "year": 2024,
+      "round": 6,
+      "date": "2024-05-05",
+      "podium": [
+        "Lando Norris",
+        "Max Verstappen",
+        "Charles Leclerc"
+      ],
+      "participant_ids": [
+        "lando-norris",
+        "max-verstappen",
+        "charles-leclerc",
+        "sergio-perez",
+        "carlos-sainz-jr",
+        "lewis-hamilton",
+        "yuki-tsunoda",
+        "george-russell",
+        "fernando-alonso",
+        "esteban-ocon",
+        "nico-hulkenberg",
+        "pierre-gasly",
+        "oscar-piastri",
+        "guanyu-zhou",
+        "daniel-ricciardo",
+        "valtteri-bottas",
+        "lance-stroll",
+        "alexander-albon",
+        "kevin-magnussen",
+        "logan-sargeant"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/06-miami/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/06-miami/race-results.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1371788312"
+      ],
+      "checked_at": "2026-11-03T07:29:12.419088+00:00",
+      "source_revision": 1371788312,
+      "evidence": {
+        "f1db_podium": [
+          "lando-norris",
+          "max-verstappen",
+          "charles-leclerc"
+        ],
+        "wikipedia_podium": [
+          "Lando Norris",
+          "Max Verstappen",
+          "Charles Leclerc"
+        ],
+        "date": "2024-05-05"
+      }
+    },
+    {
+      "title": "2024 Emilia-Romagna Grand Prix",
+      "year": 2024,
+      "round": 7,
+      "date": "2024-05-19",
+      "podium": [
+        "Max Verstappen",
+        "Lando Norris",
+        "Charles Leclerc"
+      ],
+      "participant_ids": [
+        "max-verstappen",
+        "lando-norris",
+        "charles-leclerc",
+        "oscar-piastri",
+        "carlos-sainz-jr",
+        "lewis-hamilton",
+        "george-russell",
+        "sergio-perez",
+        "lance-stroll",
+        "yuki-tsunoda",
+        "nico-hulkenberg",
+        "kevin-magnussen",
+        "daniel-ricciardo",
+        "esteban-ocon",
+        "guanyu-zhou",
+        "pierre-gasly",
+        "logan-sargeant",
+        "valtteri-bottas",
+        "fernando-alonso",
+        "alexander-albon"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/07-emilia-romagna/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/07-emilia-romagna/race-results.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1377185790"
+      ],
+      "checked_at": "2026-11-03T07:29:15.040790+00:00",
+      "source_revision": 1377185790,
+      "evidence": {
+        "f1db_podium": [
+          "max-verstappen",
+          "lando-norris",
+          "charles-leclerc"
+        ],
+        "wikipedia_podium": [
+          "Max Verstappen",
+          "Lando Norris",
+          "Charles Leclerc"
+        ],
+        "date": "2024-05-19"
+      }
+    },
+    {
+      "title": "2024 Monaco Grand Prix",
+      "year": 2024,
+      "round": 8,
+      "date": "2024-05-26",
+      "podium": [
+        "Charles Leclerc",
+        "Oscar Piastri",
+        "Carlos Sainz Jr."
+      ],
+      "participant_ids": [
+        "charles-leclerc",
+        "oscar-piastri",
+        "carlos-sainz-jr",
+        "lando-norris",
+        "george-russell",
+        "max-verstappen",
+        "lewis-hamilton",
+        "yuki-tsunoda",
+        "alexander-albon",
+        "pierre-gasly",
+        "fernando-alonso",
+        "daniel-ricciardo",
+        "valtteri-bottas",
+        "lance-stroll",
+        "logan-sargeant",
+        "guanyu-zhou",
+        "esteban-ocon",
+        "sergio-perez",
+        "nico-hulkenberg",
+        "kevin-magnussen"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/08-monaco/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/08-monaco/race-results.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1371788657"
+      ],
+      "checked_at": "2026-11-03T07:29:17.695036+00:00",
+      "source_revision": 1371788657,
+      "evidence": {
+        "f1db_podium": [
+          "charles-leclerc",
+          "oscar-piastri",
+          "carlos-sainz-jr"
+        ],
+        "wikipedia_podium": [
+          "Charles Leclerc",
+          "Oscar Piastri",
+          "Carlos Sainz Jr."
+        ],
+        "date": "2024-05-26"
+      }
+    },
+    {
+      "title": "2024 Canadian Grand Prix",
+      "year": 2024,
+      "round": 9,
+      "date": "2024-06-09",
+      "podium": [
+        "Max Verstappen",
+        "Lando Norris",
+        "George Russell"
+      ],
+      "participant_ids": [
+        "max-verstappen",
+        "lando-norris",
+        "george-russell",
+        "lewis-hamilton",
+        "oscar-piastri",
+        "fernando-alonso",
+        "lance-stroll",
+        "daniel-ricciardo",
+        "pierre-gasly",
+        "esteban-ocon",
+        "nico-hulkenberg",
+        "kevin-magnussen",
+        "valtteri-bottas",
+        "yuki-tsunoda",
+        "guanyu-zhou",
+        "carlos-sainz-jr",
+        "alexander-albon",
+        "sergio-perez",
+        "charles-leclerc",
+        "logan-sargeant"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/09-canada/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/09-canada/race-results.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1371632590"
+      ],
+      "checked_at": "2026-11-03T07:29:20.327210+00:00",
+      "source_revision": 1371632590,
+      "evidence": {
+        "f1db_podium": [
+          "max-verstappen",
+          "lando-norris",
+          "george-russell"
+        ],
+        "wikipedia_podium": [
+          "Max Verstappen",
+          "Lando Norris",
+          "George Russell"
+        ],
+        "date": "2024-06-09"
+      }
+    },
+    {
+      "title": "2024 Spanish Grand Prix",
+      "year": 2024,
+      "round": 10,
+      "date": "2024-06-23",
+      "podium": [
+        "Max Verstappen",
+        "Lando Norris",
+        "Lewis Hamilton"
+      ],
+      "participant_ids": [
+        "max-verstappen",
+        "lando-norris",
+        "lewis-hamilton",
+        "george-russell",
+        "charles-leclerc",
+        "carlos-sainz-jr",
+        "oscar-piastri",
+        "sergio-perez",
+        "pierre-gasly",
+        "esteban-ocon",
+        "nico-hulkenberg",
+        "fernando-alonso",
+        "guanyu-zhou",
+        "lance-stroll",
+        "daniel-ricciardo",
+        "valtteri-bottas",
+        "kevin-magnussen",
+        "alexander-albon",
+        "yuki-tsunoda",
+        "logan-sargeant"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/10-spain/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/10-spain/race-results.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1381955136"
+      ],
+      "checked_at": "2026-11-03T07:29:23.106305+00:00",
+      "source_revision": 1381955136,
+      "evidence": {
+        "f1db_podium": [
+          "max-verstappen",
+          "lando-norris",
+          "lewis-hamilton"
+        ],
+        "wikipedia_podium": [
+          "Max Verstappen",
+          "Lando Norris",
+          "Lewis Hamilton"
+        ],
+        "date": "2024-06-23"
+      }
+    },
+    {
+      "title": "2024 Austrian Grand Prix",
+      "year": 2024,
+      "round": 11,
+      "date": "2024-06-30",
+      "podium": [
+        "George Russell",
+        "Oscar Piastri",
+        "Carlos Sainz Jr."
+      ],
+      "participant_ids": [
+        "george-russell",
+        "oscar-piastri",
+        "carlos-sainz-jr",
+        "lewis-hamilton",
+        "max-verstappen",
+        "nico-hulkenberg",
+        "sergio-perez",
+        "kevin-magnussen",
+        "daniel-ricciardo",
+        "pierre-gasly",
+        "charles-leclerc",
+        "esteban-ocon",
+        "lance-stroll",
+        "yuki-tsunoda",
+        "alexander-albon",
+        "valtteri-bottas",
+        "guanyu-zhou",
+        "fernando-alonso",
+        "logan-sargeant",
+        "lando-norris"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/11-austria/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/11-austria/race-results.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1371632905"
+      ],
+      "checked_at": "2026-11-03T07:29:25.754924+00:00",
+      "source_revision": 1371632905,
+      "evidence": {
+        "f1db_podium": [
+          "george-russell",
+          "oscar-piastri",
+          "carlos-sainz-jr"
+        ],
+        "wikipedia_podium": [
+          "George Russell",
+          "Oscar Piastri",
+          "Carlos Sainz Jr."
+        ],
+        "date": "2024-06-30"
+      }
+    },
+    {
+      "title": "2024 British Grand Prix",
+      "year": 2024,
+      "round": 12,
+      "date": "2024-07-07",
+      "podium": [
+        "Lewis Hamilton",
+        "Max Verstappen",
+        "Lando Norris"
+      ],
+      "participant_ids": [
+        "lewis-hamilton",
+        "max-verstappen",
+        "lando-norris",
+        "oscar-piastri",
+        "carlos-sainz-jr",
+        "nico-hulkenberg",
+        "lance-stroll",
+        "fernando-alonso",
+        "alexander-albon",
+        "yuki-tsunoda",
+        "logan-sargeant",
+        "kevin-magnussen",
+        "daniel-ricciardo",
+        "charles-leclerc",
+        "valtteri-bottas",
+        "esteban-ocon",
+        "sergio-perez",
+        "guanyu-zhou",
+        "george-russell",
+        "pierre-gasly"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/12-great-britain/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/12-great-britain/race-results.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1371633006"
+      ],
+      "checked_at": "2026-11-03T07:29:28.373484+00:00",
+      "source_revision": 1371633006,
+      "evidence": {
+        "f1db_podium": [
+          "lewis-hamilton",
+          "max-verstappen",
+          "lando-norris"
+        ],
+        "wikipedia_podium": [
+          "Lewis Hamilton",
+          "Max Verstappen",
+          "Lando Norris"
+        ],
+        "date": "2024-07-07"
+      }
+    },
+    {
+      "title": "2024 Hungarian Grand Prix",
+      "year": 2024,
+      "round": 13,
+      "date": "2024-07-21",
+      "podium": [
+        "Oscar Piastri",
+        "Lando Norris",
+        "Lewis Hamilton"
+      ],
+      "participant_ids": [
+        "oscar-piastri",
+        "lando-norris",
+        "lewis-hamilton",
+        "charles-leclerc",
+        "max-verstappen",
+        "carlos-sainz-jr",
+        "sergio-perez",
+        "george-russell",
+        "yuki-tsunoda",
+        "lance-stroll",
+        "fernando-alonso",
+        "daniel-ricciardo",
+        "nico-hulkenberg",
+        "alexander-albon",
+        "kevin-magnussen",
+        "valtteri-bottas",
+        "logan-sargeant",
+        "esteban-ocon",
+        "guanyu-zhou",
+        "pierre-gasly"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/13-hungary/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/13-hungary/race-results.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1371633307"
+      ],
+      "checked_at": "2026-11-03T07:29:30.949904+00:00",
+      "source_revision": 1371633307,
+      "evidence": {
+        "f1db_podium": [
+          "oscar-piastri",
+          "lando-norris",
+          "lewis-hamilton"
+        ],
+        "wikipedia_podium": [
+          "Oscar Piastri",
+          "Lando Norris",
+          "Lewis Hamilton"
+        ],
+        "date": "2024-07-21"
+      }
+    },
+    {
+      "title": "2024 Belgian Grand Prix",
+      "year": 2024,
+      "round": 14,
+      "date": "2024-07-28",
+      "podium": [
+        "Lewis Hamilton",
+        "Oscar Piastri",
+        "Charles Leclerc"
+      ],
+      "participant_ids": [
+        "lewis-hamilton",
+        "oscar-piastri",
+        "charles-leclerc",
+        "max-verstappen",
+        "lando-norris",
+        "carlos-sainz-jr",
+        "sergio-perez",
+        "fernando-alonso",
+        "esteban-ocon",
+        "daniel-ricciardo",
+        "lance-stroll",
+        "alexander-albon",
+        "pierre-gasly",
+        "kevin-magnussen",
+        "valtteri-bottas",
+        "yuki-tsunoda",
+        "logan-sargeant",
+        "nico-hulkenberg",
+        "guanyu-zhou",
+        "george-russell"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/14-belgium/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/14-belgium/race-results.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1371633444"
+      ],
+      "checked_at": "2026-11-03T07:29:33.643899+00:00",
+      "source_revision": 1371633444,
+      "evidence": {
+        "f1db_podium": [
+          "lewis-hamilton",
+          "oscar-piastri",
+          "charles-leclerc"
+        ],
+        "wikipedia_podium": [
+          "Lewis Hamilton",
+          "Oscar Piastri",
+          "Charles Leclerc"
+        ],
+        "date": "2024-07-28"
+      }
+    },
+    {
+      "title": "2024 Dutch Grand Prix",
+      "year": 2024,
+      "round": 15,
+      "date": "2024-08-25",
+      "podium": [
+        "Lando Norris",
+        "Max Verstappen",
+        "Charles Leclerc"
+      ],
+      "participant_ids": [
+        "lando-norris",
+        "max-verstappen",
+        "charles-leclerc",
+        "oscar-piastri",
+        "carlos-sainz-jr",
+        "sergio-perez",
+        "george-russell",
+        "lewis-hamilton",
+        "pierre-gasly",
+        "fernando-alonso",
+        "nico-hulkenberg",
+        "daniel-ricciardo",
+        "lance-stroll",
+        "alexander-albon",
+        "esteban-ocon",
+        "logan-sargeant",
+        "yuki-tsunoda",
+        "kevin-magnussen",
+        "valtteri-bottas",
+        "guanyu-zhou"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/15-netherlands/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/15-netherlands/race-results.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1371633614"
+      ],
+      "checked_at": "2026-11-03T07:29:36.299345+00:00",
+      "source_revision": 1371633614,
+      "evidence": {
+        "f1db_podium": [
+          "lando-norris",
+          "max-verstappen",
+          "charles-leclerc"
+        ],
+        "wikipedia_podium": [
+          "Lando Norris",
+          "Max Verstappen",
+          "Charles Leclerc"
+        ],
+        "date": "2024-08-25"
+      }
+    },
+    {
+      "title": "2024 Italian Grand Prix",
+      "year": 2024,
+      "round": 16,
+      "date": "2024-09-01",
+      "podium": [
+        "Charles Leclerc",
+        "Oscar Piastri",
+        "Lando Norris"
+      ],
+      "participant_ids": [
+        "charles-leclerc",
+        "oscar-piastri",
+        "lando-norris",
+        "carlos-sainz-jr",
+        "lewis-hamilton",
+        "max-verstappen",
+        "george-russell",
+        "sergio-perez",
+        "alexander-albon",
+        "kevin-magnussen",
+        "fernando-alonso",
+        "franco-colapinto",
+        "daniel-ricciardo",
+        "esteban-ocon",
+        "pierre-gasly",
+        "valtteri-bottas",
+        "nico-hulkenberg",
+        "guanyu-zhou",
+        "lance-stroll",
+        "yuki-tsunoda"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/16-italy/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/16-italy/race-results.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1371633939"
+      ],
+      "checked_at": "2026-11-03T07:29:38.845386+00:00",
+      "source_revision": 1371633939,
+      "evidence": {
+        "f1db_podium": [
+          "charles-leclerc",
+          "oscar-piastri",
+          "lando-norris"
+        ],
+        "wikipedia_podium": [
+          "Charles Leclerc",
+          "Oscar Piastri",
+          "Lando Norris"
+        ],
+        "date": "2024-09-01"
+      }
+    },
+    {
+      "title": "2024 Azerbaijan Grand Prix",
+      "year": 2024,
+      "round": 17,
+      "date": "2024-09-15",
+      "podium": [
+        "Oscar Piastri",
+        "Charles Leclerc",
+        "George Russell"
+      ],
+      "participant_ids": [
+        "oscar-piastri",
+        "charles-leclerc",
+        "george-russell",
+        "lando-norris",
+        "max-verstappen",
+        "fernando-alonso",
+        "alexander-albon",
+        "franco-colapinto",
+        "lewis-hamilton",
+        "oliver-bearman",
+        "nico-hulkenberg",
+        "pierre-gasly",
+        "daniel-ricciardo",
+        "guanyu-zhou",
+        "esteban-ocon",
+        "valtteri-bottas",
+        "sergio-perez",
+        "carlos-sainz-jr",
+        "lance-stroll",
+        "yuki-tsunoda"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/17-azerbaijan/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/17-azerbaijan/race-results.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1371634188"
+      ],
+      "checked_at": "2026-11-03T07:29:41.448362+00:00",
+      "source_revision": 1371634188,
+      "evidence": {
+        "f1db_podium": [
+          "oscar-piastri",
+          "charles-leclerc",
+          "george-russell"
+        ],
+        "wikipedia_podium": [
+          "Oscar Piastri",
+          "Charles Leclerc",
+          "George Russell"
+        ],
+        "date": "2024-09-15"
+      }
+    },
+    {
+      "title": "2024 Singapore Grand Prix",
+      "year": 2024,
+      "round": 18,
+      "date": "2024-09-22",
+      "podium": [
+        "Lando Norris",
+        "Max Verstappen",
+        "Oscar Piastri"
+      ],
+      "participant_ids": [
+        "lando-norris",
+        "max-verstappen",
+        "oscar-piastri",
+        "george-russell",
+        "charles-leclerc",
+        "lewis-hamilton",
+        "carlos-sainz-jr",
+        "fernando-alonso",
+        "nico-hulkenberg",
+        "sergio-perez",
+        "franco-colapinto",
+        "yuki-tsunoda",
+        "esteban-ocon",
+        "lance-stroll",
+        "guanyu-zhou",
+        "valtteri-bottas",
+        "pierre-gasly",
+        "daniel-ricciardo",
+        "kevin-magnussen",
+        "alexander-albon"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/18-singapore/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/18-singapore/race-results.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1381908472"
+      ],
+      "checked_at": "2026-11-03T07:29:44.017847+00:00",
+      "source_revision": 1381908472,
+      "evidence": {
+        "f1db_podium": [
+          "lando-norris",
+          "max-verstappen",
+          "oscar-piastri"
+        ],
+        "wikipedia_podium": [
+          "Lando Norris",
+          "Max Verstappen",
+          "Oscar Piastri"
+        ],
+        "date": "2024-09-22"
+      }
+    },
+    {
+      "title": "2024 United States Grand Prix",
+      "year": 2024,
+      "round": 19,
+      "date": "2024-10-20",
+      "podium": [
+        "Charles Leclerc",
+        "Carlos Sainz Jr.",
+        "Max Verstappen"
+      ],
+      "participant_ids": [
+        "charles-leclerc",
+        "carlos-sainz-jr",
+        "max-verstappen",
+        "lando-norris",
+        "oscar-piastri",
+        "george-russell",
+        "sergio-perez",
+        "nico-hulkenberg",
+        "liam-lawson",
+        "franco-colapinto",
+        "kevin-magnussen",
+        "pierre-gasly",
+        "fernando-alonso",
+        "yuki-tsunoda",
+        "lance-stroll",
+        "alexander-albon",
+        "valtteri-bottas",
+        "esteban-ocon",
+        "guanyu-zhou",
+        "lewis-hamilton"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/19-united-states/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/19-united-states/race-results.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1371700405"
+      ],
+      "checked_at": "2026-11-03T07:29:46.641758+00:00",
+      "source_revision": 1371700405,
+      "evidence": {
+        "f1db_podium": [
+          "charles-leclerc",
+          "carlos-sainz-jr",
+          "max-verstappen"
+        ],
+        "wikipedia_podium": [
+          "Charles Leclerc",
+          "Carlos Sainz Jr.",
+          "Max Verstappen"
+        ],
+        "date": "2024-10-20"
+      }
+    },
+    {
+      "title": "2024 Mexico City Grand Prix",
+      "year": 2024,
+      "round": 20,
+      "date": "2024-10-27",
+      "podium": [
+        "Carlos Sainz Jr.",
+        "Lando Norris",
+        "Charles Leclerc"
+      ],
+      "participant_ids": [
+        "carlos-sainz-jr",
+        "lando-norris",
+        "charles-leclerc",
+        "lewis-hamilton",
+        "george-russell",
+        "max-verstappen",
+        "kevin-magnussen",
+        "oscar-piastri",
+        "nico-hulkenberg",
+        "pierre-gasly",
+        "lance-stroll",
+        "franco-colapinto",
+        "esteban-ocon",
+        "valtteri-bottas",
+        "guanyu-zhou",
+        "liam-lawson",
+        "sergio-perez",
+        "fernando-alonso",
+        "alexander-albon",
+        "yuki-tsunoda"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/20-mexico/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/20-mexico/race-results.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1377255075"
+      ],
+      "checked_at": "2026-11-03T07:29:50.016161+00:00",
+      "source_revision": 1377255075,
+      "evidence": {
+        "f1db_podium": [
+          "carlos-sainz-jr",
+          "lando-norris",
+          "charles-leclerc"
+        ],
+        "wikipedia_podium": [
+          "Carlos Sainz Jr.",
+          "Lando Norris",
+          "Charles Leclerc"
+        ],
+        "date": "2024-10-27"
+      }
+    },
+    {
+      "title": "2024 São Paulo Grand Prix",
+      "year": 2024,
+      "round": 21,
+      "date": "2024-11-03",
+      "podium": [
+        "Max Verstappen",
+        "Esteban Ocon",
+        "Pierre Gasly"
+      ],
+      "participant_ids": [
+        "max-verstappen",
+        "esteban-ocon",
+        "pierre-gasly",
+        "george-russell",
+        "charles-leclerc",
+        "lando-norris",
+        "yuki-tsunoda",
+        "oscar-piastri",
+        "liam-lawson",
+        "lewis-hamilton",
+        "sergio-perez",
+        "oliver-bearman",
+        "valtteri-bottas",
+        "fernando-alonso",
+        "guanyu-zhou",
+        "carlos-sainz-jr",
+        "franco-colapinto",
+        "alexander-albon",
+        "lance-stroll",
+        "nico-hulkenberg"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/21-sao-paulo/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/21-sao-paulo/race-results.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1382655173"
+      ],
+      "checked_at": "2026-11-03T07:29:52.642337+00:00",
+      "source_revision": 1382655173,
+      "evidence": {
+        "f1db_podium": [
+          "max-verstappen",
+          "esteban-ocon",
+          "pierre-gasly"
+        ],
+        "wikipedia_podium": [
+          "Max Verstappen",
+          "Esteban Ocon",
+          "Pierre Gasly"
+        ],
+        "date": "2024-11-03"
+      }
+    },
+    {
+      "title": "2024 Qatar Grand Prix",
+      "year": 2024,
+      "round": 23,
+      "date": "2024-12-01",
+      "podium": [
+        "Max Verstappen",
+        "Charles Leclerc",
+        "Oscar Piastri"
+      ],
+      "participant_ids": [
+        "max-verstappen",
+        "charles-leclerc",
+        "oscar-piastri",
+        "george-russell",
+        "pierre-gasly",
+        "carlos-sainz-jr",
+        "fernando-alonso",
+        "guanyu-zhou",
+        "kevin-magnussen",
+        "lando-norris",
+        "valtteri-bottas",
+        "lewis-hamilton",
+        "yuki-tsunoda",
+        "liam-lawson",
+        "alexander-albon",
+        "nico-hulkenberg",
+        "sergio-perez",
+        "lance-stroll",
+        "franco-colapinto",
+        "esteban-ocon"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/23-qatar/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/23-qatar/race-results.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1382127221"
+      ],
+      "checked_at": "2026-11-03T07:29:57.903030+00:00",
+      "source_revision": 1382127221,
+      "evidence": {
+        "f1db_podium": [
+          "max-verstappen",
+          "charles-leclerc",
+          "oscar-piastri"
+        ],
+        "wikipedia_podium": [
+          "Max Verstappen",
+          "Charles Leclerc",
+          "Oscar Piastri"
+        ],
+        "date": "2024-12-01"
+      }
+    },
+    {
+      "title": "2024 Abu Dhabi Grand Prix",
+      "year": 2024,
+      "round": 24,
+      "date": "2024-12-08",
+      "podium": [
+        "Lando Norris",
+        "Carlos Sainz Jr.",
+        "Charles Leclerc"
+      ],
+      "participant_ids": [
+        "lando-norris",
+        "carlos-sainz-jr",
+        "charles-leclerc",
+        "lewis-hamilton",
+        "george-russell",
+        "max-verstappen",
+        "pierre-gasly",
+        "nico-hulkenberg",
+        "fernando-alonso",
+        "oscar-piastri",
+        "alexander-albon",
+        "yuki-tsunoda",
+        "guanyu-zhou",
+        "lance-stroll",
+        "jack-doohan",
+        "kevin-magnussen",
+        "liam-lawson",
+        "valtteri-bottas",
+        "franco-colapinto",
+        "sergio-perez"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/24-abu-dhabi/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/24-abu-dhabi/race-results.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1380658239"
+      ],
+      "checked_at": "2026-11-03T07:30:00.499749+00:00",
+      "source_revision": 1380658239,
+      "evidence": {
+        "f1db_podium": [
+          "lando-norris",
+          "carlos-sainz-jr",
+          "charles-leclerc"
+        ],
+        "wikipedia_podium": [
+          "Lando Norris",
+          "Carlos Sainz Jr.",
+          "Charles Leclerc"
+        ],
+        "date": "2024-12-08"
+      }
+    }
+  ],
+  "excluded": [
+    {
+      "folder": "22-las-vegas",
+      "title": "2024 Las Vegas Grand Prix",
+      "reason": "Date not independently confirmed",
+      "date": "2024-11-24",
+      "wiki_date": "2024-11-23"
+    }
+  ]
+}

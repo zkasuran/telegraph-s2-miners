@@ -1,0 +1,15 @@
+{
+ "worker": "telegraph-s2-routegrid",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2026-10-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "worker.js",
+   "bytes": 25536,
+   "sha256": "c2ebde8d66eb07b0d57b37b3d48221d7cc57a333f91985677a377c72e13e4474"
+  }
+ ]
+}

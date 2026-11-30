@@ -1,0 +1,29 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/082109f51e6f538dd23f1db9e9ab87463f5a8156/s2/zk-invoice-exact.yaml
+version: '1'
+kind: miner
+id: 374612
+slug: zk-invoice-exact
+protocol: generic
+name: ZK Exact Invoice Reconciliation
+description: Compare supplied invoice and ledger amounts using exact base-10 arithmetic, available identifiers and
+  explicit structured line/tax equations. Accepts labelled amounts, accounting exports and bounded UBL monetary
+  components. Private references alone and unsupported or incomplete financial detail return insufficient information.
+  Does not authenticate original invoices or payments.
+base_url: https://telegraph-trade.margyn.workers.dev
+endpoints:
+- path: /invoice-reconcile
+  method: GET
+  description: Compare one supplied invoice payload and one ledger payload. Preserve the original amounts, signs,
+    units, identifiers and financial detail verbatim. An identifier alone is insufficient; do not manufacture records
+    or figures.
+signal_mapping:
+  label_field: reconciled
+  reason_field: explanation
+supported_intents:
+- INVOICE_LEDGER_RECONCILE_GENERAL
+docs:
+  documentation: https://telegraph-trade.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

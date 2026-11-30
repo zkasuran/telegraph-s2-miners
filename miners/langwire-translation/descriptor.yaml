@@ -1,0 +1,93 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://gateway.pinata.cloud/ipfs/Qmbycq1ufnyTrDsA135Wx85x2Yt726qjA6xu5iKJV66fVL
+version: '1'
+kind: miner
+id: 7337
+slug: langwire-translation
+protocol: generic
+name: LangWire Translation
+description: 'Translate a phrase or a sentence into a target language, read live at request time from the public
+  keyless MyMemory API. Answers the LANGUAGE_TRANSLATION intent for the common world languages by name or by ISO
+  code. The source language is auto-detected when it is not given. The translated text is the answer, stated verbatim
+  in the sentence and repeated in the readings with the languages and the match quality. No API key.
+
+  '
+base_url: https://telegraph-lang.margyn.workers.dev
+endpoints:
+- path: /translate
+  method: GET
+  description: 'Translate one text, the text and the target as query parameters (?text=hello&to=es). Also accepts
+    a whole question in ?question= or ?query=.
+
+    '
+input_schema:
+  properties:
+    from:
+      description: Optional source language, a name or an ISO code. Auto-detected when omitted.
+      type: string
+    question:
+      description: 'The full natural-language question, verbatim, for example Translate "good morning" into Spanish.
+        The miner parses the text and the target language out of it, so passing the whole question works as well
+        as the structured fields.
+
+        '
+      type: string
+    text:
+      description: The phrase or sentence to translate.
+      type: string
+    to:
+      description: Target language, a name such as Spanish or an ISO code such as es.
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: ISO 8601 timestamp of the read.
+      type: string
+    confidence:
+      description: 0.95 to 0.97 for a direct translation.
+      type: number
+    match_percent:
+      description: MyMemory match quality for the translation, 0 to 100.
+      type: integer
+    source:
+      description: The public source that produced the translation.
+      type: string
+    source_lang:
+      description: Source language ISO code, detected or given.
+      type: string
+    source_text:
+      description: The text that was translated.
+      type: string
+    summary:
+      description: One sentence stating the translation verbatim, then a Readings block.
+      type: string
+    target_lang:
+      description: Target language ISO code.
+      type: string
+    target_language:
+      description: Target language name.
+      type: string
+    translation:
+      description: The translated text, verbatim from MyMemory.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- LANGUAGE_TRANSLATION_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: text is the phrase or sentence to translate. target is a language name (Spanish) or an ISO code (es).
+    A whole question such as Translate "good morning" into Spanish is accepted too.
+  param: text
+  property: length
+  value_num: 500
+  operator: lte
+docs:
+  documentation: https://telegraph-lang.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

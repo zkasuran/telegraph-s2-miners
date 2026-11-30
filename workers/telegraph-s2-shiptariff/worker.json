@@ -1,0 +1,15 @@
+{
+ "worker": "telegraph-s2-shiptariff",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2026-11-02",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "worker.js",
+   "bytes": 837538,
+   "sha256": "28fe3f0a0bd798b4fbab4ef1f6db3fce5a370b1c8a8e8d0afd30c19b19f6f90e"
+  }
+ ]
+}

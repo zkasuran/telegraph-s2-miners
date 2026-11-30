@@ -1,0 +1,15 @@
+{
+ "worker": "telegraph-s2-sanctions",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2025-06-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "worker.js",
+   "bytes": 6800516,
+   "sha256": "6725c7ccb172f88cb47a112d414feedead67d3b52a3bf7eaf16ebbfb5831da83"
+  }
+ ]
+}

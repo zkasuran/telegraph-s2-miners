@@ -1,0 +1,178 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/71e2603f6e1ed444f3a07087e3d8bfc0b2751e46/s2/zk-routecost.yaml
+version: '1'
+kind: miner
+id: 78470
+slug: zk-routecost
+protocol: generic
+name: RouteCost Verified Ethereum Execution Economics
+description: 'Block-pinned real execution quotes for exactly 1 ETH into Ethereum USDC. Compares Uniswap V2/V3/V4,
+  Pancake V3 and Sushi V2 paths and disjoint splits, retaining the complete same-team RouteHub search. Adds per-hop
+  fee-adjusted price impact and conditional incremental-gas break-even ceilings from the same block''s base fee.
+  Reports highest gross output; transaction gas and realized proceeds remain unmeasured.
+
+  '
+base_url: https://telegraph-s2-routecost.margyn.workers.dev
+endpoints:
+- path: /route
+  method: GET
+  description: 'Sell exactly 1000000000000000000 wei ETH for Ethereum mainnet USDC; send pair=ETH/USDC. amount_out
+    is integer USDC base units, 1000000 per USDC, with pool fees and market impact included and network gas excluded.
+    Compares fifteen direct pools, DAI/USDT paths and sparse 0.05-ETH split allocations including native-ETH V4
+    USDT hub paths. Shared pools are never counted twice; only WETH-route shares wrap ETH 1:1. Gives selected pool/token
+    flows, per-hop fee-adjusted marginal price impact, simpler alternatives and conditional incremental-gas ceilings.
+    Gas ceilings use actual block base fee and the observed one-pool quote as ETH valuation; priority fees and actual
+    transaction gas are unmeasured. One HTTP batch contains two simulations and one block-header read; source block
+    number, parent and timestamp must agree. No net/global optimum or guaranteed realized proceeds is asserted.
+    Bare /route and literal {pair} probes use the fixed canonical trade.
+
+    '
+input_schema:
+  additionalProperties: false
+  properties:
+    pair:
+      enum:
+      - ETH/USDC
+      maxLength: 32
+      type: string
+  required:
+  - pair
+  type: object
+output_schema:
+  allOf:
+  - else:
+      not:
+        required:
+        - amount_out
+    if:
+      properties:
+        status:
+          const: ok
+    then:
+      required:
+      - amount_out
+      - readings
+      - observed_at
+      - evidence_path
+  properties:
+    amount_out:
+      maximum: 100000000000
+      minimum: 100000000
+      type: integer
+    as_of:
+      type:
+      - string
+      - 'null'
+    error:
+      type: object
+    evidence_path:
+      type: string
+    observed_at:
+      type: string
+    readings:
+      properties:
+        amount_in_wei:
+          const: '1000000000000000000'
+        block_number:
+          minimum: 1
+          type: integer
+        chain_id:
+          const: 1
+        execution_frontier:
+          items:
+            type: object
+          minItems: 1
+          type: array
+        network_cost:
+          properties:
+            base_fee_per_gas_wei:
+              pattern: ^[1-9][0-9]*$
+              type: string
+            block_hash:
+              pattern: ^0x[0-9a-fA-F]{64}$
+              type: string
+            comparisons:
+              items:
+                type: object
+              type: array
+            priority_fee_included:
+              const: false
+            transaction_gas_estimated:
+              const: false
+          required:
+          - base_fee_per_gas_wei
+          - block_hash
+          - comparisons
+          - transaction_gas_estimated
+          - priority_fee_included
+          type: object
+        pair:
+          const: ETH/USDC
+        selected_leg_economics:
+          items:
+            type: object
+          minItems: 1
+          type: array
+        selected_route:
+          properties:
+            amount_out:
+              type: integer
+            legs:
+              items:
+                type: object
+              minItems: 1
+              type: array
+            route_id:
+              type: string
+          required:
+          - route_id
+          - amount_out
+          - legs
+          type: object
+      required:
+      - pair
+      - chain_id
+      - amount_in_wei
+      - block_number
+      - selected_route
+      - execution_frontier
+      - selected_leg_economics
+      - network_cost
+      type: object
+    source:
+      type:
+      - string
+      - 'null'
+    status:
+      enum:
+      - ok
+      - unavailable
+      type: string
+    summary:
+      type: string
+  required:
+  - status
+  - summary
+  - source
+  - as_of
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- OPTIMAL_EXECUTION_ROUTE_GENERAL
+limitations:
+- code: ACCOUNT_QUOTA
+  message: This miner conservatively caps node traffic at 200 calls per day.
+  property: rate
+  value_num: 200
+  window_seconds: 86400
+- code: MAX_PARAM_SIZE
+  message: Fixed ETH/USDC enum only, at most 32 bytes.
+  param: pair
+  property: size_bytes
+  value_bytes: 32
+  operator: lte
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

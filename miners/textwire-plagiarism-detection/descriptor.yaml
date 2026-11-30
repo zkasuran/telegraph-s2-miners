@@ -1,0 +1,73 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/5b621812cd6c8595c7cd5216906a9886949dea48/s2/textwire-plagiarism-detection.yaml
+version: '1'
+kind: miner
+id: 1900999018
+slug: textwire-plagiarism-detection
+protocol: generic
+name: TextWire Plagiarism Detection
+description: 'Plagiarism and originality assessment. Given a source and a suspect text the miner measures their
+  verbatim word trigram overlap and their embedding similarity and states a verdict. Given a single text it reports
+  an indicator based originality reading, stated plainly as having no external corpus match. The answer is produced
+  with MiniMax under a commercial plan held by the operator, so this miner is not keyless. Serves the PLAGIARISM_DETECTION
+  intent.
+
+  '
+base_url: https://telegraph-text.margyn.workers.dev
+endpoints:
+- path: /plagiarism
+  method: GET
+  description: 'The plagiarism assessment, a pair as ?source= and ?suspect= or a single text as ?text=.
+
+    '
+input_schema:
+  properties:
+    question:
+      description: 'The full natural-language question, verbatim. The miner reads the input from it, so passing
+        the whole question works as well as passing the fields on their own.
+
+        '
+      type: string
+    source:
+      description: The source text to compare against.
+      type: string
+    suspect:
+      description: The suspect text to check. Pass a single text as ?text= for an indicator reading.
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: Timestamp the answer was produced.
+      type: string
+    confidence:
+      description: 0.9 to 0.96 for a direct answer, lower when the answer is degraded.
+      type: number
+    overlap_trigram_jaccard:
+      description: The word trigram Jaccard overlap of the pair, 0 to 1.
+      type: number
+    summary:
+      description: The overlap and paraphrase verdict.
+      type: string
+    verdict:
+      description: The overlap verdict in a few words.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- PLAGIARISM_DETECTION_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: source is capped at 8000 characters. A single passage, not a batch.
+  param: source
+  property: length
+  value_num: 8000
+  operator: lte
+docs:
+  documentation: https://telegraph-text.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

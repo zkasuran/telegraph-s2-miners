@@ -1,0 +1,139 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/ec98d5ed3cb62ab4bc8e13026fd5610e662d42a5/s2/zk-routeatom.yaml
+version: '1'
+kind: miner
+id: 78475
+slug: zk-routeatom
+protocol: generic
+name: RouteAtom Atomic Evidence Execution Plans
+description: 'Exactly 1 ETH into Ethereum mainnet USDC: bounded Uniswap V2/V3/V4, Pancake V3 and Sushi V2 route/split
+  comparison. Two independent public RPC operators reproduce all 416 results at one EIP-1898 canonical block hash.
+  Exact input allocations, token paths, fees and conditional extra-cost decision. Opt-in inline evidence on the
+  same route avoids a separate proof handoff race. Optional exact sizes additionally use an independently verified
+  V3 search; BTC/USDC explicitly denotes WBTC held on Ethereum, not native Bitcoin execution.'
+base_url: https://telegraph-s2-routeatom.margyn.workers.dev
+endpoints:
+- path: /route
+  method: GET
+  description: Sell exactly 1000000000000000000 wei ETH on Ethereum mainnet into USDC; send pair=ETH/USDC. amount_out
+    is integer USDC base units, 1000000 per USDC. answer gives every actual input allocation, token path, venue
+    and fee in ppm, exact wrapping share and conditional cost decision versus a one-pool quote. Fees and price impact
+    included; network gas and future proceeds unmeasured. Bounded gross maximum, not global/net optimality. All
+    source simulations pinned to one canonical block hash. Bare /route and literal {pair} use the same fixed canonical
+    trade. Optional amount is exact input-token size, default 1; sizes other than 1 ETH use V3 direct fee tiers
+    and quarter splits. WBTC/USDC (BTC alias) also compares nine WETH two-hop paths; the alias means WBTC already
+    held on Ethereum and excludes bridging native Bitcoin. Maximum 100 ETH/WETH or 10 WBTC; unknown pairs and invalid/duplicate
+    sizes are refused.
+input_schema:
+  additionalProperties: false
+  allOf:
+  - if:
+      properties:
+        pair:
+          enum:
+          - WBTC/USDC
+          - BTC/USDC
+    then:
+      properties:
+        amount:
+          maximum: 10
+  properties:
+    amount:
+      exclusiveMinimum: 0
+      maximum: 100
+      type: number
+    pair:
+      enum:
+      - ETH/USDC
+      - WETH/USDC
+      - WBTC/USDC
+      - BTC/USDC
+      maxLength: 32
+      type: string
+  required:
+  - pair
+  type: object
+output_schema:
+  allOf:
+  - else:
+      not:
+        required:
+        - amount_out
+    if:
+      properties:
+        status:
+          const: ok
+    then:
+      required:
+      - amount_out
+      - answer
+      - block_number
+      - block_hash
+      - confirmed_sources
+      - evidence_path
+  properties:
+    amount_out:
+      maximum: 9007199254740991
+      minimum: 1
+      type: integer
+    answer:
+      type: string
+    as_of:
+      type:
+      - string
+      - 'null'
+    block_hash:
+      pattern: ^0x[0-9a-fA-F]{64}$
+      type: string
+    block_number:
+      type: integer
+    confirmed_sources:
+      items:
+        type: string
+      maxItems: 2
+      minItems: 2
+      type: array
+      uniqueItems: true
+    error:
+      type: object
+    evidence_path:
+      type: string
+    source:
+      type:
+      - string
+      - 'null'
+    source_evidence:
+      type: object
+    status:
+      enum:
+      - ok
+      - unavailable
+      type: string
+    summary:
+      type: string
+  required:
+  - status
+  - summary
+  - source
+  - as_of
+  type: object
+signal_mapping:
+  label_field: answer
+  reason_field: summary
+supported_intents:
+- OPTIMAL_EXECUTION_ROUTE_GENERAL
+limitations:
+- code: ACCOUNT_QUOTA
+  message: Conservative operating cap of 200 node calls per day.
+  property: rate
+  value_num: 200
+  window_seconds: 86400
+- code: MAX_PARAM_SIZE
+  message: Supported Ethereum pair symbol, at most 32 bytes.
+  param: pair
+  property: size_bytes
+  value_bytes: 32
+  operator: lte
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

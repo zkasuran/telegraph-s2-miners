@@ -1,0 +1,87 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/73172f2c17f7e8a93c5718e2d8c57fdad52ad13a/s2/seven-miners/sku-in-stock.yaml
+version: '1'
+kind: miner
+id: 202611201
+slug: zkasuran-s2-digital-stock
+protocol: generic
+name: Digital Allocation Stock
+description: Reads current primary inventory for the zkasuran controlled digital store. Returns available allocations
+  after reservations with revision and observation time. This is digital allocation inventory, not physical stock
+  or external retailer data.
+base_url: https://telegraph-s2-hashprice.margyn.workers.dev
+endpoints:
+- path: /stock
+  method: GET
+  description: Read a SKU from the current primary controlled digital inventory. The merchant is zkasuran-controlled-digital-store
+    and location is local-digital-allocation. Unknown SKUs return 404 rather than out of stock. External retailers
+    and physical inventory are not supported.
+input_schema:
+  additionalProperties: false
+  properties:
+    location:
+      enum:
+      - local-digital-allocation
+      type: string
+    merchant:
+      enum:
+      - zkasuran-controlled-digital-store
+      type: string
+    sku:
+      maxLength: 128
+      minLength: 1
+      type: string
+  required:
+  - merchant
+  - sku
+  - location
+  type: object
+output_schema:
+  properties:
+    in_stock:
+      type: boolean
+    last_changed_at:
+      format: date-time
+      type: string
+    location:
+      type: string
+    merchant:
+      type: string
+    observed_at:
+      format: date-time
+      type: string
+    quantity:
+      minimum: 0
+      type: integer
+    revision:
+      minimum: 0
+      type: integer
+    sku:
+      type: string
+  required:
+  - merchant
+  - sku
+  - location
+  - in_stock
+  - quantity
+  - revision
+  - observed_at
+  - last_changed_at
+  type: object
+signal_mapping:
+  label_field: in_stock
+  reason_field: provenance
+supported_intents:
+- SKU_IN_STOCK_GENERAL
+limitations:
+- code: MAX_PARAM_SIZE
+  message: SKU identifiers are at most 128 characters.
+  param: sku
+  property: length
+  value_num: 128
+  operator: lte
+docs:
+  repository: https://github.com/zkasuran/telegraph-catalog-miners
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

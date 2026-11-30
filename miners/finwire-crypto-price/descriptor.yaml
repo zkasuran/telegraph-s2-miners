@@ -1,0 +1,87 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://gateway.pinata.cloud/ipfs/QmWMDL14kdw6j57WAw6ZMF8bmygDrbXSBaz7cdnUPvTJv4
+version: '1'
+kind: miner
+id: 7320
+slug: finwire-crypto-price
+protocol: generic
+name: FinWire Crypto Price
+description: 'Spot price of a crypto asset in US dollars, read live at request time and returned as one natural
+  sentence with the price, the market cap and the 24 hour change. CoinGecko is the primary source, with Coinbase
+  and Binance raced as fallbacks so a slow endpoint never eats a spot check''s deadline. Answers the CRYPTO_PRICE
+  intent. Give it a ticker such as BTC or a CoinGecko id such as bitcoin. No API key, nothing cached that can go
+  stale.
+
+  '
+base_url: https://telegraph-fin.margyn.workers.dev
+endpoints:
+- path: /price
+  method: GET
+  description: 'Spot price for one asset, symbol as a query parameter (?symbol=BTC). Also accepts a whole question
+    in ?question= or ?query=.
+
+    '
+input_schema:
+  properties:
+    question:
+      description: 'The full natural-language question, verbatim, for example "What is the price of Solana?". The
+        miner reads the asset from it, so passing the whole question works as well as naming the symbol.
+
+        '
+      type: string
+    symbol:
+      description: Ticker such as BTC, ETH or SOL. A CoinGecko id such as bitcoin or solana works too.
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: ISO 8601 timestamp of the read.
+      type: string
+    change_24h_percent:
+      description: Price change over the past 24 hours, in percent.
+      type: number
+    coingecko_id:
+      description: CoinGecko id the price was read for.
+      type: string
+    confidence:
+      description: 0.97 for a direct read.
+      type: number
+    market_cap_usd:
+      description: Market capitalisation in US dollars, when the source reports it.
+      type: number
+    name:
+      description: Display name of the asset.
+      type: string
+    price_usd:
+      description: Spot price in US dollars.
+      type: number
+    source:
+      description: Which provider answered.
+      type: string
+    summary:
+      description: One sentence with the price and 24 hour change, then a full readings block.
+      type: string
+    symbol:
+      description: Ticker the answer refers to.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- CRYPTO_PRICE_USD
+limitations:
+- code: MAX_PARAM_VALUE
+  message: symbol is a ticker such as BTC, ETH, SOL or a CoinGecko id such as bitcoin. A whole question is accepted
+    too. Defaults to BTC when unfilled.
+  param: symbol
+  property: length
+  value_num: 60
+  operator: lte
+docs:
+  documentation: https://telegraph-fin.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

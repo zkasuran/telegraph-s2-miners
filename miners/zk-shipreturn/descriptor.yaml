@@ -1,0 +1,35 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/5e6b1a667d02a114bcccb422970956a07b049365/s2/zk-shipreturn.yaml
+version: '1'
+kind: miner
+id: 7310790
+slug: zk-shipreturn
+protocol: generic
+name: ZK Guadeloupe and Martinique Prepaid Return Shipping
+description: Published 2026 La Poste Colissimo Prêt à envoyer OM prepaid-package tariff from Guadeloupe or Martinique
+  to metropolitan France only, up to 7 kg. EUR 40.99; source indicative window 11–18 days (J), conservatively applied
+  as working days for the conditional ETA because the row does not specify its day convention. Conditional calendar-day
+  ETA uses the origin-local date and published origin/metropolitan holidays. Contents must fit the prepaid package;
+  not a booking, guarantee or cheapest-carrier comparison.
+base_url: https://telegraph-s2-shiptariff.margyn.workers.dev
+endpoints:
+- path: /quote
+  method: GET
+  description: Quote the exact published prepaid return package from Guadeloupe or Martinique to metropolitan France,
+    0 < weight_kg <= 7. Preserve supplied locations verbatim, including explicit territory/country and exact ISO
+    labels GP/GLP and MQ/MTQ. No other overseas origin or destination is priced by this integration. Conflicting
+    geography, unsupported lanes and excess weight are unquoted without numeric quote fields. Only status quoted
+    is success. Malformed inputs are HTTP 400 and expired calendars HTTP 503. Contents must fit the prepaid package.
+    Price excludes destination customs duties/taxes and optional services. ETA assumes handover before collection
+    cutoff on the first day of the disclosed conservative calendar. The native transit_days field is working days;
+    map calendar_transit_days to canonical transit_days. No shipment date or booking is provided. Valid during 2026.
+signal_mapping:
+  label_field: rate
+  reason_field: summary
+supported_intents:
+- SHIP_RATE_ETA_GENERAL
+docs:
+  documentation: https://data.laposte.fr/datasets/tarifs-postaux-particuliers-2026
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

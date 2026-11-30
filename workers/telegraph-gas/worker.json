@@ -1,0 +1,15 @@
+{
+ "worker": "telegraph-gas",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2025-06-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "worker.js",
+   "bytes": 40396,
+   "sha256": "c801f45398ad13ce5829f12d14158b0fe35fe90033e18f5bd7f09c0c601c0945"
+  }
+ ]
+}

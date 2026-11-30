@@ -1,0 +1,245 @@
+{
+ "worker": "telegraph-code",
+ "entrypoint": "telegraph-code.corrected.worker.js",
+ "compatibility_date": "2025-06-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [
+  {
+   "name": "MINIMAX_API_KEY",
+   "type": "secret_text"
+  }
+ ],
+ "modules": [
+  {
+   "name": "acorn.mjs",
+   "bytes": 231047,
+   "sha256": "7179ad87b5cf6e45e11182876dd188864fe3e050f328a835b81c38eb563115a6"
+  },
+  {
+   "name": "advisory-review.mjs",
+   "bytes": 13597,
+   "sha256": "4216175d12178d36b12151a5f834ca74099ac4ff3c71612c20362202be5448b7"
+  },
+  {
+   "name": "audit-cache.mjs",
+   "bytes": 4750,
+   "sha256": "b660b3deaf05385564d4c66561e654405b888f45d315e11b5f5887e86da1eb20"
+  },
+  {
+   "name": "audit-proxy-source.mjs",
+   "bytes": 15151,
+   "sha256": "29b3aea2f1998fc662b027a094a0dad75329706117b3b226afe42060d4fc5736"
+  },
+  {
+   "name": "audit-publication.mjs",
+   "bytes": 2683,
+   "sha256": "344f9b6b95d48f4145e48fc5805621e281883873e6de29bf89609a189f3d11b2"
+  },
+  {
+   "name": "audit-report-catalog.mjs",
+   "bytes": 279035,
+   "sha256": "7643e6a5faff1a48db368bc16122d2169400aab541308ca9e43b925b8b99f1d6"
+  },
+  {
+   "name": "audit-request-envelope.mjs",
+   "bytes": 4211,
+   "sha256": "0af8e7e5bceaf264df42c6a6bf8f93cb37ad09e94269efb2eee04f19cff2227c"
+  },
+  {
+   "name": "audit-source-envelope.mjs",
+   "bytes": 2783,
+   "sha256": "4691d61e5e325c8ee9640bce82f6cb2f65c622978596112d1eaaf26127178788"
+  },
+  {
+   "name": "audit-source-reports.mjs",
+   "bytes": 3797,
+   "sha256": "5f3ed2231010699e03a0d44806f052c6472d01b1722ee513810f1040f4879a7b"
+  },
+  {
+   "name": "audit-source-uri.mjs",
+   "bytes": 12525,
+   "sha256": "4f43013d75c50f01ff725765054a69479ffe354e175c63765d1238bbed3ce7e7"
+  },
+  {
+   "name": "circleci-build.mjs",
+   "bytes": 13481,
+   "sha256": "2a4ee6c0f20020caa5aae07a35aeebc937912acc636f5141fa1005543f65153c"
+  },
+  {
+   "name": "commit-checks.mjs",
+   "bytes": 5042,
+   "sha256": "23f76a3a7f530419fc275df3b456de7bc4da15dc70526dd46aac2753bb58abb6"
+  },
+  {
+   "name": "commit-document.mjs",
+   "bytes": 6464,
+   "sha256": "104368053050d5b539ff6c4f6df0f5f99f543538755d3f9a0636448d9884dda4"
+  },
+  {
+   "name": "commit-failure.mjs",
+   "bytes": 7917,
+   "sha256": "cc4d5e73236a457bb3b7c900e5874a66dbab6909a2c780ce83bfe26b51d7bee4"
+  },
+  {
+   "name": "cve-publication-review.mjs",
+   "bytes": 15902,
+   "sha256": "ebeb9dda30ccfd24b75f34765ab6e9fd0f5a0990c690160c0a9c1f0769a852e7"
+  },
+  {
+   "name": "generation-cache.mjs",
+   "bytes": 5022,
+   "sha256": "6057d38b77ddc5d5d90fdf72a952f798498febad9683ca33d20397436ad1302a"
+  },
+  {
+   "name": "large-npm.mjs",
+   "bytes": 10244,
+   "sha256": "30b309586f6938b218a5f2daeef5b85be00871e209bcc7bb310d1a26a0fccb3a"
+  },
+  {
+   "name": "nvd-assessment-status.mjs",
+   "bytes": 4122,
+   "sha256": "5a5eb84c7f68b69daf4452591c5507c56f407f3b122012aec0c74fcadb34d462"
+  },
+  {
+   "name": "nvd-fallback.mjs",
+   "bytes": 6128,
+   "sha256": "50b1d2f4b193680fbfaa4cbd50c943532042c2787eeb9fe76c1c2902ad2b2dcb"
+  },
+  {
+   "name": "nvd-public-source.mjs",
+   "bytes": 4004,
+   "sha256": "b9905a2d2f44ff0cbdbef1151d6fdb2e3847ad2b45766f8723afef8327fc6e69"
+  },
+  {
+   "name": "package-projection.mjs",
+   "bytes": 5732,
+   "sha256": "ec91e8d6a1a341c6d9ba87087e22a8575af72ad01fa3627c7a6fc4d88726b0bf"
+  },
+  {
+   "name": "package-review.mjs",
+   "bytes": 44709,
+   "sha256": "906c0d1cdad77a99554a2973fbdcd170ecc5ff46ab15019ba0026c29a47c61bc"
+  },
+  {
+   "name": "patch-ci.mjs",
+   "bytes": 34374,
+   "sha256": "bc8ab198bdb2ef94a3deda5b2dfaa2df11ac6524b2fcee12807579252c057842"
+  },
+  {
+   "name": "public-change.mjs",
+   "bytes": 13411,
+   "sha256": "6f2efce0b708054040c2d65f8a355949d5210b4bd09f8a74fc3c3e02e1c9b67d"
+  },
+  {
+   "name": "public-check.mjs",
+   "bytes": 6159,
+   "sha256": "7af235021bb52cf73cb56ccdef8dd991888f29de01a59cec4949059f997aa14c"
+  },
+  {
+   "name": "public-ci.mjs",
+   "bytes": 24555,
+   "sha256": "9c0d5859cefa2e30c2efd907c609833bd87efcdfee560b93c24a864502a1677f"
+  },
+  {
+   "name": "python-blacklist.mjs",
+   "bytes": 5104,
+   "sha256": "c075afa461a27411b781a9c67c75acdceaa14bacb983ef0fbf12d1e54b3dafaf"
+  },
+  {
+   "name": "python-observations.mjs",
+   "bytes": 34380,
+   "sha256": "378959c4ca832009ab4d0e58dda61886308e17b40ccc12e023c5086765e1f8e7"
+  },
+  {
+   "name": "python-projection.mjs",
+   "bytes": 9476,
+   "sha256": "f9024f4a400b5e2d6e5e10499c6856062b89af80cc84c6bb315c7dd9f1d2473c"
+  },
+  {
+   "name": "python-web-transport-rules.mjs",
+   "bytes": 3574,
+   "sha256": "304c7e85953a1fed69eaaa2c3ed74a08de24e004e9c0220b4d114644472ecaae"
+  },
+  {
+   "name": "python-xml-rules.mjs",
+   "bytes": 3565,
+   "sha256": "c0577c9786063fde51639ac2e97367fe08f93502b21f92f1193ba32f1b0d8668"
+  },
+  {
+   "name": "record-target.mjs",
+   "bytes": 10037,
+   "sha256": "f21dd0eeef32547d1b8fb6d249e37015c055242c0343765af6061a24dc548acc"
+  },
+  {
+   "name": "regression-baseline.mjs",
+   "bytes": 15976,
+   "sha256": "25152784e8c1d6eb2cc555898d89149f751b2a4393aacd8d4fa2c967b1f02dfa"
+  },
+  {
+   "name": "regression-ci.mjs",
+   "bytes": 10338,
+   "sha256": "7e891741df51f2e8b66776e4ab1122b9ddf8387980db1f31c7c8f8a43d9ac0b5"
+  },
+  {
+   "name": "regression-relocation.mjs",
+   "bytes": 5423,
+   "sha256": "fa43e98420d3003919adc016332a28efd5b41c27e4fd723895e4e684acea27c8"
+  },
+  {
+   "name": "regression-ui-baseline.mjs",
+   "bytes": 9937,
+   "sha256": "131f6063b47e20730d1f4ef4ba26f6c234c8ea9ff4d554a670820e1e2e53571a"
+  },
+  {
+   "name": "rollback-advisory-review.mjs",
+   "bytes": 13254,
+   "sha256": "313970fc9c403b54eb8492f2e357331dafbbc5c5260e2a10f8824809c8cfeb05"
+  },
+  {
+   "name": "security-diff.mjs",
+   "bytes": 7908,
+   "sha256": "97ac95a5157a6b2a2ac303535bc65932b6069d474aba1f514f6e2f2d20891612"
+  },
+  {
+   "name": "security-source-catalog.mjs",
+   "bytes": 122400,
+   "sha256": "7869a0930c2c5c17bee01ccb4358581ddd4bccf29a964e33de9572c583b280dd"
+  },
+  {
+   "name": "security-source-review.mjs",
+   "bytes": 5325,
+   "sha256": "0a5a0ab0245bc25adffc193c3882abb436a4ac15a2f1c9b6e35595867c531a60"
+  },
+  {
+   "name": "security-source-uri.mjs",
+   "bytes": 7501,
+   "sha256": "e5394d94b886acc6bc4df77814f6d9cfc734b3705d0398848b247c6260901555"
+  },
+  {
+   "name": "security-target-envelope.mjs",
+   "bytes": 2839,
+   "sha256": "d858141aaba2540e5d3f93d27766a380a377b5935c0ef6c816ebd1d0545839d9"
+  },
+  {
+   "name": "source-summary.mjs",
+   "bytes": 6728,
+   "sha256": "ed150ab9bba2d72ff0dc2b89d519cbe5598b9849f65631aec506e3d805acff58"
+  },
+  {
+   "name": "telegraph-code.corrected.worker.js",
+   "bytes": 106798,
+   "sha256": "f217d57ff61e68314290b04d995d82b4d890a61b435d61384379cc9b2b36131a"
+  },
+  {
+   "name": "triage-answer.mjs",
+   "bytes": 8185,
+   "sha256": "2bc005ff4849a0debaa792684403c45a8ae8bcfd9f256fbd257f90d8913fcb43"
+  },
+  {
+   "name": "triage-input.mjs",
+   "bytes": 2989,
+   "sha256": "743f2ed9c1380c1ebdc70317a1ef6a0dfa0071d48d269108013677b8ec3ac85b"
+  }
+ ]
+}

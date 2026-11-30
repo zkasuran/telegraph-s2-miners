@@ -1,0 +1,20 @@
+# ScholarWire Source-Linked Research
+
+Registration `7317327`, slug `zk-scholarsyn`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+
+## What it does
+
+Keyless extractive research overview from Wikipedia background, reusable Europe PMC article abstracts with primary NCBI licence checks and Crossref bibliographic readings. Quotes source conclusions with named articles, dates and reference URLs. No model-generated scientific claims or fabricated confidence. This is a bounded source-linked overview, not a systematic review; no claim to cover every study or the latest evidence. Serves RESEARCH_SYNTHESIS. Mission fit: Personal Agent (closest fit, the intent is not in a mission list).
+
+## How to run it
+
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-scholar.margyn.workers.dev/" 2. Expect a JSON answer; the endpoint and parameters are in the descriptor. 3. Through Telegraph the node routes RESEARCH_SYNTHESIS questions to this miner (registration 7317327, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
+
+## Evidence
+
+Registration 7317327 (zk-scholarsyn) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: RESEARCH_SYNTHESIS: rank 16, score 0, epoch 68. Checked on 2026-11-30: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-scholarsyn.
+
+## Where the code is
+
+The Worker that serves this miner is `telegraph-scholar`. Its bundled modules are in `../../workers/telegraph-scholar/`.
+`descriptor.yaml` in this folder is the node's record of the miner. The descriptor file the node registered is https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/e97d152c0a2b44ef1492664b2c5ad5e7c8145f17/s2/zk-scholarsyn.yaml.

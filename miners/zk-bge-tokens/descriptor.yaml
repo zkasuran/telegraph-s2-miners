@@ -1,0 +1,106 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/151a665f4fe9938a5277283b67c472b60fc91c17/s2/zk-bge-tokens.yaml
+version: '1'
+kind: miner
+id: 740051
+slug: zk-bge-tokens
+protocol: generic
+name: ZK Token-Bounded BGE Embeddings
+description: Generate a real 768-dimensional BAAI bge-base-en-v1.5 embedding with CLS pooling on Cloudflare Workers
+  AI. ASCII passages are accepted when an upstream-vocabulary WordPiece upper bound is at most 512 tokens including
+  CLS and SEP, subject to an 8000-character cap. Other text retains a conservative 500 UTF-8 byte cap. Returns the
+  complete unchanged provider vector, exact input, measured norm and token-bound provenance. Inputs that exceed
+  the limit fail without truncation. No caller key is required.
+base_url: https://telegraph-text.margyn.workers.dev
+endpoints:
+- path: /embed
+  method: GET
+  description: Generate one full BGE-base CLS embedding for exact literal text. Printable ASCII plus TAB/CR/LF may
+    use up to 512 BERT tokens including CLS and SEP, measured conservatively using the upstream vocabulary, and
+    up to 8000 characters. Other text may use at most 500 UTF-8 bytes. Never silently truncates or returns a substitute
+    vector. Oversized input returns HTTP 413; failures use actual HTTP error statuses. Returns provenance and the
+    token upper bound. Keep vectors in the same BGE-base/CLS index.
+input_schema:
+  properties:
+    text:
+      description: Exact literal passage. Printable ASCII plus TAB/CR/LF must fit the 512-token WordPiece upper
+        bound; all other text is limited to 500 UTF-8 bytes.
+      maxLength: 8000
+      minLength: 1
+      type: string
+  required:
+  - text
+  type: object
+output_schema:
+  properties:
+    as_of:
+      type: string
+    dimensions:
+      const: 768
+      type: integer
+    embedding:
+      items:
+        type: number
+      maxItems: 768
+      minItems: 768
+      type: array
+    embedding_model:
+      const: '@cf/baai/bge-base-en-v1.5'
+      type: string
+    input_bytes:
+      type: integer
+    input_chars:
+      type: integer
+    input_text:
+      type: string
+    input_token_upper_bound:
+      maximum: 512
+      type: integer
+    l2_norm:
+      type: number
+    pooling:
+      const: cls
+      type: string
+    summary:
+      type: string
+    token_limit_method:
+      enum:
+      - ascii_wordpiece_upper_bound
+      - conservative_utf8_bytes
+      type: string
+    tokenizer_sha256:
+      type: string
+    truncated:
+      const: false
+      type: boolean
+  required:
+  - embedding
+  - dimensions
+  - l2_norm
+  - embedding_model
+  - pooling
+  - input_text
+  - truncated
+  - summary
+  - input_token_upper_bound
+  - token_limit_method
+  - tokenizer_sha256
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- EMBEDDING_GENERATION_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: At most 8000 source characters; the worker also enforces its 512-token ASCII / 500-byte non-ASCII policy.
+  param: text
+  property: length
+  value_num: 8000
+  operator: lte
+docs:
+  website: https://huggingface.co/BAAI/bge-base-en-v1.5
+  documentation: https://developers.cloudflare.com/workers-ai/models/bge-base-en-v1.5/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

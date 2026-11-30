@@ -1,0 +1,96 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/master/tradewire-payment-method-verify.yaml
+version: '1'
+kind: miner
+id: 7452
+slug: tradewire-payment-method-verify
+protocol: generic
+name: TradeWire Payment Method Verify
+description: 'Verify a payment card number. The card network is read from the published ISO/IEC 7812 issuer identification
+  ranges, the Luhn checksum is computed and the length is checked against the network''s own rules, so the network,
+  validity and length are facts that need no API key. Issuer bank, funding type and country are added from the open
+  BIN List dataset (CC BY 4.0) when it is loaded into the optional KV namespace. Known network test numbers are
+  flagged. A full card number is never logged or echoed. Serves the PAYMENT_METHOD_VERIFY intent.
+
+  '
+base_url: https://telegraph-trade.margyn.workers.dev
+endpoints:
+- path: /payment-method
+  method: GET
+  description: 'Verify a payment card number, as a query parameter (?card=4111111111111111). Also accepts ?number=,
+    ?pan=, ?bin= or a whole question in ?question=.
+
+    '
+input_schema:
+  properties:
+    bin:
+      description: The leading digits of a card number to classify by network and issuer range.
+      type: string
+    card:
+      description: The payment card number, 12 to 19 digits, separators ignored.
+      type: string
+    number:
+      description: The payment card number, an alias of card.
+      type: string
+    pan:
+      description: The primary account number, an alias of card.
+      type: string
+    question:
+      description: 'The full natural-language question, verbatim, for example "Is 4111 1111 1111 1111 a valid card?".
+        The miner reads the card number from it.
+
+        '
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: Timestamp of the check.
+      type: string
+    confidence:
+      description: 0.95 for the network and checksum, 0.97 when issuer enrichment is loaded.
+      type: number
+    country:
+      description: The issuing country, when the BIN List dataset is loaded.
+      type: string
+    is_test_number:
+      description: Whether the number is a published network test number, which passes Luhn but was never issued.
+      type: boolean
+    issuer:
+      description: The issuing bank, when the BIN List dataset is loaded.
+      type: string
+    length:
+      description: The number of digits in the card number.
+      type: integer
+    luhn_valid:
+      description: Whether the Luhn checksum passes.
+      type: boolean
+    scheme:
+      description: The card network, for example Visa, Mastercard or American Express.
+      type: string
+    summary:
+      description: One sentence giving the verdict, the network, the Luhn result, the length and the issuer when
+        known.
+      type: string
+    valid:
+      description: Whether the number passes the Luhn checksum and has a valid length for its network.
+      type: boolean
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- PAYMENT_METHOD_VERIFY_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: card is a 12 to 19 digit payment card number. A whole question containing the number is accepted too.
+  param: card
+  property: length
+  value_num: 40
+  operator: lte
+docs:
+  documentation: https://telegraph-trade.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

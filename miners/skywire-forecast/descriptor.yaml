@@ -1,0 +1,104 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://gateway.pinata.cloud/ipfs/QmXfhhoZK2XDhZEmNUH29Fz1pQUnXnW88Vvihcvr1fp3H1
+version: '1'
+kind: miner
+id: 7305
+slug: skywire-forecast
+protocol: generic
+name: SkyWire Weather Forecast
+description: 'Weather forecast for a named place, read live from open-meteo at request time. Answers the specific
+  question asked: a day or window (tomorrow, Friday, this weekend, this week, the next 48 hours, the next two days,
+  tomorrow morning) and the aspect emphasised (rain chance and amount, wind speed and gusts, snowfall, a storm verdict,
+  a below-freezing check or the high and low), leading with that aspect the way a person would answer. Defaults
+  to a three day outlook. No API key, nothing cached that can go stale.
+
+  '
+base_url: https://telegraph-sky.margyn.workers.dev
+endpoints:
+- path: /forecast
+  method: GET
+  description: 'Forecast for one place. Pass the place as ?location=London. Add ?when= for a specific day or window
+    (tomorrow, Friday, this weekend, this week, next 48 hours, next two days, tomorrow morning) and ?focus= for
+    the aspect asked about (rain, wind, snow, storm, freeze, temperature); the answer then leads with that aspect.
+    ?days=1..7 sets a plain multi-day outlook. A whole natural-language question can be passed in ?query= instead
+    and the day and aspect are parsed from it.
+
+    '
+- path: /forecast/{location}
+  method: GET
+  description: 'Same answer with the place in the path. An unsubstituted template resolves to London rather than
+    erroring.
+
+    '
+input_schema:
+  properties:
+    days:
+      description: Number of days to forecast, 1 to 7, default 3.
+      type: integer
+    focus:
+      description: 'Which aspect the question emphasises, if any: general, temperature, rain, wind, snow, storm.
+        A wind question wants the wind, a snow question wants the snowfall. Leave empty for general conditions.
+
+        '
+      type: string
+    location:
+      description: Place name to forecast for, for example London or Tokyo.
+      type: string
+    question:
+      description: 'The full natural-language weather question, verbatim, for example "What is the wind forecast
+        for Cape Town tomorrow morning?" or "How much snow for Oslo over the next two days?". The miner reads the
+        day, the window and the aspect straight from it and answers exactly that, so passing the whole question
+        gives the best answer.
+
+        '
+      type: string
+    when:
+      description: 'The day or window the question is about, if it names one, for example tomorrow, Friday, this
+        weekend, this week, the next 48 hours, the next two days or tomorrow morning. Leave empty for a general
+        multi-day outlook.
+
+        '
+      type: string
+  required:
+  - location
+  type: object
+output_schema:
+  properties:
+    confidence:
+      description: 0.95 for a direct open-meteo read.
+      type: number
+    country:
+      description: Country of the resolved place.
+      type: string
+    days:
+      description: Per-day high, low, condition and rain probability.
+      type: array
+    forecast_days:
+      description: Number of days returned.
+      type: integer
+    location:
+      description: Canonical place name the forecast refers to.
+      type: string
+    summary:
+      description: One sentence per day with high, low, condition and rain chance.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- WEATHER_FORECAST_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: location is a place name such as London, Paris or Tokyo. days is 1 to 7 and defaults to 3. A whole question
+    is accepted too.
+  param: location
+  property: length
+  value_num: 80
+  operator: lte
+docs:
+  documentation: https://telegraph-sky.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

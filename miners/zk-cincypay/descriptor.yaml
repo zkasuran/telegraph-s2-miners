@@ -1,0 +1,73 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/7baf7009fd1a93ce4ae60bf5d82137604cda79da/s2/zk-cincypay.yaml
+version: '1'
+kind: miner
+id: 914733
+slug: zk-cincypay
+protocol: generic
+name: CincyPay Public Purchase Payment Verification
+description: 'Verifies a published City of Cincinnati purchase PAYMENT REFERENCE against the official public-domain
+  Cincinnati Financial System vendor-payment ledger. Requires exact TRANS_ID and complete VENDOR_NAME; aggregates
+  every positive payment line and confirms only consistent identities and documented purchase categories. Reports
+  recorded payment evidence, not bank clearance, card authorization or private merchant order authentication. Uses
+  no model or key.
+
+  '
+base_url: https://telegraph-s2-cincypay.margyn.workers.dev
+endpoints:
+- path: /verify
+  method: GET
+  description: 'Check a public Cincinnati payment transaction reference and payee. order_id is the exact published
+    TRANS_ID, not an invoice ID, check number or private retail order; merchant is the complete published VENDOR_NAME.
+    Return verified=true only for an exact, fully read, positive goods/services payment; verified=false only for
+    an exact reference with a different payee. Unknown evidence leaves verified absent. amount is the recorded reference''s
+    payment-line total in USD, not the underlying invoice total. Payment dates, raw allocation lines and source-observation
+    as_of are returned separately.
+
+    '
+input_schema:
+  properties:
+    merchant:
+      maxLength: 256
+      minLength: 1
+      type: string
+    order_id:
+      maxLength: 256
+      minLength: 1
+      type: string
+  required:
+  - order_id
+  - merchant
+  type: object
+output_schema:
+  properties:
+    amount:
+      description: Sum of all payment allocation lines for this payment reference in USD.
+      type: number
+    as_of:
+      description: Time the upstream response was observed; retained unchanged on cache hits.
+      type:
+      - string
+      - 'null'
+    currency:
+      type: string
+    order_id:
+      type: string
+    source:
+      type: string
+    status:
+      type: string
+    summary:
+      type: string
+    verified:
+      description: Absent when the public evidence cannot establish a verdict.
+      type: boolean
+  type: object
+signal_mapping:
+  label_field: verified
+  reason_field: summary
+supported_intents:
+- COMMERCE_PURCHASE_VERIFY_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

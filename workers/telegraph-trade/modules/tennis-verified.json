@@ -1,0 +1,1113 @@
+{
+  "built_at": "2026-11-10T11:40:53.357659+00:00",
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "records": [
+    {
+      "title": "2024 Wimbledon men's singles",
+      "article": "2024 Wimbledon Championships – Men's singles",
+      "year": 2024,
+      "tournament": "Wimbledon",
+      "division": "men's singles",
+      "winner": "Carlos Alcaraz",
+      "runner_up": "Novak Djokovic",
+      "score": "6–2, 6–2, 7–6",
+      "sets": [
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "event_date": null,
+      "source_revision": 1380368735,
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1380368735",
+        "https://www.bbc.co.uk/sport/tennis/articles/c8864j5815go"
+      ],
+      "checked_at": "2026-11-10T11:40:53.349903+00:00",
+      "wiki_capture": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts%7Crevisions&exintro=1&explaintext=1&titles=2024+Wimbledon+Championships+%E2%80%93+Men%27s+singles&rvprop=ids%7Ccontent&rvslots=main&rvsection=0&redirects=1&format=json&formatversion=2",
+        "method": "GET",
+        "started_at": "2026-11-10T11:35:08.078717+00:00",
+        "status": 200,
+        "latency_seconds": 0.42759156398824416,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 11:35:08 GMT",
+          "server": "mw-api-ext.eqiad.main-846f66cf9d-gm6wv",
+          "x-content-type-options": "nosniff",
+          "content-security-policy": "default-src 'self'; script-src 'none'; object-src 'none'",
+          "x-frame-options": "DENY",
+          "content-disposition": "inline; filename=api-result.json",
+          "cache-control": "private, must-revalidate, max-age=0",
+          "content-type": "application/json; charset=utf-8",
+          "content-encoding": "gzip",
+          "age": "0",
+          "accept-ranges": "bytes",
+          "x-cache": "cp5023 miss, cp5023 pass",
+          "x-cache-status": "pass",
+          "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+          "report-to": "{ \"group\": \"wm_nel\", \"max_age\": 604800, \"endpoints\": [{ \"url\": \"https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0\" }] }",
+          "nel": "{ \"report_to\": \"wm_nel\", \"max_age\": 604800, \"failure_fraction\": 0.05, \"success_fraction\": 0.0}",
+          "set-cookie": "WMF-Last-Access=10-Nov-2026;Path=/;HttpOnly;secure;Expires=Sat, 12 Dec 2026 00:00:00 GMT, WMF-Last-Access-Global=10-Nov-2026;Path=/;Domain=.wikipedia.org;HttpOnly;secure;Expires=Sat, 12 Dec 2026 00:00:00 GMT, GeoIP=IN:TS:Hyderabad:17.38:78.46:v4; Path=/; secure; Domain=.wikipedia.org, NetworkProbeLimit=0.001;Path=/;Secure;SameSite=None;Max-Age=3600, WMF-Uniq=QiGCuub5CKqzf84dcT2fHwQUAAAAAFvd4xCIpIXzed4hHm5pfMQ9VlIgFOF3c0tQ;Domain=.wikipedia.org;Path=/;HttpOnly;secure;SameSite=None;Expires=Wed, 10 Nov 2027 00:00:00 GMT",
+          "x-client-ip": "16.112.101.31",
+          "vary": "Accept-Encoding,X-Subdomain,Treat-as-Untrusted,X-Forwarded-Proto,Cookie,Authorization,User-Agent",
+          "transfer-encoding": "chunked",
+          "x-request-id": "8518b844-6a5c-401b-8493-8e03172a9dcc",
+          "x-analytics": "",
+          "server-timing": "cache;desc=\"pass\", host;desc=\"cp5023\",co_id;desc=\"1219862233\""
+        },
+        "body": "out/raw/tennis-0-0.body",
+        "sha256": "494a39f99ca6954ee45d308ed0e9b99d5316f335b59fe64b9a1627954d2a371f"
+      },
+      "report_capture": {
+        "index": 0,
+        "url": "https://www.bbc.co.uk/sport/tennis/articles/c8864j5815go",
+        "method": "GET",
+        "started_at": "2026-11-10T11:35:50.173015+00:00",
+        "status": 200,
+        "latency_seconds": 0.8684338589955587,
+        "headers": {
+          "Connection": "keep-alive",
+          "Content-Length": "65950",
+          "Content-Type": "text/html",
+          "belfrage-cache-status": "MISS",
+          "bid": "bruce",
+          "brequestid": "be8c3ea4172b46be98a514323dec199b",
+          "bsig": "f92e31729d105cb285583de60372645c",
+          "cache-control": "public, stale-if-error=90, stale-while-revalidate=30, max-age=5",
+          "content-encoding": "gzip",
+          "content-return-type": "article",
+          "content-security-policy": "default-src 'none'; script-src 'strict-dynamic' 'nonce-VoCYt0VcYxqbvsuZV36sbHDJz7cwObPHfeCAijAEm+MQEtH6QG' 'self' 'report-sample' 'unsafe-inline' cdn.syndication.twimg.com connect.facebook.net c.files.bbci.co.uk emp.bbci.co.uk mybbc-analytics.files.bbci.co.uk nav.files.bbci.co.uk news.files.bbci.co.uk platform.twitter.com public.flourish.studio static.bbc.co.uk static.bbci.co.uk static.chartbeat.com static2.chartbeat.com www.bbc.co.uk www.instagram.com www.ons.gov.uk gn-web-assets.api.bbc.com www.google-analytics.com bitesize.files.bbci.co.uk www.tiktok.com lf16-tiktok-web.ttwstatic.com static.files.bbci.co.uk; img-src 'self' https: data:; font-src c.files.bbci.co.uk gel.files.bbci.co.uk static.files.bbci.co.uk static.bbci.co.uk news.files.bbci.co.uk ws-downloads.files.bbci.co.uk bitesize.files.bbci.co.uk; style-src branding.files.bbci.co.uk cdn.riddle.com flo.uri.sh news.files.bbci.co.uk platform.twitter.com static.bbc.co.uk static.bbci.co.uk static.files.bbci.co.uk ton.twimg.com www.riddle.com 'unsafe-inline' lf16-tiktok-web.ttwstatic.com; frame-src 'self' bbc001.carto.com bbc003.carto.com bbc-maps.carto.com *.cdn.optimizely.com cdn.riddle.com chartbeat.com emp.bbc.co.uk emp.bbc.com flo.uri.sh graphics.reuters.com interactives.apelections.org www.reuters.com graphics.thomsonreuters.com dynamic.mc-cdn.io vapi.mc-cdn.io vapi.beta.mc-cdn.io elections.mapcreator.io elections.beta.mapcreator.io cdn.mapcreator.io m.facebook.com news.files.bbci.co.uk personaltaxcalculator2.deloittecloud.co.uk platform.twitter.com public.flourish.studio static2.chartbeat.com syndication.twitter.com web.facebook.com www.bbc.co.uk www.facebook.com www.instagram.com www.tiktok.com www.ons.gov.uk www.riddle.com www.youtube.com www.youtube-nocookie.com uk-script.dotmetrics.net ssp-app-uk.votenow.tv ssp-app-uktest.votenow.tv ssp-app-ukbench.votenow.tv session.test.bbc.co.uk session.bbc.co.uk session.stage.bbc.co.uk bitesize.files.bbci.co.uk; object-src 'none'; manifest-src static.files.bbci.co.uk bitesize.files.bbci.co.uk; media-src 'self' blob: https:; connect-src 'self' https:; child-src blob:; base-uri 'none'; form-action 'self' platform.twitter.com syndication.twitter.com uk-script.dotmetrics.net/DeviceInfo.dotmetrics account.bbc.com/auth/identifier/landing; frame-ancestors 'none'; upgrade-insecure-requests; report-to default; report-uri https://webcore.bbc-reporting-api.app/report-endpoint;",
+          "feature-policy": "accelerometer 'none'; autoplay 'self' https://emp.bbc.com https://emp.bbc.co.uk http://emp.bbc.com http://emp.bbc.co.uk; camera 'none'; document-domain 'self' https://emp.bbc.com https://emp.bbc.co.uk http://emp.bbc.com http://emp.bbc.co.uk; encrypted-media 'none'; fullscreen 'self' https://emp.bbc.com https://emp.bbc.co.uk http://emp.bbc.com http://emp.bbc.co.uk; geolocation 'self'; gyroscope 'none'; magnetometer 'none'; microphone 'none'; midi 'none'; payment 'none'; picture-in-picture 'self' https://emp.bbc.com https://emp.bbc.co.uk http://emp.bbc.com http://emp.bbc.co.uk; screen-wake-lock 'none'; sync-xhr 'self'; usb 'none'; xr-spatial-tracking 'none'",
+          "nel": "{\"report_to\":\"default\",\"max_age\":2592000,\"include_subdomains\":true,\"failure_fraction\":0.25}",
+          "permissions-policy": "accelerometer=(), autoplay=(self \"https://emp.bbc.com\" \"https://emp.bbc.co.uk\" \"http://emp.bbc.com\" \"http://emp.bbc.co.uk\"), camera=(), document-domain=(self \"https://emp.bbc.com\" \"https://emp.bbc.co.uk\" \"http://emp.bbc.com\" \"http://emp.bbc.co.uk\"), encrypted-media=(), fullscreen=(self \"https://emp.bbc.com\" \"https://emp.bbc.co.uk\" \"http://emp.bbc.com\" \"http://emp.bbc.co.uk\"), geolocation=(self), gyroscope=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(self \"https://emp.bbc.com\" \"https://emp.bbc.co.uk\" \"http://emp.bbc.com\" \"http://emp.bbc.co.uk\"), screen-wake-lock=(), sync-xhr=(self), usb=(), xr-spatial-tracking=(), browsing-topics=(), join-ad-interest-group=(), run-ad-auction=()",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "req-svc-chain": "FASTLY,GTM,BELFRAGE,WEBCORE",
+          "via": "1.1 BBC-GTM, 1.1 Belfrage, 1.1 varnish",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-xss-protection": "1; mode=block",
+          "Origin-Agent-Cluster": "?0",
+          "X-BBC-Edge-Cache-Status": "MISS",
+          "X-BBC-Origin-Response-Status": "200",
+          "report-to": "{\"group\":\"default\",\"max_age\":2592000,\"endpoints\":[{\"url\":\"https://default.bbc-reporting-api.app/report-endpoint\",\"priority\":1}],\"include_subdomains\":true}",
+          "Server": "BBC-GTM",
+          "Strict-Transport-Security": "max-age=31536000; preload",
+          "X-Robots-Tag": "bingbot: noarchive",
+          "Fastly-Restarts": "1",
+          "Accept-Ranges": "bytes",
+          "Date": "Tue, 10 Nov 2026 11:35:51 GMT",
+          "X-Fastly-Cache-Status": "MISS-CLUSTER",
+          "X-Served-By": "cache-hyd1500035-HYD",
+          "X-Cache": "MISS",
+          "X-Cache-Hits": "0",
+          "X-Timer": "S1794310550.245285,VS0,VE783",
+          "X-Fastly-Pre-Flight-Cache": "MISS, MISS",
+          "X-Fastly-Pre-Flight-Cache-Status": "MISS-CLUSTER",
+          "X-cache-age": "0",
+          "X-LB-NoCache": "true",
+          "Vary": "X-BBC-Edge-Scheme,Accept-Encoding",
+          "alt-svc": "h3=\":443\";ma=86400,h3-29=\":443\";ma=86400,h3-27=\":443\";ma=86400"
+        },
+        "body": "out/raw/crosscheck-0-0.body",
+        "sha256": "8c3535da10acf676a72099c7e3ed8f62b81881975c79542f11aef47f468f4445"
+      },
+      "wikipedia_score_with_tiebreaks": "6–2, 6–2, 7–6(7–4)"
+    },
+    {
+      "title": "2024 Wimbledon women's singles",
+      "article": "2024 Wimbledon Championships – Women's singles",
+      "year": 2024,
+      "tournament": "Wimbledon",
+      "division": "women's singles",
+      "winner": "Barbora Krejčíková",
+      "runner_up": "Jasmine Paolini",
+      "score": "6–2, 2–6, 6–4",
+      "sets": [
+        [
+          6,
+          2
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "event_date": null,
+      "source_revision": 1383812826,
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1383812826",
+        "https://www.tntsports.co.uk/tennis/wimbledon-women/2024/wimbledon-2024-best-day-of-my-life-barbora-krejcikova-crowned-champion-after-beating-jasmine-paolini-in-three-sets_sto20017662/story.shtml"
+      ],
+      "checked_at": "2026-11-10T11:40:53.351035+00:00",
+      "wiki_capture": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts%7Crevisions&exintro=1&explaintext=1&titles=2024+Wimbledon+Championships+%E2%80%93+Women%27s+singles&rvprop=ids%7Ccontent&rvslots=main&rvsection=0&redirects=1&format=json&formatversion=2",
+        "method": "GET",
+        "started_at": "2026-11-10T11:35:09.308024+00:00",
+        "status": 200,
+        "latency_seconds": 0.4409400350123178,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 11:35:09 GMT",
+          "server": "mw-api-ext.eqiad.main-846f66cf9d-zl7ls",
+          "x-content-type-options": "nosniff",
+          "content-security-policy": "default-src 'self'; script-src 'none'; object-src 'none'",
+          "x-frame-options": "DENY",
+          "content-disposition": "inline; filename=api-result.json",
+          "cache-control": "private, must-revalidate, max-age=0",
+          "content-type": "application/json; charset=utf-8",
+          "content-encoding": "gzip",
+          "age": "0",
+          "accept-ranges": "bytes",
+          "x-cache": "cp5023 miss, cp5023 pass",
+          "x-cache-status": "pass",
+          "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+          "report-to": "{ \"group\": \"wm_nel\", \"max_age\": 604800, \"endpoints\": [{ \"url\": \"https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0\" }] }",
+          "nel": "{ \"report_to\": \"wm_nel\", \"max_age\": 604800, \"failure_fraction\": 0.05, \"success_fraction\": 0.0}",
+          "set-cookie": "WMF-Last-Access=10-Nov-2026;Path=/;HttpOnly;secure;Expires=Sat, 12 Dec 2026 00:00:00 GMT, WMF-Last-Access-Global=10-Nov-2026;Path=/;Domain=.wikipedia.org;HttpOnly;secure;Expires=Sat, 12 Dec 2026 00:00:00 GMT, GeoIP=IN:TS:Hyderabad:17.38:78.46:v4; Path=/; secure; Domain=.wikipedia.org, NetworkProbeLimit=0.001;Path=/;Secure;SameSite=None;Max-Age=3600, WMF-Uniq=9N7QUpr0oFD1ulQaaUHd1QQUAAAAAFvd5cR9rNJuY4HdJEbmB7oPXp0HmrC_y7n3;Domain=.wikipedia.org;Path=/;HttpOnly;secure;SameSite=None;Expires=Wed, 10 Nov 2027 00:00:00 GMT",
+          "x-client-ip": "16.112.101.31",
+          "vary": "Accept-Encoding,X-Subdomain,Treat-as-Untrusted,X-Forwarded-Proto,Cookie,Authorization,User-Agent",
+          "transfer-encoding": "chunked",
+          "x-request-id": "3a22b7ac-c7b5-494d-9922-07e1768ab681",
+          "x-analytics": "",
+          "server-timing": "cache;desc=\"pass\", host;desc=\"cp5023\",co_id;desc=\"2208655325\""
+        },
+        "body": "out/raw/tennis-1-0.body",
+        "sha256": "bbb8cce61826050505525086834285e1b540517f1763a0ebd61ff8780e14476f"
+      },
+      "report_capture": {
+        "index": 1,
+        "url": "https://www.tntsports.co.uk/tennis/wimbledon-women/2024/wimbledon-2024-best-day-of-my-life-barbora-krejcikova-crowned-champion-after-beating-jasmine-paolini-in-three-sets_sto20017662/story.shtml",
+        "method": "GET",
+        "started_at": "2026-11-10T11:36:37.649766+00:00",
+        "status": 200,
+        "latency_seconds": 1.3425282790267374,
+        "headers": {
+          "Content-Type": "text/html; charset=utf-8",
+          "Permissions-Policy": "unload=()",
+          "Document-Policy": "js-profiling",
+          "X-Amz-Cf-Pop": "MRS53-P3",
+          "X-Amz-Cf-Id": "yv6UvPptQlll7pyePkh3WGgqWQerFN-Kp8U9N4g1Auez8oZi5LbxEg==",
+          "Vary": "Accept-Encoding",
+          "Content-Encoding": "gzip",
+          "Expires": "Wed, 11 Nov 2026 11:36:38 GMT",
+          "Date": "Tue, 10 Nov 2026 11:36:38 GMT",
+          "Transfer-Encoding": "chunked",
+          "Connection": "keep-alive, Transfer-Encoding",
+          "Set-Cookie": "eurosport_country_code=IN; path=/; domain=.tntsports.co.uk; secure, eurosport_is_eu=0; path=/; domain=.tntsports.co.uk; secure, zephyr_is_cmp_enabled=0; path=/; domain=.tntsports.co.uk; secure",
+          "X-Content-Type-Options": "nosniff",
+          "Strict-Transport-Security": "max-age=15768000 ; includeSubDomains",
+          "Referrer-Policy": "no-referrer-when-downgrade"
+        },
+        "body": "out/raw/supplement-1-0.body",
+        "sha256": "4ccb4fa3dc7026b08a42927df8c0b3424517217078ab15addc28631edf31886c"
+      },
+      "wikipedia_score_with_tiebreaks": "6–2, 2–6, 6–4"
+    },
+    {
+      "title": "2024 French Open men's singles",
+      "article": "2024 French Open – Men's singles",
+      "year": 2024,
+      "tournament": "French Open",
+      "division": "men's singles",
+      "winner": "Carlos Alcaraz",
+      "runner_up": "Alexander Zverev",
+      "score": "6–3, 2–6, 5–7, 6–1, 6–2",
+      "sets": [
+        [
+          6,
+          3
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          5,
+          7
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "event_date": null,
+      "source_revision": 1357989937,
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1357989937",
+        "https://www.rolandgarros.com/en-us/article/rg2024-alcaraz-outlasts-zverev-for-first-roland-garros-crown"
+      ],
+      "checked_at": "2026-11-10T11:40:53.352027+00:00",
+      "wiki_capture": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts%7Crevisions&exintro=1&explaintext=1&titles=2024+French+Open+%E2%80%93+Men%27s+singles&rvprop=ids%7Ccontent&rvslots=main&rvsection=0&redirects=1&format=json&formatversion=2",
+        "method": "GET",
+        "started_at": "2026-11-10T11:35:10.552073+00:00",
+        "status": 200,
+        "latency_seconds": 0.4419889790005982,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 11:35:10 GMT",
+          "server": "mw-api-ext.eqiad.main-846f66cf9d-2njp2",
+          "x-content-type-options": "nosniff",
+          "content-security-policy": "default-src 'self'; script-src 'none'; object-src 'none'",
+          "x-frame-options": "DENY",
+          "content-disposition": "inline; filename=api-result.json",
+          "cache-control": "private, must-revalidate, max-age=0",
+          "content-type": "application/json; charset=utf-8",
+          "content-encoding": "gzip",
+          "age": "0",
+          "accept-ranges": "bytes",
+          "x-cache": "cp5023 miss, cp5023 pass",
+          "x-cache-status": "pass",
+          "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+          "report-to": "{ \"group\": \"wm_nel\", \"max_age\": 604800, \"endpoints\": [{ \"url\": \"https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0\" }] }",
+          "nel": "{ \"report_to\": \"wm_nel\", \"max_age\": 604800, \"failure_fraction\": 0.05, \"success_fraction\": 0.0}",
+          "set-cookie": "WMF-Last-Access=10-Nov-2026;Path=/;HttpOnly;secure;Expires=Sat, 12 Dec 2026 00:00:00 GMT, WMF-Last-Access-Global=10-Nov-2026;Path=/;Domain=.wikipedia.org;HttpOnly;secure;Expires=Sat, 12 Dec 2026 00:00:00 GMT, GeoIP=IN:TS:Hyderabad:17.38:78.46:v4; Path=/; secure; Domain=.wikipedia.org, NetworkProbeLimit=0.001;Path=/;Secure;SameSite=None;Max-Age=3600, WMF-Uniq=heHlGNQkUO4jBnGOWJG8mgQUAAAAAFvd_po1Edj8iQQ921MFapo_J8TlIMFvIfp0;Domain=.wikipedia.org;Path=/;HttpOnly;secure;SameSite=None;Expires=Wed, 10 Nov 2027 00:00:00 GMT",
+          "x-client-ip": "16.112.101.31",
+          "vary": "Accept-Encoding,X-Subdomain,Treat-as-Untrusted,X-Forwarded-Proto,Cookie,Authorization,User-Agent",
+          "transfer-encoding": "chunked",
+          "x-request-id": "5452c00b-9fcd-457a-b115-49149543bb10",
+          "x-analytics": "",
+          "server-timing": "cache;desc=\"pass\", host;desc=\"cp5023\",co_id;desc=\"1856243744\""
+        },
+        "body": "out/raw/tennis-2-0.body",
+        "sha256": "f0c53df632c2e5ae8123fa62bd2ba8dba2421fa7fac3840f6ed0a4033e425df9"
+      },
+      "report_capture": {
+        "index": 2,
+        "url": "https://www.rolandgarros.com/en-us/article/rg2024-alcaraz-outlasts-zverev-for-first-roland-garros-crown",
+        "method": "GET",
+        "started_at": "2026-11-10T11:35:53.044615+00:00",
+        "status": 200,
+        "latency_seconds": 2.018908525002189,
+        "headers": {
+          "Content-Type": "text/html; charset=utf-8",
+          "Transfer-Encoding": "chunked",
+          "Connection": "keep-alive",
+          "Date": "Tue, 10 Nov 2026 11:35:54 GMT",
+          "Content-Encoding": "gzip",
+          "Cache-Control": "max-age=5, public, stale-if-error=7200, stale-while-revalidate=180",
+          "ETag": "\"a22e5-WcJfWebSn6k7uoRF3RQUskuX/pY\"",
+          "Accept-Ranges": "none",
+          "Vary": "Accept-Encoding",
+          "X-Cache": "Miss from cloudfront",
+          "Via": "1.1 096994f0e0e7b88b5298b3f802e29308.cloudfront.net (CloudFront)",
+          "X-Amz-Cf-Pop": "HYD57-P6",
+          "Alt-Svc": "h3=\":443\"; ma=86400",
+          "X-Amz-Cf-Id": "lg-Xa6zvvSyNL3_5ZU7p13OMXGfLf0HHUH8ABdwzipgftypSxXh57g==",
+          "X-XSS-Protection": "1; mode=block",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Content-Security-Policy": "frame-src *; frame-ancestors https://rgmediasite.prod.cloudaws.fft.fr https://rgmedia.rolandgarros.com;",
+          "X-Content-Type-Options": "nosniff",
+          "Strict-Transport-Security": "max-age=63072000; includeSubDomains; preload"
+        },
+        "body": "out/raw/crosscheck-2-0.body",
+        "sha256": "6851b5dc2f4634c5452316172558463387636a21c456ed0661d19b972c2faf14"
+      },
+      "wikipedia_score_with_tiebreaks": "6–3, 2–6, 5–7, 6–1, 6–2"
+    },
+    {
+      "title": "2024 French Open women's singles",
+      "article": "2024 French Open – Women's singles",
+      "year": 2024,
+      "tournament": "French Open",
+      "division": "women's singles",
+      "winner": "Iga Świątek",
+      "runner_up": "Jasmine Paolini",
+      "score": "6–2, 6–1",
+      "sets": [
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          1
+        ]
+      ],
+      "event_date": null,
+      "source_revision": 1357944575,
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1357944575",
+        "https://www.wtatennis.com/news/4035147/takeaways-swiatek-beats-paolini-for-french-open-three-peat"
+      ],
+      "checked_at": "2026-11-10T11:40:53.352834+00:00",
+      "wiki_capture": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts%7Crevisions&exintro=1&explaintext=1&titles=2024+French+Open+%E2%80%93+Women%27s+singles&rvprop=ids%7Ccontent&rvslots=main&rvsection=0&redirects=1&format=json&formatversion=2",
+        "method": "GET",
+        "started_at": "2026-11-10T11:35:11.797035+00:00",
+        "status": 200,
+        "latency_seconds": 0.43954671200481243,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 11:35:12 GMT",
+          "server": "mw-api-ext.eqiad.main-846f66cf9d-c8v4j",
+          "x-content-type-options": "nosniff",
+          "content-security-policy": "default-src 'self'; script-src 'none'; object-src 'none'",
+          "x-frame-options": "DENY",
+          "content-disposition": "inline; filename=api-result.json",
+          "cache-control": "private, must-revalidate, max-age=0",
+          "content-type": "application/json; charset=utf-8",
+          "content-encoding": "gzip",
+          "age": "1",
+          "accept-ranges": "bytes",
+          "x-cache": "cp5023 miss, cp5023 pass",
+          "x-cache-status": "pass",
+          "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+          "report-to": "{ \"group\": \"wm_nel\", \"max_age\": 604800, \"endpoints\": [{ \"url\": \"https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0\" }] }",
+          "nel": "{ \"report_to\": \"wm_nel\", \"max_age\": 604800, \"failure_fraction\": 0.05, \"success_fraction\": 0.0}",
+          "set-cookie": "WMF-Last-Access=10-Nov-2026;Path=/;HttpOnly;secure;Expires=Sat, 12 Dec 2026 00:00:00 GMT, WMF-Last-Access-Global=10-Nov-2026;Path=/;Domain=.wikipedia.org;HttpOnly;secure;Expires=Sat, 12 Dec 2026 00:00:00 GMT, GeoIP=IN:TS:Hyderabad:17.38:78.46:v4; Path=/; secure; Domain=.wikipedia.org, NetworkProbeLimit=0.001;Path=/;Secure;SameSite=None;Max-Age=3600, WMF-Uniq=3CHkqW1bt9oMCP5vmPYvbgQUAAAAAFvdnXTC3IcE9jhRpkxXLmbH7VQ6P0haV74W;Domain=.wikipedia.org;Path=/;HttpOnly;secure;SameSite=None;Expires=Wed, 10 Nov 2027 00:00:00 GMT",
+          "x-client-ip": "16.112.101.31",
+          "vary": "Accept-Encoding,X-Subdomain,Treat-as-Untrusted,X-Forwarded-Proto,Cookie,Authorization,User-Agent",
+          "transfer-encoding": "chunked",
+          "x-request-id": "c48ab67e-a98b-4d14-b20f-12e2bc83b9f3",
+          "x-analytics": "",
+          "server-timing": "cache;desc=\"pass\", host;desc=\"cp5023\",co_id;desc=\"889353709\""
+        },
+        "body": "out/raw/tennis-3-0.body",
+        "sha256": "d596e7f8f256abd615df9e476be4b5058314d3b56a0de6cdfdd9941c0ad5c663"
+      },
+      "report_capture": {
+        "index": 3,
+        "url": "https://www.wtatennis.com/news/4035147/takeaways-swiatek-beats-paolini-for-french-open-three-peat",
+        "method": "GET",
+        "started_at": "2026-11-10T11:36:41.023974+00:00",
+        "status": 200,
+        "latency_seconds": 1.7827933039807249,
+        "headers": {
+          "Content-Type": "text/html;charset=utf-8",
+          "Transfer-Encoding": "chunked",
+          "Connection": "keep-alive",
+          "Server": "nginx",
+          "Date": "Tue, 10 Nov 2026 11:36:42 GMT",
+          "Content-Encoding": "gzip",
+          "x-frame-options": "sameorigin",
+          "content-security-policy": "frame-ancestors 'self';",
+          "Cache-Control": "max-age=30, stale-while-revalidate=600, stale-if-error=86400",
+          "no-cache": "set-cookie",
+          "strict-transport-security": "max-age=300; includeSubDomains",
+          "x-ratelimit-limit": "15, 15;w=60",
+          "x-ratelimit-remaining": "14",
+          "x-ratelimit-reset": "19",
+          "x-request-id": "b2a8c92b-77c5-47b2-858f-003457f5b5b8",
+          "X-Cache": "Miss from cloudfront",
+          "Via": "1.1 bf8a8e5ee5de64c61ab9966ef842c55e.cloudfront.net (CloudFront)",
+          "X-Amz-Cf-Pop": "HYD57-P2",
+          "X-Amz-Cf-Id": "q_NMyqARKeUrK1pA4GEUmFdoZEZonDQ2yP-ZTJBSVcmFxkdJ5sTl5w=="
+        },
+        "body": "out/raw/supplement-3-0.body",
+        "sha256": "0e30ffb67b0bccc50fed7af84249c536c48cb208e7b670615219c9cf47835210"
+      },
+      "wikipedia_score_with_tiebreaks": "6–2, 6–1"
+    },
+    {
+      "title": "2025 Wimbledon men's singles",
+      "article": "2025 Wimbledon Championships – Men's singles",
+      "year": 2025,
+      "tournament": "Wimbledon",
+      "division": "men's singles",
+      "winner": "Jannik Sinner",
+      "runner_up": "Carlos Alcaraz",
+      "score": "4–6, 6–4, 6–4, 6–4",
+      "sets": [
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "event_date": "2025-07-13",
+      "source_revision": 1372142791,
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1372142791",
+        "https://www.bbc.co.uk/sport/tennis/articles/c5ykw5n0p7no"
+      ],
+      "checked_at": "2026-11-10T11:40:53.355337+00:00",
+      "wiki_capture": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts%7Crevisions&exintro=1&explaintext=1&titles=2025+Wimbledon+Championships+%E2%80%93+Men%27s+singles&rvprop=ids%7Ccontent&rvslots=main&rvsection=0&redirects=1&format=json&formatversion=2",
+        "method": "GET",
+        "started_at": "2026-11-10T11:35:13.039340+00:00",
+        "status": 200,
+        "latency_seconds": 0.4333049470151309,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 11:35:13 GMT",
+          "server": "mw-api-ext.eqiad.main-846f66cf9d-f6dhf",
+          "x-content-type-options": "nosniff",
+          "content-security-policy": "default-src 'self'; script-src 'none'; object-src 'none'",
+          "x-frame-options": "DENY",
+          "content-disposition": "inline; filename=api-result.json",
+          "cache-control": "private, must-revalidate, max-age=0",
+          "content-type": "application/json; charset=utf-8",
+          "content-encoding": "gzip",
+          "age": "0",
+          "accept-ranges": "bytes",
+          "x-cache": "cp5023 miss, cp5023 pass",
+          "x-cache-status": "pass",
+          "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+          "report-to": "{ \"group\": \"wm_nel\", \"max_age\": 604800, \"endpoints\": [{ \"url\": \"https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0\" }] }",
+          "nel": "{ \"report_to\": \"wm_nel\", \"max_age\": 604800, \"failure_fraction\": 0.05, \"success_fraction\": 0.0}",
+          "set-cookie": "WMF-Last-Access=10-Nov-2026;Path=/;HttpOnly;secure;Expires=Sat, 12 Dec 2026 00:00:00 GMT, WMF-Last-Access-Global=10-Nov-2026;Path=/;Domain=.wikipedia.org;HttpOnly;secure;Expires=Sat, 12 Dec 2026 00:00:00 GMT, GeoIP=IN:TS:Hyderabad:17.38:78.46:v4; Path=/; secure; Domain=.wikipedia.org, NetworkProbeLimit=0.001;Path=/;Secure;SameSite=None;Max-Age=3600, WMF-Uniq=xFPWiedkMW8zKzRNn855QwQUAAAAAFvdfBAeyL-wktdKkuXFRmLzbJfphl-rHI1a;Domain=.wikipedia.org;Path=/;HttpOnly;secure;SameSite=None;Expires=Wed, 10 Nov 2027 00:00:00 GMT",
+          "x-client-ip": "16.112.101.31",
+          "vary": "Accept-Encoding,X-Subdomain,Treat-as-Untrusted,X-Forwarded-Proto,Cookie,Authorization,User-Agent",
+          "transfer-encoding": "chunked",
+          "x-request-id": "f8ccfa1a-b82e-4ef9-8492-8c969adddf18",
+          "x-analytics": "",
+          "server-timing": "cache;desc=\"pass\", host;desc=\"cp5023\",co_id;desc=\"2605068079\""
+        },
+        "body": "out/raw/tennis-4-0.body",
+        "sha256": "798b4c48ab133cd47b66fd3e3175acd8c770007d04768ea9a00c46d8193e97b5"
+      },
+      "report_capture": {
+        "index": 4,
+        "url": "https://www.bbc.co.uk/sport/tennis/articles/c5ykw5n0p7no",
+        "method": "GET",
+        "started_at": "2026-11-10T11:36:39.806637+00:00",
+        "status": 200,
+        "latency_seconds": 0.40775352000491694,
+        "headers": {
+          "Connection": "keep-alive",
+          "Content-Length": "67120",
+          "Content-Type": "text/html",
+          "belfrage-cache-status": "MISS",
+          "bid": "bruce",
+          "brequestid": "26c8f1e261f8485eb739cc9f0144cec2",
+          "bsig": "c1284873421f6ad8384afa6a2f725020",
+          "cache-control": "public, stale-if-error=90, stale-while-revalidate=30, max-age=5",
+          "content-encoding": "gzip",
+          "content-return-type": "article",
+          "content-security-policy": "default-src 'none'; script-src 'strict-dynamic' 'nonce-xjUFKoNb3O1KtTVCXfVAvsAUqAp04G3If9EfS5UdAwfxNi1llr' 'self' 'report-sample' 'unsafe-inline' cdn.syndication.twimg.com connect.facebook.net c.files.bbci.co.uk emp.bbci.co.uk mybbc-analytics.files.bbci.co.uk nav.files.bbci.co.uk news.files.bbci.co.uk platform.twitter.com public.flourish.studio static.bbc.co.uk static.bbci.co.uk static.chartbeat.com static2.chartbeat.com www.bbc.co.uk www.instagram.com www.ons.gov.uk gn-web-assets.api.bbc.com www.google-analytics.com bitesize.files.bbci.co.uk www.tiktok.com lf16-tiktok-web.ttwstatic.com static.files.bbci.co.uk; img-src 'self' https: data:; font-src c.files.bbci.co.uk gel.files.bbci.co.uk static.files.bbci.co.uk static.bbci.co.uk news.files.bbci.co.uk ws-downloads.files.bbci.co.uk bitesize.files.bbci.co.uk; style-src branding.files.bbci.co.uk cdn.riddle.com flo.uri.sh news.files.bbci.co.uk platform.twitter.com static.bbc.co.uk static.bbci.co.uk static.files.bbci.co.uk ton.twimg.com www.riddle.com 'unsafe-inline' lf16-tiktok-web.ttwstatic.com; frame-src 'self' bbc001.carto.com bbc003.carto.com bbc-maps.carto.com *.cdn.optimizely.com cdn.riddle.com chartbeat.com emp.bbc.co.uk emp.bbc.com flo.uri.sh graphics.reuters.com interactives.apelections.org www.reuters.com graphics.thomsonreuters.com dynamic.mc-cdn.io vapi.mc-cdn.io vapi.beta.mc-cdn.io elections.mapcreator.io elections.beta.mapcreator.io cdn.mapcreator.io m.facebook.com news.files.bbci.co.uk personaltaxcalculator2.deloittecloud.co.uk platform.twitter.com public.flourish.studio static2.chartbeat.com syndication.twitter.com web.facebook.com www.bbc.co.uk www.facebook.com www.instagram.com www.tiktok.com www.ons.gov.uk www.riddle.com www.youtube.com www.youtube-nocookie.com uk-script.dotmetrics.net ssp-app-uk.votenow.tv ssp-app-uktest.votenow.tv ssp-app-ukbench.votenow.tv session.test.bbc.co.uk session.bbc.co.uk session.stage.bbc.co.uk bitesize.files.bbci.co.uk; object-src 'none'; manifest-src static.files.bbci.co.uk bitesize.files.bbci.co.uk; media-src 'self' blob: https:; connect-src 'self' https:; child-src blob:; base-uri 'none'; form-action 'self' platform.twitter.com syndication.twitter.com uk-script.dotmetrics.net/DeviceInfo.dotmetrics account.bbc.com/auth/identifier/landing; frame-ancestors 'none'; upgrade-insecure-requests; report-to default; report-uri https://webcore.bbc-reporting-api.app/report-endpoint;",
+          "feature-policy": "accelerometer 'none'; autoplay 'self' https://emp.bbc.com https://emp.bbc.co.uk http://emp.bbc.com http://emp.bbc.co.uk; camera 'none'; document-domain 'self' https://emp.bbc.com https://emp.bbc.co.uk http://emp.bbc.com http://emp.bbc.co.uk; encrypted-media 'none'; fullscreen 'self' https://emp.bbc.com https://emp.bbc.co.uk http://emp.bbc.com http://emp.bbc.co.uk; geolocation 'self'; gyroscope 'none'; magnetometer 'none'; microphone 'none'; midi 'none'; payment 'none'; picture-in-picture 'self' https://emp.bbc.com https://emp.bbc.co.uk http://emp.bbc.com http://emp.bbc.co.uk; screen-wake-lock 'none'; sync-xhr 'self'; usb 'none'; xr-spatial-tracking 'none'",
+          "nel": "{\"report_to\":\"default\",\"max_age\":2592000,\"include_subdomains\":true,\"failure_fraction\":0.25}",
+          "permissions-policy": "accelerometer=(), autoplay=(self \"https://emp.bbc.com\" \"https://emp.bbc.co.uk\" \"http://emp.bbc.com\" \"http://emp.bbc.co.uk\"), camera=(), document-domain=(self \"https://emp.bbc.com\" \"https://emp.bbc.co.uk\" \"http://emp.bbc.com\" \"http://emp.bbc.co.uk\"), encrypted-media=(), fullscreen=(self \"https://emp.bbc.com\" \"https://emp.bbc.co.uk\" \"http://emp.bbc.com\" \"http://emp.bbc.co.uk\"), geolocation=(self), gyroscope=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(self \"https://emp.bbc.com\" \"https://emp.bbc.co.uk\" \"http://emp.bbc.com\" \"http://emp.bbc.co.uk\"), screen-wake-lock=(), sync-xhr=(self), usb=(), xr-spatial-tracking=(), browsing-topics=(), join-ad-interest-group=(), run-ad-auction=()",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "req-svc-chain": "FASTLY,GTM,BELFRAGE,WEBCORE",
+          "via": "1.1 BBC-GTM, 1.1 Belfrage, 1.1 varnish",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-xss-protection": "1; mode=block",
+          "Origin-Agent-Cluster": "?0",
+          "X-BBC-Edge-Cache-Status": "MISS",
+          "X-BBC-Origin-Response-Status": "200",
+          "report-to": "{\"group\":\"default\",\"max_age\":2592000,\"endpoints\":[{\"url\":\"https://default.bbc-reporting-api.app/report-endpoint\",\"priority\":1}],\"include_subdomains\":true}",
+          "Server": "BBC-GTM",
+          "Strict-Transport-Security": "max-age=31536000; preload",
+          "X-Robots-Tag": "bingbot: noarchive",
+          "Fastly-Restarts": "1",
+          "Accept-Ranges": "bytes",
+          "Date": "Tue, 10 Nov 2026 11:36:40 GMT",
+          "X-Fastly-Cache-Status": "MISS-CLUSTER",
+          "X-Served-By": "cache-hyd1500034-HYD",
+          "X-Cache": "MISS",
+          "X-Cache-Hits": "0",
+          "X-Timer": "S1794310600.827094,VS0,VE378",
+          "X-Fastly-Pre-Flight-Cache": "MISS, HIT",
+          "X-Fastly-Pre-Flight-Cache-Status": "HIT-CLUSTER",
+          "X-cache-age": "0",
+          "X-LB-NoCache": "true",
+          "Vary": "X-BBC-Edge-Scheme,Accept-Encoding",
+          "alt-svc": "h3=\":443\";ma=86400,h3-29=\":443\";ma=86400,h3-27=\":443\";ma=86400"
+        },
+        "body": "out/raw/supplement-4-0.body",
+        "sha256": "7ec8a6b604940c2b6089c889ff8923fc1f37212a200d5559a6e411c811bbfd33"
+      },
+      "wikipedia_score_with_tiebreaks": "4–6, 6–4, 6–4, 6–4"
+    },
+    {
+      "title": "2025 Wimbledon women's singles",
+      "article": "2025 Wimbledon Championships – Women's singles",
+      "year": 2025,
+      "tournament": "Wimbledon",
+      "division": "women's singles",
+      "winner": "Iga Świątek",
+      "runner_up": "Amanda Anisimova",
+      "score": "6–0, 6–0",
+      "sets": [
+        [
+          6,
+          0
+        ],
+        [
+          6,
+          0
+        ]
+      ],
+      "event_date": "2025-07-12",
+      "source_revision": 1383813038,
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1383813038",
+        "https://www.wtatennis.com/news/4310066/swiatek-storms-past-anisimova-to-first-wimbledon-title"
+      ],
+      "checked_at": "2026-11-10T11:40:53.355830+00:00",
+      "wiki_capture": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts%7Crevisions&exintro=1&explaintext=1&titles=2025+Wimbledon+Championships+%E2%80%93+Women%27s+singles&rvprop=ids%7Ccontent&rvslots=main&rvsection=0&redirects=1&format=json&formatversion=2",
+        "method": "GET",
+        "started_at": "2026-11-10T11:35:14.279906+00:00",
+        "status": 200,
+        "latency_seconds": 0.42681971602723934,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 11:35:14 GMT",
+          "server": "mw-api-ext.eqiad.main-846f66cf9d-qfg77",
+          "x-content-type-options": "nosniff",
+          "content-security-policy": "default-src 'self'; script-src 'none'; object-src 'none'",
+          "x-frame-options": "DENY",
+          "content-disposition": "inline; filename=api-result.json",
+          "cache-control": "private, must-revalidate, max-age=0",
+          "content-type": "application/json; charset=utf-8",
+          "content-encoding": "gzip",
+          "age": "0",
+          "accept-ranges": "bytes",
+          "x-cache": "cp5023 miss, cp5023 pass",
+          "x-cache-status": "pass",
+          "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+          "report-to": "{ \"group\": \"wm_nel\", \"max_age\": 604800, \"endpoints\": [{ \"url\": \"https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0\" }] }",
+          "nel": "{ \"report_to\": \"wm_nel\", \"max_age\": 604800, \"failure_fraction\": 0.05, \"success_fraction\": 0.0}",
+          "set-cookie": "WMF-Last-Access=10-Nov-2026;Path=/;HttpOnly;secure;Expires=Sat, 12 Dec 2026 00:00:00 GMT, WMF-Last-Access-Global=10-Nov-2026;Path=/;Domain=.wikipedia.org;HttpOnly;secure;Expires=Sat, 12 Dec 2026 00:00:00 GMT, GeoIP=IN:TS:Hyderabad:17.38:78.46:v4; Path=/; secure; Domain=.wikipedia.org, NetworkProbeLimit=0.001;Path=/;Secure;SameSite=None;Max-Age=3600, WMF-Uniq=rzwnopaTubXoqZU6djzm1gQUAAAAAFvdbwzEOzSrye1OehLIly7KwL09Qg4pgmg9;Domain=.wikipedia.org;Path=/;HttpOnly;secure;SameSite=None;Expires=Wed, 10 Nov 2027 00:00:00 GMT",
+          "x-client-ip": "16.112.101.31",
+          "vary": "Accept-Encoding,X-Subdomain,Treat-as-Untrusted,X-Forwarded-Proto,Cookie,Authorization,User-Agent",
+          "transfer-encoding": "chunked",
+          "x-request-id": "766f4b58-4041-4317-bd6d-b110e4c139eb",
+          "x-analytics": "",
+          "server-timing": "cache;desc=\"pass\", host;desc=\"cp5023\",co_id;desc=\"2134727957\""
+        },
+        "body": "out/raw/tennis-5-0.body",
+        "sha256": "353245523623f3d6507b4c0c636f5fdf50f323caa90019fd119f4eb7fe0952af"
+      },
+      "report_capture": {
+        "index": 5,
+        "url": "https://www.wtatennis.com/news/4310066/swiatek-storms-past-anisimova-to-first-wimbledon-title",
+        "method": "GET",
+        "started_at": "2026-11-10T11:35:59.792991+00:00",
+        "status": 200,
+        "latency_seconds": 1.2242131530074403,
+        "headers": {
+          "Content-Type": "text/html;charset=utf-8",
+          "Transfer-Encoding": "chunked",
+          "Connection": "keep-alive",
+          "Server": "nginx",
+          "Date": "Tue, 10 Nov 2026 11:36:00 GMT",
+          "Content-Encoding": "gzip",
+          "x-frame-options": "sameorigin",
+          "content-security-policy": "frame-ancestors 'self';",
+          "Cache-Control": "max-age=30, stale-while-revalidate=600, stale-if-error=86400",
+          "no-cache": "set-cookie",
+          "strict-transport-security": "max-age=300; includeSubDomains",
+          "x-ratelimit-limit": "15, 15;w=60",
+          "x-ratelimit-remaining": "13",
+          "x-ratelimit-reset": "1",
+          "x-request-id": "bbcf62d9-054b-474a-832a-7f8c6e4dae58",
+          "X-Cache": "Miss from cloudfront",
+          "Via": "1.1 a3b3d72ce9f18ad34b60f18f674b01a8.cloudfront.net (CloudFront)",
+          "X-Amz-Cf-Pop": "HYD57-P2",
+          "X-Amz-Cf-Id": "iJmOyZ8DszWy_yC14R0NltsYx4ONLs7GDFxE0fOP1o4qf0Bfu59ycg=="
+        },
+        "body": "out/raw/crosscheck-5-0.body",
+        "sha256": "de767b0bdf3ed376729b74b93b497be4c307318f025d11dace1304d3e679237e"
+      },
+      "wikipedia_score_with_tiebreaks": "6–0, 6–0"
+    },
+    {
+      "title": "2025 French Open men's singles",
+      "article": "2025 French Open – Men's singles",
+      "year": 2025,
+      "tournament": "French Open",
+      "division": "men's singles",
+      "winner": "Carlos Alcaraz",
+      "runner_up": "Jannik Sinner",
+      "score": "4–6, 6–7, 6–4, 7–6, 7–6",
+      "sets": [
+        [
+          4,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "event_date": "2025-06-08",
+      "source_revision": 1373426670,
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1373426670",
+        "https://www.tennis.com/news/articles/carlos-alcaraz-jannik-sinner-french-open-final-match-of-the-decade"
+      ],
+      "checked_at": "2026-11-10T11:40:53.356403+00:00",
+      "wiki_capture": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts%7Crevisions&exintro=1&explaintext=1&titles=2025+French+Open+%E2%80%93+Men%27s+singles&rvprop=ids%7Ccontent&rvslots=main&rvsection=0&redirects=1&format=json&formatversion=2",
+        "method": "GET",
+        "started_at": "2026-11-10T11:35:15.511862+00:00",
+        "status": 200,
+        "latency_seconds": 0.4476625810202677,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 11:35:15 GMT",
+          "server": "mw-api-ext.eqiad.main-846f66cf9d-dj4r8",
+          "x-content-type-options": "nosniff",
+          "content-security-policy": "default-src 'self'; script-src 'none'; object-src 'none'",
+          "x-frame-options": "DENY",
+          "content-disposition": "inline; filename=api-result.json",
+          "cache-control": "private, must-revalidate, max-age=0",
+          "content-type": "application/json; charset=utf-8",
+          "content-encoding": "gzip",
+          "age": "0",
+          "accept-ranges": "bytes",
+          "x-cache": "cp5023 miss, cp5023 pass",
+          "x-cache-status": "pass",
+          "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+          "report-to": "{ \"group\": \"wm_nel\", \"max_age\": 604800, \"endpoints\": [{ \"url\": \"https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0\" }] }",
+          "nel": "{ \"report_to\": \"wm_nel\", \"max_age\": 604800, \"failure_fraction\": 0.05, \"success_fraction\": 0.0}",
+          "set-cookie": "WMF-Last-Access=10-Nov-2026;Path=/;HttpOnly;secure;Expires=Sat, 12 Dec 2026 00:00:00 GMT, WMF-Last-Access-Global=10-Nov-2026;Path=/;Domain=.wikipedia.org;HttpOnly;secure;Expires=Sat, 12 Dec 2026 00:00:00 GMT, GeoIP=IN:TS:Hyderabad:17.38:78.46:v4; Path=/; secure; Domain=.wikipedia.org, NetworkProbeLimit=0.001;Path=/;Secure;SameSite=None;Max-Age=3600, WMF-Uniq=gzMK5k-N_QkuR3wywmK-lQQUAAAAAFvd5tLHuvn21jDCz04rcn8Ul1Gt99W-kDPS;Domain=.wikipedia.org;Path=/;HttpOnly;secure;SameSite=None;Expires=Wed, 10 Nov 2027 00:00:00 GMT",
+          "x-client-ip": "16.112.101.31",
+          "vary": "Accept-Encoding,X-Subdomain,Treat-as-Untrusted,X-Forwarded-Proto,Cookie,Authorization,User-Agent",
+          "transfer-encoding": "chunked",
+          "x-request-id": "28bdcfd1-cc07-466b-9933-b714549a7af8",
+          "x-analytics": "",
+          "server-timing": "cache;desc=\"pass\", host;desc=\"cp5023\",co_id;desc=\"541787380\""
+        },
+        "body": "out/raw/tennis-6-0.body",
+        "sha256": "5e6b79a7801f72c58719467489f5b6beed6a98d28ddce4674a28c9beda0a7931"
+      },
+      "report_capture": {
+        "index": 6,
+        "url": "https://www.tennis.com/news/articles/carlos-alcaraz-jannik-sinner-french-open-final-match-of-the-decade",
+        "method": "GET",
+        "started_at": "2026-11-10T11:36:01.822931+00:00",
+        "status": 200,
+        "latency_seconds": 0.888687612983631,
+        "headers": {
+          "Server": "CloudFront",
+          "Content-Type": "text/html; charset=utf-8",
+          "Transfer-Encoding": "chunked",
+          "Connection": "keep-alive",
+          "Date": "Tue, 10 Nov 2026 11:36:02 GMT",
+          "Link": "</_next/static/media/5f402bd2d8eef81a-s.p.b72f0478.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/media/9433d1a810498265-s.p.8f3b692e.woff2>; rel=preload; as=\"font\"; crossorigin=\"\"; type=\"font/woff2\", </_next/static/chunks/fe96678f0eee36f5.css>; rel=preload; as=\"style\", </_next/static/chunks/dfb2826f98c8c244.css>; rel=preload; as=\"style\", </_next/static/chunks/d8878bd190663a19.css>; rel=preload; as=\"style\"",
+          "Content-Encoding": "gzip",
+          "Cache-Control": "public, s-maxage=600, stale-while-revalidate=600, stale-if-error=86400",
+          "Vary": "Accept-Encoding",
+          "Via": "1.1 1ee5c857c5bcf5e90f4d99c02b3b9332.cloudfront.net (CloudFront)",
+          "Alt-Svc": "h3=\":443\"; ma=86400",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Content-Security-Policy": "frame-ancestors 'self' https://tcms.tennischannel.com",
+          "X-Content-Type-Options": "nosniff",
+          "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+          "X-Cache": "Miss from cloudfront",
+          "X-Amz-Cf-Pop": "TLV55-P3",
+          "X-Amz-Cf-Id": "LnDECTH5ZXU010K271jaq8Fegh2R84y09H_5CfvfjI43tyBQXAD6eg=="
+        },
+        "body": "out/raw/crosscheck-6-0.body",
+        "sha256": "15d9b46d80a468528e6e290492c7f88526d68632bfc7d17d93800e6bc20239a0"
+      },
+      "wikipedia_score_with_tiebreaks": "4–6, 6–7(4–7), 6–4, 7–6(7–3), 7–6(10–2)"
+    },
+    {
+      "title": "2025 French Open women's singles",
+      "article": "2025 French Open – Women's singles",
+      "year": 2025,
+      "tournament": "French Open",
+      "division": "women's singles",
+      "winner": "Coco Gauff",
+      "runner_up": "Aryna Sabalenka",
+      "score": "6–7, 6–2, 6–4",
+      "sets": [
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "event_date": "2025-06-07",
+      "source_revision": 1373323544,
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1373323544",
+        "https://www.bbc.co.uk/sport/tennis/articles/c20xyyv18d3o"
+      ],
+      "checked_at": "2026-11-10T11:40:53.357643+00:00",
+      "wiki_capture": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&prop=extracts%7Crevisions&exintro=1&explaintext=1&titles=2025+French+Open+%E2%80%93+Women%27s+singles&rvprop=ids%7Ccontent&rvslots=main&rvsection=0&redirects=1&format=json&formatversion=2",
+        "method": "GET",
+        "started_at": "2026-11-10T11:35:16.764364+00:00",
+        "status": 200,
+        "latency_seconds": 0.44302528200205415,
+        "headers": {
+          "date": "Tue, 10 Nov 2026 11:35:17 GMT",
+          "server": "mw-api-ext.eqiad.main-846f66cf9d-cckfv",
+          "x-content-type-options": "nosniff",
+          "content-security-policy": "default-src 'self'; script-src 'none'; object-src 'none'",
+          "x-frame-options": "DENY",
+          "content-disposition": "inline; filename=api-result.json",
+          "cache-control": "private, must-revalidate, max-age=0",
+          "content-type": "application/json; charset=utf-8",
+          "content-encoding": "gzip",
+          "age": "1",
+          "accept-ranges": "bytes",
+          "x-cache": "cp5023 miss, cp5023 pass",
+          "x-cache-status": "pass",
+          "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+          "report-to": "{ \"group\": \"wm_nel\", \"max_age\": 604800, \"endpoints\": [{ \"url\": \"https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0\" }] }",
+          "nel": "{ \"report_to\": \"wm_nel\", \"max_age\": 604800, \"failure_fraction\": 0.05, \"success_fraction\": 0.0}",
+          "set-cookie": "WMF-Last-Access=10-Nov-2026;Path=/;HttpOnly;secure;Expires=Sat, 12 Dec 2026 00:00:00 GMT, WMF-Last-Access-Global=10-Nov-2026;Path=/;Domain=.wikipedia.org;HttpOnly;secure;Expires=Sat, 12 Dec 2026 00:00:00 GMT, GeoIP=IN:TS:Hyderabad:17.38:78.46:v4; Path=/; secure; Domain=.wikipedia.org, NetworkProbeLimit=0.001;Path=/;Secure;SameSite=None;Max-Age=3600, WMF-Uniq=sumg8omWlQzET39FKOHI7wQUAAAAAFvdHhEwmmHzWYqy6ccRQSV-mQOOhnpxZ8i2;Domain=.wikipedia.org;Path=/;HttpOnly;secure;SameSite=None;Expires=Wed, 10 Nov 2027 00:00:00 GMT",
+          "x-client-ip": "16.112.101.31",
+          "vary": "Accept-Encoding,X-Subdomain,Treat-as-Untrusted,X-Forwarded-Proto,Cookie,Authorization,User-Agent",
+          "transfer-encoding": "chunked",
+          "x-request-id": "e338e243-e0d0-4a67-998d-26f9648d66cf",
+          "x-analytics": "",
+          "server-timing": "cache;desc=\"pass\", host;desc=\"cp5023\",co_id;desc=\"3578962054\""
+        },
+        "body": "out/raw/tennis-7-0.body",
+        "sha256": "386691761101b9e2d87cd65fffab9e8080668f6b471252359fa6b04bca42f295"
+      },
+      "report_capture": {
+        "index": 7,
+        "url": "https://www.bbc.co.uk/sport/tennis/articles/c20xyyv18d3o",
+        "method": "GET",
+        "started_at": "2026-11-10T11:36:03.520563+00:00",
+        "status": 200,
+        "latency_seconds": 0.36192263299017213,
+        "headers": {
+          "Connection": "keep-alive",
+          "Content-Length": "64370",
+          "Content-Type": "text/html",
+          "belfrage-cache-status": "MISS",
+          "bid": "bruce",
+          "brequestid": "7e19f9e5e5414f37b645b2360b827412",
+          "bsig": "0d5ce74ed1e58a892abf67e4a06341bc",
+          "cache-control": "public, stale-if-error=90, stale-while-revalidate=30, max-age=5",
+          "content-encoding": "gzip",
+          "content-return-type": "article",
+          "content-security-policy": "default-src 'none'; script-src 'strict-dynamic' 'nonce-p8hrWGPwd4wg0HKNuuBQYPxPDGaUajVko57EfJq1MSUAdC5hoT' 'self' 'report-sample' 'unsafe-inline' cdn.syndication.twimg.com connect.facebook.net c.files.bbci.co.uk emp.bbci.co.uk mybbc-analytics.files.bbci.co.uk nav.files.bbci.co.uk news.files.bbci.co.uk platform.twitter.com public.flourish.studio static.bbc.co.uk static.bbci.co.uk static.chartbeat.com static2.chartbeat.com www.bbc.co.uk www.instagram.com www.ons.gov.uk gn-web-assets.api.bbc.com www.google-analytics.com bitesize.files.bbci.co.uk www.tiktok.com lf16-tiktok-web.ttwstatic.com static.files.bbci.co.uk; img-src 'self' https: data:; font-src c.files.bbci.co.uk gel.files.bbci.co.uk static.files.bbci.co.uk static.bbci.co.uk news.files.bbci.co.uk ws-downloads.files.bbci.co.uk bitesize.files.bbci.co.uk; style-src branding.files.bbci.co.uk cdn.riddle.com flo.uri.sh news.files.bbci.co.uk platform.twitter.com static.bbc.co.uk static.bbci.co.uk static.files.bbci.co.uk ton.twimg.com www.riddle.com 'unsafe-inline' lf16-tiktok-web.ttwstatic.com; frame-src 'self' bbc001.carto.com bbc003.carto.com bbc-maps.carto.com *.cdn.optimizely.com cdn.riddle.com chartbeat.com emp.bbc.co.uk emp.bbc.com flo.uri.sh graphics.reuters.com interactives.apelections.org www.reuters.com graphics.thomsonreuters.com dynamic.mc-cdn.io vapi.mc-cdn.io vapi.beta.mc-cdn.io elections.mapcreator.io elections.beta.mapcreator.io cdn.mapcreator.io m.facebook.com news.files.bbci.co.uk personaltaxcalculator2.deloittecloud.co.uk platform.twitter.com public.flourish.studio static2.chartbeat.com syndication.twitter.com web.facebook.com www.bbc.co.uk www.facebook.com www.instagram.com www.tiktok.com www.ons.gov.uk www.riddle.com www.youtube.com www.youtube-nocookie.com uk-script.dotmetrics.net ssp-app-uk.votenow.tv ssp-app-uktest.votenow.tv ssp-app-ukbench.votenow.tv session.test.bbc.co.uk session.bbc.co.uk session.stage.bbc.co.uk bitesize.files.bbci.co.uk; object-src 'none'; manifest-src static.files.bbci.co.uk bitesize.files.bbci.co.uk; media-src 'self' blob: https:; connect-src 'self' https:; child-src blob:; base-uri 'none'; form-action 'self' platform.twitter.com syndication.twitter.com uk-script.dotmetrics.net/DeviceInfo.dotmetrics account.bbc.com/auth/identifier/landing; frame-ancestors 'none'; upgrade-insecure-requests; report-to default; report-uri https://webcore.bbc-reporting-api.app/report-endpoint;",
+          "feature-policy": "accelerometer 'none'; autoplay 'self' https://emp.bbc.com https://emp.bbc.co.uk http://emp.bbc.com http://emp.bbc.co.uk; camera 'none'; document-domain 'self' https://emp.bbc.com https://emp.bbc.co.uk http://emp.bbc.com http://emp.bbc.co.uk; encrypted-media 'none'; fullscreen 'self' https://emp.bbc.com https://emp.bbc.co.uk http://emp.bbc.com http://emp.bbc.co.uk; geolocation 'self'; gyroscope 'none'; magnetometer 'none'; microphone 'none'; midi 'none'; payment 'none'; picture-in-picture 'self' https://emp.bbc.com https://emp.bbc.co.uk http://emp.bbc.com http://emp.bbc.co.uk; screen-wake-lock 'none'; sync-xhr 'self'; usb 'none'; xr-spatial-tracking 'none'",
+          "nel": "{\"report_to\":\"default\",\"max_age\":2592000,\"include_subdomains\":true,\"failure_fraction\":0.25}",
+          "permissions-policy": "accelerometer=(), autoplay=(self \"https://emp.bbc.com\" \"https://emp.bbc.co.uk\" \"http://emp.bbc.com\" \"http://emp.bbc.co.uk\"), camera=(), document-domain=(self \"https://emp.bbc.com\" \"https://emp.bbc.co.uk\" \"http://emp.bbc.com\" \"http://emp.bbc.co.uk\"), encrypted-media=(), fullscreen=(self \"https://emp.bbc.com\" \"https://emp.bbc.co.uk\" \"http://emp.bbc.com\" \"http://emp.bbc.co.uk\"), geolocation=(self), gyroscope=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(self \"https://emp.bbc.com\" \"https://emp.bbc.co.uk\" \"http://emp.bbc.com\" \"http://emp.bbc.co.uk\"), screen-wake-lock=(), sync-xhr=(self), usb=(), xr-spatial-tracking=(), browsing-topics=(), join-ad-interest-group=(), run-ad-auction=()",
+          "referrer-policy": "strict-origin-when-cross-origin",
+          "req-svc-chain": "FASTLY,GTM,BELFRAGE,WEBCORE",
+          "via": "1.1 BBC-GTM, 1.1 Belfrage, 1.1 varnish",
+          "x-content-type-options": "nosniff",
+          "x-frame-options": "DENY",
+          "x-xss-protection": "1; mode=block",
+          "Origin-Agent-Cluster": "?0",
+          "X-BBC-Edge-Cache-Status": "MISS",
+          "X-BBC-Origin-Response-Status": "200",
+          "report-to": "{\"group\":\"default\",\"max_age\":2592000,\"endpoints\":[{\"url\":\"https://default.bbc-reporting-api.app/report-endpoint\",\"priority\":1}],\"include_subdomains\":true}",
+          "Server": "BBC-GTM",
+          "Strict-Transport-Security": "max-age=31536000; preload",
+          "X-Robots-Tag": "bingbot: noarchive",
+          "Fastly-Restarts": "1",
+          "Accept-Ranges": "bytes",
+          "Date": "Tue, 10 Nov 2026 11:36:03 GMT",
+          "X-Fastly-Cache-Status": "MISS-CLUSTER",
+          "X-Served-By": "cache-hyd1500025-HYD",
+          "X-Cache": "MISS",
+          "X-Cache-Hits": "0",
+          "X-Timer": "S1794310564.540416,VS0,VE332",
+          "X-Fastly-Pre-Flight-Cache": "MISS, HIT",
+          "X-Fastly-Pre-Flight-Cache-Status": "HIT",
+          "X-cache-age": "0",
+          "X-LB-NoCache": "true",
+          "Vary": "X-BBC-Edge-Scheme,Accept-Encoding",
+          "alt-svc": "h3=\":443\";ma=86400,h3-29=\":443\";ma=86400,h3-27=\":443\";ma=86400"
+        },
+        "body": "out/raw/crosscheck-7-0.body",
+        "sha256": "dda640ec12a3ab90683da863219bdace6c934326b860778ccc4154b2b3886cfa"
+      },
+      "wikipedia_score_with_tiebreaks": "6–7(5–7), 6–2, 6–4"
+    },
+    {
+      "year": 2024,
+      "tournament": "Australian Open",
+      "division": "men's singles",
+      "title": "2024 Australian Open men's singles",
+      "article": "2024 Australian Open – Men's singles",
+      "winner": "Jannik Sinner",
+      "runner_up": "Daniil Medvedev",
+      "score": "3–6, 3–6, 6–4, 6–4, 6–3",
+      "sets": [
+        [
+          3,
+          6
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "event_date": null,
+      "source_revision": 1376020662,
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1376020662",
+        "https://www.theguardian.com/sport/2024/jan/28/jannik-sinner-daniil-medvedev-australian-open-final-mens-singles-tennis"
+      ],
+      "checked_at": "2026-11-10T17:35:48.399112+00:00",
+      "source_snapshot_built_at": "2026-11-10T17:35:48.399112+00:00"
+    },
+    {
+      "year": 2024,
+      "tournament": "Australian Open",
+      "division": "women's singles",
+      "title": "2024 Australian Open women's singles",
+      "article": "2024 Australian Open – Women's singles",
+      "winner": "Aryna Sabalenka",
+      "runner_up": "Zheng Qinwen",
+      "score": "6–3, 6–2",
+      "sets": [
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          2
+        ]
+      ],
+      "event_date": null,
+      "source_revision": 1363752157,
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1363752157",
+        "https://www.theguardian.com/sport/2024/jan/27/aryna-sabalenka-thrashes-zheng-qinwen-to-retain-australian-open-title"
+      ],
+      "checked_at": "2026-11-10T17:35:48.399112+00:00",
+      "source_snapshot_built_at": "2026-11-10T17:35:48.399112+00:00"
+    },
+    {
+      "year": 2024,
+      "tournament": "US Open",
+      "division": "men's singles",
+      "title": "2024 US Open men's singles",
+      "article": "2024 US Open – Men's singles",
+      "winner": "Jannik Sinner",
+      "runner_up": "Taylor Fritz",
+      "score": "6–3, 6–4, 7–5",
+      "sets": [
+        [
+          6,
+          3
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "event_date": null,
+      "source_revision": 1374315964,
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1374315964",
+        "https://www.theguardian.com/sport/article/2024/sep/08/jannik-sinner-holds-firm-against-taylor-fritz-to-clinch-first-us-open-title"
+      ],
+      "checked_at": "2026-11-10T17:35:48.399112+00:00",
+      "source_snapshot_built_at": "2026-11-10T17:35:48.399112+00:00"
+    },
+    {
+      "year": 2024,
+      "tournament": "US Open",
+      "division": "women's singles",
+      "title": "2024 US Open women's singles",
+      "article": "2024 US Open – Women's singles",
+      "winner": "Aryna Sabalenka",
+      "runner_up": "Jessica Pegula",
+      "score": "7–5, 7–5",
+      "sets": [
+        [
+          7,
+          5
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "event_date": null,
+      "source_revision": 1373847090,
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1373847090",
+        "https://www.wtatennis.com/news/4108753/sabalenka-overcomes-pegula-in-us-open-final-wins-third-grand-slam-title"
+      ],
+      "checked_at": "2026-11-10T17:35:48.399112+00:00",
+      "source_snapshot_built_at": "2026-11-10T17:35:48.399112+00:00"
+    },
+    {
+      "year": 2025,
+      "tournament": "Australian Open",
+      "division": "men's singles",
+      "title": "2025 Australian Open men's singles",
+      "article": "2025 Australian Open – Men's singles",
+      "winner": "Jannik Sinner",
+      "runner_up": "Alexander Zverev",
+      "score": "6–3, 7–6, 6–3",
+      "sets": [
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          6,
+          3
+        ]
+      ],
+      "event_date": null,
+      "source_revision": 1383812930,
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1383812930",
+        "https://www.bbc.co.uk/sport/tennis/articles/cvge3kp6801o"
+      ],
+      "checked_at": "2026-11-10T17:35:48.399112+00:00",
+      "source_snapshot_built_at": "2026-11-10T17:35:48.399112+00:00"
+    },
+    {
+      "year": 2025,
+      "tournament": "Australian Open",
+      "division": "women's singles",
+      "title": "2025 Australian Open women's singles",
+      "article": "2025 Australian Open – Women's singles",
+      "winner": "Madison Keys",
+      "runner_up": "Aryna Sabalenka",
+      "score": "6–3, 2–6, 7–5",
+      "sets": [
+        [
+          6,
+          3
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          7,
+          5
+        ]
+      ],
+      "event_date": null,
+      "source_revision": 1378196601,
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1378196601",
+        "https://www.wtatennis.com/news/4203760/keys-edges-sabalenka-in-australian-open-final-thriller-for-first-slam-title"
+      ],
+      "checked_at": "2026-11-10T17:35:48.399112+00:00",
+      "source_snapshot_built_at": "2026-11-10T17:35:48.399112+00:00"
+    },
+    {
+      "year": 2025,
+      "tournament": "US Open",
+      "division": "men's singles",
+      "title": "2025 US Open men's singles",
+      "article": "2025 US Open – Men's singles",
+      "winner": "Carlos Alcaraz",
+      "runner_up": "Jannik Sinner",
+      "score": "6–2, 3–6, 6–1, 6–4",
+      "sets": [
+        [
+          6,
+          2
+        ],
+        [
+          3,
+          6
+        ],
+        [
+          6,
+          1
+        ],
+        [
+          6,
+          4
+        ]
+      ],
+      "event_date": null,
+      "source_revision": 1375885542,
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1375885542",
+        "https://www.bbc.co.uk/sport/tennis/articles/c8xrpd5jeveo"
+      ],
+      "checked_at": "2026-11-10T17:35:48.399112+00:00",
+      "source_snapshot_built_at": "2026-11-10T17:35:48.399112+00:00"
+    },
+    {
+      "year": 2025,
+      "tournament": "US Open",
+      "division": "women's singles",
+      "title": "2025 US Open women's singles",
+      "article": "2025 US Open – Women's singles",
+      "winner": "Aryna Sabalenka",
+      "runner_up": "Amanda Anisimova",
+      "score": "6–3, 7–6",
+      "sets": [
+        [
+          6,
+          3
+        ],
+        [
+          7,
+          6
+        ]
+      ],
+      "event_date": null,
+      "source_revision": 1378578720,
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1378578720",
+        "https://www.bbc.co.uk/sport/tennis/articles/c4gzpd3ln3wo"
+      ],
+      "checked_at": "2026-11-10T17:35:48.399112+00:00",
+      "source_snapshot_built_at": "2026-11-10T17:35:48.399112+00:00"
+    }
+  ],
+  "extended_at": "2026-11-10T17:35:48.399112+00:00"
+}

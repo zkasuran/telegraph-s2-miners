@@ -1,0 +1,931 @@
+{
+  "built_at": "2026-11-04T13:57:52.401715+00:00",
+  "scope": "Official national Electoral College winner and actual electoral votes for two major nominees, 2000–2024; 2024 FEC national popular-vote counts/plurality only. No state winners, forecasts, exact certification dates or platform settlements.",
+  "license": "CC-BY-SA-4.0",
+  "primary_license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "attribution": "NARA Electoral College summaries, CC0 1.0; FEC official 2024 results, US government work under 17 USC 105; English Wikipedia contributors, CC BY-SA 4.0. Names/votes cross-checked and reformatted; no endorsement.",
+  "records": [
+    {
+      "year": 2000,
+      "winner": "George W. Bush",
+      "candidates": [
+        {
+          "name": "George W. Bush",
+          "official_name": "George W. Bush",
+          "electoral_votes": 271
+        },
+        {
+          "name": "Al Gore",
+          "official_name": "Albert Gore, Jr.",
+          "electoral_votes": 266
+        }
+      ],
+      "electoral_total": 538,
+      "electoral_majority": 270,
+      "primary_evidence": [
+        [
+          "President",
+          "George W. Bush [R]"
+        ],
+        [
+          "Main Opponent",
+          "Albert Gore, Jr. [D]"
+        ],
+        [
+          "Electoral Vote",
+          "Winner: 271",
+          "Main Opponent: 266*",
+          "Total/Majority: 538/270"
+        ]
+      ],
+      "secondary_fields": {
+        "nominee1": "George W. Bush",
+        "nominee2": "Al Gore",
+        "electoral_vote1": "271",
+        "electoral_vote2": "266",
+        "after_election": "George W. Bush",
+        "election_date": "November 7, 2000"
+      },
+      "sources": [
+        "https://www.archives.gov/electoral-college/2000",
+        "https://en.wikipedia.org/w/index.php?oldid=1383449736"
+      ],
+      "source_revision": 1383449736,
+      "checked_at": "2026-11-04T13:50:23.329554+00:00",
+      "raw_primary": {
+        "url": "https://www.archives.gov/electoral-college/2000",
+        "supplied_url": "https://www.archives.gov/electoral-college/2000",
+        "final_url": "https://www.archives.gov/electoral-college/2000",
+        "method": "GET",
+        "started_at": "2026-11-04T13:50:21.745901+00:00",
+        "status": 200,
+        "latency_seconds": 0.882731588999377,
+        "headers": {
+          "Content-Type": "text/html; charset=utf-8",
+          "Content-Length": "10045",
+          "Connection": "keep-alive",
+          "Date": "Wed, 04 Nov 2026 13:50:22 GMT",
+          "X-Frame-Options": "SAMEORIGIN",
+          "ETag": "\"1793770650-0\"",
+          "Content-Language": "en",
+          "Last-Modified": "Wed, 04 Nov 2026 05:37:30 GMT",
+          "Content-Encoding": "gzip",
+          "access-control-allow-origin": "origin",
+          "X-Content-Type-Options": "nosniff",
+          "Accept-Ranges": "bytes",
+          "Cache-Control": "public, max-age=60, s-maxage=86400",
+          "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+          "Vary": "Cookie,Accept-Encoding",
+          "X-Cache": "Miss from cloudfront",
+          "Via": "1.1 2a10762fb0d8a2323dd89b3740b32de2.cloudfront.net (CloudFront)",
+          "X-Amz-Cf-Pop": "HYD57-P2",
+          "X-Amz-Cf-Id": "KmSPjt-GYt_BGng_w3dlYzJcch-TpNf5C9i40ukbNRvmZc09iZmZ-Q=="
+        },
+        "body": "out/raw/nara-2000-0.body",
+        "sha256": "4efa5709e15c2dab3c6f818c24c796220107d23f42c51c6a143a54a2be6dcf6a"
+      },
+      "raw_secondary": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvsection=0&titles=2000+United+States+presidential+election&format=json&formatversion=2",
+        "supplied_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvsection=0&titles=2000+United+States+presidential+election&format=json&formatversion=2",
+        "final_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvsection=0&titles=2000+United+States+presidential+election&format=json&formatversion=2",
+        "method": "GET",
+        "started_at": "2026-11-04T13:50:23.329554+00:00",
+        "status": 200,
+        "latency_seconds": 0.44656175099953543,
+        "headers": {
+          "date": "Wed, 04 Nov 2026 13:50:23 GMT",
+          "server": "mw-api-ext.eqiad.main-755b6f4b45-dskqj",
+          "x-content-type-options": "nosniff",
+          "content-security-policy": "default-src 'self'; script-src 'none'; object-src 'none'",
+          "x-frame-options": "DENY",
+          "content-disposition": "inline; filename=api-result.json",
+          "cache-control": "private, must-revalidate, max-age=0",
+          "content-type": "application/json; charset=utf-8",
+          "content-encoding": "gzip",
+          "age": "0",
+          "accept-ranges": "bytes",
+          "x-cache": "cp5023 miss, cp5023 pass",
+          "x-cache-status": "pass",
+          "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+          "report-to": "{ \"group\": \"wm_nel\", \"max_age\": 604800, \"endpoints\": [{ \"url\": \"https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0\" }] }",
+          "nel": "{ \"report_to\": \"wm_nel\", \"max_age\": 604800, \"failure_fraction\": 0.05, \"success_fraction\": 0.0}",
+          "set-cookie": "WMF-Last-Access=04-Nov-2026;Path=/;HttpOnly;secure;Expires=Sun, 06 Dec 2026 12:00:00 GMT, WMF-Last-Access-Global=04-Nov-2026;Path=/;Domain=.wikipedia.org;HttpOnly;secure;Expires=Sun, 06 Dec 2026 12:00:00 GMT, GeoIP=IN:TS:Hyderabad:17.38:78.46:v4; Path=/; secure; Domain=.wikipedia.org, NetworkProbeLimit=0.001;Path=/;Secure;SameSite=None;Max-Age=3600, WMF-Uniq=UOKsPTfqSsDY98aq8lIncwQOAAAAAFvd_WcZ9YLYTkNMpbq8krNXl697wMtLc5ns;Domain=.wikipedia.org;Path=/;HttpOnly;secure;SameSite=None;Expires=Thu, 04 Nov 2027 00:00:00 GMT",
+          "x-client-ip": "16.112.101.31",
+          "vary": "Accept-Encoding,X-Subdomain,Treat-as-Untrusted,X-Forwarded-Proto,Cookie,Authorization,User-Agent",
+          "transfer-encoding": "chunked",
+          "x-request-id": "c23df1b2-4db5-4c62-a9ca-1e1a751982e5",
+          "x-analytics": "",
+          "server-timing": "cache;desc=\"pass\", host;desc=\"cp5023\",co_id;desc=\"1194219299\""
+        },
+        "body": "out/raw/wiki-election-2000-0.body",
+        "sha256": "9703d4d2c6a86abf2070bc2df4d0377aaa7b0021db0f5479486d222100978214"
+      }
+    },
+    {
+      "year": 2004,
+      "winner": "George W. Bush",
+      "candidates": [
+        {
+          "name": "George W. Bush",
+          "official_name": "George W. Bush",
+          "electoral_votes": 286
+        },
+        {
+          "name": "John Kerry",
+          "official_name": "John F. Kerry",
+          "electoral_votes": 251
+        }
+      ],
+      "electoral_total": 538,
+      "electoral_majority": 270,
+      "primary_evidence": [
+        [
+          "President",
+          "George W. Bush [R]"
+        ],
+        [
+          "Main Opponent",
+          "John F. Kerry [D]"
+        ],
+        [
+          "Electoral Vote",
+          "Winner: 286",
+          "Main Opponent: 251",
+          "Total/Majority: 538/270"
+        ]
+      ],
+      "secondary_fields": {
+        "nominee1": "George W. Bush",
+        "nominee2": "John Kerry",
+        "electoral_vote1": "286",
+        "electoral_vote2": "251",
+        "after_election": "George W. Bush",
+        "election_date": "November 2, 2004"
+      },
+      "sources": [
+        "https://www.archives.gov/electoral-college/2004",
+        "https://en.wikipedia.org/w/index.php?oldid=1383075971"
+      ],
+      "source_revision": 1383075971,
+      "checked_at": "2026-11-04T13:50:25.821783+00:00",
+      "raw_primary": {
+        "url": "https://www.archives.gov/electoral-college/2004",
+        "supplied_url": "https://www.archives.gov/electoral-college/2004",
+        "final_url": "https://www.archives.gov/electoral-college/2004",
+        "method": "GET",
+        "started_at": "2026-11-04T13:50:24.481931+00:00",
+        "status": 200,
+        "latency_seconds": 0.6368711729992356,
+        "headers": {
+          "Content-Type": "text/html; charset=utf-8",
+          "Content-Length": "10161",
+          "Connection": "keep-alive",
+          "Date": "Wed, 04 Nov 2026 13:50:25 GMT",
+          "X-Frame-Options": "SAMEORIGIN",
+          "ETag": "\"1793789869-0\"",
+          "Content-Language": "en",
+          "Last-Modified": "Wed, 04 Nov 2026 10:57:49 GMT",
+          "Content-Encoding": "gzip",
+          "access-control-allow-origin": "origin",
+          "X-Content-Type-Options": "nosniff",
+          "Accept-Ranges": "bytes",
+          "Cache-Control": "public, max-age=60, s-maxage=86400",
+          "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+          "Vary": "Cookie,Accept-Encoding",
+          "X-Cache": "Miss from cloudfront",
+          "Via": "1.1 c43e50a437b402ff683b0b868cb674b6.cloudfront.net (CloudFront)",
+          "X-Amz-Cf-Pop": "HYD57-P2",
+          "X-Amz-Cf-Id": "TPJFip6fMFh9EheDu3-MQqbxRkqCS3JTu3fTRw7mqLRRdtLuCNwY0w=="
+        },
+        "body": "out/raw/nara-2004-0.body",
+        "sha256": "b04526460c6318a5baf0adf63ca0018309b9dc8a121acdd2f2204302d0c70a11"
+      },
+      "raw_secondary": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvsection=0&titles=2004+United+States+presidential+election&format=json&formatversion=2",
+        "supplied_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvsection=0&titles=2004+United+States+presidential+election&format=json&formatversion=2",
+        "final_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvsection=0&titles=2004+United+States+presidential+election&format=json&formatversion=2",
+        "method": "GET",
+        "started_at": "2026-11-04T13:50:25.821783+00:00",
+        "status": 200,
+        "latency_seconds": 0.5561156099993241,
+        "headers": {
+          "date": "Wed, 04 Nov 2026 13:50:26 GMT",
+          "server": "mw-api-ext.eqiad.main-755b6f4b45-2q7bl",
+          "x-content-type-options": "nosniff",
+          "content-security-policy": "default-src 'self'; script-src 'none'; object-src 'none'",
+          "x-frame-options": "DENY",
+          "content-disposition": "inline; filename=api-result.json",
+          "cache-control": "private, must-revalidate, max-age=0",
+          "content-type": "application/json; charset=utf-8",
+          "content-encoding": "gzip",
+          "age": "1",
+          "accept-ranges": "bytes",
+          "x-cache": "cp5023 miss, cp5023 pass",
+          "x-cache-status": "pass",
+          "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+          "report-to": "{ \"group\": \"wm_nel\", \"max_age\": 604800, \"endpoints\": [{ \"url\": \"https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0\" }] }",
+          "nel": "{ \"report_to\": \"wm_nel\", \"max_age\": 604800, \"failure_fraction\": 0.05, \"success_fraction\": 0.0}",
+          "set-cookie": "WMF-Last-Access=04-Nov-2026;Path=/;HttpOnly;secure;Expires=Sun, 06 Dec 2026 12:00:00 GMT, WMF-Last-Access-Global=04-Nov-2026;Path=/;Domain=.wikipedia.org;HttpOnly;secure;Expires=Sun, 06 Dec 2026 12:00:00 GMT, GeoIP=IN:TS:Hyderabad:17.38:78.46:v4; Path=/; secure; Domain=.wikipedia.org, NetworkProbeLimit=0.001;Path=/;Secure;SameSite=None;Max-Age=3600, WMF-Uniq=Vi61uw1ExVAKIfapn3ur8gQOAAAAAFvd4oCN00jlh7h7TmzXLs-yihfycaWQ478i;Domain=.wikipedia.org;Path=/;HttpOnly;secure;SameSite=None;Expires=Thu, 04 Nov 2027 00:00:00 GMT",
+          "x-client-ip": "16.112.101.31",
+          "vary": "Accept-Encoding,X-Subdomain,Treat-as-Untrusted,X-Forwarded-Proto,Cookie,Authorization,User-Agent",
+          "transfer-encoding": "chunked",
+          "x-request-id": "fe5874c0-5ecd-42e7-af79-bf3ce84811b3",
+          "x-analytics": "",
+          "server-timing": "cache;desc=\"pass\", host;desc=\"cp5023\",co_id;desc=\"2317290246\""
+        },
+        "body": "out/raw/wiki-election-2004-0.body",
+        "sha256": "15c14fc16744890519e709bc5d0ad8e116abc74607a97fc150831470103cf7db"
+      }
+    },
+    {
+      "year": 2008,
+      "winner": "Barack Obama",
+      "candidates": [
+        {
+          "name": "Barack Obama",
+          "official_name": "Barack Obama",
+          "electoral_votes": 365
+        },
+        {
+          "name": "John McCain",
+          "official_name": "John McCain",
+          "electoral_votes": 173
+        }
+      ],
+      "electoral_total": 538,
+      "electoral_majority": 270,
+      "primary_evidence": [
+        [
+          "President",
+          "Barack Obama [D]"
+        ],
+        [
+          "Main Opponent",
+          "John McCain [R]"
+        ],
+        [
+          "Electoral Vote",
+          "Winner: 365",
+          "Main Opponent: 173",
+          "Total/Majority: 538/270"
+        ]
+      ],
+      "secondary_fields": {
+        "nominee1": "Barack Obama",
+        "nominee2": "John McCain",
+        "electoral_vote1": "365",
+        "electoral_vote2": "173",
+        "after_election": "Barack Obama",
+        "election_date": "November 4, 2008"
+      },
+      "sources": [
+        "https://www.archives.gov/electoral-college/2008",
+        "https://en.wikipedia.org/w/index.php?oldid=1382516945"
+      ],
+      "source_revision": 1382516945,
+      "checked_at": "2026-11-04T13:50:28.245099+00:00",
+      "raw_primary": {
+        "url": "https://www.archives.gov/electoral-college/2008",
+        "supplied_url": "https://www.archives.gov/electoral-college/2008",
+        "final_url": "https://www.archives.gov/electoral-college/2008",
+        "method": "GET",
+        "started_at": "2026-11-04T13:50:27.083591+00:00",
+        "status": 200,
+        "latency_seconds": 0.45845105399894237,
+        "headers": {
+          "Content-Type": "text/html; charset=utf-8",
+          "Content-Length": "10310",
+          "Connection": "keep-alive",
+          "Date": "Wed, 04 Nov 2026 13:50:27 GMT",
+          "X-Frame-Options": "SAMEORIGIN",
+          "ETag": "\"1793769178-0\"",
+          "Content-Language": "en",
+          "Last-Modified": "Wed, 04 Nov 2026 05:12:58 GMT",
+          "Content-Encoding": "gzip",
+          "access-control-allow-origin": "origin",
+          "X-Content-Type-Options": "nosniff",
+          "Accept-Ranges": "bytes",
+          "Cache-Control": "public, max-age=60, s-maxage=86400",
+          "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+          "Vary": "Cookie,Accept-Encoding",
+          "X-Cache": "Miss from cloudfront",
+          "Via": "1.1 1f322cd188c5d3389c6aaebe46d0fa3a.cloudfront.net (CloudFront)",
+          "X-Amz-Cf-Pop": "HYD57-P2",
+          "X-Amz-Cf-Id": "BaeqUs7rcAP2UPbbGm_VausTOhssSoNUWXEnD4dBHFkdmFTHqXOZ0g=="
+        },
+        "body": "out/raw/nara-2008-0.body",
+        "sha256": "9377d20b8704b3d41d43e7fbff24d3715e35f044c6b2dfce9e04e2c5a570fa8c"
+      },
+      "raw_secondary": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvsection=0&titles=2008+United+States+presidential+election&format=json&formatversion=2",
+        "supplied_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvsection=0&titles=2008+United+States+presidential+election&format=json&formatversion=2",
+        "final_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvsection=0&titles=2008+United+States+presidential+election&format=json&formatversion=2",
+        "method": "GET",
+        "started_at": "2026-11-04T13:50:28.245099+00:00",
+        "status": 200,
+        "latency_seconds": 0.4199080939997657,
+        "headers": {
+          "date": "Wed, 04 Nov 2026 13:50:28 GMT",
+          "server": "mw-api-ext.eqiad.main-755b6f4b45-twx6d",
+          "x-content-type-options": "nosniff",
+          "content-security-policy": "default-src 'self'; script-src 'none'; object-src 'none'",
+          "x-frame-options": "DENY",
+          "content-disposition": "inline; filename=api-result.json",
+          "cache-control": "private, must-revalidate, max-age=0",
+          "content-type": "application/json; charset=utf-8",
+          "content-encoding": "gzip",
+          "age": "0",
+          "accept-ranges": "bytes",
+          "x-cache": "cp5023 miss, cp5023 pass",
+          "x-cache-status": "pass",
+          "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+          "report-to": "{ \"group\": \"wm_nel\", \"max_age\": 604800, \"endpoints\": [{ \"url\": \"https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0\" }] }",
+          "nel": "{ \"report_to\": \"wm_nel\", \"max_age\": 604800, \"failure_fraction\": 0.05, \"success_fraction\": 0.0}",
+          "set-cookie": "WMF-Last-Access=04-Nov-2026;Path=/;HttpOnly;secure;Expires=Sun, 06 Dec 2026 12:00:00 GMT, WMF-Last-Access-Global=04-Nov-2026;Path=/;Domain=.wikipedia.org;HttpOnly;secure;Expires=Sun, 06 Dec 2026 12:00:00 GMT, GeoIP=IN:TS:Hyderabad:17.38:78.46:v4; Path=/; secure; Domain=.wikipedia.org, NetworkProbeLimit=0.001;Path=/;Secure;SameSite=None;Max-Age=3600, WMF-Uniq=JQJkVQ9IxrRMzzKkTPvM8gQOAAAAAFvdqk7cfDXCWhEoPAmZNdIXMLXceoMQBKnd;Domain=.wikipedia.org;Path=/;HttpOnly;secure;SameSite=None;Expires=Thu, 04 Nov 2027 00:00:00 GMT",
+          "x-client-ip": "16.112.101.31",
+          "vary": "Accept-Encoding,X-Subdomain,Treat-as-Untrusted,X-Forwarded-Proto,Cookie,Authorization,User-Agent",
+          "transfer-encoding": "chunked",
+          "x-request-id": "03464513-281a-44b7-8f0d-2161b47661e8",
+          "x-analytics": "",
+          "server-timing": "cache;desc=\"pass\", host;desc=\"cp5023\",co_id;desc=\"3633780862\""
+        },
+        "body": "out/raw/wiki-election-2008-0.body",
+        "sha256": "1840c657df3e9391b6c7791d7110fc396e158d03441384970b2b7b3195adcb30"
+      }
+    },
+    {
+      "year": 2012,
+      "winner": "Barack Obama",
+      "candidates": [
+        {
+          "name": "Barack Obama",
+          "official_name": "Barack Obama",
+          "electoral_votes": 332
+        },
+        {
+          "name": "Mitt Romney",
+          "official_name": "Mitt Romney",
+          "electoral_votes": 206
+        }
+      ],
+      "electoral_total": 538,
+      "electoral_majority": 270,
+      "primary_evidence": [
+        [
+          "President",
+          "Barack Obama [D]"
+        ],
+        [
+          "Main Opponent",
+          "Mitt Romney [R]"
+        ],
+        [
+          "Electoral Vote",
+          "Winner: 332",
+          "Main Opponent: 206",
+          "Total/Majority: 538/270"
+        ]
+      ],
+      "secondary_fields": {
+        "nominee1": "Barack Obama",
+        "nominee2": "Mitt Romney",
+        "electoral_vote1": "332",
+        "electoral_vote2": "206",
+        "after_election": "Barack Obama",
+        "election_date": "November 6, 2012"
+      },
+      "sources": [
+        "https://www.archives.gov/electoral-college/2012",
+        "https://en.wikipedia.org/w/index.php?oldid=1383181054"
+      ],
+      "source_revision": 1383181054,
+      "checked_at": "2026-11-04T13:50:30.663117+00:00",
+      "raw_primary": {
+        "url": "https://www.archives.gov/electoral-college/2012",
+        "supplied_url": "https://www.archives.gov/electoral-college/2012",
+        "final_url": "https://www.archives.gov/electoral-college/2012",
+        "method": "GET",
+        "started_at": "2026-11-04T13:50:29.369176+00:00",
+        "status": 200,
+        "latency_seconds": 0.590377708998858,
+        "headers": {
+          "Content-Type": "text/html; charset=utf-8",
+          "Content-Length": "11289",
+          "Connection": "keep-alive",
+          "Date": "Wed, 04 Nov 2026 13:50:29 GMT",
+          "X-Frame-Options": "SAMEORIGIN",
+          "ETag": "\"1793776287-0\"",
+          "Content-Language": "en",
+          "Last-Modified": "Wed, 04 Nov 2026 07:11:27 GMT",
+          "Content-Encoding": "gzip",
+          "access-control-allow-origin": "origin",
+          "X-Content-Type-Options": "nosniff",
+          "Accept-Ranges": "bytes",
+          "Cache-Control": "public, max-age=60, s-maxage=86400",
+          "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+          "Vary": "Cookie,Accept-Encoding",
+          "X-Cache": "Miss from cloudfront",
+          "Via": "1.1 a3b3d72ce9f18ad34b60f18f674b01a8.cloudfront.net (CloudFront)",
+          "X-Amz-Cf-Pop": "HYD57-P2",
+          "X-Amz-Cf-Id": "sZOty6qbY7gsUxiYVeR_2M9rJ0XjktW2ArIpICEOrRF2dvFs0LHHJw=="
+        },
+        "body": "out/raw/nara-2012-0.body",
+        "sha256": "0832e65d0bc08b8b0b3a2d9f5f0876646fb4d70b0ef774c616ca60751fdf6d16"
+      },
+      "raw_secondary": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvsection=0&titles=2012+United+States+presidential+election&format=json&formatversion=2",
+        "supplied_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvsection=0&titles=2012+United+States+presidential+election&format=json&formatversion=2",
+        "final_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvsection=0&titles=2012+United+States+presidential+election&format=json&formatversion=2",
+        "method": "GET",
+        "started_at": "2026-11-04T13:50:30.663117+00:00",
+        "status": 200,
+        "latency_seconds": 0.4326517650006281,
+        "headers": {
+          "date": "Wed, 04 Nov 2026 13:50:30 GMT",
+          "server": "mw-api-ext.eqiad.main-755b6f4b45-6q2jl",
+          "x-content-type-options": "nosniff",
+          "content-security-policy": "default-src 'self'; script-src 'none'; object-src 'none'",
+          "x-frame-options": "DENY",
+          "content-disposition": "inline; filename=api-result.json",
+          "cache-control": "private, must-revalidate, max-age=0",
+          "content-type": "application/json; charset=utf-8",
+          "content-encoding": "gzip",
+          "age": "2",
+          "accept-ranges": "bytes",
+          "x-cache": "cp5023 miss, cp5023 pass",
+          "x-cache-status": "pass",
+          "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+          "report-to": "{ \"group\": \"wm_nel\", \"max_age\": 604800, \"endpoints\": [{ \"url\": \"https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0\" }] }",
+          "nel": "{ \"report_to\": \"wm_nel\", \"max_age\": 604800, \"failure_fraction\": 0.05, \"success_fraction\": 0.0}",
+          "set-cookie": "WMF-Last-Access=04-Nov-2026;Path=/;HttpOnly;secure;Expires=Sun, 06 Dec 2026 12:00:00 GMT, WMF-Last-Access-Global=04-Nov-2026;Path=/;Domain=.wikipedia.org;HttpOnly;secure;Expires=Sun, 06 Dec 2026 12:00:00 GMT, GeoIP=IN:TS:Hyderabad:17.38:78.46:v4; Path=/; secure; Domain=.wikipedia.org, NetworkProbeLimit=0.001;Path=/;Secure;SameSite=None;Max-Age=3600, WMF-Uniq=l7hlZRvdKjlEvqmGgigQ3QQOAAAAAFvdL-2srjtrmxz6SVEoipUMZ-OltAsNgwM0;Domain=.wikipedia.org;Path=/;HttpOnly;secure;SameSite=None;Expires=Thu, 04 Nov 2027 00:00:00 GMT",
+          "x-client-ip": "16.112.101.31",
+          "vary": "Accept-Encoding,X-Subdomain,Treat-as-Untrusted,X-Forwarded-Proto,Cookie,Authorization,User-Agent",
+          "transfer-encoding": "chunked",
+          "x-request-id": "f546e92b-6154-4bba-b853-0ca86d81b351",
+          "x-analytics": "",
+          "server-timing": "cache;desc=\"pass\", host;desc=\"cp5023\",co_id;desc=\"3912859459\""
+        },
+        "body": "out/raw/wiki-election-2012-0.body",
+        "sha256": "7d9c3ab964005a01f733b8010421703239b38c819d17622a3e69606eaf1e63ae"
+      }
+    },
+    {
+      "year": 2016,
+      "winner": "Donald Trump",
+      "candidates": [
+        {
+          "name": "Donald Trump",
+          "official_name": "Donald J. Trump",
+          "electoral_votes": 304
+        },
+        {
+          "name": "Hillary Clinton",
+          "official_name": "Hillary Clinton",
+          "electoral_votes": 227
+        }
+      ],
+      "electoral_total": 538,
+      "electoral_majority": 270,
+      "primary_evidence": [
+        [
+          "President",
+          "Donald J. Trump [R]"
+        ],
+        [
+          "Main Opponent",
+          "Hillary Clinton [D]"
+        ],
+        [
+          "Electoral Vote*",
+          "Winner: 304",
+          "Main Opponent: 227",
+          "Total/Majority: 538/270"
+        ]
+      ],
+      "secondary_fields": {
+        "nominee1": "Donald Trump",
+        "nominee2": "Hillary Clinton",
+        "electoral_vote1": "304",
+        "electoral_vote2": "227",
+        "after_election": "Donald Trump",
+        "election_date": "November 8, 2016"
+      },
+      "sources": [
+        "https://www.archives.gov/electoral-college/2016",
+        "https://en.wikipedia.org/w/index.php?oldid=1383507764"
+      ],
+      "source_revision": 1383507764,
+      "checked_at": "2026-11-04T13:50:33.133490+00:00",
+      "raw_primary": {
+        "url": "https://www.archives.gov/electoral-college/2016",
+        "supplied_url": "https://www.archives.gov/electoral-college/2016",
+        "final_url": "https://www.archives.gov/electoral-college/2016",
+        "method": "GET",
+        "started_at": "2026-11-04T13:50:31.801677+00:00",
+        "status": 200,
+        "latency_seconds": 0.6291022530003829,
+        "headers": {
+          "Content-Type": "text/html; charset=utf-8",
+          "Content-Length": "11339",
+          "Connection": "keep-alive",
+          "Date": "Wed, 04 Nov 2026 13:50:32 GMT",
+          "X-Frame-Options": "SAMEORIGIN",
+          "ETag": "\"1793771077-0\"",
+          "Content-Language": "en",
+          "Last-Modified": "Wed, 04 Nov 2026 05:44:37 GMT",
+          "Content-Encoding": "gzip",
+          "access-control-allow-origin": "origin",
+          "X-Content-Type-Options": "nosniff",
+          "Accept-Ranges": "bytes",
+          "Cache-Control": "public, max-age=60, s-maxage=86400",
+          "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+          "Vary": "Cookie,Accept-Encoding",
+          "X-Cache": "Miss from cloudfront",
+          "Via": "1.1 ad65c819e1a71a19eb0d041d90fb4578.cloudfront.net (CloudFront)",
+          "X-Amz-Cf-Pop": "HYD57-P2",
+          "X-Amz-Cf-Id": "JahENhIs80DGKaynZEPr8eBgTxesR9W9d2WLwGfC90ER1lDYIxhiVQ=="
+        },
+        "body": "out/raw/nara-2016-0.body",
+        "sha256": "fcb16d8e3dcf910ba7a26074d0187587fb9b339cf88c4d4507bac7cd52af4444"
+      },
+      "raw_secondary": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvsection=0&titles=2016+United+States+presidential+election&format=json&formatversion=2",
+        "supplied_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvsection=0&titles=2016+United+States+presidential+election&format=json&formatversion=2",
+        "final_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvsection=0&titles=2016+United+States+presidential+election&format=json&formatversion=2",
+        "method": "GET",
+        "started_at": "2026-11-04T13:50:33.133490+00:00",
+        "status": 200,
+        "latency_seconds": 0.6245140350001748,
+        "headers": {
+          "date": "Wed, 04 Nov 2026 13:50:33 GMT",
+          "server": "mw-api-ext.eqiad.main-755b6f4b45-c5sh6",
+          "x-content-type-options": "nosniff",
+          "content-security-policy": "default-src 'self'; script-src 'none'; object-src 'none'",
+          "x-frame-options": "DENY",
+          "content-disposition": "inline; filename=api-result.json",
+          "cache-control": "private, must-revalidate, max-age=0",
+          "content-type": "application/json; charset=utf-8",
+          "content-encoding": "gzip",
+          "age": "0",
+          "accept-ranges": "bytes",
+          "x-cache": "cp5023 miss, cp5023 pass",
+          "x-cache-status": "pass",
+          "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+          "report-to": "{ \"group\": \"wm_nel\", \"max_age\": 604800, \"endpoints\": [{ \"url\": \"https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0\" }] }",
+          "nel": "{ \"report_to\": \"wm_nel\", \"max_age\": 604800, \"failure_fraction\": 0.05, \"success_fraction\": 0.0}",
+          "set-cookie": "WMF-Last-Access=04-Nov-2026;Path=/;HttpOnly;secure;Expires=Sun, 06 Dec 2026 12:00:00 GMT, WMF-Last-Access-Global=04-Nov-2026;Path=/;Domain=.wikipedia.org;HttpOnly;secure;Expires=Sun, 06 Dec 2026 12:00:00 GMT, GeoIP=IN:TS:Hyderabad:17.38:78.46:v4; Path=/; secure; Domain=.wikipedia.org, NetworkProbeLimit=0.001;Path=/;Secure;SameSite=None;Max-Age=3600, WMF-Uniq=kgvaTQTkh51lvppEAzGhcwQOAAAAAFvd1Axv9srwOJ6tZF3KSyeK7Q8SzKBEoC-N;Domain=.wikipedia.org;Path=/;HttpOnly;secure;SameSite=None;Expires=Thu, 04 Nov 2027 00:00:00 GMT",
+          "x-client-ip": "16.112.101.31",
+          "vary": "Accept-Encoding,X-Subdomain,Treat-as-Untrusted,X-Forwarded-Proto,Cookie,Authorization,User-Agent",
+          "transfer-encoding": "chunked",
+          "x-request-id": "e08c00cd-21fe-40b3-8c69-3852eff305be",
+          "x-analytics": "",
+          "server-timing": "cache;desc=\"pass\", host;desc=\"cp5023\",co_id;desc=\"53339125\""
+        },
+        "body": "out/raw/wiki-election-2016-0.body",
+        "sha256": "a4469324d6a31d4bb9dde9df8e994d626b8c3c6e26a1a1b3379ed9db2fbc5449"
+      }
+    },
+    {
+      "year": 2020,
+      "winner": "Joe Biden",
+      "candidates": [
+        {
+          "name": "Joe Biden",
+          "official_name": "Joseph R. Biden Jr.",
+          "electoral_votes": 306
+        },
+        {
+          "name": "Donald Trump",
+          "official_name": "Donald J. Trump",
+          "electoral_votes": 232
+        }
+      ],
+      "electoral_total": 538,
+      "electoral_majority": 270,
+      "primary_evidence": [
+        [
+          "President",
+          "Joseph R. Biden Jr. [D]"
+        ],
+        [
+          "Main Opponent",
+          "Donald J. Trump [R]"
+        ],
+        [
+          "Electoral Vote",
+          "Winner: 306",
+          "Main Opponent: 232",
+          "Total/Majority: 538/270"
+        ]
+      ],
+      "secondary_fields": {
+        "nominee1": "Joe Biden",
+        "nominee2": "Donald Trump",
+        "electoral_vote1": "306",
+        "electoral_vote2": "232",
+        "after_election": "Joe Biden",
+        "election_date": "November 3, 2020"
+      },
+      "sources": [
+        "https://www.archives.gov/electoral-college/2020",
+        "https://en.wikipedia.org/w/index.php?oldid=1381608142"
+      ],
+      "source_revision": 1381608142,
+      "checked_at": "2026-11-04T13:50:34.463895+00:00",
+      "raw_primary": {
+        "url": "https://www.archives.gov/electoral-college/2020",
+        "supplied_url": "https://www.archives.gov/electoral-college/2020",
+        "final_url": "https://www.archives.gov/electoral-college/2020",
+        "method": "GET",
+        "started_at": "2026-11-04T13:48:09.021116+00:00",
+        "status": 200,
+        "latency_seconds": 0.23779388500042842,
+        "headers": {
+          "Content-Type": "text/html; charset=utf-8",
+          "Content-Length": "11176",
+          "Connection": "keep-alive",
+          "Date": "Wed, 04 Nov 2026 13:48:09 GMT",
+          "X-Frame-Options": "SAMEORIGIN",
+          "ETag": "\"1793767877-0\"",
+          "Content-Language": "en",
+          "Last-Modified": "Wed, 04 Nov 2026 04:51:17 GMT",
+          "Content-Encoding": "gzip",
+          "access-control-allow-origin": "origin",
+          "X-Content-Type-Options": "nosniff",
+          "Accept-Ranges": "bytes",
+          "Cache-Control": "public, max-age=60, s-maxage=86400",
+          "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+          "Vary": "Cookie,Accept-Encoding",
+          "X-Cache": "Miss from cloudfront",
+          "Via": "1.1 0364b3beb0924349d0e9519928602ffa.cloudfront.net (CloudFront)",
+          "X-Amz-Cf-Pop": "HYD57-P2",
+          "X-Amz-Cf-Id": "yepv5Gwqr3hqJprrcfo077dOsEoRxwCcoiQoI8kBWi6n2NBwLwQo2g=="
+        },
+        "body": "out/raw/nara-2020-0.body",
+        "sha256": "697b9f1fb288a4ba22db6ff6d3a3b588c298c5ec1767db5d13a8a532b0db3039"
+      },
+      "raw_secondary": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvsection=0&titles=2020+United+States+presidential+election&format=json&formatversion=2",
+        "supplied_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvsection=0&titles=2020+United+States+presidential+election&format=json&formatversion=2",
+        "final_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvsection=0&titles=2020+United+States+presidential+election&format=json&formatversion=2",
+        "method": "GET",
+        "started_at": "2026-11-04T13:50:34.463895+00:00",
+        "status": 200,
+        "latency_seconds": 0.6749459550010215,
+        "headers": {
+          "date": "Wed, 04 Nov 2026 13:50:34 GMT",
+          "server": "mw-api-ext.eqiad.main-755b6f4b45-srn5z",
+          "x-content-type-options": "nosniff",
+          "content-security-policy": "default-src 'self'; script-src 'none'; object-src 'none'",
+          "x-frame-options": "DENY",
+          "content-disposition": "inline; filename=api-result.json",
+          "cache-control": "private, must-revalidate, max-age=0",
+          "content-type": "application/json; charset=utf-8",
+          "content-encoding": "gzip",
+          "age": "2",
+          "accept-ranges": "bytes",
+          "x-cache": "cp5023 miss, cp5023 pass",
+          "x-cache-status": "pass",
+          "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+          "report-to": "{ \"group\": \"wm_nel\", \"max_age\": 604800, \"endpoints\": [{ \"url\": \"https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0\" }] }",
+          "nel": "{ \"report_to\": \"wm_nel\", \"max_age\": 604800, \"failure_fraction\": 0.05, \"success_fraction\": 0.0}",
+          "set-cookie": "WMF-Last-Access=04-Nov-2026;Path=/;HttpOnly;secure;Expires=Sun, 06 Dec 2026 12:00:00 GMT, WMF-Last-Access-Global=04-Nov-2026;Path=/;Domain=.wikipedia.org;HttpOnly;secure;Expires=Sun, 06 Dec 2026 12:00:00 GMT, GeoIP=IN:TS:Hyderabad:17.38:78.46:v4; Path=/; secure; Domain=.wikipedia.org, NetworkProbeLimit=0.001;Path=/;Secure;SameSite=None;Max-Age=3600, WMF-Uniq=B7Jxqv46LU7YE5dtEfvNLgQOAAAAAFvd6ON5zINH0-3ReffcHjRg6k_K55HSCIQf;Domain=.wikipedia.org;Path=/;HttpOnly;secure;SameSite=None;Expires=Thu, 04 Nov 2027 00:00:00 GMT",
+          "x-client-ip": "16.112.101.31",
+          "vary": "Accept-Encoding,X-Subdomain,Treat-as-Untrusted,X-Forwarded-Proto,Cookie,Authorization,User-Agent",
+          "transfer-encoding": "chunked",
+          "x-request-id": "3e28fe16-0c52-4b41-a407-51e6f19da072",
+          "x-analytics": "",
+          "server-timing": "cache;desc=\"pass\", host;desc=\"cp5023\",co_id;desc=\"587634750\""
+        },
+        "body": "out/raw/wiki-election-2020-0.body",
+        "sha256": "f9d38d61b6d29859e315ef9278443dbd9e8b0226a4a8d909c3580633592d0513"
+      }
+    },
+    {
+      "year": 2024,
+      "winner": "Donald Trump",
+      "candidates": [
+        {
+          "name": "Donald Trump",
+          "official_name": "Donald J. Trump",
+          "electoral_votes": 312
+        },
+        {
+          "name": "Kamala Harris",
+          "official_name": "Kamala D. Harris",
+          "electoral_votes": 226
+        }
+      ],
+      "electoral_total": 538,
+      "electoral_majority": 270,
+      "primary_evidence": [
+        [
+          "President",
+          "Donald J. Trump [R]"
+        ],
+        [
+          "Main Opponent",
+          "Kamala D. Harris [D]"
+        ],
+        [
+          "Electoral Vote",
+          "Winner: 312",
+          "Main Opponent: 226",
+          "Total/Majority: 538/270"
+        ]
+      ],
+      "secondary_fields": {
+        "nominee1": "Donald Trump",
+        "nominee2": "Kamala Harris",
+        "electoral_vote1": "312",
+        "electoral_vote2": "226",
+        "after_election": "Donald Trump",
+        "election_date": "November 5, 2024"
+      },
+      "sources": [
+        "https://www.archives.gov/electoral-college/2024",
+        "https://en.wikipedia.org/w/index.php?oldid=1383696455"
+      ],
+      "source_revision": 1383696455,
+      "checked_at": "2026-11-04T13:50:35.844100+00:00",
+      "raw_primary": {
+        "url": "https://www.archives.gov/electoral-college/2024",
+        "supplied_url": "https://www.archives.gov/electoral-college/2024",
+        "final_url": "https://www.archives.gov/electoral-college/2024",
+        "method": "GET",
+        "started_at": "2026-11-04T13:48:07.149614+00:00",
+        "status": 200,
+        "latency_seconds": 1.169152082000437,
+        "headers": {
+          "Content-Type": "text/html; charset=utf-8",
+          "Content-Length": "11171",
+          "Connection": "keep-alive",
+          "Date": "Wed, 04 Nov 2026 13:48:08 GMT",
+          "X-Frame-Options": "SAMEORIGIN",
+          "ETag": "\"1793768302-0\"",
+          "Content-Language": "en",
+          "Last-Modified": "Wed, 04 Nov 2026 04:58:22 GMT",
+          "Content-Encoding": "gzip",
+          "access-control-allow-origin": "origin",
+          "X-Content-Type-Options": "nosniff",
+          "Accept-Ranges": "bytes",
+          "Cache-Control": "public, max-age=60, s-maxage=86400",
+          "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+          "Vary": "Cookie,Accept-Encoding",
+          "X-Cache": "Miss from cloudfront",
+          "Via": "1.1 7be47c5e2c6a5f35b7281e56d4e77120.cloudfront.net (CloudFront)",
+          "X-Amz-Cf-Pop": "HYD57-P2",
+          "X-Amz-Cf-Id": "FdkEYrEkaMn8noKrcUgzq_sSBr7wA37uboGPb6IKPSBuV9eUa5A7hA=="
+        },
+        "body": "out/raw/nara-2024-0.body",
+        "sha256": "b48fe48c85b8bc2487b845f317ab58dc3144fd88bbf1939751000cdc979e82df"
+      },
+      "raw_secondary": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvsection=0&titles=2024+United+States+presidential+election&format=json&formatversion=2",
+        "supplied_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvsection=0&titles=2024+United+States+presidential+election&format=json&formatversion=2",
+        "final_url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvsection=0&titles=2024+United+States+presidential+election&format=json&formatversion=2",
+        "method": "GET",
+        "started_at": "2026-11-04T13:50:35.844100+00:00",
+        "status": 200,
+        "latency_seconds": 0.6655524629986758,
+        "headers": {
+          "date": "Wed, 04 Nov 2026 13:50:36 GMT",
+          "server": "mw-api-ext.eqiad.main-755b6f4b45-cr6zt",
+          "x-content-type-options": "nosniff",
+          "content-security-policy": "default-src 'self'; script-src 'none'; object-src 'none'",
+          "x-frame-options": "DENY",
+          "content-disposition": "inline; filename=api-result.json",
+          "cache-control": "private, must-revalidate, max-age=0",
+          "content-type": "application/json; charset=utf-8",
+          "content-encoding": "gzip",
+          "age": "1",
+          "accept-ranges": "bytes",
+          "x-cache": "cp5023 miss, cp5023 pass",
+          "x-cache-status": "pass",
+          "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+          "report-to": "{ \"group\": \"wm_nel\", \"max_age\": 604800, \"endpoints\": [{ \"url\": \"https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0\" }] }",
+          "nel": "{ \"report_to\": \"wm_nel\", \"max_age\": 604800, \"failure_fraction\": 0.05, \"success_fraction\": 0.0}",
+          "set-cookie": "WMF-Last-Access=04-Nov-2026;Path=/;HttpOnly;secure;Expires=Sun, 06 Dec 2026 12:00:00 GMT, WMF-Last-Access-Global=04-Nov-2026;Path=/;Domain=.wikipedia.org;HttpOnly;secure;Expires=Sun, 06 Dec 2026 12:00:00 GMT, GeoIP=IN:TS:Hyderabad:17.38:78.46:v4; Path=/; secure; Domain=.wikipedia.org, NetworkProbeLimit=0.001;Path=/;Secure;SameSite=None;Max-Age=3600, WMF-Uniq=PIHbIw-FEuHwZwZQTYWUhwQOAAAAAFvdl-B7fSOGvd5vWXWQznjW-96Q1d00Ceja;Domain=.wikipedia.org;Path=/;HttpOnly;secure;SameSite=None;Expires=Thu, 04 Nov 2027 00:00:00 GMT",
+          "x-client-ip": "16.112.101.31",
+          "vary": "Accept-Encoding,X-Subdomain,Treat-as-Untrusted,X-Forwarded-Proto,Cookie,Authorization,User-Agent",
+          "transfer-encoding": "chunked",
+          "x-request-id": "457e3d70-6aab-416a-97eb-1a9566f99e0a",
+          "x-analytics": "",
+          "server-timing": "cache;desc=\"pass\", host;desc=\"cp5023\",co_id;desc=\"157747815\""
+        },
+        "body": "out/raw/wiki-election-2024-0.body",
+        "sha256": "7a57362b470fd68a309b46d360646ac10cacb7994b56142b9e6c46e57b793158"
+      },
+      "popular": {
+        "votes": {
+          "Donald Trump": 77302580,
+          "Kamala Harris": 75017613
+        },
+        "winner": "Donald Trump",
+        "sources": [
+          "https://www.fec.gov/resources/cms-content/documents/2024presgeresults.xlsx"
+        ],
+        "raw_fec": {
+          "url": "https://www.fec.gov/resources/cms-content/documents/2024presgeresults.xlsx",
+          "supplied_url": "https://www.fec.gov/resources/cms-content/documents/2024presgeresults.xlsx",
+          "final_url": "https://www.fec.gov/resources/cms-content/documents/2024presgeresults.xlsx",
+          "method": "GET",
+          "started_at": "2026-11-04T13:55:11.399440+00:00",
+          "status": 200,
+          "latency_seconds": 1.2111612469998363,
+          "headers": {
+            "Content-Type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+            "Content-Length": "21376",
+            "Connection": "keep-alive",
+            "Date": "Tue, 03 Nov 2026 14:32:28 GMT",
+            "X-Frame-Options": "DENY",
+            "Accept-Ranges": "bytes",
+            "Last-Modified": "Fri, 17 Jan 2025 14:16:05 GMT",
+            "Strict-Transport-Security": "max-age=31536000",
+            "X-Amz-Server-Side-Encryption": "AES256",
+            "X-Amz-Version-Id": "cR5D3UF.2sV1bqTloFTX9kaRv2HN822Q",
+            "X-Content-Type-Options": "nosniff",
+            "X-Vcap-Request-Id": "40ab5329-1be3-4e73-60c5-e32d6c87c5c3",
+            "ETag": "\"cdc9b5a36901a92c556c3373dceb321d\"",
+            "X-Cache": "Hit from cloudfront",
+            "Via": "1.1 37c78e9bcd6078e57fcee27da2642b42.cloudfront.net (CloudFront)",
+            "X-Amz-Cf-Pop": "TLV55-P1",
+            "X-Amz-Cf-Id": "o_FBal8dw9WeY2hqeLuXpyYgXp2q-pIUTAAbTRdvz_51AJlpwkhT3g==",
+            "Age": "84164"
+          },
+          "body": "out/raw/fec-2024-0.body",
+          "sha256": "68acdee2924d771b92a05cd950dec850b462c633c05563207ac7e206116e7366"
+        },
+        "evidence": {
+          "headers": {
+            "A1": "STATE",
+            "B1": "ELECTORAL VOTES",
+            "C1": "ELECTORAL VOTE: TRUMP (R)",
+            "D1": "ELECTORAL VOTE: HARRIS (D)",
+            "E1": "AYYADURAI",
+            "F1": "BOWMAN",
+            "G1": "DE LA CRUZ",
+            "H1": "DUNCAN",
+            "I1": "EBKE",
+            "J1": "EVERYLOVE",
+            "K1": "FRUIT",
+            "L1": "GARRITY",
+            "M1": "HARRIS",
+            "N1": "HUBER",
+            "O1": "KENNEDY",
+            "P1": "KISHORE",
+            "Q1": "OLIVER",
+            "R1": "PRESTON",
+            "S1": "SKOUSEN",
+            "T1": "SONSKI",
+            "U1": "STEIN",
+            "V1": "STODDEN",
+            "W1": "SUPREME",
+            "X1": "TERRY",
+            "Y1": "TRUMP",
+            "Z1": "WELLS",
+            "AA1": "WEST",
+            "AB1": "WOOD",
+            "AC1": "NONE OF THESE CANDIDATES",
+            "AD1": "WRITE-INS (SCATTERED)",
+            "AE1": "TOTAL VOTES"
+          },
+          "totals": {
+            "A53": "Total:",
+            "B53": "538",
+            "C53": "312",
+            "D53": "226",
+            "E53": "28437",
+            "F53": "5975",
+            "G53": "166175",
+            "H53": "12805",
+            "I53": "859",
+            "J53": "2653",
+            "K53": "4118",
+            "L53": "5297",
+            "M53": "75017613",
+            "N53": "2196",
+            "O53": "756393",
+            "P53": "4651",
+            "Q53": "650126",
+            "R53": "2857",
+            "S53": "12786",
+            "T53": "44000",
+            "U53": "862049",
+            "V53": "364",
+            "W53": "921",
+            "X53": "41294",
+            "Y53": "77302580",
+            "Z53": "359",
+            "AA53": "82644",
+            "AB53": "1144",
+            "AC53": "19625",
+            "AD53": "210381",
+            "AE53": "155238302"
+          }
+        }
+      }
+    }
+  ]
+}

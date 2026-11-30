@@ -1,0 +1,82 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/9a46e48ce72fb367e243de53356a164e597ffb02/s2/zk-rfcproof.yaml
+version: '1'
+kind: miner
+id: 731294
+slug: zk-rfcproof
+protocol: generic
+name: RFCProof Text Provenance
+description: Independently sourced RFC Editor quotation verification. Matches the whole supplied passage against
+  unmodified published IETF RFC text and an independently fetched byte-identical HJP mirror. Reports evidence-scoped
+  wording authenticity and abstains from unsupported authorship, originality, AI detection and attribution judgments.
+base_url: https://telegraph-s2-rfcproof.margyn.workers.dev
+endpoints:
+- path: /authenticity
+  method: GET
+  description: Verify the entire supplied passage against published RFC Editor protocol text. Send canonical text
+    verbatim as text. Technical quotations matching the complete normalized wording return Likely authentic as a
+    traceable quotation only; requested authorship, AI detection, originality or unresolved attribution remain Unverifiable
+    with verified overlap reported separately. Eight RFCs are bundled; one explicitly named additional RFC can be
+    fetched within a bounded deadline if its licence is supported and an independent mirror agrees. Non-matches
+    never imply fabrication. Confidence 1 describes a verified wording match, not authorship; Unverifiable answers
+    have confidence 0.
+input_schema:
+  properties:
+    text:
+      maxLength: 8000
+      type: string
+  required:
+  - text
+  type: object
+output_schema:
+  properties:
+    as_of:
+      type:
+      - string
+      - 'null'
+    confidence:
+      maximum: 1
+      minimum: 0
+      type: number
+    reasons:
+      items:
+        type: string
+      type: array
+    source:
+      type: array
+    summary:
+      type: string
+    verdict:
+      enum:
+      - Authentic
+      - Likely authentic
+      - Likely fabricated
+      - Fabricated
+      - Unverifiable
+      type: string
+  required:
+  - verdict
+  - reasons
+  - confidence
+  - summary
+  - source
+  - as_of
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: verdict
+  reason_field: summary
+supported_intents:
+- TEXT_AUTHENTICITY_CHECK_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: One text passage or complete quotation question; maximum 8000 characters.
+  param: text
+  property: length
+  value_num: 8000
+  operator: lte
+docs:
+  documentation: https://telegraph-s2-rfcproof.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

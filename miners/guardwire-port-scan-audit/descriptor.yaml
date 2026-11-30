@@ -1,0 +1,90 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/master/guardwire-port-scan-audit.yaml
+version: '1'
+kind: miner
+id: 7356
+slug: guardwire-port-scan-audit
+protocol: generic
+name: GuardWire Port Scan Audit
+description: 'Which common service ports accept a TCP connection on the host the caller names, read live at request
+  time. It opens a connection to a fixed short list of common service ports (FTP, SSH, DNS, HTTP, POP3, IMAP, HTTPS,
+  SMB, MySQL, RDP, PostgreSQL, Redis and the HTTP and HTTPS alternates), waits briefly for each to be accepted,
+  then closes it. It is a point-in-time connect audit of common ports, not a full-range scan and not a vulnerability
+  assessment. The answer says so. Answers the PORT_SCAN_AUDIT intent. No API key. The connection is our own, so
+  there is no third-party scan database and no data licence to defend.
+
+  '
+base_url: https://telegraph-guard.margyn.workers.dev
+endpoints:
+- path: /port-audit
+  method: GET
+  description: 'Connect audit for one host, the host as a query parameter (?host=example.com). Also accepts a whole
+    question in ?query=.
+
+    '
+input_schema:
+  properties:
+    host:
+      description: The hostname or IP to audit, for example example.com. A full URL works too, the host is read
+        from it.
+      type: string
+    question:
+      description: 'The full natural-language question, verbatim, for example "Which ports are open on example.com?".
+        The miner reads the host from it.
+
+        '
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: ISO 8601 timestamp of the read.
+      type: string
+    checked_count:
+      description: Number of common ports checked.
+      type: integer
+    closed_ports:
+      description: The ports that were closed or filtered.
+      type: array
+    confidence:
+      description: 0.9 for a completed audit, 0.4 when it could not run.
+      type: number
+    host:
+      description: The host the answer refers to.
+      type: string
+    open_count:
+      description: Number of common ports found open. Null when the audit could not run.
+      type: integer
+    open_ports:
+      description: The ports that accepted a connection, each with its common service name.
+      type: array
+    ports_checked:
+      description: The full list of ports the audit checks.
+      type: array
+    scope:
+      description: States that this is a point-in-time connect check of common ports, not a full-range or vulnerability
+        scan.
+      type: string
+    summary:
+      description: One answer naming how many and which common ports are open, with the scope.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- PORT_SCAN_AUDIT_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: host is a hostname or IP such as example.com. A full URL or a whole question is accepted too, the host
+    is read from it.
+  param: host
+  property: length
+  value_num: 253
+  operator: lte
+docs:
+  documentation: https://telegraph-guard.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

@@ -1,0 +1,97 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/master/verifywire-liquidity-depth.yaml
+version: '1'
+kind: miner
+id: 7373
+slug: verifywire-liquidity-depth
+protocol: generic
+name: VerifyWire Liquidity Depth
+description: 'Bid-ask spread, book depth and the slippage a stated trade size would incur for a named market. A
+  crypto pair is walked on the Kraken public order book, so the spread, the depth within two percent of mid and
+  the average fill price are live reads. When a chain is named the WETH/USDC style pool is quoted on the Uniswap
+  v3 QuoterV2 contract over public RPC, so the slippage is the pool''s own answer. Answers the LIQUIDITY_DEPTH_VERIFY
+  intent. No API key, nothing cached that can go stale.
+
+  '
+base_url: https://telegraph-verify.margyn.workers.dev
+endpoints:
+- path: /depth
+  method: GET
+  description: 'Depth for one market as query parameters (?pair=BTC/USD&size=5) or an on-chain pool (?pair=WETH/USDC&chain=base&size=50).
+    Also accepts a whole question in ?question= or ?query=.
+
+    '
+input_schema:
+  properties:
+    chain:
+      description: Chain for an on-chain pool quote, for example base. Omit for a centralized book.
+      type: string
+    pair:
+      description: Market or pair, for example BTC/USD or WETH/USDC.
+      type: string
+    question:
+      description: 'The full natural-language question, verbatim, for example "What is the bid-ask spread and slippage
+        on a 50 ETH sell into the WETH/USDC pool on Base?". The miner reads the pair, size and any chain from it,
+        so passing the whole question works as well as the structured fields.
+
+        '
+      type: string
+    size:
+      description: Trade size in the base asset, for the slippage estimate.
+      type: number
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: ISO 8601 timestamp of the read.
+      type: string
+    confidence:
+      description: 0.96 for a book quote, 0.95 for an on-chain pool quote.
+      type: number
+    market_type:
+      description: central limit order book or on-chain AMM pool.
+      type: string
+    mid_price:
+      description: Mid price for a book quote.
+      type: number
+    pair:
+      description: The market the answer is for.
+      type: string
+    slippage_percent:
+      description: Slippage of the stated size against mid or spot, as a percentage.
+      type: number
+    spread:
+      description: Ask minus bid for a book quote.
+      type: number
+    spread_bps:
+      description: Spread in basis points of the mid.
+      type: number
+    summary:
+      description: One sentence with the spread, the depth and the slippage for the size.
+      type: string
+    trade_size:
+      description: The trade size the slippage is for.
+      type: number
+    venue:
+      description: Kraken for a book, Uniswap v3 for an on-chain pool.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- LIQUIDITY_DEPTH_VERIFY_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: pair is a market such as BTC/USD or ETH/USD (or WETH/USDC with a chain for an on-chain pool). size is
+    the trade size in the base asset. Defaults to BTC/USD when unfilled.
+  param: pair
+  property: length
+  value_num: 60
+  operator: lte
+docs:
+  documentation: https://telegraph-verify.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

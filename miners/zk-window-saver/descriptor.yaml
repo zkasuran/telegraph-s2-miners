@@ -1,0 +1,73 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/34b12a9ad1f521771559e494d80dbf5443b52d63/s2/zk-window-saver.yaml
+version: '1'
+kind: miner
+id: 70854
+slug: zk-window-saver
+protocol: generic
+name: ZK Source-Checked Delivery Service Windows
+description: Source-checked published service estimates with explicit limits, not parcel promises. Carrier/service
+  and the entire route are copied without substitution. FedEx Ground, six domestic UPS services, UPS Worldwide Expedited
+  and conditional UPS Worldwide Saver export targets are supported within audited scopes.
+base_url: https://telegraph-ship.margyn.workers.dev
+endpoints:
+- path: /delivery-window-verify
+  method: GET
+  description: Copy exact carrier/service and the full origin-to-destination route, including any qualifications.
+    FedEx Ground/FEDEX_GROUND supports known US city/state, complete city/state/ZIP, five-digit ZIP and explicit
+    US region scopes, including Alaska/Hawaii. UPS Ground, 3 Day Select, 2nd Day Air, Next Day Air, Next Day Air
+    Saver and Next Day Air Early support contiguous US scopes. UPS Worldwide Expedited supports conditional international
+    estimates between different countries among US, Canada, United Kingdom and France. UPS Worldwide Saver/UPS_WORLDWIDE_SAVER
+    supports conditional published export targets only from contiguous-US origins to Canada, United Kingdom or France;
+    unknown minimum, eligibility and customs not verified. London GB/United Kingdom, Paris FR/France and Toronto
+    CA/Canada with optional ON are validated foreign city forms. Entire routes must be retained; never discard deadlines
+    or substitute a service or location. Unsupported or qualified inquiries return HTTP 200, Insufficient information
+    and no numeric bounds. Malformed/duplicate/extra inputs return 422; unverifiable expired source snapshots return
+    503. All numeric answers are published service estimates, never a lane quote or guaranteed arrival.
+input_schema:
+  additionalProperties: false
+  properties:
+    carrier:
+      type: string
+    route:
+      type: string
+  required:
+  - carrier
+  - route
+  type: object
+output_schema:
+  properties:
+    answer:
+      type: string
+    carrier:
+      type: string
+    is_estimate:
+      type: boolean
+    route:
+      type: string
+    source:
+      type: string
+    sources:
+      type: array
+    summary:
+      type: string
+    transit_days_max:
+      type: number
+    transit_days_min:
+      type: number
+    window_basis:
+      type: string
+  required:
+  - carrier
+  - route
+  - answer
+  - summary
+  - is_estimate
+  type: object
+signal_mapping:
+  reason_field: summary
+supported_intents:
+- DELIVERY_WINDOW_VERIFY_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

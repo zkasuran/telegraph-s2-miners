@@ -1,0 +1,69 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/d5252526815bc558b87a20c62eefcb272ddc3f5f/s2/textwire-keyword-extraction.yaml
+version: '1'
+kind: miner
+id: 1900999017
+slug: textwire-keyword-extraction
+protocol: generic
+name: TextWire Keyword Extraction
+description: 'Representative topical keywords and keyphrases for a body of text, produced by a language model at
+  request time. Send the text and the miner returns a comma separated list of the eight to fifteen most central
+  terms, ordered by importance. The answer is produced with MiniMax under a commercial plan held by the operator,
+  so this miner is not keyless. Serves the KEYWORD_EXTRACTION intent.
+
+  '
+base_url: https://telegraph-text.margyn.workers.dev
+endpoints:
+- path: /keywords
+  method: GET
+  description: 'The keywords for one passage, the text as ?text= (or the whole question as ?question=).
+
+    '
+input_schema:
+  properties:
+    question:
+      description: 'The full natural-language question, verbatim. The miner reads the input from it, so passing
+        the whole question works as well as passing the fields on their own.
+
+        '
+      type: string
+    text:
+      description: The body text to extract keywords from.
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: Timestamp the answer was produced.
+      type: string
+    confidence:
+      description: 0.9 to 0.96 for a direct answer, lower when the answer is degraded.
+      type: number
+    count:
+      description: How many keywords were returned.
+      type: number
+    keywords:
+      description: The keywords as an array of strings.
+      type: array
+    summary:
+      description: The comma separated keyword list.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- KEYWORD_EXTRACTION_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: text is capped at 8000 characters. A single passage, not a batch.
+  param: text
+  property: length
+  value_num: 8000
+  operator: lte
+docs:
+  documentation: https://telegraph-text.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

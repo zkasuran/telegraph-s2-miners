@@ -1,0 +1,81 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/df74f25de9fd70c7d5e76f50937b69f89a02db69/s2/zk-window-intl.yaml
+version: '1'
+kind: miner
+id: 70853
+slug: zk-window-intl
+protocol: generic
+name: Cross-Checked Domestic and International Delivery Windows
+description: Reports published FedEx Ground and six UPS domestic service bounds, plus the UPS Worldwide Expedited
+  international service range, from licensed public data independently cross-checked with carrier or publisher documentation.
+  These are conditional standard service estimates, never lane availability verification, tracking results or promised
+  parcel arrival dates. No model generates facts. Unsupported scopes return explicit unverified answers.
+base_url: https://telegraph-ship.margyn.workers.dev
+endpoints:
+- path: /delivery-window-verify
+  method: GET
+  description: Copy the complete carrier/service and origin-to-destination route without dropping qualifications.
+    FedEx Ground/FEDEX_GROUND covers verified US regions, including Alaska/Hawaii. UPS Ground, 3 Day Select, 2nd
+    Day Air, Next Day Air, Next Day Air Saver and Next Day Air Early cover contiguous-US scopes. UPS Worldwide Expedited/UPS_WORLDWIDE_EXPEDITED
+    covers conditional international estimates between different countries among United States, Canada, United Kingdom
+    and France. Use full country names for country scopes; foreign cities must be London with GB/United Kingdom,
+    Paris with FR/France, or Toronto with CA/Canada and optional ON. US city/state and verified ZIP-region forms
+    are accepted. This is not a lane quote or parcel promise. Unsupported scopes return HTTP 200 without numeric
+    bounds; malformed/duplicate/additional inputs return 422; expired sources that cannot be verified return 503.
+input_schema:
+  additionalProperties: false
+  properties:
+    carrier:
+      type: string
+    route:
+      type: string
+  required:
+  - carrier
+  - route
+  type: object
+output_schema:
+  properties:
+    answer:
+      type: string
+    as_of:
+      type: string
+    carrier:
+      type: string
+    is_estimate:
+      type: boolean
+    reason_code:
+      type: string
+    route:
+      type: string
+    source:
+      type: string
+    summary:
+      type: string
+    transit_days_max:
+      maximum: 365
+      minimum: 0
+      type: number
+    transit_days_min:
+      maximum: 365
+      minimum: 0
+      type: number
+    verification_status:
+      type: string
+  required:
+  - carrier
+  - route
+  - is_estimate
+  - summary
+  - answer
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- DELIVERY_WINDOW_VERIFY_GENERAL
+docs:
+  website: https://en.wikipedia.org/wiki/United_Parcel_Service
+  documentation: https://www.pitneybowes.com/us/blog/ups-shipping-options.html
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

@@ -1,0 +1,45 @@
+{
+ "worker": "telegraph-news",
+ "entrypoint": "search-worker.mjs",
+ "compatibility_date": "2025-06-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "nimh-news.mjs",
+   "bytes": 6065,
+   "sha256": "2e326dec4e6599d31177721e31b70f8e8f7cce003271e40b598fa1daffc5db30"
+  },
+  {
+   "name": "publication-time.mjs",
+   "bytes": 6216,
+   "sha256": "9c379f1eda2cf6701b8eacad049a7f22e239b3ac4fe92c0f59c43839f4a924fd"
+  },
+  {
+   "name": "publication-window.mjs",
+   "bytes": 15464,
+   "sha256": "587b2f8ab57f303d1399d881eae366690497b83549d581a536a061e05f3bc883"
+  },
+  {
+   "name": "retrieval-budget.mjs",
+   "bytes": 3512,
+   "sha256": "f7407cfc4e137fb14f92bb56d1df97c36854758eea73993fe19531e78d04cb7e"
+  },
+  {
+   "name": "search-baseline.mjs",
+   "bytes": 71841,
+   "sha256": "ebf1509488abd3ce03ed2417b8cb972f5b6a11e2e94430e8bd7b2765b1dfe393"
+  },
+  {
+   "name": "search-worker.mjs",
+   "bytes": 38675,
+   "sha256": "d0111c73e30343f4a78785628b8c098181ae49d24fd69abfb534dae45b004e9d"
+  },
+  {
+   "name": "worker.js",
+   "bytes": 84402,
+   "sha256": "5cee13152dd89ddbaeb98d1d82d877b222fa7707eeaa237190360656fe661594"
+  }
+ ]
+}

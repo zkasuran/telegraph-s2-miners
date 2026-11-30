@@ -1,0 +1,90 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/master/datawire-corporate-registry-lookup.yaml
+version: '1'
+kind: miner
+id: 7393
+slug: datawire-corporate-registry-lookup
+protocol: generic
+name: DataWire Corporate Registry Lookup
+description: 'A company''s registered legal identity, read live at request time from the Global LEI Index. A legal
+  name or a Legal Entity Identifier returns the registered legal name, the legal jurisdiction, the entity status,
+  the registration status and the registered address. A US ticker with no LEI match falls back to the SEC EDGAR
+  registrant record. Answers CORPORATE_REGISTRY_LOOKUP. No API key. GLEIF LEI data is published under Creative Commons
+  CC0 and SEC EDGAR is a US Government work.
+
+  '
+base_url: https://telegraph-data.margyn.workers.dev
+endpoints:
+- path: /company
+  method: GET
+  description: 'Look up a company''s registered identity, as query parameters (?name=Apple Inc or ?lei=... or ?ticker=AAPL).
+    Also accepts a whole question in ?question=.
+
+    '
+input_schema:
+  properties:
+    lei:
+      description: A 20 character Legal Entity Identifier to look up directly.
+      type: string
+    name:
+      description: The company legal name to look up, for example Apple Inc.
+      type: string
+    question:
+      description: 'The full natural-language question, verbatim, for example "Where is Apple Inc registered?".
+        The miner reads the company name, ticker or LEI from it.
+
+        '
+      type: string
+    ticker:
+      description: A stock ticker to resolve, for example AAPL.
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: Timestamp of the read.
+      type: string
+    confidence:
+      description: 0.95 for a direct GLEIF or SEC read, lower on a fuzzy or missing match.
+      type: number
+    entity_status:
+      description: The entity status, for example ACTIVE.
+      type: string
+    found:
+      description: Whether a registry record was found.
+      type: boolean
+    jurisdiction:
+      description: The legal jurisdiction the entity is registered in.
+      type: string
+    legal_name:
+      description: The registered legal name of the entity.
+      type: string
+    lei:
+      description: The Legal Entity Identifier, when found in GLEIF.
+      type: string
+    registered_address:
+      description: The registered address of the entity.
+      type: string
+    summary:
+      description: One sentence giving the legal name, identifier, jurisdiction, status and address.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- CORPORATE_REGISTRY_LOOKUP_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: name is a company legal name, lei is a 20 character Legal Entity Identifier and ticker is a stock symbol.
+    A whole question is accepted too.
+  param: name
+  property: length
+  value_num: 120
+  operator: lte
+docs:
+  documentation: https://telegraph-data.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

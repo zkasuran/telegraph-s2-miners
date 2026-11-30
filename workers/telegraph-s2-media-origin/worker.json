@@ -1,0 +1,25 @@
+{
+ "worker": "telegraph-s2-media-origin",
+ "entrypoint": "entry.js",
+ "compatibility_date": "2026-11-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "./d40070e533aa5bc7d90d6e3449b0e6125f52a61b-c2pa.wasm",
+   "bytes": 9059925,
+   "sha256": "ae2485152c262352f9835b07dc9ad81117a08ee05e29fcd23499479384f1e008"
+  },
+  {
+   "name": "entry.js",
+   "bytes": 4469,
+   "sha256": "16d44435cd487b825708408c3d2585a58bb189289245f24628971f0af4e8e33c"
+  },
+  {
+   "name": "worker.js",
+   "bytes": 78501,
+   "sha256": "eff898a22772b47c5294b0b84e4e0a5139c8e6a73590b9efd0f27e888822f702"
+  }
+ ]
+}

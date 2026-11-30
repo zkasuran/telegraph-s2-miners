@@ -1,0 +1,96 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/6b6397af043f2dfc5f2a381b16c9b867099e6aca/s2/zk-wallet.yaml
+version: '1'
+kind: miner
+id: 7107303
+slug: zk-wallet
+protocol: generic
+name: ChainWire Verified Wallet Balance
+description: 'Current native-coin or ERC-20 balance of one address or ENS name on Ethereum, Base, Arbitrum, Optimism,
+  Polygon, Sepolia or Base Sepolia. Reads a pinned block and independently checks the balance and metadata against
+  a second public RPC operator. Reports whole token units, exact base units, block hash, real account nonce/code
+  classification and observation time. Source conflicts are errors; missing secondary confirmation is explicitly
+  labelled.
+
+  '
+base_url: https://telegraph-chain.margyn.workers.dev
+endpoints:
+- path: /balance
+  method: GET
+  description: 'Query one wallet''s native or ERC-20 balance using address, chain and optional token. Always preserve
+    the requested token; empty token means native. No address is inferred from an absent or template parameter.
+    Returns balance in whole token units, not wei. ERC-20 metadata is read on chain.
+
+    '
+input_schema:
+  properties:
+    address:
+      description: Complete EVM address or ENS name, not a transaction hash or placeholder.
+      type: string
+    chain:
+      description: ethereum, base, arbitrum, optimism, polygon, sepolia or base-sepolia.
+      type: string
+    query:
+      description: Complete question, accepted as a fallback when address and chain are omitted.
+      type: string
+    token:
+      description: Empty or native coin symbol for native balance; ERC-20 contract address or a supported symbol
+        alias otherwise.
+      type: string
+  type: object
+output_schema:
+  properties:
+    address:
+      type:
+      - string
+      - 'null'
+    as_of:
+      type: string
+    balance:
+      description: Whole token units
+      rounded to six decimals.: null
+      type:
+      - number
+      - 'null'
+    balance_exact:
+      description: Exact whole-token decimal string.
+      type: string
+    balance_raw:
+      description: Exact integer base-unit balance.
+      type: string
+    block:
+      type: integer
+    block_hash:
+      type: string
+    chain:
+      type:
+      - string
+      - 'null'
+    confidence:
+      type: number
+    decimals:
+      type: integer
+    source:
+      items:
+        type: string
+      type: array
+    summary:
+      type: string
+    token_symbol:
+      type:
+      - string
+      - 'null'
+    verification:
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- WALLET_BALANCE_CHECK_GENERAL
+docs:
+  documentation: https://telegraph-chain.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

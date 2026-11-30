@@ -1,0 +1,81 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/9d58eca1d3befbe183707ade30269f371f6feee4/s2/zk-doccopy.yaml
+version: '1'
+kind: miner
+id: 74354
+slug: zk-doccopy
+protocol: generic
+name: ZK Exact Public Document Copy Verification
+description: Model-free document provenance with an exact-copy RFC text check. A JSON document string containing
+  an official RFC text url and complete text is compared byte-for-byte as UTF-8 against fetched RFC Editor bytes
+  and checked against separately fetched IETF Datatracker identity/title. Supports official RFC identifiers/URLs,
+  PLOS article pages, GPO Federal Register HTML and bounded quoted-title discovery. Only matching, corroborated
+  public references or supplied RFC copies receive Likely authentic. Source disagreement, unknown copies and digest/text
+  mismatches remain Inconclusive. Does not certify signatures, authorship, scientific accuracy or legal effect.
+base_url: https://telegraph-fact.margyn.workers.dev
+endpoints:
+- path: /document-authenticity
+  method: GET
+  description: Send the complete canonical document string as document without inferred references, omitted clauses
+    or altered text. Entire supplied RFC copies may be paired with their official text URL in the JSON string. An
+    Inconclusive verdict preserves unknown authenticity without false labels.
+input_schema:
+  properties:
+    document:
+      description: Preserve the canonical document verbatim. Supported JSON is a string with only url, optional
+        64-hex sha256, and optional complete text. The text field is only supported for exact official RFC plain-text
+        HTTPS URLs. Whitespace, line endings and Unicode are not normalized. Other supported inputs include RFC
+        N, official RFC/PLOS/GPO URLs, complete questions about those references, and Article titled "quoted title".
+        Additional claims are never silently discarded.
+      type: string
+  required:
+  - document
+  type: object
+output_schema:
+  properties:
+    authentic:
+      description: Present as true only for agreeing verified references or exact supplied copies; absent when unknown.
+      type: boolean
+    document:
+      type: string
+    evidence:
+      items:
+        type: object
+      type: array
+    summary:
+      type: string
+    supplied_text_bytes:
+      type: integer
+    supplied_text_matches:
+      description: Complete supplied UTF-8 byte match; null if source bytes were unavailable.
+      type:
+      - boolean
+      - 'null'
+    supplied_text_sha256:
+      type: string
+    verdict:
+      enum:
+      - Likely authentic
+      - Inconclusive
+      type: string
+  required:
+  - document
+  - verdict
+  - summary
+  - evidence
+  type: object
+signal_mapping:
+  label_field: verdict
+  reason_field: summary
+supported_intents:
+- DOCUMENT_AUTHENTICITY_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: Entire document string including any JSON envelope, at most 8000 characters.
+  param: document
+  property: length
+  value_num: 8000
+  operator: lte
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

@@ -1,0 +1,4145 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "primary_license": "CC-BY-4.0",
+  "license_urls": [
+    "https://creativecommons.org/licenses/by/4.0/",
+    "https://creativecommons.org/licenses/by-sa/4.0/"
+  ],
+  "attribution": "F1DB (https://www.f1db.com), CC BY 4.0; English Wikipedia contributors, CC BY-SA 4.0. Exact primary URLs and independent revisions accompany each record.",
+  "modifications": "Selected historical sprint dates and final classification cells only when two source records agree; reformatted. Unconfirmed entries excluded and completeness disclosed. No endorsement.",
+  "commit": "98d8d7ca498d546acf9e45c76bd80e9c422615e6",
+  "built_at": "2026-11-05T15:25:51.202074+00:00",
+  "drivers": {
+    "alexander-albon": {
+      "name": "Alexander Albon",
+      "first_name": "Alexander",
+      "last_name": "Albon",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/drivers/alexander-albon.yml",
+      "evidence": "out/raw/driver-alexander-albon-0.body"
+    },
+    "carlos-sainz-jr": {
+      "name": "Carlos Sainz Jr.",
+      "first_name": "Carlos",
+      "last_name": "Sainz Jr.",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/drivers/carlos-sainz-jr.yml",
+      "evidence": "out/raw/driver-carlos-sainz-jr-0.body"
+    },
+    "charles-leclerc": {
+      "name": "Charles Leclerc",
+      "first_name": "Charles",
+      "last_name": "Leclerc",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/drivers/charles-leclerc.yml",
+      "evidence": "out/raw/driver-charles-leclerc-0.body"
+    },
+    "daniel-ricciardo": {
+      "name": "Daniel Ricciardo",
+      "first_name": "Daniel",
+      "last_name": "Ricciardo",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/drivers/daniel-ricciardo.yml",
+      "evidence": "out/raw/driver-daniel-ricciardo-0.body"
+    },
+    "esteban-ocon": {
+      "name": "Esteban Ocon",
+      "first_name": "Esteban",
+      "last_name": "Ocon",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/drivers/esteban-ocon.yml",
+      "evidence": "out/raw/driver-esteban-ocon-0.body"
+    },
+    "fernando-alonso": {
+      "name": "Fernando Alonso",
+      "first_name": "Fernando",
+      "last_name": "Alonso",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/drivers/fernando-alonso.yml",
+      "evidence": "out/raw/driver-fernando-alonso-0.body"
+    },
+    "franco-colapinto": {
+      "name": "Franco Colapinto",
+      "first_name": "Franco",
+      "last_name": "Colapinto",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/drivers/franco-colapinto.yml",
+      "evidence": "out/raw/driver-franco-colapinto-0.body"
+    },
+    "gabriel-bortoleto": {
+      "name": "Gabriel Bortoleto",
+      "first_name": "Gabriel",
+      "last_name": "Bortoleto",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/drivers/gabriel-bortoleto.yml",
+      "evidence": "out/raw/driver-gabriel-bortoleto-0.body"
+    },
+    "george-russell": {
+      "name": "George Russell",
+      "first_name": "George",
+      "last_name": "Russell",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/drivers/george-russell.yml",
+      "evidence": "out/raw/driver-george-russell-0.body"
+    },
+    "guanyu-zhou": {
+      "name": "Guanyu Zhou",
+      "first_name": "Guanyu",
+      "last_name": "Zhou",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/drivers/guanyu-zhou.yml",
+      "evidence": "out/raw/driver-guanyu-zhou-0.body"
+    },
+    "isack-hadjar": {
+      "name": "Isack Hadjar",
+      "first_name": "Isack",
+      "last_name": "Hadjar",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/drivers/isack-hadjar.yml",
+      "evidence": "out/raw/driver-isack-hadjar-0.body"
+    },
+    "jack-doohan": {
+      "name": "Jack Doohan",
+      "first_name": "Jack",
+      "last_name": "Doohan",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/drivers/jack-doohan.yml",
+      "evidence": "out/raw/driver-jack-doohan-0.body"
+    },
+    "kevin-magnussen": {
+      "name": "Kevin Magnussen",
+      "first_name": "Kevin",
+      "last_name": "Magnussen",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/drivers/kevin-magnussen.yml",
+      "evidence": "out/raw/driver-kevin-magnussen-0.body"
+    },
+    "kimi-antonelli": {
+      "name": "Kimi Antonelli",
+      "first_name": "Kimi",
+      "last_name": "Antonelli",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/drivers/kimi-antonelli.yml",
+      "evidence": "out/raw/driver-kimi-antonelli-0.body"
+    },
+    "lance-stroll": {
+      "name": "Lance Stroll",
+      "first_name": "Lance",
+      "last_name": "Stroll",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/drivers/lance-stroll.yml",
+      "evidence": "out/raw/driver-lance-stroll-0.body"
+    },
+    "lando-norris": {
+      "name": "Lando Norris",
+      "first_name": "Lando",
+      "last_name": "Norris",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/drivers/lando-norris.yml",
+      "evidence": "out/raw/driver-lando-norris-0.body"
+    },
+    "lewis-hamilton": {
+      "name": "Lewis Hamilton",
+      "first_name": "Lewis",
+      "last_name": "Hamilton",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/drivers/lewis-hamilton.yml",
+      "evidence": "out/raw/driver-lewis-hamilton-0.body"
+    },
+    "liam-lawson": {
+      "name": "Liam Lawson",
+      "first_name": "Liam",
+      "last_name": "Lawson",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/drivers/liam-lawson.yml",
+      "evidence": "out/raw/driver-liam-lawson-0.body"
+    },
+    "logan-sargeant": {
+      "name": "Logan Sargeant",
+      "first_name": "Logan",
+      "last_name": "Sargeant",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/drivers/logan-sargeant.yml",
+      "evidence": "out/raw/driver-logan-sargeant-0.body"
+    },
+    "max-verstappen": {
+      "name": "Max Verstappen",
+      "first_name": "Max",
+      "last_name": "Verstappen",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/drivers/max-verstappen.yml",
+      "evidence": "out/raw/driver-max-verstappen-0.body"
+    },
+    "nico-hulkenberg": {
+      "name": "Nico Hülkenberg",
+      "first_name": "Nico",
+      "last_name": "Hülkenberg",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/drivers/nico-hulkenberg.yml",
+      "evidence": "out/raw/driver-nico-hulkenberg-0.body"
+    },
+    "oliver-bearman": {
+      "name": "Oliver Bearman",
+      "first_name": "Oliver",
+      "last_name": "Bearman",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/drivers/oliver-bearman.yml",
+      "evidence": "out/raw/driver-oliver-bearman-0.body"
+    },
+    "oscar-piastri": {
+      "name": "Oscar Piastri",
+      "first_name": "Oscar",
+      "last_name": "Piastri",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/drivers/oscar-piastri.yml",
+      "evidence": "out/raw/driver-oscar-piastri-0.body"
+    },
+    "pierre-gasly": {
+      "name": "Pierre Gasly",
+      "first_name": "Pierre",
+      "last_name": "Gasly",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/drivers/pierre-gasly.yml",
+      "evidence": "out/raw/driver-pierre-gasly-0.body"
+    },
+    "sergio-perez": {
+      "name": "Sergio Pérez",
+      "first_name": "Sergio",
+      "last_name": "Pérez",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/drivers/sergio-perez.yml",
+      "evidence": "out/raw/driver-sergio-perez-0.body"
+    },
+    "valtteri-bottas": {
+      "name": "Valtteri Bottas",
+      "first_name": "Valtteri",
+      "last_name": "Bottas",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/drivers/valtteri-bottas.yml",
+      "evidence": "out/raw/driver-valtteri-bottas-0.body"
+    },
+    "yuki-tsunoda": {
+      "name": "Yuki Tsunoda",
+      "first_name": "Yuki",
+      "last_name": "Tsunoda",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/drivers/yuki-tsunoda.yml",
+      "evidence": "out/raw/driver-yuki-tsunoda-0.body"
+    },
+    "arvid-lindblad": {
+      "name": "Arvid Lindblad",
+      "first_name": "Arvid",
+      "last_name": "Lindblad",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/04408a53e8fa9d8fcb6e42fbdfeb23fd8a81ced2/src/data/drivers/arvid-lindblad.yml"
+    },
+    "ryo-hirakawa": {
+      "name": "Ryō Hirakawa",
+      "first_name": "Ryō",
+      "last_name": "Hirakawa",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/04408a53e8fa9d8fcb6e42fbdfeb23fd8a81ced2/src/data/drivers/ryo-hirakawa.yml"
+    }
+  },
+  "records": [
+    {
+      "title": "2024 Chinese Grand Prix",
+      "session": "sprint",
+      "date": "2024-04-20",
+      "year": 2024,
+      "round": 5,
+      "winner": "Max Verstappen",
+      "podium": [
+        "Max Verstappen",
+        "Lewis Hamilton",
+        "Sergio Pérez"
+      ],
+      "participant_ids": [
+        "max-verstappen",
+        "lewis-hamilton",
+        "sergio-perez",
+        "charles-leclerc",
+        "carlos-sainz-jr",
+        "lando-norris",
+        "oscar-piastri",
+        "george-russell",
+        "guanyu-zhou",
+        "kevin-magnussen",
+        "daniel-ricciardo",
+        "valtteri-bottas",
+        "esteban-ocon",
+        "lance-stroll",
+        "pierre-gasly",
+        "yuki-tsunoda",
+        "alexander-albon",
+        "logan-sargeant",
+        "nico-hulkenberg",
+        "fernando-alonso"
+      ],
+      "classification": [
+        {
+          "driver_id": "max-verstappen",
+          "driver": "Max Verstappen",
+          "position": 1,
+          "laps": 19,
+          "points": 8.0
+        },
+        {
+          "driver_id": "lewis-hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 2,
+          "laps": 19,
+          "points": 7.0
+        },
+        {
+          "driver_id": "sergio-perez",
+          "driver": "Sergio Pérez",
+          "position": 3,
+          "laps": 19,
+          "points": 6.0
+        },
+        {
+          "driver_id": "charles-leclerc",
+          "driver": "Charles Leclerc",
+          "position": 4,
+          "laps": 19,
+          "points": 5.0
+        },
+        {
+          "driver_id": "carlos-sainz-jr",
+          "driver": "Carlos Sainz Jr.",
+          "position": 5,
+          "laps": 19,
+          "points": 4.0
+        },
+        {
+          "driver_id": "lando-norris",
+          "driver": "Lando Norris",
+          "position": 6,
+          "laps": 19,
+          "points": 3.0
+        },
+        {
+          "driver_id": "oscar-piastri",
+          "driver": "Oscar Piastri",
+          "position": 7,
+          "laps": 19,
+          "points": 2.0
+        },
+        {
+          "driver_id": "george-russell",
+          "driver": "George Russell",
+          "position": 8,
+          "laps": 19,
+          "points": 1.0
+        },
+        {
+          "driver_id": "guanyu-zhou",
+          "driver": "Zhou Guanyu",
+          "position": 9,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "kevin-magnussen",
+          "driver": "Kevin Magnussen",
+          "position": 10,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "daniel-ricciardo",
+          "driver": "Daniel Ricciardo",
+          "position": 11,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "valtteri-bottas",
+          "driver": "Valtteri Bottas",
+          "position": 12,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "esteban-ocon",
+          "driver": "Esteban Ocon",
+          "position": 13,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "lance-stroll",
+          "driver": "Lance Stroll",
+          "position": 14,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "pierre-gasly",
+          "driver": "Pierre Gasly",
+          "position": 15,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "yuki-tsunoda",
+          "driver": "Yuki Tsunoda",
+          "position": 16,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "alexander-albon",
+          "driver": "Alexander Albon",
+          "position": 17,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "logan-sargeant",
+          "driver": "Logan Sargeant",
+          "position": 18,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "nico-hulkenberg",
+          "driver": "Nico Hülkenberg",
+          "position": 19,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "fernando-alonso",
+          "driver": "Fernando Alonso",
+          "position": 20,
+          "laps": 17,
+          "points": 0
+        }
+      ],
+      "complete": true,
+      "total_entries": 20,
+      "excluded_entries": [],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/05-china/sprint-race-results.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/05-china/race.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1371788080"
+      ],
+      "source_revision": 1371788080,
+      "checked_at": "2026-11-05T15:25:20.158945+00:00",
+      "primary_fetched_at": "2026-11-05T15:24:44.828815+00:00",
+      "evidence": {
+        "primary_body": "out/raw/primary-src-data-seasons-2024-races-05-china-0.body",
+        "metadata_body": "out/raw/metadata-src-data-seasons-2024-races-05-china-0.body",
+        "wiki_body": "out/raw/wiki-sprints-12-0.body"
+      }
+    },
+    {
+      "title": "2024 Miami Grand Prix",
+      "session": "sprint",
+      "date": "2024-05-04",
+      "year": 2024,
+      "round": 6,
+      "winner": "Max Verstappen",
+      "podium": [
+        "Max Verstappen",
+        "Charles Leclerc",
+        "Sergio Pérez"
+      ],
+      "participant_ids": [
+        "max-verstappen",
+        "charles-leclerc",
+        "sergio-perez",
+        "daniel-ricciardo",
+        "carlos-sainz-jr",
+        "oscar-piastri",
+        "nico-hulkenberg",
+        "yuki-tsunoda",
+        "pierre-gasly",
+        "logan-sargeant",
+        "guanyu-zhou",
+        "george-russell",
+        "alexander-albon",
+        "valtteri-bottas",
+        "esteban-ocon",
+        "lewis-hamilton",
+        "fernando-alonso",
+        "kevin-magnussen",
+        "lance-stroll",
+        "lando-norris"
+      ],
+      "classification": [
+        {
+          "driver_id": "max-verstappen",
+          "driver": "Max Verstappen",
+          "position": 1,
+          "laps": 19,
+          "points": 8.0
+        },
+        {
+          "driver_id": "charles-leclerc",
+          "driver": "Charles Leclerc",
+          "position": 2,
+          "laps": 19,
+          "points": 7.0
+        },
+        {
+          "driver_id": "sergio-perez",
+          "driver": "Sergio Pérez",
+          "position": 3,
+          "laps": 19,
+          "points": 6.0
+        },
+        {
+          "driver_id": "daniel-ricciardo",
+          "driver": "Daniel Ricciardo",
+          "position": 4,
+          "laps": 19,
+          "points": 5.0
+        },
+        {
+          "driver_id": "carlos-sainz-jr",
+          "driver": "Carlos Sainz Jr.",
+          "position": 5,
+          "laps": 19,
+          "points": 4.0
+        },
+        {
+          "driver_id": "oscar-piastri",
+          "driver": "Oscar Piastri",
+          "position": 6,
+          "laps": 19,
+          "points": 3.0
+        },
+        {
+          "driver_id": "nico-hulkenberg",
+          "driver": "Nico Hülkenberg",
+          "position": 7,
+          "laps": 19,
+          "points": 2.0
+        },
+        {
+          "driver_id": "yuki-tsunoda",
+          "driver": "Yuki Tsunoda",
+          "position": 8,
+          "laps": 19,
+          "points": 1.0
+        },
+        {
+          "driver_id": "pierre-gasly",
+          "driver": "Pierre Gasly",
+          "position": 9,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "logan-sargeant",
+          "driver": "Logan Sargeant",
+          "position": 10,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "guanyu-zhou",
+          "driver": "Zhou Guanyu",
+          "position": 11,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "george-russell",
+          "driver": "George Russell",
+          "position": 12,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "alexander-albon",
+          "driver": "Alexander Albon",
+          "position": 13,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "valtteri-bottas",
+          "driver": "Valtteri Bottas",
+          "position": 14,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "esteban-ocon",
+          "driver": "Esteban Ocon",
+          "position": 15,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "lewis-hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 16,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "fernando-alonso",
+          "driver": "Fernando Alonso",
+          "position": 17,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "kevin-magnussen",
+          "driver": "Kevin Magnussen",
+          "position": 18,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "lance-stroll",
+          "driver": "Lance Stroll",
+          "position": "DNF",
+          "laps": 1,
+          "points": 0
+        },
+        {
+          "driver_id": "lando-norris",
+          "driver": "Lando Norris",
+          "position": "DNF",
+          "laps": 0,
+          "points": 0
+        }
+      ],
+      "complete": true,
+      "total_entries": 20,
+      "excluded_entries": [],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/06-miami/sprint-race-results.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/06-miami/race.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1371788312"
+      ],
+      "source_revision": 1371788312,
+      "checked_at": "2026-11-05T15:25:20.158945+00:00",
+      "primary_fetched_at": "2026-11-05T15:24:47.167251+00:00",
+      "evidence": {
+        "primary_body": "out/raw/primary-src-data-seasons-2024-races-06-miami-0.body",
+        "metadata_body": "out/raw/metadata-src-data-seasons-2024-races-06-miami-0.body",
+        "wiki_body": "out/raw/wiki-sprints-12-0.body"
+      }
+    },
+    {
+      "title": "2024 Austrian Grand Prix",
+      "session": "sprint",
+      "date": "2024-06-29",
+      "year": 2024,
+      "round": 11,
+      "winner": "Max Verstappen",
+      "podium": [
+        "Max Verstappen",
+        "Oscar Piastri",
+        "Lando Norris"
+      ],
+      "participant_ids": [
+        "max-verstappen",
+        "oscar-piastri",
+        "lando-norris",
+        "george-russell",
+        "carlos-sainz-jr",
+        "lewis-hamilton",
+        "charles-leclerc",
+        "sergio-perez",
+        "kevin-magnussen",
+        "lance-stroll",
+        "esteban-ocon",
+        "pierre-gasly",
+        "yuki-tsunoda",
+        "daniel-ricciardo",
+        "fernando-alonso",
+        "logan-sargeant",
+        "alexander-albon",
+        "valtteri-bottas",
+        "nico-hulkenberg",
+        "guanyu-zhou"
+      ],
+      "classification": [
+        {
+          "driver_id": "max-verstappen",
+          "driver": "Max Verstappen",
+          "position": 1,
+          "laps": 23,
+          "points": 8.0
+        },
+        {
+          "driver_id": "oscar-piastri",
+          "driver": "Oscar Piastri",
+          "position": 2,
+          "laps": 23,
+          "points": 7.0
+        },
+        {
+          "driver_id": "lando-norris",
+          "driver": "Lando Norris",
+          "position": 3,
+          "laps": 23,
+          "points": 6.0
+        },
+        {
+          "driver_id": "george-russell",
+          "driver": "George Russell",
+          "position": 4,
+          "laps": 23,
+          "points": 5.0
+        },
+        {
+          "driver_id": "carlos-sainz-jr",
+          "driver": "Carlos Sainz Jr.",
+          "position": 5,
+          "laps": 23,
+          "points": 4.0
+        },
+        {
+          "driver_id": "lewis-hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 6,
+          "laps": 23,
+          "points": 3.0
+        },
+        {
+          "driver_id": "charles-leclerc",
+          "driver": "Charles Leclerc",
+          "position": 7,
+          "laps": 23,
+          "points": 2.0
+        },
+        {
+          "driver_id": "sergio-perez",
+          "driver": "Sergio Pérez",
+          "position": 8,
+          "laps": 23,
+          "points": 1.0
+        },
+        {
+          "driver_id": "kevin-magnussen",
+          "driver": "Kevin Magnussen",
+          "position": 9,
+          "laps": 23,
+          "points": 0
+        },
+        {
+          "driver_id": "lance-stroll",
+          "driver": "Lance Stroll",
+          "position": 10,
+          "laps": 23,
+          "points": 0
+        },
+        {
+          "driver_id": "esteban-ocon",
+          "driver": "Esteban Ocon",
+          "position": 11,
+          "laps": 23,
+          "points": 0
+        },
+        {
+          "driver_id": "pierre-gasly",
+          "driver": "Pierre Gasly",
+          "position": 12,
+          "laps": 23,
+          "points": 0
+        },
+        {
+          "driver_id": "yuki-tsunoda",
+          "driver": "Yuki Tsunoda",
+          "position": 13,
+          "laps": 23,
+          "points": 0
+        },
+        {
+          "driver_id": "daniel-ricciardo",
+          "driver": "Daniel Ricciardo",
+          "position": 14,
+          "laps": 23,
+          "points": 0
+        },
+        {
+          "driver_id": "fernando-alonso",
+          "driver": "Fernando Alonso",
+          "position": 15,
+          "laps": 23,
+          "points": 0
+        },
+        {
+          "driver_id": "logan-sargeant",
+          "driver": "Logan Sargeant",
+          "position": 16,
+          "laps": 23,
+          "points": 0
+        },
+        {
+          "driver_id": "alexander-albon",
+          "driver": "Alexander Albon",
+          "position": 17,
+          "laps": 23,
+          "points": 0
+        },
+        {
+          "driver_id": "valtteri-bottas",
+          "driver": "Valtteri Bottas",
+          "position": 18,
+          "laps": 23,
+          "points": 0
+        },
+        {
+          "driver_id": "nico-hulkenberg",
+          "driver": "Nico Hülkenberg",
+          "position": 19,
+          "laps": 23,
+          "points": 0
+        },
+        {
+          "driver_id": "guanyu-zhou",
+          "driver": "Zhou Guanyu",
+          "position": 20,
+          "laps": 23,
+          "points": 0
+        }
+      ],
+      "complete": true,
+      "total_entries": 20,
+      "excluded_entries": [],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/11-austria/sprint-race-results.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/11-austria/race.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1371632905"
+      ],
+      "source_revision": 1371632905,
+      "checked_at": "2026-11-05T15:25:20.158945+00:00",
+      "primary_fetched_at": "2026-11-05T15:24:49.547573+00:00",
+      "evidence": {
+        "primary_body": "out/raw/primary-src-data-seasons-2024-races-11-austria-0.body",
+        "metadata_body": "out/raw/metadata-src-data-seasons-2024-races-11-austria-0.body",
+        "wiki_body": "out/raw/wiki-sprints-12-0.body"
+      }
+    },
+    {
+      "title": "2024 United States Grand Prix",
+      "session": "sprint",
+      "date": "2024-10-19",
+      "year": 2024,
+      "round": 19,
+      "winner": "Max Verstappen",
+      "podium": [
+        "Max Verstappen",
+        "Carlos Sainz Jr.",
+        "Lando Norris"
+      ],
+      "participant_ids": [
+        "max-verstappen",
+        "carlos-sainz-jr",
+        "lando-norris",
+        "charles-leclerc",
+        "george-russell",
+        "lewis-hamilton",
+        "kevin-magnussen",
+        "nico-hulkenberg",
+        "sergio-perez",
+        "oscar-piastri",
+        "yuki-tsunoda",
+        "franco-colapinto",
+        "lance-stroll",
+        "pierre-gasly",
+        "esteban-ocon",
+        "liam-lawson",
+        "alexander-albon",
+        "fernando-alonso",
+        "guanyu-zhou",
+        "valtteri-bottas"
+      ],
+      "classification": [
+        {
+          "driver_id": "max-verstappen",
+          "driver": "Max Verstappen",
+          "position": 1,
+          "laps": 19,
+          "points": 8.0
+        },
+        {
+          "driver_id": "carlos-sainz-jr",
+          "driver": "Carlos Sainz Jr.",
+          "position": 2,
+          "laps": 19,
+          "points": 7.0
+        },
+        {
+          "driver_id": "lando-norris",
+          "driver": "Lando Norris",
+          "position": 3,
+          "laps": 19,
+          "points": 6.0
+        },
+        {
+          "driver_id": "charles-leclerc",
+          "driver": "Charles Leclerc",
+          "position": 4,
+          "laps": 19,
+          "points": 5.0
+        },
+        {
+          "driver_id": "george-russell",
+          "driver": "George Russell",
+          "position": 5,
+          "laps": 19,
+          "points": 4.0
+        },
+        {
+          "driver_id": "lewis-hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 6,
+          "laps": 19,
+          "points": 3.0
+        },
+        {
+          "driver_id": "kevin-magnussen",
+          "driver": "Kevin Magnussen",
+          "position": 7,
+          "laps": 19,
+          "points": 2.0
+        },
+        {
+          "driver_id": "nico-hulkenberg",
+          "driver": "Nico Hülkenberg",
+          "position": 8,
+          "laps": 19,
+          "points": 1.0
+        },
+        {
+          "driver_id": "sergio-perez",
+          "driver": "Sergio Pérez",
+          "position": 9,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "oscar-piastri",
+          "driver": "Oscar Piastri",
+          "position": 10,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "yuki-tsunoda",
+          "driver": "Yuki Tsunoda",
+          "position": 11,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "franco-colapinto",
+          "driver": "Franco Colapinto",
+          "position": 12,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "lance-stroll",
+          "driver": "Lance Stroll",
+          "position": 13,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "pierre-gasly",
+          "driver": "Pierre Gasly",
+          "position": 14,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "esteban-ocon",
+          "driver": "Esteban Ocon",
+          "position": 15,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "liam-lawson",
+          "driver": "Liam Lawson",
+          "position": 16,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "alexander-albon",
+          "driver": "Alexander Albon",
+          "position": 17,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "fernando-alonso",
+          "driver": "Fernando Alonso",
+          "position": 18,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "guanyu-zhou",
+          "driver": "Zhou Guanyu",
+          "position": 19,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "valtteri-bottas",
+          "driver": "Valtteri Bottas",
+          "position": 20,
+          "laps": 19,
+          "points": 0
+        }
+      ],
+      "complete": true,
+      "total_entries": 20,
+      "excluded_entries": [],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/19-united-states/sprint-race-results.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/19-united-states/race.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1383714411"
+      ],
+      "source_revision": 1383714411,
+      "checked_at": "2026-11-05T15:25:20.158945+00:00",
+      "primary_fetched_at": "2026-11-05T15:24:51.933205+00:00",
+      "evidence": {
+        "primary_body": "out/raw/primary-src-data-seasons-2024-races-19-united-states-0.body",
+        "metadata_body": "out/raw/metadata-src-data-seasons-2024-races-19-united-states-0.body",
+        "wiki_body": "out/raw/wiki-sprints-12-0.body"
+      }
+    },
+    {
+      "title": "2024 São Paulo Grand Prix",
+      "session": "sprint",
+      "date": "2024-11-02",
+      "year": 2024,
+      "round": 21,
+      "winner": "Lando Norris",
+      "podium": [
+        "Lando Norris",
+        "Oscar Piastri",
+        "Charles Leclerc"
+      ],
+      "participant_ids": [
+        "lando-norris",
+        "oscar-piastri",
+        "charles-leclerc",
+        "max-verstappen",
+        "carlos-sainz-jr",
+        "george-russell",
+        "pierre-gasly",
+        "sergio-perez",
+        "liam-lawson",
+        "alexander-albon",
+        "lewis-hamilton",
+        "franco-colapinto",
+        "esteban-ocon",
+        "oliver-bearman",
+        "yuki-tsunoda",
+        "valtteri-bottas",
+        "guanyu-zhou",
+        "fernando-alonso",
+        "lance-stroll",
+        "nico-hulkenberg"
+      ],
+      "classification": [
+        {
+          "driver_id": "lando-norris",
+          "driver": "Lando Norris",
+          "position": 1,
+          "laps": 24,
+          "points": 8.0
+        },
+        {
+          "driver_id": "oscar-piastri",
+          "driver": "Oscar Piastri",
+          "position": 2,
+          "laps": 24,
+          "points": 7.0
+        },
+        {
+          "driver_id": "charles-leclerc",
+          "driver": "Charles Leclerc",
+          "position": 3,
+          "laps": 24,
+          "points": 6.0
+        },
+        {
+          "driver_id": "max-verstappen",
+          "driver": "Max Verstappen",
+          "position": 4,
+          "laps": 24,
+          "points": 5.0
+        },
+        {
+          "driver_id": "carlos-sainz-jr",
+          "driver": "Carlos Sainz Jr.",
+          "position": 5,
+          "laps": 24,
+          "points": 4.0
+        },
+        {
+          "driver_id": "george-russell",
+          "driver": "George Russell",
+          "position": 6,
+          "laps": 24,
+          "points": 3.0
+        },
+        {
+          "driver_id": "pierre-gasly",
+          "driver": "Pierre Gasly",
+          "position": 7,
+          "laps": 24,
+          "points": 2.0
+        },
+        {
+          "driver_id": "sergio-perez",
+          "driver": "Sergio Pérez",
+          "position": 8,
+          "laps": 24,
+          "points": 1.0
+        },
+        {
+          "driver_id": "liam-lawson",
+          "driver": "Liam Lawson",
+          "position": 9,
+          "laps": 24,
+          "points": 0
+        },
+        {
+          "driver_id": "alexander-albon",
+          "driver": "Alexander Albon",
+          "position": 10,
+          "laps": 24,
+          "points": 0
+        },
+        {
+          "driver_id": "lewis-hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 11,
+          "laps": 24,
+          "points": 0
+        },
+        {
+          "driver_id": "franco-colapinto",
+          "driver": "Franco Colapinto",
+          "position": 12,
+          "laps": 24,
+          "points": 0
+        },
+        {
+          "driver_id": "esteban-ocon",
+          "driver": "Esteban Ocon",
+          "position": 13,
+          "laps": 24,
+          "points": 0
+        },
+        {
+          "driver_id": "oliver-bearman",
+          "driver": "Oliver Bearman",
+          "position": 14,
+          "laps": 24,
+          "points": 0
+        },
+        {
+          "driver_id": "yuki-tsunoda",
+          "driver": "Yuki Tsunoda",
+          "position": 15,
+          "laps": 24,
+          "points": 0
+        },
+        {
+          "driver_id": "valtteri-bottas",
+          "driver": "Valtteri Bottas",
+          "position": 16,
+          "laps": 24,
+          "points": 0
+        },
+        {
+          "driver_id": "guanyu-zhou",
+          "driver": "Zhou Guanyu",
+          "position": 17,
+          "laps": 24,
+          "points": 0
+        },
+        {
+          "driver_id": "fernando-alonso",
+          "driver": "Fernando Alonso",
+          "position": 18,
+          "laps": 24,
+          "points": 0
+        },
+        {
+          "driver_id": "lance-stroll",
+          "driver": "Lance Stroll",
+          "position": 19,
+          "laps": 24,
+          "points": 0
+        },
+        {
+          "driver_id": "nico-hulkenberg",
+          "driver": "Nico Hülkenberg",
+          "position": "DNF",
+          "laps": 19,
+          "points": 0
+        }
+      ],
+      "complete": true,
+      "total_entries": 20,
+      "excluded_entries": [],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/21-sao-paulo/sprint-race-results.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/21-sao-paulo/race.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1382655173"
+      ],
+      "source_revision": 1382655173,
+      "checked_at": "2026-11-05T15:25:22.282393+00:00",
+      "primary_fetched_at": "2026-11-05T15:24:54.247645+00:00",
+      "evidence": {
+        "primary_body": "out/raw/primary-src-data-seasons-2024-races-21-sao-paulo-0.body",
+        "metadata_body": "out/raw/metadata-src-data-seasons-2024-races-21-sao-paulo-0.body",
+        "wiki_body": "out/raw/wiki-sprints-16-0.body"
+      }
+    },
+    {
+      "title": "2024 Qatar Grand Prix",
+      "session": "sprint",
+      "date": "2024-11-30",
+      "year": 2024,
+      "round": 23,
+      "winner": "Oscar Piastri",
+      "podium": [
+        "Oscar Piastri",
+        "Lando Norris",
+        "George Russell"
+      ],
+      "participant_ids": [
+        "oscar-piastri",
+        "lando-norris",
+        "george-russell",
+        "carlos-sainz-jr",
+        "charles-leclerc",
+        "lewis-hamilton",
+        "nico-hulkenberg",
+        "max-verstappen",
+        "pierre-gasly",
+        "kevin-magnussen",
+        "fernando-alonso",
+        "valtteri-bottas",
+        "lance-stroll",
+        "esteban-ocon",
+        "alexander-albon",
+        "liam-lawson",
+        "yuki-tsunoda",
+        "franco-colapinto",
+        "guanyu-zhou",
+        "sergio-perez"
+      ],
+      "classification": [
+        {
+          "driver_id": "oscar-piastri",
+          "driver": "Oscar Piastri",
+          "position": 1,
+          "laps": 19,
+          "points": 8.0
+        },
+        {
+          "driver_id": "lando-norris",
+          "driver": "Lando Norris",
+          "position": 2,
+          "laps": 19,
+          "points": 7.0
+        },
+        {
+          "driver_id": "george-russell",
+          "driver": "George Russell",
+          "position": 3,
+          "laps": 19,
+          "points": 6.0
+        },
+        {
+          "driver_id": "carlos-sainz-jr",
+          "driver": "Carlos Sainz Jr.",
+          "position": 4,
+          "laps": 19,
+          "points": 5.0
+        },
+        {
+          "driver_id": "charles-leclerc",
+          "driver": "Charles Leclerc",
+          "position": 5,
+          "laps": 19,
+          "points": 4.0
+        },
+        {
+          "driver_id": "lewis-hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 6,
+          "laps": 19,
+          "points": 3.0
+        },
+        {
+          "driver_id": "nico-hulkenberg",
+          "driver": "Nico Hülkenberg",
+          "position": 7,
+          "laps": 19,
+          "points": 2.0
+        },
+        {
+          "driver_id": "max-verstappen",
+          "driver": "Max Verstappen",
+          "position": 8,
+          "laps": 19,
+          "points": 1.0
+        },
+        {
+          "driver_id": "pierre-gasly",
+          "driver": "Pierre Gasly",
+          "position": 9,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "kevin-magnussen",
+          "driver": "Kevin Magnussen",
+          "position": 10,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "fernando-alonso",
+          "driver": "Fernando Alonso",
+          "position": 11,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "valtteri-bottas",
+          "driver": "Valtteri Bottas",
+          "position": 12,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "lance-stroll",
+          "driver": "Lance Stroll",
+          "position": 13,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "esteban-ocon",
+          "driver": "Esteban Ocon",
+          "position": 14,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "alexander-albon",
+          "driver": "Alexander Albon",
+          "position": 15,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "liam-lawson",
+          "driver": "Liam Lawson",
+          "position": 16,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "yuki-tsunoda",
+          "driver": "Yuki Tsunoda",
+          "position": 17,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "franco-colapinto",
+          "driver": "Franco Colapinto",
+          "position": 18,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "guanyu-zhou",
+          "driver": "Zhou Guanyu",
+          "position": 19,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "sergio-perez",
+          "driver": "Sergio Pérez",
+          "position": 20,
+          "laps": 19,
+          "points": 0
+        }
+      ],
+      "complete": true,
+      "total_entries": 20,
+      "excluded_entries": [],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/23-qatar/sprint-race-results.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/23-qatar/race.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1382127221"
+      ],
+      "source_revision": 1382127221,
+      "checked_at": "2026-11-05T15:25:22.282393+00:00",
+      "primary_fetched_at": "2026-11-05T15:24:57.280250+00:00",
+      "evidence": {
+        "primary_body": "out/raw/primary-src-data-seasons-2024-races-23-qatar-0.body",
+        "metadata_body": "out/raw/metadata-src-data-seasons-2024-races-23-qatar-0.body",
+        "wiki_body": "out/raw/wiki-sprints-16-0.body"
+      }
+    },
+    {
+      "title": "2025 Chinese Grand Prix",
+      "session": "sprint",
+      "date": "2025-03-22",
+      "year": 2025,
+      "round": 2,
+      "winner": "Lewis Hamilton",
+      "podium": [
+        "Lewis Hamilton",
+        "Oscar Piastri",
+        "Max Verstappen"
+      ],
+      "participant_ids": [
+        "lewis-hamilton",
+        "oscar-piastri",
+        "max-verstappen",
+        "george-russell",
+        "charles-leclerc",
+        "yuki-tsunoda",
+        "kimi-antonelli",
+        "lando-norris",
+        "lance-stroll",
+        "fernando-alonso",
+        "alexander-albon",
+        "pierre-gasly",
+        "isack-hadjar",
+        "liam-lawson",
+        "oliver-bearman",
+        "esteban-ocon",
+        "carlos-sainz-jr",
+        "gabriel-bortoleto",
+        "nico-hulkenberg",
+        "jack-doohan"
+      ],
+      "classification": [
+        {
+          "driver_id": "lewis-hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 1,
+          "laps": 19,
+          "points": 8.0
+        },
+        {
+          "driver_id": "oscar-piastri",
+          "driver": "Oscar Piastri",
+          "position": 2,
+          "laps": 19,
+          "points": 7.0
+        },
+        {
+          "driver_id": "max-verstappen",
+          "driver": "Max Verstappen",
+          "position": 3,
+          "laps": 19,
+          "points": 6.0
+        },
+        {
+          "driver_id": "george-russell",
+          "driver": "George Russell",
+          "position": 4,
+          "laps": 19,
+          "points": 5.0
+        },
+        {
+          "driver_id": "charles-leclerc",
+          "driver": "Charles Leclerc",
+          "position": 5,
+          "laps": 19,
+          "points": 4.0
+        },
+        {
+          "driver_id": "yuki-tsunoda",
+          "driver": "Yuki Tsunoda",
+          "position": 6,
+          "laps": 19,
+          "points": 3.0
+        },
+        {
+          "driver_id": "kimi-antonelli",
+          "driver": "Kimi Antonelli",
+          "position": 7,
+          "laps": 19,
+          "points": 2.0
+        },
+        {
+          "driver_id": "lando-norris",
+          "driver": "Lando Norris",
+          "position": 8,
+          "laps": 19,
+          "points": 1.0
+        },
+        {
+          "driver_id": "lance-stroll",
+          "driver": "Lance Stroll",
+          "position": 9,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "fernando-alonso",
+          "driver": "Fernando Alonso",
+          "position": 10,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "alexander-albon",
+          "driver": "Alexander Albon",
+          "position": 11,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "pierre-gasly",
+          "driver": "Pierre Gasly",
+          "position": 12,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "isack-hadjar",
+          "driver": "Isack Hadjar",
+          "position": 13,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "liam-lawson",
+          "driver": "Liam Lawson",
+          "position": 14,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "oliver-bearman",
+          "driver": "Oliver Bearman",
+          "position": 15,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "esteban-ocon",
+          "driver": "Esteban Ocon",
+          "position": 16,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "carlos-sainz-jr",
+          "driver": "Carlos Sainz Jr.",
+          "position": 17,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "gabriel-bortoleto",
+          "driver": "Gabriel Bortoleto",
+          "position": 18,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "nico-hulkenberg",
+          "driver": "Nico Hülkenberg",
+          "position": 19,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "jack-doohan",
+          "driver": "Jack Doohan",
+          "position": 20,
+          "laps": 19,
+          "points": 0
+        }
+      ],
+      "complete": true,
+      "total_entries": 20,
+      "excluded_entries": [],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2025/races/02-china/sprint-race-results.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2025/races/02-china/race.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1371640818"
+      ],
+      "source_revision": 1371640818,
+      "checked_at": "2026-11-05T15:25:22.282393+00:00",
+      "primary_fetched_at": "2026-11-05T15:24:59.605068+00:00",
+      "evidence": {
+        "primary_body": "out/raw/primary-src-data-seasons-2025-races-02-china-0.body",
+        "metadata_body": "out/raw/metadata-src-data-seasons-2025-races-02-china-0.body",
+        "wiki_body": "out/raw/wiki-sprints-16-0.body"
+      }
+    },
+    {
+      "title": "2025 Miami Grand Prix",
+      "session": "sprint",
+      "date": "2025-05-03",
+      "year": 2025,
+      "round": 6,
+      "winner": "Lando Norris",
+      "podium": [
+        "Lando Norris",
+        "Oscar Piastri",
+        "Lewis Hamilton"
+      ],
+      "participant_ids": [
+        "lando-norris",
+        "oscar-piastri",
+        "lewis-hamilton",
+        "george-russell",
+        "lance-stroll",
+        "yuki-tsunoda",
+        "kimi-antonelli",
+        "pierre-gasly",
+        "nico-hulkenberg",
+        "isack-hadjar",
+        "alexander-albon",
+        "esteban-ocon",
+        "liam-lawson",
+        "oliver-bearman",
+        "gabriel-bortoleto",
+        "jack-doohan",
+        "max-verstappen",
+        "fernando-alonso",
+        "carlos-sainz-jr",
+        "charles-leclerc"
+      ],
+      "classification": [
+        {
+          "driver_id": "lando-norris",
+          "driver": "Lando Norris",
+          "position": 1,
+          "laps": 18,
+          "points": 8.0
+        },
+        {
+          "driver_id": "oscar-piastri",
+          "driver": "Oscar Piastri",
+          "position": 2,
+          "laps": 18,
+          "points": 7.0
+        },
+        {
+          "driver_id": "lewis-hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 3,
+          "laps": 18,
+          "points": 6.0
+        },
+        {
+          "driver_id": "george-russell",
+          "driver": "George Russell",
+          "position": 4,
+          "laps": 18,
+          "points": 5.0
+        },
+        {
+          "driver_id": "lance-stroll",
+          "driver": "Lance Stroll",
+          "position": 5,
+          "laps": 18,
+          "points": 4.0
+        },
+        {
+          "driver_id": "yuki-tsunoda",
+          "driver": "Yuki Tsunoda",
+          "position": 6,
+          "laps": 18,
+          "points": 3.0
+        },
+        {
+          "driver_id": "kimi-antonelli",
+          "driver": "Kimi Antonelli",
+          "position": 7,
+          "laps": 18,
+          "points": 2.0
+        },
+        {
+          "driver_id": "pierre-gasly",
+          "driver": "Pierre Gasly",
+          "position": 8,
+          "laps": 18,
+          "points": 1.0
+        },
+        {
+          "driver_id": "nico-hulkenberg",
+          "driver": "Nico Hülkenberg",
+          "position": 9,
+          "laps": 18,
+          "points": 0
+        },
+        {
+          "driver_id": "isack-hadjar",
+          "driver": "Isack Hadjar",
+          "position": 10,
+          "laps": 18,
+          "points": 0
+        },
+        {
+          "driver_id": "alexander-albon",
+          "driver": "Alexander Albon",
+          "position": 11,
+          "laps": 18,
+          "points": 0
+        },
+        {
+          "driver_id": "esteban-ocon",
+          "driver": "Esteban Ocon",
+          "position": 12,
+          "laps": 18,
+          "points": 0
+        },
+        {
+          "driver_id": "liam-lawson",
+          "driver": "Liam Lawson",
+          "position": 13,
+          "laps": 18,
+          "points": 0
+        },
+        {
+          "driver_id": "oliver-bearman",
+          "driver": "Oliver Bearman",
+          "position": 14,
+          "laps": 18,
+          "points": 0
+        },
+        {
+          "driver_id": "gabriel-bortoleto",
+          "driver": "Gabriel Bortoleto",
+          "position": 15,
+          "laps": 18,
+          "points": 0
+        },
+        {
+          "driver_id": "jack-doohan",
+          "driver": "Jack Doohan",
+          "position": 16,
+          "laps": 18,
+          "points": 0
+        },
+        {
+          "driver_id": "max-verstappen",
+          "driver": "Max Verstappen",
+          "position": 17,
+          "laps": 18,
+          "points": 0
+        },
+        {
+          "driver_id": "fernando-alonso",
+          "driver": "Fernando Alonso",
+          "position": "DNF",
+          "laps": 13,
+          "points": 0
+        },
+        {
+          "driver_id": "carlos-sainz-jr",
+          "driver": "Carlos Sainz Jr.",
+          "position": "DNF",
+          "laps": 12,
+          "points": 0
+        }
+      ],
+      "complete": false,
+      "total_entries": 20,
+      "excluded_entries": [
+        {
+          "driver_id": "charles-leclerc",
+          "primary": [
+            "DNS",
+            null,
+            0.0
+          ],
+          "independent": {
+            "driver": "Charles Leclerc",
+            "position": "DNS",
+            "laps": 0,
+            "points": 0,
+            "cells": [
+              "DNS",
+              "16",
+              "Charles Leclerc",
+              "Ferrari",
+              "0",
+              "Accident",
+              "—",
+              ""
+            ]
+          },
+          "reason": "Missing or differing position/laps/points"
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2025/races/06-miami/sprint-race-results.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2025/races/06-miami/race.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1377839181"
+      ],
+      "source_revision": 1377839181,
+      "checked_at": "2026-11-05T15:25:22.282393+00:00",
+      "primary_fetched_at": "2026-11-05T15:25:01.909816+00:00",
+      "evidence": {
+        "primary_body": "out/raw/primary-src-data-seasons-2025-races-06-miami-0.body",
+        "metadata_body": "out/raw/metadata-src-data-seasons-2025-races-06-miami-0.body",
+        "wiki_body": "out/raw/wiki-sprints-16-0.body"
+      }
+    },
+    {
+      "title": "2025 Belgian Grand Prix",
+      "session": "sprint",
+      "date": "2025-07-26",
+      "year": 2025,
+      "round": 13,
+      "winner": "Max Verstappen",
+      "podium": [
+        "Max Verstappen",
+        "Oscar Piastri",
+        "Lando Norris"
+      ],
+      "participant_ids": [
+        "max-verstappen",
+        "oscar-piastri",
+        "lando-norris",
+        "charles-leclerc",
+        "esteban-ocon",
+        "carlos-sainz-jr",
+        "oliver-bearman",
+        "isack-hadjar",
+        "gabriel-bortoleto",
+        "liam-lawson",
+        "yuki-tsunoda",
+        "george-russell",
+        "lance-stroll",
+        "fernando-alonso",
+        "lewis-hamilton",
+        "alexander-albon",
+        "kimi-antonelli",
+        "nico-hulkenberg",
+        "franco-colapinto",
+        "pierre-gasly"
+      ],
+      "classification": [
+        {
+          "driver_id": "max-verstappen",
+          "driver": "Max Verstappen",
+          "position": 1,
+          "laps": 15,
+          "points": 8.0
+        },
+        {
+          "driver_id": "oscar-piastri",
+          "driver": "Oscar Piastri",
+          "position": 2,
+          "laps": 15,
+          "points": 7.0
+        },
+        {
+          "driver_id": "lando-norris",
+          "driver": "Lando Norris",
+          "position": 3,
+          "laps": 15,
+          "points": 6.0
+        },
+        {
+          "driver_id": "charles-leclerc",
+          "driver": "Charles Leclerc",
+          "position": 4,
+          "laps": 15,
+          "points": 5.0
+        },
+        {
+          "driver_id": "esteban-ocon",
+          "driver": "Esteban Ocon",
+          "position": 5,
+          "laps": 15,
+          "points": 4.0
+        },
+        {
+          "driver_id": "carlos-sainz-jr",
+          "driver": "Carlos Sainz Jr.",
+          "position": 6,
+          "laps": 15,
+          "points": 3.0
+        },
+        {
+          "driver_id": "oliver-bearman",
+          "driver": "Oliver Bearman",
+          "position": 7,
+          "laps": 15,
+          "points": 2.0
+        },
+        {
+          "driver_id": "isack-hadjar",
+          "driver": "Isack Hadjar",
+          "position": 8,
+          "laps": 15,
+          "points": 1.0
+        },
+        {
+          "driver_id": "gabriel-bortoleto",
+          "driver": "Gabriel Bortoleto",
+          "position": 9,
+          "laps": 15,
+          "points": 0
+        },
+        {
+          "driver_id": "liam-lawson",
+          "driver": "Liam Lawson",
+          "position": 10,
+          "laps": 15,
+          "points": 0
+        },
+        {
+          "driver_id": "yuki-tsunoda",
+          "driver": "Yuki Tsunoda",
+          "position": 11,
+          "laps": 15,
+          "points": 0
+        },
+        {
+          "driver_id": "george-russell",
+          "driver": "George Russell",
+          "position": 12,
+          "laps": 15,
+          "points": 0
+        },
+        {
+          "driver_id": "lance-stroll",
+          "driver": "Lance Stroll",
+          "position": 13,
+          "laps": 15,
+          "points": 0
+        },
+        {
+          "driver_id": "fernando-alonso",
+          "driver": "Fernando Alonso",
+          "position": 14,
+          "laps": 15,
+          "points": 0
+        },
+        {
+          "driver_id": "lewis-hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 15,
+          "laps": 15,
+          "points": 0
+        },
+        {
+          "driver_id": "alexander-albon",
+          "driver": "Alexander Albon",
+          "position": 16,
+          "laps": 15,
+          "points": 0
+        },
+        {
+          "driver_id": "kimi-antonelli",
+          "driver": "Kimi Antonelli",
+          "position": 17,
+          "laps": 15,
+          "points": 0
+        },
+        {
+          "driver_id": "nico-hulkenberg",
+          "driver": "Nico Hülkenberg",
+          "position": 18,
+          "laps": 15,
+          "points": 0
+        },
+        {
+          "driver_id": "franco-colapinto",
+          "driver": "Franco Colapinto",
+          "position": 19,
+          "laps": 15,
+          "points": 0
+        },
+        {
+          "driver_id": "pierre-gasly",
+          "driver": "Pierre Gasly",
+          "position": "DNF",
+          "laps": 12,
+          "points": 0
+        }
+      ],
+      "complete": true,
+      "total_entries": 20,
+      "excluded_entries": [],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2025/races/13-belgium/sprint-race-results.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2025/races/13-belgium/race.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1382549600"
+      ],
+      "source_revision": 1382549600,
+      "checked_at": "2026-11-05T15:25:24.369246+00:00",
+      "primary_fetched_at": "2026-11-05T15:25:04.223074+00:00",
+      "evidence": {
+        "primary_body": "out/raw/primary-src-data-seasons-2025-races-13-belgium-0.body",
+        "metadata_body": "out/raw/metadata-src-data-seasons-2025-races-13-belgium-0.body",
+        "wiki_body": "out/raw/wiki-sprints-20-0.body"
+      }
+    },
+    {
+      "title": "2025 United States Grand Prix",
+      "session": "sprint",
+      "date": "2025-10-18",
+      "year": 2025,
+      "round": 19,
+      "winner": "Max Verstappen",
+      "podium": [
+        "Max Verstappen",
+        "George Russell",
+        "Carlos Sainz Jr."
+      ],
+      "participant_ids": [
+        "max-verstappen",
+        "george-russell",
+        "carlos-sainz-jr",
+        "lewis-hamilton",
+        "charles-leclerc",
+        "alexander-albon",
+        "yuki-tsunoda",
+        "kimi-antonelli",
+        "liam-lawson",
+        "pierre-gasly",
+        "gabriel-bortoleto",
+        "isack-hadjar",
+        "nico-hulkenberg",
+        "franco-colapinto",
+        "oliver-bearman",
+        "esteban-ocon",
+        "lance-stroll",
+        "lando-norris",
+        "oscar-piastri",
+        "fernando-alonso"
+      ],
+      "classification": [
+        {
+          "driver_id": "max-verstappen",
+          "driver": "Max Verstappen",
+          "position": 1,
+          "laps": 19,
+          "points": 8.0
+        },
+        {
+          "driver_id": "george-russell",
+          "driver": "George Russell",
+          "position": 2,
+          "laps": 19,
+          "points": 7.0
+        },
+        {
+          "driver_id": "carlos-sainz-jr",
+          "driver": "Carlos Sainz Jr.",
+          "position": 3,
+          "laps": 19,
+          "points": 6.0
+        },
+        {
+          "driver_id": "lewis-hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 4,
+          "laps": 19,
+          "points": 5.0
+        },
+        {
+          "driver_id": "charles-leclerc",
+          "driver": "Charles Leclerc",
+          "position": 5,
+          "laps": 19,
+          "points": 4.0
+        },
+        {
+          "driver_id": "alexander-albon",
+          "driver": "Alexander Albon",
+          "position": 6,
+          "laps": 19,
+          "points": 3.0
+        },
+        {
+          "driver_id": "yuki-tsunoda",
+          "driver": "Yuki Tsunoda",
+          "position": 7,
+          "laps": 19,
+          "points": 2.0
+        },
+        {
+          "driver_id": "kimi-antonelli",
+          "driver": "Kimi Antonelli",
+          "position": 8,
+          "laps": 19,
+          "points": 1.0
+        },
+        {
+          "driver_id": "liam-lawson",
+          "driver": "Liam Lawson",
+          "position": 9,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "pierre-gasly",
+          "driver": "Pierre Gasly",
+          "position": 10,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "gabriel-bortoleto",
+          "driver": "Gabriel Bortoleto",
+          "position": 11,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "isack-hadjar",
+          "driver": "Isack Hadjar",
+          "position": 12,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "nico-hulkenberg",
+          "driver": "Nico Hülkenberg",
+          "position": 13,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "franco-colapinto",
+          "driver": "Franco Colapinto",
+          "position": 14,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "oliver-bearman",
+          "driver": "Oliver Bearman",
+          "position": 15,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "esteban-ocon",
+          "driver": "Esteban Ocon",
+          "position": "DNF",
+          "laps": 15,
+          "points": 0
+        },
+        {
+          "driver_id": "lance-stroll",
+          "driver": "Lance Stroll",
+          "position": "DNF",
+          "laps": 15,
+          "points": 0
+        },
+        {
+          "driver_id": "lando-norris",
+          "driver": "Lando Norris",
+          "position": "DNF",
+          "laps": 0,
+          "points": 0
+        },
+        {
+          "driver_id": "oscar-piastri",
+          "driver": "Oscar Piastri",
+          "position": "DNF",
+          "laps": 0,
+          "points": 0
+        },
+        {
+          "driver_id": "fernando-alonso",
+          "driver": "Fernando Alonso",
+          "position": "DNF",
+          "laps": 0,
+          "points": 0
+        }
+      ],
+      "complete": true,
+      "total_entries": 20,
+      "excluded_entries": [],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2025/races/19-united-states/sprint-race-results.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2025/races/19-united-states/race.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1376289582"
+      ],
+      "source_revision": 1376289582,
+      "checked_at": "2026-11-05T15:25:24.369246+00:00",
+      "primary_fetched_at": "2026-11-05T15:25:06.531776+00:00",
+      "evidence": {
+        "primary_body": "out/raw/primary-src-data-seasons-2025-races-19-united-states-0.body",
+        "metadata_body": "out/raw/metadata-src-data-seasons-2025-races-19-united-states-0.body",
+        "wiki_body": "out/raw/wiki-sprints-20-0.body"
+      }
+    },
+    {
+      "title": "2025 São Paulo Grand Prix",
+      "session": "sprint",
+      "date": "2025-11-08",
+      "year": 2025,
+      "round": 21,
+      "winner": "Lando Norris",
+      "podium": [
+        "Lando Norris",
+        "Kimi Antonelli",
+        "George Russell"
+      ],
+      "participant_ids": [
+        "lando-norris",
+        "kimi-antonelli",
+        "george-russell",
+        "max-verstappen",
+        "charles-leclerc",
+        "fernando-alonso",
+        "lewis-hamilton",
+        "pierre-gasly",
+        "lance-stroll",
+        "isack-hadjar",
+        "esteban-ocon",
+        "oliver-bearman",
+        "yuki-tsunoda",
+        "carlos-sainz-jr",
+        "nico-hulkenberg",
+        "liam-lawson",
+        "alexander-albon",
+        "gabriel-bortoleto",
+        "oscar-piastri",
+        "franco-colapinto"
+      ],
+      "classification": [
+        {
+          "driver_id": "lando-norris",
+          "driver": "Lando Norris",
+          "position": 1,
+          "laps": 24,
+          "points": 8.0
+        },
+        {
+          "driver_id": "kimi-antonelli",
+          "driver": "Kimi Antonelli",
+          "position": 2,
+          "laps": 24,
+          "points": 7.0
+        },
+        {
+          "driver_id": "george-russell",
+          "driver": "George Russell",
+          "position": 3,
+          "laps": 24,
+          "points": 6.0
+        },
+        {
+          "driver_id": "max-verstappen",
+          "driver": "Max Verstappen",
+          "position": 4,
+          "laps": 24,
+          "points": 5.0
+        },
+        {
+          "driver_id": "charles-leclerc",
+          "driver": "Charles Leclerc",
+          "position": 5,
+          "laps": 24,
+          "points": 4.0
+        },
+        {
+          "driver_id": "fernando-alonso",
+          "driver": "Fernando Alonso",
+          "position": 6,
+          "laps": 24,
+          "points": 3.0
+        },
+        {
+          "driver_id": "lewis-hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 7,
+          "laps": 24,
+          "points": 2.0
+        },
+        {
+          "driver_id": "pierre-gasly",
+          "driver": "Pierre Gasly",
+          "position": 8,
+          "laps": 24,
+          "points": 1.0
+        },
+        {
+          "driver_id": "lance-stroll",
+          "driver": "Lance Stroll",
+          "position": 9,
+          "laps": 24,
+          "points": 0
+        },
+        {
+          "driver_id": "isack-hadjar",
+          "driver": "Isack Hadjar",
+          "position": 10,
+          "laps": 24,
+          "points": 0
+        },
+        {
+          "driver_id": "esteban-ocon",
+          "driver": "Esteban Ocon",
+          "position": 11,
+          "laps": 24,
+          "points": 0
+        },
+        {
+          "driver_id": "oliver-bearman",
+          "driver": "Oliver Bearman",
+          "position": 12,
+          "laps": 24,
+          "points": 0
+        },
+        {
+          "driver_id": "yuki-tsunoda",
+          "driver": "Yuki Tsunoda",
+          "position": 13,
+          "laps": 24,
+          "points": 0
+        },
+        {
+          "driver_id": "carlos-sainz-jr",
+          "driver": "Carlos Sainz Jr.",
+          "position": 14,
+          "laps": 24,
+          "points": 0
+        },
+        {
+          "driver_id": "nico-hulkenberg",
+          "driver": "Nico Hülkenberg",
+          "position": 15,
+          "laps": 24,
+          "points": 0
+        },
+        {
+          "driver_id": "liam-lawson",
+          "driver": "Liam Lawson",
+          "position": 16,
+          "laps": 24,
+          "points": 0
+        },
+        {
+          "driver_id": "alexander-albon",
+          "driver": "Alexander Albon",
+          "position": 17,
+          "laps": 24,
+          "points": 0
+        },
+        {
+          "driver_id": "gabriel-bortoleto",
+          "driver": "Gabriel Bortoleto",
+          "position": 18,
+          "laps": 23,
+          "points": 0
+        },
+        {
+          "driver_id": "oscar-piastri",
+          "driver": "Oscar Piastri",
+          "position": "DNF",
+          "laps": 5,
+          "points": 0
+        },
+        {
+          "driver_id": "franco-colapinto",
+          "driver": "Franco Colapinto",
+          "position": "DNF",
+          "laps": 5,
+          "points": 0
+        }
+      ],
+      "complete": true,
+      "total_entries": 20,
+      "excluded_entries": [],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2025/races/21-sao-paulo/sprint-race-results.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2025/races/21-sao-paulo/race.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1380778726"
+      ],
+      "source_revision": 1380778726,
+      "checked_at": "2026-11-05T15:25:24.369246+00:00",
+      "primary_fetched_at": "2026-11-05T15:25:08.873653+00:00",
+      "evidence": {
+        "primary_body": "out/raw/primary-src-data-seasons-2025-races-21-sao-paulo-0.body",
+        "metadata_body": "out/raw/metadata-src-data-seasons-2025-races-21-sao-paulo-0.body",
+        "wiki_body": "out/raw/wiki-sprints-20-0.body"
+      }
+    },
+    {
+      "title": "2025 Qatar Grand Prix",
+      "session": "sprint",
+      "date": "2025-11-29",
+      "year": 2025,
+      "round": 23,
+      "winner": "Oscar Piastri",
+      "podium": [
+        "Oscar Piastri",
+        "George Russell",
+        "Lando Norris"
+      ],
+      "participant_ids": [
+        "oscar-piastri",
+        "george-russell",
+        "lando-norris",
+        "max-verstappen",
+        "yuki-tsunoda",
+        "kimi-antonelli",
+        "fernando-alonso",
+        "carlos-sainz-jr",
+        "isack-hadjar",
+        "alexander-albon",
+        "gabriel-bortoleto",
+        "oliver-bearman",
+        "charles-leclerc",
+        "liam-lawson",
+        "esteban-ocon",
+        "nico-hulkenberg",
+        "lewis-hamilton",
+        "pierre-gasly",
+        "lance-stroll",
+        "franco-colapinto"
+      ],
+      "classification": [
+        {
+          "driver_id": "oscar-piastri",
+          "driver": "Oscar Piastri",
+          "position": 1,
+          "laps": 19,
+          "points": 8.0
+        },
+        {
+          "driver_id": "george-russell",
+          "driver": "George Russell",
+          "position": 2,
+          "laps": 19,
+          "points": 7.0
+        },
+        {
+          "driver_id": "lando-norris",
+          "driver": "Lando Norris",
+          "position": 3,
+          "laps": 19,
+          "points": 6.0
+        },
+        {
+          "driver_id": "max-verstappen",
+          "driver": "Max Verstappen",
+          "position": 4,
+          "laps": 19,
+          "points": 5.0
+        },
+        {
+          "driver_id": "yuki-tsunoda",
+          "driver": "Yuki Tsunoda",
+          "position": 5,
+          "laps": 19,
+          "points": 4.0
+        },
+        {
+          "driver_id": "kimi-antonelli",
+          "driver": "Kimi Antonelli",
+          "position": 6,
+          "laps": 19,
+          "points": 3.0
+        },
+        {
+          "driver_id": "fernando-alonso",
+          "driver": "Fernando Alonso",
+          "position": 7,
+          "laps": 19,
+          "points": 2.0
+        },
+        {
+          "driver_id": "carlos-sainz-jr",
+          "driver": "Carlos Sainz Jr.",
+          "position": 8,
+          "laps": 19,
+          "points": 1.0
+        },
+        {
+          "driver_id": "isack-hadjar",
+          "driver": "Isack Hadjar",
+          "position": 9,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "alexander-albon",
+          "driver": "Alexander Albon",
+          "position": 10,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "gabriel-bortoleto",
+          "driver": "Gabriel Bortoleto",
+          "position": 11,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "oliver-bearman",
+          "driver": "Oliver Bearman",
+          "position": 12,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "charles-leclerc",
+          "driver": "Charles Leclerc",
+          "position": 13,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "liam-lawson",
+          "driver": "Liam Lawson",
+          "position": 14,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "esteban-ocon",
+          "driver": "Esteban Ocon",
+          "position": 15,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "nico-hulkenberg",
+          "driver": "Nico Hülkenberg",
+          "position": 16,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "lewis-hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 17,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "pierre-gasly",
+          "driver": "Pierre Gasly",
+          "position": 18,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "lance-stroll",
+          "driver": "Lance Stroll",
+          "position": 19,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "franco-colapinto",
+          "driver": "Franco Colapinto",
+          "position": 20,
+          "laps": 19,
+          "points": 0
+        }
+      ],
+      "complete": true,
+      "total_entries": 20,
+      "excluded_entries": [],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2025/races/23-qatar/sprint-race-results.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2025/races/23-qatar/race.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1371789557"
+      ],
+      "source_revision": 1371789557,
+      "checked_at": "2026-11-05T15:25:24.369246+00:00",
+      "primary_fetched_at": "2026-11-05T15:25:11.172621+00:00",
+      "evidence": {
+        "primary_body": "out/raw/primary-src-data-seasons-2025-races-23-qatar-0.body",
+        "metadata_body": "out/raw/metadata-src-data-seasons-2025-races-23-qatar-0.body",
+        "wiki_body": "out/raw/wiki-sprints-20-0.body"
+      }
+    },
+    {
+      "title": "2026 Chinese Grand Prix",
+      "session": "sprint",
+      "year": 2026,
+      "round": 2,
+      "date": "2026-03-14",
+      "winner": "George Russell",
+      "podium": [
+        "George Russell",
+        "Charles Leclerc",
+        "Lewis Hamilton"
+      ],
+      "participant_ids": [
+        "george-russell",
+        "charles-leclerc",
+        "lewis-hamilton",
+        "lando-norris",
+        "kimi-antonelli",
+        "oscar-piastri",
+        "liam-lawson",
+        "oliver-bearman",
+        "max-verstappen",
+        "esteban-ocon",
+        "pierre-gasly",
+        "carlos-sainz-jr",
+        "gabriel-bortoleto",
+        "franco-colapinto",
+        "isack-hadjar",
+        "alexander-albon",
+        "fernando-alonso",
+        "lance-stroll",
+        "sergio-perez",
+        "nico-hulkenberg",
+        "valtteri-bottas",
+        "arvid-lindblad"
+      ],
+      "classification": [
+        {
+          "driver_id": "george-russell",
+          "driver": "George Russell",
+          "position": 1,
+          "laps": 19,
+          "points": 8.0
+        },
+        {
+          "driver_id": "charles-leclerc",
+          "driver": "Charles Leclerc",
+          "position": 2,
+          "laps": 19,
+          "points": 7.0
+        },
+        {
+          "driver_id": "lewis-hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 3,
+          "laps": 19,
+          "points": 6.0
+        },
+        {
+          "driver_id": "lando-norris",
+          "driver": "Lando Norris",
+          "position": 4,
+          "laps": 19,
+          "points": 5.0
+        },
+        {
+          "driver_id": "kimi-antonelli",
+          "driver": "Kimi Antonelli",
+          "position": 5,
+          "laps": 19,
+          "points": 4.0
+        },
+        {
+          "driver_id": "oscar-piastri",
+          "driver": "Oscar Piastri",
+          "position": 6,
+          "laps": 19,
+          "points": 3.0
+        },
+        {
+          "driver_id": "liam-lawson",
+          "driver": "Liam Lawson",
+          "position": 7,
+          "laps": 19,
+          "points": 2.0
+        },
+        {
+          "driver_id": "oliver-bearman",
+          "driver": "Oliver Bearman",
+          "position": 8,
+          "laps": 19,
+          "points": 1.0
+        },
+        {
+          "driver_id": "max-verstappen",
+          "driver": "Max Verstappen",
+          "position": 9,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "esteban-ocon",
+          "driver": "Esteban Ocon",
+          "position": 10,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "pierre-gasly",
+          "driver": "Pierre Gasly",
+          "position": 11,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "carlos-sainz-jr",
+          "driver": "Carlos Sainz Jr.",
+          "position": 12,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "gabriel-bortoleto",
+          "driver": "Gabriel Bortoleto",
+          "position": 13,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "franco-colapinto",
+          "driver": "Franco Colapinto",
+          "position": 14,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "isack-hadjar",
+          "driver": "Isack Hadjar",
+          "position": 15,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "alexander-albon",
+          "driver": "Alexander Albon",
+          "position": 16,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "fernando-alonso",
+          "driver": "Fernando Alonso",
+          "position": 17,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "lance-stroll",
+          "driver": "Lance Stroll",
+          "position": 18,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "sergio-perez",
+          "driver": "Sergio Pérez",
+          "position": 19,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "nico-hulkenberg",
+          "driver": "Nico Hülkenberg",
+          "position": "DNF",
+          "laps": 12,
+          "points": 0
+        },
+        {
+          "driver_id": "valtteri-bottas",
+          "driver": "Valtteri Bottas",
+          "position": "DNF",
+          "laps": 12,
+          "points": 0
+        },
+        {
+          "driver_id": "arvid-lindblad",
+          "driver": "Arvid Lindblad",
+          "position": "DNF",
+          "laps": 11,
+          "points": 0
+        }
+      ],
+      "complete": true,
+      "total_entries": 22,
+      "excluded_entries": [],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/04408a53e8fa9d8fcb6e42fbdfeb23fd8a81ced2/src/data/seasons/2026/races/02-china/sprint-race-results.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/04408a53e8fa9d8fcb6e42fbdfeb23fd8a81ced2/src/data/seasons/2026/races/02-china/race.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1381023399"
+      ],
+      "source_revision": 1381023399,
+      "checked_at": "2026-11-05T17:07:01.040158+00:00",
+      "primary_fetched_at": "2026-11-05T17:08:24.503837+00:00",
+      "evidence": {
+        "primary_body": "out/raw/current-sprint-02-china-0.body",
+        "metadata_body": "out/raw/current-meta-02-china-0.body",
+        "wiki_body": "out/raw/current-wiki-0-0.body"
+      },
+      "snapshot_built_at": "2026-11-05T17:08:31.931644+00:00"
+    },
+    {
+      "title": "2026 Miami Grand Prix",
+      "session": "sprint",
+      "year": 2026,
+      "round": 4,
+      "date": "2026-05-02",
+      "winner": "Lando Norris",
+      "podium": [
+        "Lando Norris",
+        "Oscar Piastri",
+        "Charles Leclerc"
+      ],
+      "participant_ids": [
+        "lando-norris",
+        "oscar-piastri",
+        "charles-leclerc",
+        "george-russell",
+        "max-verstappen",
+        "kimi-antonelli",
+        "lewis-hamilton",
+        "pierre-gasly",
+        "isack-hadjar",
+        "franco-colapinto",
+        "esteban-ocon",
+        "oliver-bearman",
+        "carlos-sainz-jr",
+        "liam-lawson",
+        "fernando-alonso",
+        "sergio-perez",
+        "lance-stroll",
+        "alexander-albon",
+        "valtteri-bottas",
+        "nico-hulkenberg",
+        "arvid-lindblad",
+        "gabriel-bortoleto"
+      ],
+      "classification": [
+        {
+          "driver_id": "lando-norris",
+          "driver": "Lando Norris",
+          "position": 1,
+          "laps": 19,
+          "points": 8.0
+        },
+        {
+          "driver_id": "oscar-piastri",
+          "driver": "Oscar Piastri",
+          "position": 2,
+          "laps": 19,
+          "points": 7.0
+        },
+        {
+          "driver_id": "charles-leclerc",
+          "driver": "Charles Leclerc",
+          "position": 3,
+          "laps": 19,
+          "points": 6.0
+        },
+        {
+          "driver_id": "george-russell",
+          "driver": "George Russell",
+          "position": 4,
+          "laps": 19,
+          "points": 5.0
+        },
+        {
+          "driver_id": "max-verstappen",
+          "driver": "Max Verstappen",
+          "position": 5,
+          "laps": 19,
+          "points": 4.0
+        },
+        {
+          "driver_id": "kimi-antonelli",
+          "driver": "Kimi Antonelli",
+          "position": 6,
+          "laps": 19,
+          "points": 3.0
+        },
+        {
+          "driver_id": "lewis-hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 7,
+          "laps": 19,
+          "points": 2.0
+        },
+        {
+          "driver_id": "pierre-gasly",
+          "driver": "Pierre Gasly",
+          "position": 8,
+          "laps": 19,
+          "points": 1.0
+        },
+        {
+          "driver_id": "isack-hadjar",
+          "driver": "Isack Hadjar",
+          "position": 9,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "franco-colapinto",
+          "driver": "Franco Colapinto",
+          "position": 10,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "esteban-ocon",
+          "driver": "Esteban Ocon",
+          "position": 11,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "oliver-bearman",
+          "driver": "Oliver Bearman",
+          "position": 12,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "carlos-sainz-jr",
+          "driver": "Carlos Sainz Jr.",
+          "position": 13,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "liam-lawson",
+          "driver": "Liam Lawson",
+          "position": 14,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "fernando-alonso",
+          "driver": "Fernando Alonso",
+          "position": 15,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "sergio-perez",
+          "driver": "Sergio Pérez",
+          "position": 16,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "lance-stroll",
+          "driver": "Lance Stroll",
+          "position": 17,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "alexander-albon",
+          "driver": "Alexander Albon",
+          "position": 18,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "valtteri-bottas",
+          "driver": "Valtteri Bottas",
+          "position": 19,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "nico-hulkenberg",
+          "driver": "Nico Hülkenberg",
+          "position": "DNS",
+          "laps": 0,
+          "points": 0
+        },
+        {
+          "driver_id": "arvid-lindblad",
+          "driver": "Arvid Lindblad",
+          "position": "DNS",
+          "laps": 0,
+          "points": 0
+        }
+      ],
+      "complete": false,
+      "total_entries": 22,
+      "excluded_entries": [
+        {
+          "driver_id": "gabriel-bortoleto",
+          "primary": [
+            "DSQ",
+            null,
+            0.0
+          ],
+          "independent": {
+            "driver": "Gabriel Bortoleto",
+            "position": "DSQ",
+            "laps": 19,
+            "points": 0,
+            "cells": [
+              "DSQ",
+              "5",
+              "Gabriel Bortoleto",
+              "Audi",
+              "19",
+              "Engine intake",
+              "11",
+              ""
+            ]
+          },
+          "reason": "Missing or differing sprint classification cells"
+        }
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/04408a53e8fa9d8fcb6e42fbdfeb23fd8a81ced2/src/data/seasons/2026/races/04-miami/sprint-race-results.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/04408a53e8fa9d8fcb6e42fbdfeb23fd8a81ced2/src/data/seasons/2026/races/04-miami/race.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1383045726"
+      ],
+      "source_revision": 1383045726,
+      "checked_at": "2026-11-05T17:07:01.040158+00:00",
+      "primary_fetched_at": "2026-11-05T17:08:25.685303+00:00",
+      "evidence": {
+        "primary_body": "out/raw/current-sprint-04-miami-0.body",
+        "metadata_body": "out/raw/current-meta-04-miami-0.body",
+        "wiki_body": "out/raw/current-wiki-0-0.body"
+      },
+      "snapshot_built_at": "2026-11-05T17:08:31.931644+00:00"
+    },
+    {
+      "title": "2026 Canadian Grand Prix",
+      "session": "sprint",
+      "year": 2026,
+      "round": 5,
+      "date": "2026-05-23",
+      "winner": "George Russell",
+      "podium": [
+        "George Russell",
+        "Lando Norris",
+        "Kimi Antonelli"
+      ],
+      "participant_ids": [
+        "george-russell",
+        "lando-norris",
+        "kimi-antonelli",
+        "oscar-piastri",
+        "charles-leclerc",
+        "lewis-hamilton",
+        "max-verstappen",
+        "arvid-lindblad",
+        "franco-colapinto",
+        "carlos-sainz-jr",
+        "liam-lawson",
+        "gabriel-bortoleto",
+        "esteban-ocon",
+        "sergio-perez",
+        "nico-hulkenberg",
+        "lance-stroll",
+        "valtteri-bottas",
+        "oliver-bearman",
+        "alexander-albon",
+        "pierre-gasly",
+        "isack-hadjar",
+        "fernando-alonso"
+      ],
+      "classification": [
+        {
+          "driver_id": "george-russell",
+          "driver": "George Russell",
+          "position": 1,
+          "laps": 23,
+          "points": 8.0
+        },
+        {
+          "driver_id": "lando-norris",
+          "driver": "Lando Norris",
+          "position": 2,
+          "laps": 23,
+          "points": 7.0
+        },
+        {
+          "driver_id": "kimi-antonelli",
+          "driver": "Kimi Antonelli",
+          "position": 3,
+          "laps": 23,
+          "points": 6.0
+        },
+        {
+          "driver_id": "oscar-piastri",
+          "driver": "Oscar Piastri",
+          "position": 4,
+          "laps": 23,
+          "points": 5.0
+        },
+        {
+          "driver_id": "charles-leclerc",
+          "driver": "Charles Leclerc",
+          "position": 5,
+          "laps": 23,
+          "points": 4.0
+        },
+        {
+          "driver_id": "lewis-hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 6,
+          "laps": 23,
+          "points": 3.0
+        },
+        {
+          "driver_id": "max-verstappen",
+          "driver": "Max Verstappen",
+          "position": 7,
+          "laps": 23,
+          "points": 2.0
+        },
+        {
+          "driver_id": "arvid-lindblad",
+          "driver": "Arvid Lindblad",
+          "position": 8,
+          "laps": 23,
+          "points": 1.0
+        },
+        {
+          "driver_id": "franco-colapinto",
+          "driver": "Franco Colapinto",
+          "position": 9,
+          "laps": 23,
+          "points": 0
+        },
+        {
+          "driver_id": "carlos-sainz-jr",
+          "driver": "Carlos Sainz Jr.",
+          "position": 10,
+          "laps": 23,
+          "points": 0
+        },
+        {
+          "driver_id": "liam-lawson",
+          "driver": "Liam Lawson",
+          "position": 11,
+          "laps": 23,
+          "points": 0
+        },
+        {
+          "driver_id": "gabriel-bortoleto",
+          "driver": "Gabriel Bortoleto",
+          "position": 12,
+          "laps": 23,
+          "points": 0
+        },
+        {
+          "driver_id": "esteban-ocon",
+          "driver": "Esteban Ocon",
+          "position": 13,
+          "laps": 23,
+          "points": 0
+        },
+        {
+          "driver_id": "sergio-perez",
+          "driver": "Sergio Pérez",
+          "position": 14,
+          "laps": 23,
+          "points": 0
+        },
+        {
+          "driver_id": "nico-hulkenberg",
+          "driver": "Nico Hülkenberg",
+          "position": 15,
+          "laps": 23,
+          "points": 0
+        },
+        {
+          "driver_id": "lance-stroll",
+          "driver": "Lance Stroll",
+          "position": 16,
+          "laps": 22,
+          "points": 0
+        },
+        {
+          "driver_id": "valtteri-bottas",
+          "driver": "Valtteri Bottas",
+          "position": 17,
+          "laps": 22,
+          "points": 0
+        },
+        {
+          "driver_id": "oliver-bearman",
+          "driver": "Oliver Bearman",
+          "position": 18,
+          "laps": 22,
+          "points": 0
+        },
+        {
+          "driver_id": "alexander-albon",
+          "driver": "Alexander Albon",
+          "position": 19,
+          "laps": 22,
+          "points": 0
+        },
+        {
+          "driver_id": "pierre-gasly",
+          "driver": "Pierre Gasly",
+          "position": 20,
+          "laps": 22,
+          "points": 0
+        },
+        {
+          "driver_id": "isack-hadjar",
+          "driver": "Isack Hadjar",
+          "position": 21,
+          "laps": 20,
+          "points": 0
+        },
+        {
+          "driver_id": "fernando-alonso",
+          "driver": "Fernando Alonso",
+          "position": "DNF",
+          "laps": 15,
+          "points": 0
+        }
+      ],
+      "complete": true,
+      "total_entries": 22,
+      "excluded_entries": [],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/04408a53e8fa9d8fcb6e42fbdfeb23fd8a81ced2/src/data/seasons/2026/races/05-canada/sprint-race-results.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/04408a53e8fa9d8fcb6e42fbdfeb23fd8a81ced2/src/data/seasons/2026/races/05-canada/race.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1381023786"
+      ],
+      "source_revision": 1381023786,
+      "checked_at": "2026-11-05T17:07:03.249320+00:00",
+      "primary_fetched_at": "2026-11-05T17:08:26.854272+00:00",
+      "evidence": {
+        "primary_body": "out/raw/current-sprint-05-canada-0.body",
+        "metadata_body": "out/raw/current-meta-05-canada-0.body",
+        "wiki_body": "out/raw/current-wiki-4-0.body"
+      },
+      "snapshot_built_at": "2026-11-05T17:08:31.931644+00:00"
+    },
+    {
+      "title": "2026 British Grand Prix",
+      "session": "sprint",
+      "year": 2026,
+      "round": 9,
+      "date": "2026-07-04",
+      "winner": "Kimi Antonelli",
+      "podium": [
+        "Kimi Antonelli",
+        "Lewis Hamilton",
+        "Lando Norris"
+      ],
+      "participant_ids": [
+        "kimi-antonelli",
+        "lewis-hamilton",
+        "lando-norris",
+        "george-russell",
+        "charles-leclerc",
+        "max-verstappen",
+        "oscar-piastri",
+        "liam-lawson",
+        "isack-hadjar",
+        "arvid-lindblad",
+        "pierre-gasly",
+        "franco-colapinto",
+        "gabriel-bortoleto",
+        "oliver-bearman",
+        "nico-hulkenberg",
+        "esteban-ocon",
+        "carlos-sainz-jr",
+        "alexander-albon",
+        "valtteri-bottas",
+        "fernando-alonso",
+        "lance-stroll",
+        "sergio-perez"
+      ],
+      "classification": [
+        {
+          "driver_id": "kimi-antonelli",
+          "driver": "Kimi Antonelli",
+          "position": 1,
+          "laps": 17,
+          "points": 8.0
+        },
+        {
+          "driver_id": "lewis-hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 2,
+          "laps": 17,
+          "points": 7.0
+        },
+        {
+          "driver_id": "lando-norris",
+          "driver": "Lando Norris",
+          "position": 3,
+          "laps": 17,
+          "points": 6.0
+        },
+        {
+          "driver_id": "george-russell",
+          "driver": "George Russell",
+          "position": 4,
+          "laps": 17,
+          "points": 5.0
+        },
+        {
+          "driver_id": "charles-leclerc",
+          "driver": "Charles Leclerc",
+          "position": 5,
+          "laps": 17,
+          "points": 4.0
+        },
+        {
+          "driver_id": "max-verstappen",
+          "driver": "Max Verstappen",
+          "position": 6,
+          "laps": 17,
+          "points": 3.0
+        },
+        {
+          "driver_id": "oscar-piastri",
+          "driver": "Oscar Piastri",
+          "position": 7,
+          "laps": 17,
+          "points": 2.0
+        },
+        {
+          "driver_id": "liam-lawson",
+          "driver": "Liam Lawson",
+          "position": 8,
+          "laps": 17,
+          "points": 1.0
+        },
+        {
+          "driver_id": "isack-hadjar",
+          "driver": "Isack Hadjar",
+          "position": 9,
+          "laps": 17,
+          "points": 0
+        },
+        {
+          "driver_id": "arvid-lindblad",
+          "driver": "Arvid Lindblad",
+          "position": 10,
+          "laps": 17,
+          "points": 0
+        },
+        {
+          "driver_id": "pierre-gasly",
+          "driver": "Pierre Gasly",
+          "position": 11,
+          "laps": 17,
+          "points": 0
+        },
+        {
+          "driver_id": "franco-colapinto",
+          "driver": "Franco Colapinto",
+          "position": 12,
+          "laps": 17,
+          "points": 0
+        },
+        {
+          "driver_id": "gabriel-bortoleto",
+          "driver": "Gabriel Bortoleto",
+          "position": 13,
+          "laps": 17,
+          "points": 0
+        },
+        {
+          "driver_id": "oliver-bearman",
+          "driver": "Oliver Bearman",
+          "position": 14,
+          "laps": 17,
+          "points": 0
+        },
+        {
+          "driver_id": "nico-hulkenberg",
+          "driver": "Nico Hülkenberg",
+          "position": 15,
+          "laps": 17,
+          "points": 0
+        },
+        {
+          "driver_id": "esteban-ocon",
+          "driver": "Esteban Ocon",
+          "position": 16,
+          "laps": 17,
+          "points": 0
+        },
+        {
+          "driver_id": "carlos-sainz-jr",
+          "driver": "Carlos Sainz Jr.",
+          "position": 17,
+          "laps": 17,
+          "points": 0
+        },
+        {
+          "driver_id": "alexander-albon",
+          "driver": "Alexander Albon",
+          "position": 18,
+          "laps": 17,
+          "points": 0
+        },
+        {
+          "driver_id": "valtteri-bottas",
+          "driver": "Valtteri Bottas",
+          "position": 19,
+          "laps": 17,
+          "points": 0
+        },
+        {
+          "driver_id": "fernando-alonso",
+          "driver": "Fernando Alonso",
+          "position": 20,
+          "laps": 17,
+          "points": 0
+        },
+        {
+          "driver_id": "lance-stroll",
+          "driver": "Lance Stroll",
+          "position": 21,
+          "laps": 16,
+          "points": 0
+        },
+        {
+          "driver_id": "sergio-perez",
+          "driver": "Sergio Pérez",
+          "position": 22,
+          "laps": 16,
+          "points": 0
+        }
+      ],
+      "complete": true,
+      "total_entries": 22,
+      "excluded_entries": [],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/04408a53e8fa9d8fcb6e42fbdfeb23fd8a81ced2/src/data/seasons/2026/races/09-great-britain/sprint-race-results.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/04408a53e8fa9d8fcb6e42fbdfeb23fd8a81ced2/src/data/seasons/2026/races/09-great-britain/race.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1382692848"
+      ],
+      "source_revision": 1382692848,
+      "checked_at": "2026-11-05T17:07:05.360036+00:00",
+      "primary_fetched_at": "2026-11-05T17:08:28.073462+00:00",
+      "evidence": {
+        "primary_body": "out/raw/current-sprint-09-great-britain-0.body",
+        "metadata_body": "out/raw/current-meta-09-great-britain-0.body",
+        "wiki_body": "out/raw/current-wiki-8-0.body"
+      },
+      "snapshot_built_at": "2026-11-05T17:08:31.931644+00:00"
+    },
+    {
+      "title": "2026 Dutch Grand Prix",
+      "session": "sprint",
+      "year": 2026,
+      "round": 12,
+      "date": "2026-08-22",
+      "winner": "George Russell",
+      "podium": [
+        "George Russell",
+        "Charles Leclerc",
+        "Lando Norris"
+      ],
+      "participant_ids": [
+        "george-russell",
+        "charles-leclerc",
+        "lando-norris",
+        "kimi-antonelli",
+        "oscar-piastri",
+        "max-verstappen",
+        "lewis-hamilton",
+        "pierre-gasly",
+        "gabriel-bortoleto",
+        "arvid-lindblad",
+        "liam-lawson",
+        "franco-colapinto",
+        "yuki-tsunoda",
+        "esteban-ocon",
+        "oliver-bearman",
+        "alexander-albon",
+        "lance-stroll",
+        "fernando-alonso",
+        "valtteri-bottas",
+        "carlos-sainz-jr",
+        "sergio-perez",
+        "nico-hulkenberg"
+      ],
+      "classification": [
+        {
+          "driver_id": "george-russell",
+          "driver": "George Russell",
+          "position": 1,
+          "laps": 24,
+          "points": 8.0
+        },
+        {
+          "driver_id": "charles-leclerc",
+          "driver": "Charles Leclerc",
+          "position": 2,
+          "laps": 24,
+          "points": 7.0
+        },
+        {
+          "driver_id": "lando-norris",
+          "driver": "Lando Norris",
+          "position": 3,
+          "laps": 24,
+          "points": 6.0
+        },
+        {
+          "driver_id": "kimi-antonelli",
+          "driver": "Kimi Antonelli",
+          "position": 4,
+          "laps": 24,
+          "points": 5.0
+        },
+        {
+          "driver_id": "oscar-piastri",
+          "driver": "Oscar Piastri",
+          "position": 5,
+          "laps": 24,
+          "points": 4.0
+        },
+        {
+          "driver_id": "max-verstappen",
+          "driver": "Max Verstappen",
+          "position": 6,
+          "laps": 24,
+          "points": 3.0
+        },
+        {
+          "driver_id": "lewis-hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 7,
+          "laps": 24,
+          "points": 2.0
+        },
+        {
+          "driver_id": "pierre-gasly",
+          "driver": "Pierre Gasly",
+          "position": 8,
+          "laps": 24,
+          "points": 1.0
+        },
+        {
+          "driver_id": "gabriel-bortoleto",
+          "driver": "Gabriel Bortoleto",
+          "position": 9,
+          "laps": 24,
+          "points": 0
+        },
+        {
+          "driver_id": "arvid-lindblad",
+          "driver": "Arvid Lindblad",
+          "position": 10,
+          "laps": 24,
+          "points": 0
+        },
+        {
+          "driver_id": "liam-lawson",
+          "driver": "Liam Lawson",
+          "position": 11,
+          "laps": 24,
+          "points": 0
+        },
+        {
+          "driver_id": "franco-colapinto",
+          "driver": "Franco Colapinto",
+          "position": 12,
+          "laps": 24,
+          "points": 0
+        },
+        {
+          "driver_id": "yuki-tsunoda",
+          "driver": "Yuki Tsunoda",
+          "position": 13,
+          "laps": 24,
+          "points": 0
+        },
+        {
+          "driver_id": "esteban-ocon",
+          "driver": "Esteban Ocon",
+          "position": 14,
+          "laps": 24,
+          "points": 0
+        },
+        {
+          "driver_id": "oliver-bearman",
+          "driver": "Oliver Bearman",
+          "position": 15,
+          "laps": 24,
+          "points": 0
+        },
+        {
+          "driver_id": "alexander-albon",
+          "driver": "Alexander Albon",
+          "position": 16,
+          "laps": 24,
+          "points": 0
+        },
+        {
+          "driver_id": "lance-stroll",
+          "driver": "Lance Stroll",
+          "position": 17,
+          "laps": 24,
+          "points": 0
+        },
+        {
+          "driver_id": "fernando-alonso",
+          "driver": "Fernando Alonso",
+          "position": 18,
+          "laps": 24,
+          "points": 0
+        },
+        {
+          "driver_id": "valtteri-bottas",
+          "driver": "Valtteri Bottas",
+          "position": 19,
+          "laps": 23,
+          "points": 0
+        },
+        {
+          "driver_id": "carlos-sainz-jr",
+          "driver": "Carlos Sainz Jr.",
+          "position": 20,
+          "laps": 23,
+          "points": 0
+        },
+        {
+          "driver_id": "sergio-perez",
+          "driver": "Sergio Pérez",
+          "position": 21,
+          "laps": 21,
+          "points": 0
+        },
+        {
+          "driver_id": "nico-hulkenberg",
+          "driver": "Nico Hülkenberg",
+          "position": "NC",
+          "laps": 7,
+          "points": 0
+        }
+      ],
+      "complete": true,
+      "total_entries": 22,
+      "excluded_entries": [],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/04408a53e8fa9d8fcb6e42fbdfeb23fd8a81ced2/src/data/seasons/2026/races/12-netherlands/sprint-race-results.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/04408a53e8fa9d8fcb6e42fbdfeb23fd8a81ced2/src/data/seasons/2026/races/12-netherlands/race.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1381025083"
+      ],
+      "source_revision": 1381025083,
+      "checked_at": "2026-11-05T17:07:05.360036+00:00",
+      "primary_fetched_at": "2026-11-05T17:08:29.276019+00:00",
+      "evidence": {
+        "primary_body": "out/raw/current-sprint-12-netherlands-0.body",
+        "metadata_body": "out/raw/current-meta-12-netherlands-0.body",
+        "wiki_body": "out/raw/current-wiki-8-0.body"
+      },
+      "snapshot_built_at": "2026-11-05T17:08:31.931644+00:00"
+    },
+    {
+      "title": "2026 Singapore Grand Prix",
+      "session": "sprint",
+      "year": 2026,
+      "round": 17,
+      "date": "2026-10-10",
+      "winner": "Max Verstappen",
+      "podium": [
+        "Max Verstappen",
+        "Lewis Hamilton",
+        "Charles Leclerc"
+      ],
+      "participant_ids": [
+        "max-verstappen",
+        "lewis-hamilton",
+        "charles-leclerc",
+        "kimi-antonelli",
+        "liam-lawson",
+        "oliver-bearman",
+        "nico-hulkenberg",
+        "lando-norris",
+        "pierre-gasly",
+        "esteban-ocon",
+        "fernando-alonso",
+        "carlos-sainz-jr",
+        "arvid-lindblad",
+        "oscar-piastri",
+        "alexander-albon",
+        "gabriel-bortoleto",
+        "valtteri-bottas",
+        "isack-hadjar",
+        "franco-colapinto",
+        "george-russell",
+        "sergio-perez",
+        "lance-stroll"
+      ],
+      "classification": [
+        {
+          "driver_id": "max-verstappen",
+          "driver": "Max Verstappen",
+          "position": 1,
+          "laps": 20,
+          "points": 8.0
+        },
+        {
+          "driver_id": "lewis-hamilton",
+          "driver": "Lewis Hamilton",
+          "position": 2,
+          "laps": 20,
+          "points": 7.0
+        },
+        {
+          "driver_id": "charles-leclerc",
+          "driver": "Charles Leclerc",
+          "position": 3,
+          "laps": 20,
+          "points": 6.0
+        },
+        {
+          "driver_id": "kimi-antonelli",
+          "driver": "Kimi Antonelli",
+          "position": 4,
+          "laps": 20,
+          "points": 5.0
+        },
+        {
+          "driver_id": "liam-lawson",
+          "driver": "Liam Lawson",
+          "position": 5,
+          "laps": 20,
+          "points": 4.0
+        },
+        {
+          "driver_id": "oliver-bearman",
+          "driver": "Oliver Bearman",
+          "position": 6,
+          "laps": 20,
+          "points": 3.0
+        },
+        {
+          "driver_id": "nico-hulkenberg",
+          "driver": "Nico Hülkenberg",
+          "position": 7,
+          "laps": 20,
+          "points": 2.0
+        },
+        {
+          "driver_id": "lando-norris",
+          "driver": "Lando Norris",
+          "position": 8,
+          "laps": 20,
+          "points": 1.0
+        },
+        {
+          "driver_id": "pierre-gasly",
+          "driver": "Pierre Gasly",
+          "position": 9,
+          "laps": 20,
+          "points": 0
+        },
+        {
+          "driver_id": "esteban-ocon",
+          "driver": "Esteban Ocon",
+          "position": 10,
+          "laps": 20,
+          "points": 0
+        },
+        {
+          "driver_id": "fernando-alonso",
+          "driver": "Fernando Alonso",
+          "position": 11,
+          "laps": 20,
+          "points": 0
+        },
+        {
+          "driver_id": "carlos-sainz-jr",
+          "driver": "Carlos Sainz Jr.",
+          "position": 12,
+          "laps": 20,
+          "points": 0
+        },
+        {
+          "driver_id": "arvid-lindblad",
+          "driver": "Arvid Lindblad",
+          "position": 13,
+          "laps": 20,
+          "points": 0
+        },
+        {
+          "driver_id": "oscar-piastri",
+          "driver": "Oscar Piastri",
+          "position": 14,
+          "laps": 19,
+          "points": 0
+        },
+        {
+          "driver_id": "alexander-albon",
+          "driver": "Alexander Albon",
+          "position": "DNF",
+          "laps": 14,
+          "points": 0
+        },
+        {
+          "driver_id": "gabriel-bortoleto",
+          "driver": "Gabriel Bortoleto",
+          "position": "DNF",
+          "laps": 6,
+          "points": 0
+        },
+        {
+          "driver_id": "valtteri-bottas",
+          "driver": "Valtteri Bottas",
+          "position": "DNF",
+          "laps": 6,
+          "points": 0
+        },
+        {
+          "driver_id": "isack-hadjar",
+          "driver": "Isack Hadjar",
+          "position": "DNF",
+          "laps": 2,
+          "points": 0
+        },
+        {
+          "driver_id": "franco-colapinto",
+          "driver": "Franco Colapinto",
+          "position": "DNF",
+          "laps": 2,
+          "points": 0
+        },
+        {
+          "driver_id": "george-russell",
+          "driver": "George Russell",
+          "position": "DNF",
+          "laps": 1,
+          "points": 0
+        },
+        {
+          "driver_id": "sergio-perez",
+          "driver": "Sergio Pérez",
+          "position": "DNF",
+          "laps": 1,
+          "points": 0
+        },
+        {
+          "driver_id": "lance-stroll",
+          "driver": "Lance Stroll",
+          "position": "DNF",
+          "laps": 0,
+          "points": 0
+        }
+      ],
+      "complete": true,
+      "total_entries": 22,
+      "excluded_entries": [],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/04408a53e8fa9d8fcb6e42fbdfeb23fd8a81ced2/src/data/seasons/2026/races/17-singapore/sprint-race-results.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/04408a53e8fa9d8fcb6e42fbdfeb23fd8a81ced2/src/data/seasons/2026/races/17-singapore/race.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1383705927"
+      ],
+      "source_revision": 1383705927,
+      "checked_at": "2026-11-05T17:07:09.560393+00:00",
+      "primary_fetched_at": "2026-11-05T17:08:30.522367+00:00",
+      "evidence": {
+        "primary_body": "out/raw/current-sprint-17-singapore-0.body",
+        "metadata_body": "out/raw/current-meta-17-singapore-0.body",
+        "wiki_body": "out/raw/current-wiki-16-0.body"
+      },
+      "snapshot_built_at": "2026-11-05T17:08:31.931644+00:00"
+    }
+  ],
+  "excluded": [
+    {
+      "title": "2021 British Grand Prix",
+      "reason": "Sprint date missing or disagreement",
+      "primary": "",
+      "independent": null,
+      "fields": [
+        "id",
+        "round",
+        "date",
+        "grandPrixId",
+        "officialName",
+        "qualifyingFormat",
+        "circuitId",
+        "circuitLayoutId",
+        "circuitType",
+        "direction",
+        "courseLength",
+        "turns",
+        "laps",
+        "distance",
+        "sprintRaceLaps",
+        "sprintRaceDistance"
+      ]
+    },
+    {
+      "title": "2021 Italian Grand Prix",
+      "reason": "Sprint date missing or disagreement",
+      "primary": "",
+      "independent": null,
+      "fields": [
+        "id",
+        "round",
+        "date",
+        "grandPrixId",
+        "officialName",
+        "qualifyingFormat",
+        "circuitId",
+        "circuitLayoutId",
+        "circuitType",
+        "direction",
+        "courseLength",
+        "turns",
+        "laps",
+        "distance",
+        "sprintRaceLaps",
+        "sprintRaceDistance"
+      ]
+    },
+    {
+      "title": "2021 São Paulo Grand Prix",
+      "reason": "Sprint date missing or disagreement",
+      "primary": "",
+      "independent": null,
+      "fields": [
+        "id",
+        "round",
+        "date",
+        "grandPrixId",
+        "officialName",
+        "qualifyingFormat",
+        "circuitId",
+        "circuitLayoutId",
+        "circuitType",
+        "direction",
+        "courseLength",
+        "turns",
+        "laps",
+        "distance",
+        "sprintRaceLaps",
+        "sprintRaceDistance"
+      ]
+    },
+    {
+      "title": "2022 Emilia Romagna Grand Prix",
+      "reason": "Sprint date missing or disagreement",
+      "primary": "",
+      "independent": null,
+      "fields": [
+        "id",
+        "round",
+        "date",
+        "grandPrixId",
+        "officialName",
+        "qualifyingFormat",
+        "circuitId",
+        "circuitLayoutId",
+        "circuitType",
+        "direction",
+        "courseLength",
+        "turns",
+        "laps",
+        "distance",
+        "sprintRaceLaps",
+        "sprintRaceDistance"
+      ]
+    },
+    {
+      "title": "2022 Austrian Grand Prix",
+      "reason": "Sprint date missing or disagreement",
+      "primary": "",
+      "independent": null,
+      "fields": [
+        "id",
+        "round",
+        "date",
+        "grandPrixId",
+        "officialName",
+        "qualifyingFormat",
+        "circuitId",
+        "circuitLayoutId",
+        "circuitType",
+        "direction",
+        "courseLength",
+        "turns",
+        "laps",
+        "distance",
+        "sprintRaceLaps",
+        "sprintRaceDistance",
+        "sprintRaceScheduledLaps",
+        "sprintRaceScheduledDistance"
+      ]
+    },
+    {
+      "title": "2022 São Paulo Grand Prix",
+      "reason": "Sprint date missing or disagreement",
+      "primary": "",
+      "independent": null,
+      "fields": [
+        "id",
+        "round",
+        "date",
+        "grandPrixId",
+        "officialName",
+        "qualifyingFormat",
+        "circuitId",
+        "circuitLayoutId",
+        "circuitType",
+        "direction",
+        "courseLength",
+        "turns",
+        "laps",
+        "distance",
+        "sprintRaceLaps",
+        "sprintRaceDistance"
+      ]
+    },
+    {
+      "title": "2023 Azerbaijan Grand Prix",
+      "reason": "Sprint date missing or disagreement",
+      "primary": "",
+      "independent": "2023-04-29",
+      "fields": [
+        "id",
+        "round",
+        "date",
+        "grandPrixId",
+        "officialName",
+        "qualifyingFormat",
+        "sprintQualifyingFormat",
+        "circuitId",
+        "circuitLayoutId",
+        "circuitType",
+        "direction",
+        "courseLength",
+        "turns",
+        "laps",
+        "distance",
+        "sprintRaceLaps",
+        "sprintRaceDistance"
+      ]
+    },
+    {
+      "title": "2023 Austrian Grand Prix",
+      "reason": "Sprint date missing or disagreement",
+      "primary": "",
+      "independent": "2023-07-01",
+      "fields": [
+        "id",
+        "round",
+        "date",
+        "grandPrixId",
+        "officialName",
+        "qualifyingFormat",
+        "sprintQualifyingFormat",
+        "circuitId",
+        "circuitLayoutId",
+        "circuitType",
+        "direction",
+        "courseLength",
+        "turns",
+        "laps",
+        "distance",
+        "sprintRaceLaps",
+        "sprintRaceDistance"
+      ]
+    },
+    {
+      "title": "2023 Belgian Grand Prix",
+      "reason": "Sprint date missing or disagreement",
+      "primary": "",
+      "independent": "2023-07-29",
+      "fields": [
+        "id",
+        "round",
+        "date",
+        "grandPrixId",
+        "officialName",
+        "qualifyingFormat",
+        "sprintQualifyingFormat",
+        "circuitId",
+        "circuitLayoutId",
+        "circuitType",
+        "direction",
+        "courseLength",
+        "turns",
+        "laps",
+        "distance",
+        "sprintRaceLaps",
+        "sprintRaceDistance",
+        "sprintRaceScheduledLaps",
+        "sprintRaceScheduledDistance"
+      ]
+    },
+    {
+      "title": "2023 Qatar Grand Prix",
+      "reason": "Sprint date missing or disagreement",
+      "primary": "",
+      "independent": "2023-10-07",
+      "fields": [
+        "id",
+        "round",
+        "date",
+        "grandPrixId",
+        "officialName",
+        "qualifyingFormat",
+        "sprintQualifyingFormat",
+        "circuitId",
+        "circuitLayoutId",
+        "circuitType",
+        "direction",
+        "courseLength",
+        "turns",
+        "laps",
+        "distance",
+        "driversChampionshipDecider",
+        "sprintRaceLaps",
+        "sprintRaceDistance"
+      ]
+    },
+    {
+      "title": "2023 United States Grand Prix",
+      "reason": "Sprint date missing or disagreement",
+      "primary": "",
+      "independent": "2023-10-21",
+      "fields": [
+        "id",
+        "round",
+        "date",
+        "grandPrixId",
+        "officialName",
+        "qualifyingFormat",
+        "sprintQualifyingFormat",
+        "circuitId",
+        "circuitLayoutId",
+        "circuitType",
+        "direction",
+        "courseLength",
+        "turns",
+        "laps",
+        "distance",
+        "sprintRaceLaps",
+        "sprintRaceDistance"
+      ]
+    },
+    {
+      "title": "2023 São Paulo Grand Prix",
+      "reason": "Sprint date missing or disagreement",
+      "primary": "",
+      "independent": "2023-11-04",
+      "fields": [
+        "id",
+        "round",
+        "date",
+        "grandPrixId",
+        "officialName",
+        "qualifyingFormat",
+        "sprintQualifyingFormat",
+        "circuitId",
+        "circuitLayoutId",
+        "circuitType",
+        "direction",
+        "courseLength",
+        "turns",
+        "laps",
+        "distance",
+        "sprintRaceLaps",
+        "sprintRaceDistance"
+      ]
+    }
+  ],
+  "discovered_source_sessions": 24,
+  "identity_checked_at": "2026-11-05T15:37:50.730234+00:00",
+  "supplements": [
+    {
+      "kind": "2026 independently corroborated final results",
+      "commit": "04408a53e8fa9d8fcb6e42fbdfeb23fd8a81ced2",
+      "built_at": "2026-11-05T17:08:31.931644+00:00",
+      "records": 6,
+      "previous_records": 12,
+      "modifications": "Appended independently agreeing 2026 records; previous record dates and identities retained without asserting a fresh whole-archive check."
+    }
+  ],
+  "assembled_at": "2026-11-05T17:30:43.906884+00:00"
+}

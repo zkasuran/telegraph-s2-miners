@@ -1,0 +1,74 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/a91c6a13278f993e47e20a0a504171fb3c87f877/s2/zk-carr-lanes.yaml
+version: '1'
+kind: miner
+id: 732068
+slug: zk-carr-lanes
+protocol: generic
+name: ZK Chunghwa Post Precise Area Coverage
+description: Licensed domestic-express coverage from the actual carrier, with precise Boolean extraction, full districts/localities,
+  literal road/number rules, punctuation-safe enumeration, and compressed or named road sections.
+base_url: https://telegraph-s2-carr.margyn.workers.dev
+endpoints:
+- path: /serviceability
+  method: GET
+  description: 'Check Taiwan domestic-express published area coverage for Chunghwa Post (中華郵政). carrier must name
+    this carrier; domestic express (國內快捷) must be explicit for an exclusion. area is a three-digit district code,
+    an unambiguous Chinese city/county and district, a supported street/address, or an exact named locality. Full
+    districts include village, rural, lane, and subnumber addresses. Literal street and number rules preserve parity,
+    range bounds, comma-separated antecedents and section names. Compressed numeric section lists use only explicitly
+    enumerated values. Named sections are literal, such as 桃園市龍潭區中豐路高平段. Examples: 新北市林口區寶林路50號, 新北市汐止區汐平路1段94號,
+    彰化縣社頭鄉山腳路4段, 澎湖縣馬公市虎井里. Partial numeric/multi-alias localities, exception clauses, ambiguous coverage, date/holiday
+    or shipment constraints return 422 without a Boolean. Return serviceable Boolean, services, one-sentence summary,
+    original carrier evidence and retrieval time. Published product-specific coverage does not establish address
+    existence, a shipping lane, weight/dimensions or dangerous-goods acceptance. Preserve all user context and route
+    only the supported product.'
+input_schema:
+  properties:
+    area:
+      maxLength: 256
+      minLength: 1
+      type: string
+    carrier:
+      maxLength: 256
+      minLength: 1
+      type: string
+  required:
+  - carrier
+  - area
+  type: object
+output_schema:
+  properties:
+    area:
+      type: string
+    as_of:
+      type: string
+    carrier:
+      type: string
+    serviceable:
+      type: boolean
+    services:
+      items:
+        type: string
+      type: array
+    source:
+      type: object
+    summary:
+      type: string
+  required:
+  - carrier
+  - area
+  - serviceable
+  - services
+  - summary
+  - source
+  - as_of
+  type: object
+signal_mapping:
+  label_field: serviceable
+  reason_field: summary
+supported_intents:
+- CARRIER_SERVICEABILITY_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

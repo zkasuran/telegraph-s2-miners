@@ -1,0 +1,93 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/388a1a88b7b2f64478349dc73b05e4f884202cf2/s2/metricwire-live-shelf-price.yaml
+version: '1'
+kind: miner
+id: 1900999010
+slug: metricwire-live-shelf-price
+protocol: generic
+name: MetricWire Live Shelf Price
+description: 'The most recent recorded in-store shelf price for a product, read live from Open Prices (Open Food
+  Facts), Open Database Licence. A barcode filters prices directly; a product name is resolved to a barcode through
+  the Open Food Facts product search first, then priced. The price, its currency, the store, the place and the date
+  are reported. The answer says plainly when it is serving the latest available match rather than an exact product.
+  Answers the LIVE_SHELF_PRICE intent. No API key.
+
+  '
+base_url: https://telegraph-metric.margyn.workers.dev
+endpoints:
+- path: /shelf
+  method: GET
+  description: 'The most recent shelf price for a product by barcode (?code=3017620422003) or by name in ?question=.
+    Also accepts a category tag in ?category=.
+
+    '
+input_schema:
+  properties:
+    category:
+      description: An Open Food Facts category tag, for example en:chocolate-spreads.
+      type: string
+    code:
+      description: A product barcode, for example 3017620422003.
+      type: string
+    question:
+      description: 'The full natural-language question, verbatim, for example "What is the shelf price of Nutella?".
+        The miner reads a barcode or a product name from it.
+
+        '
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: ISO 8601 timestamp of the read.
+      type: string
+    city:
+      description: The city of the store, when known.
+      type: string
+    confidence:
+      description: 0.9 for a matched product, 0.6 for the latest available match.
+      type: number
+    country:
+      description: The country of the store, when known.
+      type: string
+    currency:
+      description: The currency of the price, for example EUR or USD.
+      type: string
+    date:
+      description: The date the price was recorded.
+      type: string
+    price:
+      description: The recorded shelf price.
+      type: number
+    product:
+      description: The product the price is for.
+      type: string
+    product_code:
+      description: The product barcode.
+      type: string
+    store:
+      description: The store where the price was recorded, when known.
+      type: string
+    summary:
+      description: One sentence with the price at several grains, the product, the store and the date.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- LIVE_SHELF_PRICE_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: code is a product barcode. Pass a product name as the question for a name match. Coverage follows Open
+    Prices, a crowdsourced open dataset, so a well-known product or barcode returns the best match.
+  param: code
+  property: length
+  value_num: 64
+  operator: lte
+docs:
+  documentation: https://telegraph-metric.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

@@ -1,0 +1,155 @@
+{
+ "worker": "telegraph-guard",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2025-06-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [
+  {
+   "name": "MINIMAX_API_KEY",
+   "type": "secret_text"
+  }
+ ],
+ "modules": [
+  {
+   "name": "api-health.js",
+   "bytes": 55641,
+   "sha256": "3ca46492f0bc2d0530e8a99df8e611ef3d886e60d5268fc1c95c387a8be8c104"
+  },
+  {
+   "name": "cisa-evidence.js",
+   "bytes": 6408,
+   "sha256": "5a8df75c3e5ea8e4235a73af82a1d7e9e7b5066281b2f4e7fa9af4a7fce03299"
+  },
+  {
+   "name": "component-scope.js",
+   "bytes": 3318,
+   "sha256": "cb52ccd3a00664eb396fa341010c7793e8e394d1faa5941920941b1eff49940a"
+  },
+  {
+   "name": "dns-freshness.js",
+   "bytes": 2881,
+   "sha256": "93330beb3a3930bae4f41a07eac402b2eec8ebf27278412a44afcc76f5b4c6de"
+  },
+  {
+   "name": "email-dmarc.js",
+   "bytes": 6227,
+   "sha256": "ea7c2da64b02a15b949a7da259bc2f7bd3246d0b7d68ca3e7a2410e81d31c24e"
+  },
+  {
+   "name": "email-evidence.js",
+   "bytes": 20947,
+   "sha256": "929e2084f7b10a0e7ffcc97f10d16e25616b75d7384ca6fc2d738705170f9c0d"
+  },
+  {
+   "name": "email-headers.js",
+   "bytes": 11954,
+   "sha256": "689799279a6ef43ee842cdb2de2467b72665a46e56f58cec56c2f573b51881ac"
+  },
+  {
+   "name": "email-policy.js",
+   "bytes": 4738,
+   "sha256": "081608e28e4f022566f69e49c68f2b18233032a680b7b85f6c81f44f2dfba1a7"
+  },
+  {
+   "name": "email-psl-data.js",
+   "bytes": 192408,
+   "sha256": "3d63664572479f8a92fb4b032e4520e2bb5b0bdb5283833c6592bd37f372a412"
+  },
+  {
+   "name": "email-request.js",
+   "bytes": 2659,
+   "sha256": "919b12a61799df826db018c5ad4bf6ee64a7bcecefef7ebd549cab8f63f94227"
+  },
+  {
+   "name": "eset-additional.js",
+   "bytes": 124541,
+   "sha256": "6be6e8c7c90e44b2c25aab7935d578ca47a75706c387cd2b3e58f4aff5a7bbc8"
+  },
+  {
+   "name": "eset-current.js",
+   "bytes": 33341,
+   "sha256": "df857263197a09ff01c3886c00f6edc5aa50a80f3fcb8d9658633581d5253fa7"
+  },
+  {
+   "name": "eset-evidence.js",
+   "bytes": 25604,
+   "sha256": "ef2b366b10892f2e0199664c538eee8ade8befa8d810c3fae94c06a607be6f7a"
+  },
+  {
+   "name": "eset-extended.js",
+   "bytes": 136173,
+   "sha256": "6f1ddedade8a172d8aa0f4fa832d9058da73417f75540fde366623996b83bfe1"
+  },
+  {
+   "name": "eset-operational.js",
+   "bytes": 20800,
+   "sha256": "b74051cda298dea02ed6367825efbf85decbdcc9411f5f11fd5aed1037b7b59a"
+  },
+  {
+   "name": "eset-vetted.js",
+   "bytes": 92498,
+   "sha256": "7da2b8ee5cd305d2df3c47a47021b1b6e865b6423d534e6fd01b49785e241051"
+  },
+  {
+   "name": "hash-evidence.js",
+   "bytes": 17755,
+   "sha256": "d20edc32a159e188d984dea53a780663202aa16b4bfc2467dca24a719a771671"
+  },
+  {
+   "name": "iana-special.js",
+   "bytes": 4821,
+   "sha256": "bf4d19aa0ed0fe765f81c2e6292a3004882c4dc0c567f57476e23bd953f7970d"
+  },
+  {
+   "name": "incident-history.js",
+   "bytes": 24521,
+   "sha256": "b7938e2f73a6e427985d800edcafc8c9d21d7090aee94180d9c2d0d5c7991bf4"
+  },
+  {
+   "name": "ip-reputation.js",
+   "bytes": 36235,
+   "sha256": "649956e849123ab8c0aac9aac6796a5f90f88459d91e17d6b981dbbd9a5f46fd"
+  },
+  {
+   "name": "json-evidence.js",
+   "bytes": 2866,
+   "sha256": "598dcc443cbb70133003fc5fac21b6b3b62b914aaa4997d8aa502e1a34ce9a5e"
+  },
+  {
+   "name": "mandiant-evidence.js",
+   "bytes": 19812,
+   "sha256": "941414f0bcc5bfcfb33a3a33b5b091bad1d3452ad541bc222df58e1c3b88756e"
+  },
+  {
+   "name": "microsoft-evidence.js",
+   "bytes": 13050,
+   "sha256": "45443a40e8759516a88664f325391957711dd04c623447d281f137044239d3f4"
+  },
+  {
+   "name": "openai-uptime.js",
+   "bytes": 11191,
+   "sha256": "702874357940976356d182a60fbdffd9dfd749b1e98f951fdda81086bf6442e1"
+  },
+  {
+   "name": "publisher-uptime.js",
+   "bytes": 10257,
+   "sha256": "a389e8613f008b6f19e38946553c079ff95f4bac8b17aea36eee759b14301dad"
+  },
+  {
+   "name": "uptime.js",
+   "bytes": 55709,
+   "sha256": "2068dec9620602d74fcc276a0accc666a2deddab5275685ed27a68266e4412cc"
+  },
+  {
+   "name": "url-safety.js",
+   "bytes": 51714,
+   "sha256": "6e32465b99c374c2eb9e5ad9e99d2b0a86dfd2ca43ccf1a1ecc3636af6813c2d"
+  },
+  {
+   "name": "worker.js",
+   "bytes": 57046,
+   "sha256": "128f431d7cb740241f3cd63b437aad3493d4189776ed740f2d7a2d8996f2442c"
+  }
+ ]
+}

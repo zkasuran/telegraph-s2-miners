@@ -1,0 +1,64 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/2df7406d132ab202abb6a77ddc9d301bb282ef3f/s2/zk-beacon-balance.yaml
+version: '1'
+kind: miner
+id: 793777
+slug: zk-beacon-balance
+protocol: generic
+name: VerifyWire Independently Verified Beacon Balance
+description: 'Ethereum mainnet beacon validator effective balance in gwei, read at a pinned finalized state root
+  and cross-checked between PublicNode and ChainSafe Lodestar. Reports the requested index, total balance separately,
+  status, slashed flag, state root, finalized slot and exact source URLs. Does not infer uptime or APR.
+
+  '
+base_url: https://telegraph-verify.margyn.workers.dev
+endpoints:
+- path: /beacon-validator
+  method: GET
+  description: 'Read the effective balance in gwei of the required Ethereum beacon validator index at a finalized
+    consensus state. Never substitute a fee-recipient address.
+
+    '
+input_schema:
+  properties:
+    validator_index:
+      maximum: 1000000000
+      minimum: 0
+      type: integer
+  required:
+  - validator_index
+  type: object
+output_schema:
+  properties:
+    effective_balance:
+      description: Effective balance in gwei, directly read from validator.effective_balance.
+      type: number
+    sources:
+      items:
+        type: string
+      type: array
+    state_root:
+      type: string
+    summary:
+      type: string
+    unit:
+      enum:
+      - gwei
+      type: string
+    validator_index:
+      type: integer
+  required:
+  - effective_balance
+  - validator_index
+  - unit
+  - state_root
+  - sources
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- VALIDATOR_PERFORMANCE_VERIFY_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

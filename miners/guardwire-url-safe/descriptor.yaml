@@ -1,0 +1,98 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/master/guardwire-url-safe.yaml
+version: '1'
+kind: miner
+id: 7353
+slug: guardwire-url-safe
+protocol: generic
+name: GuardWire URL Safety Check
+description: 'Whether a URL is safe to visit, read live at request time. It makes one manual-redirect GET to the
+  URL the caller names and returns a safety verdict with a 0 to 1 risk score, drawn from the transport checks that
+  can be made keylessly: whether the host answers, whether it is served over valid HTTPS and where it redirects.
+  It is honest about that scope. A malware or phishing verdict would need a blocklist feed and every keyless one
+  is either behind an Auth-Key now (abuse.ch) or non-commercial (OpenPhish, Shodan InternetDB), so this miner does
+  not claim one. Answers the URL_SAFE intent. No API key, the request is our own connection to a public address.
+  No port scanning, no path probing, only the single request to the URL named.
+
+  '
+base_url: https://telegraph-guard.margyn.workers.dev
+endpoints:
+- path: /url-safe
+  method: GET
+  description: 'Safety check for one URL, the URL as a query parameter (?url=https://example.com). Also accepts
+    a whole question in ?query=.
+
+    '
+input_schema:
+  properties:
+    question:
+      description: 'The full natural-language question, verbatim, for example "Is https://example.com safe to visit?".
+        The miner reads the URL from it, so passing the whole question works as well as naming the URL.
+
+        '
+      type: string
+    url:
+      description: Absolute URL to assess, for example https://example.com. A bare host works too.
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: ISO 8601 timestamp of the read.
+      type: string
+    checks:
+      description: States that the assessment is transport and reachability only, with no malware or phishing feed.
+      type: string
+    confidence:
+      description: 0.9 for valid HTTPS, 0.88 on a TLS failure, 0.85 over plain HTTP, 0.7 when unreachable.
+      type: number
+    https:
+      description: Whether the URL uses https.
+      type: boolean
+    reachable:
+      description: Whether the host answered a live request.
+      type: boolean
+    redirect_location:
+      description: The Location header when the response is a redirect.
+      type: string
+    risk:
+      description: Risk band in words, low, moderate or unknown.
+      type: string
+    risk_score:
+      description: 0 (safe) to 1 (unsafe), from valid HTTPS 0.1, plain HTTP 0.3, failed certificate 0.6.
+      type: number
+    safe:
+      description: Whether the URL is safe on the transport checks. Null when the host did not answer.
+      type: boolean
+    status_code:
+      description: HTTP status code of the immediate response.
+      type: integer
+    summary:
+      description: One sentence with the safety verdict, the risk score and the transport evidence, plus the scope.
+      type: string
+    tls_valid:
+      description: Whether an https handshake completed against a currently valid chain.
+      type: boolean
+    url:
+      description: The URL the answer refers to.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- URL_SAFE_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: url is an absolute http or https URL such as https://example.com. A bare host works too and https is
+    assumed. A whole question is accepted, the URL is read from it.
+  param: url
+  property: length
+  value_num: 2048
+  operator: lte
+docs:
+  documentation: https://telegraph-guard.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

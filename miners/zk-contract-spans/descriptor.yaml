@@ -1,0 +1,68 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/3d9c9999d77fa66f8b2f04ab2346482d476cfdde/s2/zk-contract-spans.yaml
+version: '1'
+kind: miner
+id: 731437
+slug: zk-contract-spans
+protocol: generic
+name: ZK Contract Literal Evidence Index
+description: 'Index supplied contractual text and bounded official FAR links into verbatim clauses, keyword-selected
+  candidate paragraphs and literal grammatical subject, statement and time spans. Returns Unclear because this index
+  does not resolve legal roles, incorporation, applicability or actual performance. Includes exact published source
+  dates, digests and fetch provenance for supported FAR links. No model-generated contract facts or compliance labels.
+
+  '
+base_url: https://telegraph-fact.margyn.workers.dev
+endpoints:
+- path: /contract-audit
+  method: GET
+  description: Literal evidence index for contract text or one bounded official FAR link; no legal compliance assessment.
+input_schema:
+  properties:
+    contract:
+      description: Supplied contract text or an Acquisition.gov FAR / eCFR title-48 section HTTPS link.
+      maxLength: 8000
+      type: string
+  required:
+  - contract
+  type: object
+output_schema:
+  properties:
+    clauses:
+      items:
+        type: object
+      type: array
+    obligations:
+      items:
+        type: object
+      type: array
+    summary:
+      type: string
+    verdict:
+      enum:
+      - Compliant
+      - Partially compliant
+      - Non-compliant
+      - Unclear
+      type: string
+  required:
+  - verdict
+  - obligations
+  - clauses
+  - summary
+  type: object
+signal_mapping:
+  label_field: verdict
+  reason_field: summary
+supported_intents:
+- CONTRACT_OBLIGATION_AUDIT_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: At most 8000 characters of supplied text or one supported official FAR link.
+  param: contract
+  property: length
+  value_num: 8000
+  operator: lte
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

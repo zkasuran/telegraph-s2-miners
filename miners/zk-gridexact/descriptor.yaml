@@ -1,0 +1,80 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/d0d68c6eaf1ebcc6a409bc5dfe47d84593f41e39/s2/zk-gridexact.yaml
+version: '1'
+kind: miner
+id: 714109
+slug: zk-gridexact
+protocol: generic
+name: ZK Exact CAISO Day-Ahead Prices
+description: Exact observed CAISO day-ahead USD/MWh prices for a requested operator node and UTC settlement hour,
+  with source and retrieval time; never estimates missing intervals.
+base_url: https://telegraph-s2-caisodam.margyn.workers.dev
+endpoints:
+- path: /price
+  method: GET
+  description: Fetch an exact California ISO day-ahead locational marginal price in USD per MWh. Supply node_or_zone
+    as NP15, SP15, ZP26 or an exact CAISO APnode identifier, and interval_start as an offset-aware RFC3339 timestamp
+    resolving to an exact UTC hour. Normalize local timezone representations without changing the instant. Missing
+    prices return HTTP 404, not an estimated or adjacent price. Only CAISO DAM is supported.
+input_schema:
+  additionalProperties: false
+  properties:
+    interval_start:
+      pattern: ^\d{4}-\d{2}-\d{2}T(?:[01]\d|2[0-3]):[0-5]\d:00(?:\.000)?(?:Z|[+-](?:[01]\d|2[0-3]):[0-5]\d)$
+      type: string
+    node_or_zone:
+      maxLength: 100
+      minLength: 2
+      type: string
+  required:
+  - node_or_zone
+  - interval_start
+  type: object
+output_schema:
+  properties:
+    as_of:
+      format: date-time
+      type: string
+    currency:
+      enum:
+      - USD
+      type: string
+    interval_start:
+      format: date-time
+      type: string
+    lmp_usd_per_mwh:
+      maximum: 20000
+      minimum: -2000
+      type: number
+    market:
+      enum:
+      - DAM
+      type: string
+    node_or_zone:
+      type: string
+    source:
+      format: uri
+      type: string
+    summary:
+      type: string
+  required:
+  - lmp_usd_per_mwh
+  - node_or_zone
+  - market
+  - interval_start
+  - currency
+  - summary
+  - source
+  - as_of
+  type: object
+signal_mapping:
+  label_field: lmp_usd_per_mwh
+  reason_field: summary
+supported_intents:
+- GRID_POWER_PRICE_GENERAL
+docs:
+  website: https://kardashevlabs.org/
+  documentation: https://www.dryos.ai/data/caiso/dam-lmp
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

@@ -1,0 +1,60 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/5db274b720d6e9b6b2db4ca919d57f58488b4e4d/s2/zk-dc-archive.yaml
+version: '1'
+kind: miner
+id: 71362
+slug: zk-dc-archive
+protocol: generic
+name: ZK Datacenter Historical Measurement Archive
+description: 'Source-backed historical measurements: Empa OCP server, Zenodo 11372221 Tables 1 and 5; AAU server-room
+  electrical channels, Zenodo 21262042 idle period 1 (58202 source timestamps, three channels). Requires explicit
+  archive/condition identification. Reports measured power in kW, with CPU temperatures only for Empa. AAU values
+  are channel measurements, not individual-server allocations or whole-facility totals; its timestamp timezone is
+  not established. No live power, PUE or calibration/pass-fail assurance. No model or private API is used by this
+  dedicated endpoint.'
+base_url: https://telegraph-tele.margyn.workers.dev
+endpoints:
+- path: /archive
+  method: GET
+  description: 'Read one published measurement. Examples: Empa OCP server; archive Zenodo 11372221; Table 5; FDC
+    100%. AAU server room; archive Zenodo 21262042; idle period 1; power channel 1; 2024-09-16 17:00:00. DOI/record-URL
+    aliases accepted. Unknown or conflicting selectors abstain. No live facility feed.'
+input_schema:
+  properties:
+    facility:
+      maxLength: 256
+      type: string
+  required:
+  - facility
+  type: object
+output_schema:
+  properties:
+    facility:
+      type: string
+    power_kw:
+      type: number
+    summary:
+      type: string
+    temperature_c:
+      type: number
+    verification_status:
+      type: string
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- DATACENTER_TELEMETRY_VERIFY_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: Single explicit historical condition, not live facility telemetry.
+  param: facility
+  property: length
+  value_num: 256
+  operator: lte
+docs:
+  website: https://zenodo.org/records/11372221
+  documentation: https://telegraph-tele.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

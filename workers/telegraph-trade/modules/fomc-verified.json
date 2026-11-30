@@ -1,0 +1,1229 @@
+{
+  "built_at": "2026-11-03T22:30:10.151775+00:00",
+  "scope": "Observed historical Federal Open Market Committee target-range decisions; not platform market settlements.",
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "attribution": "Board of Governors of the Federal Reserve System, U.S. government statements; English Wikipedia contributors, CC BY-SA 4.0. Ranges and changes extracted, cross-checked and reformatted. No endorsement.",
+  "secondary_source": "https://en.wikipedia.org/w/index.php?oldid=1375252111",
+  "records": [
+    {
+      "date": "2020-03-03",
+      "action": "cut",
+      "change_bps": -50,
+      "target_lower_percent": 1.0,
+      "target_upper_percent": 1.25,
+      "previous_date": "2019-10-30",
+      "previous_range_bps": [
+        150,
+        175
+      ],
+      "evidence": "the Federal Open Market Committee decided today to lower the target range for the federal funds rate by 1/2 percentage point, to 1 to 1-1/4 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200303a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20200303-0.body",
+      "primary_sha256": "c45ea7b33f67c3081938b08f493b63580dfb3abad51ae5b3b2339b021105c182",
+      "checked_at": "2026-11-03T22:28:53.240159+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|style=\"background:#FFB6B6\" |March 3, 2020\n|align=\"right\" style=\"background:#FFE153\" | 1%–1.25%\n|align=\"right\" style=\"background:#C5FAA0\" | 2.75%"
+    },
+    {
+      "date": "2020-03-15",
+      "action": "cut",
+      "change_bps": -100,
+      "target_lower_percent": 0.0,
+      "target_upper_percent": 0.25,
+      "previous_date": "2020-03-03",
+      "previous_range_bps": [
+        100,
+        125
+      ],
+      "evidence": "the Committee decided to lower the target range for the federal funds rate to 0 to 1/4 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200315a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20200315-0.body",
+      "primary_sha256": "5c9c389ac0e24a5cfbed3769abea957ccf29aae481d2cd419ae065503233ef78",
+      "checked_at": "2026-11-03T22:28:54.382404+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|style=\"background:#FFB6B6\" |March 15, 2020\n|align=\"right\" style=\"background:#FFE153\" | 0%–0.25%\n|align=\"right\" style=\"background:#FFE153\" | 0.25%"
+    },
+    {
+      "date": "2020-04-29",
+      "action": "hold",
+      "change_bps": 0,
+      "target_lower_percent": 0.0,
+      "target_upper_percent": 0.25,
+      "previous_date": "2020-03-15",
+      "previous_range_bps": [
+        0,
+        25
+      ],
+      "evidence": "the Committee decided to maintain the target range for the federal funds rate at 0 to 1/4 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200429a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20200429-0.body",
+      "primary_sha256": "69e56302f634bde4b7d51c1abc1f9a050a0311badb17653cea5857053b8b5ffc",
+      "checked_at": "2026-11-03T22:27:06.709873+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|April 29, 2020\n|align=\"right\" style=\"background:#C5FAA0\" | 0%–0.25%\n|align=\"right\" style=\"background:#C5FAA0\" | 0.25%"
+    },
+    {
+      "date": "2020-06-10",
+      "action": "hold",
+      "change_bps": 0,
+      "target_lower_percent": 0.0,
+      "target_upper_percent": 0.25,
+      "previous_date": "2020-04-29",
+      "previous_range_bps": [
+        0,
+        25
+      ],
+      "evidence": "the Committee decided to maintain the target range for the federal funds rate at 0 to 1/4 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200610a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20200610-0.body",
+      "primary_sha256": "2928cca97f9f4e6f642046de9cae1a2d3569848e57b021c28ac8ac1a031ca3a4",
+      "checked_at": "2026-11-03T22:27:07.861805+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|June 10, 2020\n|align=\"right\" style=\"background:#C5FAA0\" | 0%–0.25%\n|align=\"right\" style=\"background:#C5FAA0\" | 0.25%"
+    },
+    {
+      "date": "2020-07-29",
+      "action": "hold",
+      "change_bps": 0,
+      "target_lower_percent": 0.0,
+      "target_upper_percent": 0.25,
+      "previous_date": "2020-06-10",
+      "previous_range_bps": [
+        0,
+        25
+      ],
+      "evidence": "the Committee decided to maintain the target range for the federal funds rate at 0 to 1/4 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200729a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20200729-0.body",
+      "primary_sha256": "5f173441a166f06f9397eb0782e19269efffed800b9861098f37b9b87863b897",
+      "checked_at": "2026-11-03T22:27:09.017679+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|July 29, 2020\n|align=\"right\" style=\"background:#C5FAA0\" | 0%–0.25%\n|align=\"right\" style=\"background:#C5FAA0\" | 0.25%"
+    },
+    {
+      "date": "2020-09-16",
+      "action": "hold",
+      "change_bps": 0,
+      "target_lower_percent": 0.0,
+      "target_upper_percent": 0.25,
+      "previous_date": "2020-07-29",
+      "previous_range_bps": [
+        0,
+        25
+      ],
+      "evidence": "The Committee decided to keep the target range for the federal funds rate at 0 to 1/4 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20200916a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20200916-0.body",
+      "primary_sha256": "e1757934464151ac4403c60404374ea4f4a24950e8ed33897763c2f8d409f061",
+      "checked_at": "2026-11-03T22:27:11.245467+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|September 16, 2020\n|align=\"right\" style=\"background:#C5FAA0\" | 0%–0.25%\n|align=\"right\" style=\"background:#C5FAA0\" | 0.25%"
+    },
+    {
+      "date": "2020-11-05",
+      "action": "hold",
+      "change_bps": 0,
+      "target_lower_percent": 0.0,
+      "target_upper_percent": 0.25,
+      "previous_date": "2020-09-16",
+      "previous_range_bps": [
+        0,
+        25
+      ],
+      "evidence": "The Committee decided to keep the target range for the federal funds rate at 0 to 1/4 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20201105a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20201105-0.body",
+      "primary_sha256": "5f576ce5a61b05a51814bfc7e34d5151e941ce83a14a612a867808917572a94d",
+      "checked_at": "2026-11-03T22:27:12.371914+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|November 5, 2020\n|align=\"right\" style=\"background:#C5FAA0\" | 0%–0.25%\n|align=\"right\" style=\"background:#C5FAA0\" | 0.25%"
+    },
+    {
+      "date": "2021-01-27",
+      "action": "hold",
+      "change_bps": 0,
+      "target_lower_percent": 0.0,
+      "target_upper_percent": 0.25,
+      "previous_date": "2020-11-05",
+      "previous_range_bps": [
+        0,
+        25
+      ],
+      "evidence": "The Committee decided to keep the target range for the federal funds rate at 0 to 1/4 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210127a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20210127-0.body",
+      "primary_sha256": "c9c581733e37aacd9a82bbf4d614a2b39af70f4bc6c6a09e8926bde49ad2b42e",
+      "checked_at": "2026-11-03T22:28:56.659821+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|January 27, 2021\n| align=\"right\" style=\"background:#C5FAA0\" | 0%–0.25%\n| align=\"right\" style=\"background:#C5FAA0\" | 0.25%"
+    },
+    {
+      "date": "2021-03-17",
+      "action": "hold",
+      "change_bps": 0,
+      "target_lower_percent": 0.0,
+      "target_upper_percent": 0.25,
+      "previous_date": "2021-01-27",
+      "previous_range_bps": [
+        0,
+        25
+      ],
+      "evidence": "The Committee decided to keep the target range for the federal funds rate at 0 to 1/4 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210317a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20210317-0.body",
+      "primary_sha256": "235ddac963ba7ddd56369e05dbc9f5d4f186f826a0f64592f9b6ae2d08831de0",
+      "checked_at": "2026-11-03T22:28:57.769678+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|March 17, 2021\n|align=\"right\" style=\"background:#C5FAA0\" | 0%–0.25%\n|align=\"right\" style=\"background:#C5FAA0\" | 0.25%"
+    },
+    {
+      "date": "2021-04-28",
+      "action": "hold",
+      "change_bps": 0,
+      "target_lower_percent": 0.0,
+      "target_upper_percent": 0.25,
+      "previous_date": "2021-03-17",
+      "previous_range_bps": [
+        0,
+        25
+      ],
+      "evidence": "The Committee decided to keep the target range for the federal funds rate at 0 to 1/4 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210428a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20210428-0.body",
+      "primary_sha256": "1a7dec91a1ec28e0345a5d9877394a195d092ae2643c1b05d2ea48582a977db5",
+      "checked_at": "2026-11-03T22:28:58.903859+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|April 28, 2021\n|align=\"right\" style=\"background:#C5FAA0\" | 0%–0.25%\n|align=\"right\" style=\"background:#C5FAA0\" | 0.25%"
+    },
+    {
+      "date": "2021-06-16",
+      "action": "hold",
+      "change_bps": 0,
+      "target_lower_percent": 0.0,
+      "target_upper_percent": 0.25,
+      "previous_date": "2021-04-28",
+      "previous_range_bps": [
+        0,
+        25
+      ],
+      "evidence": "The Committee decided to keep the target range for the federal funds rate at 0 to 1/4 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210616a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20210616-0.body",
+      "primary_sha256": "7102d3c9e63babaf26f6f72f7bb034d04d38ab4e116c6943c56acb8d8ae3d8b7",
+      "checked_at": "2026-11-03T22:29:00.050758+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|June 16, 2021\n|align=\"right\" style=\"background:#C5FAA0\" | 0%–0.25%\n|align=\"right\" style=\"background:#C5FAA0\" | 0.25%"
+    },
+    {
+      "date": "2021-07-28",
+      "action": "hold",
+      "change_bps": 0,
+      "target_lower_percent": 0.0,
+      "target_upper_percent": 0.25,
+      "previous_date": "2021-06-16",
+      "previous_range_bps": [
+        0,
+        25
+      ],
+      "evidence": "The Committee decided to keep the target range for the federal funds rate at 0 to 1/4 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210728a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20210728-0.body",
+      "primary_sha256": "5fe88911ec6748562926753238783ca72d836151e1726db09c2701bbfb709768",
+      "checked_at": "2026-11-03T22:29:01.171068+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|July 28, 2021\n|align=\"right\" style=\"background:#C5FAA0\" | 0%–0.25%\n|align=\"right\" style=\"background:#C5FAA0\" | 0.25%"
+    },
+    {
+      "date": "2021-09-22",
+      "action": "hold",
+      "change_bps": 0,
+      "target_lower_percent": 0.0,
+      "target_upper_percent": 0.25,
+      "previous_date": "2021-07-28",
+      "previous_range_bps": [
+        0,
+        25
+      ],
+      "evidence": "The Committee decided to keep the target range for the federal funds rate at 0 to 1/4 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20210922a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20210922-0.body",
+      "primary_sha256": "20ea45c010633ab2ceac613c0fe422005b69a13f6c86c4664bb9c61f3931e80b",
+      "checked_at": "2026-11-03T22:29:02.274692+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|September 22, 2021\n|align=\"right\" style=\"background:#C5FAA0\" | 0%–0.25%\n|align=\"right\" style=\"background:#C5FAA0\" | 0.25%"
+    },
+    {
+      "date": "2021-11-03",
+      "action": "hold",
+      "change_bps": 0,
+      "target_lower_percent": 0.0,
+      "target_upper_percent": 0.25,
+      "previous_date": "2021-09-22",
+      "previous_range_bps": [
+        0,
+        25
+      ],
+      "evidence": "The Committee decided to keep the target range for the federal funds rate at 0 to 1/4 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20211103a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20211103-0.body",
+      "primary_sha256": "74f220571ad96a230eb13ce176956c00ac72b9bd06989c8a490e6ae254c9a2e4",
+      "checked_at": "2026-11-03T22:29:03.365436+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|November 3, 2021\n|align=\"right\" style=\"background:#C5FAA0\" | 0%–0.25%\n|align=\"right\" style=\"background:#C5FAA0\" | 0.25%"
+    },
+    {
+      "date": "2021-12-15",
+      "action": "hold",
+      "change_bps": 0,
+      "target_lower_percent": 0.0,
+      "target_upper_percent": 0.25,
+      "previous_date": "2021-11-03",
+      "previous_range_bps": [
+        0,
+        25
+      ],
+      "evidence": "the Committee decided to keep the target range for the federal funds rate at 0 to 1/4 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20211215a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20211215-0.body",
+      "primary_sha256": "caca35f603b352198def8738dff7538dc26b6db250843de0441c9649c4c89fae",
+      "checked_at": "2026-11-03T22:29:04.486069+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|December 15, 2021\n|align=\"right\" style=\"background:#C5FAA0\" | 0%–0.25%\n|align=\"right\" style=\"background:#C5FAA0\" | 0.25%"
+    },
+    {
+      "date": "2022-01-26",
+      "action": "hold",
+      "change_bps": 0,
+      "target_lower_percent": 0.0,
+      "target_upper_percent": 0.25,
+      "previous_date": "2021-12-15",
+      "previous_range_bps": [
+        0,
+        25
+      ],
+      "evidence": "the Committee decided to keep the target range for the federal funds rate at 0 to 1/4 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220126a.htm",
+        "https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json?startDate=2022-01-26&endDate=2022-01-27",
+        "https://www.newyorkfed.org/privacy/termsofuse"
+      ],
+      "primary_evidence": "out/raw/statement-2022-01-26-203605878314-0.body",
+      "primary_sha256": "3fd90d3ff04632d0fbfcf5aebe9c82a467707eaacc5e760290a0b8697d81a00e",
+      "checked_at": "2026-11-09T20:36:05.878348+00:00",
+      "secondary_source": "https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json?startDate=2022-01-26&endDate=2022-01-27",
+      "secondary_evidence": {
+        "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json?startDate=2022-01-26&endDate=2022-01-27",
+        "method": "GET",
+        "started_at": "2026-11-09T20:35:47.368706+00:00",
+        "status": 200,
+        "latency_seconds": 0.9873801950016059,
+        "headers": {
+          "Content-Type": "application/json;charset=utf-8",
+          "x-request-id": "UNK-6f2ff4cc-1a60-4857-8021-3bfd25f37628",
+          "strict-transport-security": "max-age=31536000; includeSubDomains",
+          "Access-Control-Expose-Headers": "Content-Disposition",
+          "x-xss-protection": "1; mode=block",
+          "Access-Control-Allow-Origin": "*",
+          "Access-Control-Allow-Methods": "OPTIONS,GET",
+          "x-frame-options": "SAMEORIGIN",
+          "Pragma": "no-cache",
+          "Access-Control-Allow-Headers": "Content-Type,Content-Disposition",
+          "Content-Encoding": "gzip",
+          "x-content-type-options": "nosniff",
+          "x-correlation-id": "256932b0-dc7d-11f1-b326-02ffddab1235",
+          "Content-Length": "205",
+          "Cache-Control": "no-store",
+          "Date": "Mon, 09 Nov 2026 20:35:48 GMT",
+          "Connection": "keep-alive",
+          "Vary": "Accept-Encoding"
+        },
+        "body": "out/raw/nyfed-confirmation-203547368673-0.body",
+        "sha256": "6f2c0b55783a5be01cd62c666dc72c566ffba7b951b4a22b86e94224231d69de"
+      },
+      "secondary_check_method": "Explicit NY Fed targetRateFrom/targetRateTo on the announcement day and following day; separately published operational record, not a second policy authority.",
+      "source_notices": [
+        {
+          "source": "https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json?startDate=2022-01-26&endDate=2022-01-27",
+          "terms_url": "https://www.newyorkfed.org/privacy/termsofuse",
+          "license": "FRBNY-Terms-of-Use",
+          "attribution": "© 2022 Federal Reserve Bank of New York. Content from the New York Fed subject to the Terms of Use at newyorkfed.org.",
+          "notice": "The federal-funds target-range fields published with EFFR reference-rate data are subject to the Terms of Use posted at newyorkfed.org. The New York Fed is not responsible for publication of these fields by zkasuran, does not sanction or endorse any particular republication, and has no liability for your use.",
+          "modification": "Only the named target-range endpoints are used for corroboration; the realized effective federal funds rate is not used. No NY Fed editorial text or unrelated reference-rate values are included.",
+          "affiliation": "zkasuran is not affiliated with the New York Fed. The New York Fed does not sanction, endorse, or recommend any products or services offered by zkasuran."
+        }
+      ]
+    },
+    {
+      "date": "2022-03-16",
+      "action": "raise",
+      "change_bps": 25,
+      "target_lower_percent": 0.25,
+      "target_upper_percent": 0.5,
+      "previous_date": "2022-01-26",
+      "previous_range_bps": [
+        0,
+        25
+      ],
+      "evidence": "the Committee decided to raise the target range for the federal funds rate to 1/4 to 1/2 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220316a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20220316-0.body",
+      "primary_sha256": "fcac0079cd25ef35d1a705eb39c5c62a483441e7d5dcdd8c0c7f1781098f8b65",
+      "checked_at": "2026-11-03T22:27:13.554952+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|March 16, 2022\n|align=\"right\" style=\"background:#CCEEFF\" | 0.25%–0.50%\n|align=\"right\" style=\"background:#CCEEFF\" | 0.50%"
+    },
+    {
+      "date": "2022-05-04",
+      "action": "raise",
+      "change_bps": 50,
+      "target_lower_percent": 0.75,
+      "target_upper_percent": 1.0,
+      "previous_date": "2022-03-16",
+      "previous_range_bps": [
+        25,
+        50
+      ],
+      "evidence": "the Committee decided to raise the target range for the federal funds rate to 3/4 to 1 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220504a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20220504-0.body",
+      "primary_sha256": "ba8ec49cd67f81206946151f6879cbd97168c4023ac668bd0eb869a0d5f8740d",
+      "checked_at": "2026-11-03T22:27:14.671259+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|May 4, 2022\n|align=\"right\" style=\"background:#CCEEFF\" | 0.75%–1.00%\n|align=\"right\" style=\"background:#CCEEFF\" | 1.00%"
+    },
+    {
+      "date": "2022-06-15",
+      "action": "raise",
+      "change_bps": 75,
+      "target_lower_percent": 1.5,
+      "target_upper_percent": 1.75,
+      "previous_date": "2022-05-04",
+      "previous_range_bps": [
+        75,
+        100
+      ],
+      "evidence": "the Committee decided to raise the target range for the federal funds rate to 1-1/2 to 1-3/4 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220615a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20220615-0.body",
+      "primary_sha256": "67c432daff118a0e1b70771300a2a75a8ba3d0f0a48edaa64bba82aba80515ae",
+      "checked_at": "2026-11-03T22:27:15.769970+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|June 15, 2022\n|align=\"right\" style=\"background:#CCEEFF\" | 1.50%–1.75%\n|align=\"right\" style=\"background:#CCEEFF\" | 1.75%"
+    },
+    {
+      "date": "2022-07-27",
+      "action": "raise",
+      "change_bps": 75,
+      "target_lower_percent": 2.25,
+      "target_upper_percent": 2.5,
+      "previous_date": "2022-06-15",
+      "previous_range_bps": [
+        150,
+        175
+      ],
+      "evidence": "the Committee decided to raise the target range for the federal funds rate to 2-1/4 to 2-1/2 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220727a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20220727-0.body",
+      "primary_sha256": "8b0959355e8b1de0d5bbe0cd4581b4d072be9786db1e50be50de47d467d407fa",
+      "checked_at": "2026-11-03T22:27:16.903142+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|July 27, 2022\n|align=\"right\" style=\"background:#CCEEFF\" | 2.25%–2.50%\n|align=\"right\" style=\"background:#CCEEFF\" | 2.50%"
+    },
+    {
+      "date": "2022-09-21",
+      "action": "raise",
+      "change_bps": 75,
+      "target_lower_percent": 3.0,
+      "target_upper_percent": 3.25,
+      "previous_date": "2022-07-27",
+      "previous_range_bps": [
+        225,
+        250
+      ],
+      "evidence": "the Committee decided to raise the target range for the federal funds rate to 3 to 3-1/4 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20220921a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20220921-0.body",
+      "primary_sha256": "82ef93abd877093c0a21422c8a57a9dca146b3edc900012fd60e07b5cc8e83b1",
+      "checked_at": "2026-11-03T22:27:18.013377+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|September 21, 2022\n|align=\"right\" style=\"background:#CCEEFF\" | 3.00%–3.25%\n|align=\"right\" style=\"background:#CCEEFF\" | 3.25%"
+    },
+    {
+      "date": "2022-11-02",
+      "action": "raise",
+      "change_bps": 75,
+      "target_lower_percent": 3.75,
+      "target_upper_percent": 4.0,
+      "previous_date": "2022-09-21",
+      "previous_range_bps": [
+        300,
+        325
+      ],
+      "evidence": "the Committee decided to raise the target range for the federal funds rate to 3-3/4 to 4 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20221102a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20221102-0.body",
+      "primary_sha256": "f51d5e6bdb2d78f149b334dada2cad5f9b4ec3972393826f16ff8fb8015d698e",
+      "checked_at": "2026-11-03T22:27:19.120320+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|November 2, 2022\n|align=\"right\" style=\"background:#CCEEFF\" | 3.75%–4.00%\n|align=\"right\" style=\"background:#CCEEFF\" | 4.00%"
+    },
+    {
+      "date": "2022-12-14",
+      "action": "raise",
+      "change_bps": 50,
+      "target_lower_percent": 4.25,
+      "target_upper_percent": 4.5,
+      "previous_date": "2022-11-02",
+      "previous_range_bps": [
+        375,
+        400
+      ],
+      "evidence": "the Committee decided to raise the target range for the federal funds rate to 4-1/4 to 4-1/2 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20221214a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20221214-0.body",
+      "primary_sha256": "9f69bd8819323537ce41241a3f117de14584a03695c967074b9efe66e21b577f",
+      "checked_at": "2026-11-03T22:27:20.222766+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|December 14, 2022\n|align=\"right\" style=\"background:#CCEEFF\" | 4.25%–4.50%\n|align=\"right\" style=\"background:#CCEEFF\" | 4.50%"
+    },
+    {
+      "date": "2023-02-01",
+      "action": "raise",
+      "change_bps": 25,
+      "target_lower_percent": 4.5,
+      "target_upper_percent": 4.75,
+      "previous_date": "2022-12-14",
+      "previous_range_bps": [
+        425,
+        450
+      ],
+      "evidence": "the Committee decided to raise the target range for the federal funds rate to 4-1/2 to 4-3/4 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230201a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20230201-0.body",
+      "primary_sha256": "5dd3501479bb4f2a1c83896ff3bd81247f0dc0f8aa6c92ca23c54af7cfafeaa6",
+      "checked_at": "2026-11-03T22:27:21.319759+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|February 1, 2023\n|align=\"right\" style=\"background:#CCEEFF\" | 4.50%–4.75%\n|align=\"right\" style=\"background:#CCEEFF\" | 4.75%"
+    },
+    {
+      "date": "2023-03-22",
+      "action": "raise",
+      "change_bps": 25,
+      "target_lower_percent": 4.75,
+      "target_upper_percent": 5.0,
+      "previous_date": "2023-02-01",
+      "previous_range_bps": [
+        450,
+        475
+      ],
+      "evidence": "the Committee decided to raise the target range for the federal funds rate to 4-3/4 to 5 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230322a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20230322-0.body",
+      "primary_sha256": "af7bb47db3aeb21720a9c944b1da35feb63f84663173360a4bac6dc968cbc10b",
+      "checked_at": "2026-11-03T22:27:22.466855+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|March 22, 2023\n|align=\"right\" style=\"background:#CCEEFF\" | 4.75%–5.00%\n|align=\"right\" style=\"background:#CCEEFF\" | 5.00%"
+    },
+    {
+      "date": "2023-05-03",
+      "action": "raise",
+      "change_bps": 25,
+      "target_lower_percent": 5.0,
+      "target_upper_percent": 5.25,
+      "previous_date": "2023-03-22",
+      "previous_range_bps": [
+        475,
+        500
+      ],
+      "evidence": "the Committee decided to raise the target range for the federal funds rate to 5 to 5-1/4 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230503a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20230503-0.body",
+      "primary_sha256": "d963e862bd65f6f236a4717bffa467f36849ea4d43608eece9ab17e6db0b0d39",
+      "checked_at": "2026-11-03T22:27:23.563892+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|May 3, 2023\n|align=\"right\" style=\"background:#CCEEFF\" | 5.00%–5.25%\n|align=\"right\" style=\"background:#CCEEFF\" | 5.25%"
+    },
+    {
+      "date": "2023-06-14",
+      "action": "hold",
+      "change_bps": 0,
+      "target_lower_percent": 5.0,
+      "target_upper_percent": 5.25,
+      "previous_date": "2023-05-03",
+      "previous_range_bps": [
+        500,
+        525
+      ],
+      "evidence": "the Committee decided to maintain the target range for the federal funds rate at 5 to 5-1/4 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230614a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20230614-0.body",
+      "primary_sha256": "1f166f6507f342699f0237c2e55d08db6f11e454b6a1a665e9a6f0ed8920611d",
+      "checked_at": "2026-11-03T22:27:24.711355+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|June 14, 2023\n|align=\"right\" style=\"background:#C5FAA0\" | 5.00%–5.25%\n|align=\"right\" style=\"background:#C5FAA0\" | 5.25%"
+    },
+    {
+      "date": "2023-07-26",
+      "action": "raise",
+      "change_bps": 25,
+      "target_lower_percent": 5.25,
+      "target_upper_percent": 5.5,
+      "previous_date": "2023-06-14",
+      "previous_range_bps": [
+        500,
+        525
+      ],
+      "evidence": "the Committee decided to raise the target range for the federal funds rate to 5-1/4 to 5-1/2 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230726a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20230726-0.body",
+      "primary_sha256": "d77dac8ecb7da452324ac61e0a551f7300625f182790b4ffd7d6da677f816730",
+      "checked_at": "2026-11-03T22:27:25.850022+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|July 26, 2023\n|align=\"right\" style=\"background:#CCEEFF\" | 5.25%–5.50%\n|align=\"right\" style=\"background:#CCEEFF\" | 5.50%"
+    },
+    {
+      "date": "2023-09-20",
+      "action": "hold",
+      "change_bps": 0,
+      "target_lower_percent": 5.25,
+      "target_upper_percent": 5.5,
+      "previous_date": "2023-07-26",
+      "previous_range_bps": [
+        525,
+        550
+      ],
+      "evidence": "the Committee decided to maintain the target range for the federal funds rate at 5-1/4 to 5-1/2 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20230920a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20230920-0.body",
+      "primary_sha256": "f2e7e248f45aba5309eb0ca2f7306c65170fb67686586ab450ec852eef0a734f",
+      "checked_at": "2026-11-03T22:27:26.983332+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|September 20, 2023\n|align=\"right\" style=\"background:#C5FAA0\" | 5.25%–5.50%\n|align=\"right\" style=\"background:#C5FAA0\" | 5.50%"
+    },
+    {
+      "date": "2023-11-01",
+      "action": "hold",
+      "change_bps": 0,
+      "target_lower_percent": 5.25,
+      "target_upper_percent": 5.5,
+      "previous_date": "2023-09-20",
+      "previous_range_bps": [
+        525,
+        550
+      ],
+      "evidence": "the Committee decided to maintain the target range for the federal funds rate at 5-1/4 to 5-1/2 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20231101a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20231101-0.body",
+      "primary_sha256": "e7f04cb731df5241e12d500065a70f922f1a5bc46f979843738b23706a98c9b8",
+      "checked_at": "2026-11-03T22:27:28.124802+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|November 1, 2023\n|align=\"right\" style=\"background:#C5FAA0\" | 5.25%–5.50%\n|align=\"right\" style=\"background:#C5FAA0\" | 5.50%"
+    },
+    {
+      "date": "2023-12-13",
+      "action": "hold",
+      "change_bps": 0,
+      "target_lower_percent": 5.25,
+      "target_upper_percent": 5.5,
+      "previous_date": "2023-11-01",
+      "previous_range_bps": [
+        525,
+        550
+      ],
+      "evidence": "the Committee decided to maintain the target range for the federal funds rate at 5-1/4 to 5-1/2 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20231213a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20231213-0.body",
+      "primary_sha256": "485501d4480882e1243f0ff680ce0264adfdf2f6c752c80042a04e2a2374be4e",
+      "checked_at": "2026-11-03T22:27:29.215952+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|December 13, 2023\n|align=\"right\" style=\"background:#C5FAA0\" | 5.25%–5.50%\n|align=\"right\" style=\"background:#C5FAA0\" | 5.50%"
+    },
+    {
+      "date": "2024-01-31",
+      "action": "hold",
+      "change_bps": 0,
+      "target_lower_percent": 5.25,
+      "target_upper_percent": 5.5,
+      "previous_date": "2023-12-13",
+      "previous_range_bps": [
+        525,
+        550
+      ],
+      "evidence": "the Committee decided to maintain the target range for the federal funds rate at 5-1/4 to 5-1/2 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240131a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20240131-0.body",
+      "primary_sha256": "244bdee77a8ad4aaaf4d371dc3c2d7c70bb8518924609fb277a8fd0929bfccf1",
+      "checked_at": "2026-11-03T22:27:30.348841+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|January 31, 2024\n|align=\"right\" style=\"background:#C5FAA0\" | 5.25%–5.50%\n|align=\"right\" style=\"background:#C5FAA0\" | 5.50%"
+    },
+    {
+      "date": "2024-03-20",
+      "action": "hold",
+      "change_bps": 0,
+      "target_lower_percent": 5.25,
+      "target_upper_percent": 5.5,
+      "previous_date": "2024-01-31",
+      "previous_range_bps": [
+        525,
+        550
+      ],
+      "evidence": "the Committee decided to maintain the target range for the federal funds rate at 5-1/4 to 5-1/2 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240320a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20240320-0.body",
+      "primary_sha256": "650d1398a42ee0c2d0f68ddc7ca5bd5b01d76244588fd368275d09868b28f44f",
+      "checked_at": "2026-11-03T22:27:31.452825+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|March 20, 2024\n|align=\"right\" style=\"background:#C5FAA0\" | 5.25%–5.50%\n|align=\"right\" style=\"background:#C5FAA0\" | 5.50%"
+    },
+    {
+      "date": "2024-05-01",
+      "action": "hold",
+      "change_bps": 0,
+      "target_lower_percent": 5.25,
+      "target_upper_percent": 5.5,
+      "previous_date": "2024-03-20",
+      "previous_range_bps": [
+        525,
+        550
+      ],
+      "evidence": "the Committee decided to maintain the target range for the federal funds rate at 5-1/4 to 5-1/2 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240501a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20240501-0.body",
+      "primary_sha256": "65ef03006743f682431c4b5c3adc846635a43961adfed37b968179912b49279e",
+      "checked_at": "2026-11-03T22:27:32.569345+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|May 1, 2024\n|align=\"right\" style=\"background:#C5FAA0\" | 5.25%–5.50%\n|align=\"right\" style=\"background:#C5FAA0\" | 5.50%"
+    },
+    {
+      "date": "2024-06-12",
+      "action": "hold",
+      "change_bps": 0,
+      "target_lower_percent": 5.25,
+      "target_upper_percent": 5.5,
+      "previous_date": "2024-05-01",
+      "previous_range_bps": [
+        525,
+        550
+      ],
+      "evidence": "the Committee decided to maintain the target range for the federal funds rate at 5-1/4 to 5-1/2 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240612a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20240612-0.body",
+      "primary_sha256": "b7b713c2470c0f6105bf2aa7150eee4ad41dde9c1e4720706785ea13f10b0257",
+      "checked_at": "2026-11-03T22:27:33.681554+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|June 12, 2024\n|align=\"right\" style=\"background:#C5FAA0\" | 5.25%–5.50%\n|align=\"right\" style=\"background:#C5FAA0\" | 5.50%"
+    },
+    {
+      "date": "2024-07-31",
+      "action": "hold",
+      "change_bps": 0,
+      "target_lower_percent": 5.25,
+      "target_upper_percent": 5.5,
+      "previous_date": "2024-06-12",
+      "previous_range_bps": [
+        525,
+        550
+      ],
+      "evidence": "the Committee decided to maintain the target range for the federal funds rate at 5-1/4 to 5-1/2 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240731a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20240731-0.body",
+      "primary_sha256": "73fa57ebacd078a4e8995b3142a3cd064f2a6a39e7a4f61a2932b57107ac9ed4",
+      "checked_at": "2026-11-03T22:27:34.807578+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|July 31, 2024\n|align=\"right\" style=\"background:#C5FAA0\" | 5.25%–5.50%\n|align=\"right\" style=\"background:#C5FAA0\" | 5.50%"
+    },
+    {
+      "date": "2024-09-18",
+      "action": "cut",
+      "change_bps": -50,
+      "target_lower_percent": 4.75,
+      "target_upper_percent": 5.0,
+      "previous_date": "2024-07-31",
+      "previous_range_bps": [
+        525,
+        550
+      ],
+      "evidence": "the Committee decided to lower the target range for the federal funds rate by 1/2 percentage point to 4-3/4 to 5 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20240918a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20240918-0.body",
+      "primary_sha256": "d3d52821acbaf4a7f0f94bbd1ad3b6039a72164b4c01d24ecbdfd33de33918cc",
+      "checked_at": "2026-11-03T22:23:54.886465+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|September 18, 2024\n|align=\"right\" style=\"background:#FFE153\" | 4.75%–5.00%\n|align=\"right\" style=\"background:#FFE153\" | 5.00%"
+    },
+    {
+      "date": "2024-11-07",
+      "action": "cut",
+      "change_bps": -25,
+      "target_lower_percent": 4.5,
+      "target_upper_percent": 4.75,
+      "previous_date": "2024-09-18",
+      "previous_range_bps": [
+        475,
+        500
+      ],
+      "evidence": "the Committee decided to lower the target range for the federal funds rate by 1/4 percentage point to 4-1/2 to 4-3/4 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20241107a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20241107-0.body",
+      "primary_sha256": "6ac45c2a566b79cbcc2a033aff0ec657dc2198ccf444f36225fc74a8dde644ab",
+      "checked_at": "2026-11-03T22:27:35.926883+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|November 7, 2024\n|align=\"right\" style=\"background:#FFE153\" | 4.50%–4.75%\n|align=\"right\" style=\"background:#FFE153\" | 4.75%"
+    },
+    {
+      "date": "2024-12-18",
+      "action": "cut",
+      "change_bps": -25,
+      "target_lower_percent": 4.25,
+      "target_upper_percent": 4.5,
+      "previous_date": "2024-11-07",
+      "previous_range_bps": [
+        450,
+        475
+      ],
+      "evidence": "the Committee decided to lower the target range for the federal funds rate by 1/4 percentage point to 4-1/4 to 4-1/2 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20241218a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20241218-0.body",
+      "primary_sha256": "7e8c87f166f95f278c927cf587c70398e9062ad1845b71a6b8a552fa51b55a08",
+      "checked_at": "2026-11-03T22:27:37.031719+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|December 18, 2024\n|align=\"right\" style=\"background:#FFE153\" | 4.25%–4.50%\n|align=\"right\" style=\"background:#FFE153\" | 4.50%"
+    },
+    {
+      "date": "2025-01-29",
+      "action": "hold",
+      "change_bps": 0,
+      "target_lower_percent": 4.25,
+      "target_upper_percent": 4.5,
+      "previous_date": "2024-12-18",
+      "previous_range_bps": [
+        425,
+        450
+      ],
+      "evidence": "the Committee decided to maintain the target range for the federal funds rate at 4-1/4 to 4-1/2 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250129a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20250129-0.body",
+      "primary_sha256": "2bd75e05e255910ed3a19065ba55554ef56e1d29c8e9babf5af3459e7841d63d",
+      "checked_at": "2026-11-03T22:27:38.145044+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|January 29, 2025\n|align=\"right\" style=\"background:#C5FAA0\" | 4.25%–4.50%\n|align=\"right\" style=\"background:#C5FAA0\" | 4.50%"
+    },
+    {
+      "date": "2025-03-19",
+      "action": "hold",
+      "change_bps": 0,
+      "target_lower_percent": 4.25,
+      "target_upper_percent": 4.5,
+      "previous_date": "2025-01-29",
+      "previous_range_bps": [
+        425,
+        450
+      ],
+      "evidence": "the Committee decided to maintain the target range for the federal funds rate at 4-1/4 to 4-1/2 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250319a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20250319-0.body",
+      "primary_sha256": "2f05d6f63b8ba32884be650645f2db96a9ce28f52eacf6fa5496de5eb0c1f071",
+      "checked_at": "2026-11-03T22:27:39.262936+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|March 19, 2025\n|align=\"right\" style=\"background:#C5FAA0\" | 4.25%–4.50%\n|align=\"right\" style=\"background:#C5FAA0\" | 4.50%"
+    },
+    {
+      "date": "2025-05-07",
+      "action": "hold",
+      "change_bps": 0,
+      "target_lower_percent": 4.25,
+      "target_upper_percent": 4.5,
+      "previous_date": "2025-03-19",
+      "previous_range_bps": [
+        425,
+        450
+      ],
+      "evidence": "the Committee decided to maintain the target range for the federal funds rate at 4-1/4 to 4-1/2 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250507a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20250507-0.body",
+      "primary_sha256": "949bf67be649c2e1eb82eab4057ae0405e8b858cd95c765b692f7a3674491bef",
+      "checked_at": "2026-11-03T22:27:40.365746+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|May 7, 2025\n|align=\"right\" style=\"background:#C5FAA0\" | 4.25%–4.50%\n|align=\"right\" style=\"background:#C5FAA0\" | 4.50%"
+    },
+    {
+      "date": "2025-06-18",
+      "action": "hold",
+      "change_bps": 0,
+      "target_lower_percent": 4.25,
+      "target_upper_percent": 4.5,
+      "previous_date": "2025-05-07",
+      "previous_range_bps": [
+        425,
+        450
+      ],
+      "evidence": "the Committee decided to maintain the target range for the federal funds rate at 4-1/4 to 4-1/2 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250618a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20250618-0.body",
+      "primary_sha256": "b9415f002e090d9bb127cabc78cdc00fa33aca7be55fde5e0c315cef3c3013a5",
+      "checked_at": "2026-11-03T22:27:41.468787+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|June 18, 2025\n|align=\"right\" style=\"background:#C5FAA0\" | 4.25%–4.50%\n|align=\"right\" style=\"background:#C5FAA0\" | 4.50%"
+    },
+    {
+      "date": "2025-07-30",
+      "action": "hold",
+      "change_bps": 0,
+      "target_lower_percent": 4.25,
+      "target_upper_percent": 4.5,
+      "previous_date": "2025-06-18",
+      "previous_range_bps": [
+        425,
+        450
+      ],
+      "evidence": "the Committee decided to maintain the target range for the federal funds rate at 4-1/4 to 4-1/2 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250730a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20250730-0.body",
+      "primary_sha256": "dd5e6fa4ab7d4716cd97ea29059a08e9b5366125b6e72873949550367a2a0dad",
+      "checked_at": "2026-11-03T22:27:42.582209+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|July 30, 2025\n|align=\"right\" style=\"background:#C5FAA0\" | 4.25%–4.50%\n|align=\"right\" style=\"background:#C5FAA0\" | 4.50%"
+    },
+    {
+      "date": "2025-09-17",
+      "action": "cut",
+      "change_bps": -25,
+      "target_lower_percent": 4.0,
+      "target_upper_percent": 4.25,
+      "previous_date": "2025-07-30",
+      "previous_range_bps": [
+        425,
+        450
+      ],
+      "evidence": "the Committee decided to lower the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20250917a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20250917-0.body",
+      "primary_sha256": "b0c7ea5e2d78261cacfceb80731cc1534826ed454bd0ff76ef0a4bb6c7d649ca",
+      "checked_at": "2026-11-03T22:27:43.728287+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|September 17, 2025\n|align=\"right\" style=\"background:#FFE153\" | 4.00%–4.25%\n|align=\"right\" style=\"background:#FFE153\" | 4.25%"
+    },
+    {
+      "date": "2025-10-29",
+      "action": "cut",
+      "change_bps": -25,
+      "target_lower_percent": 3.75,
+      "target_upper_percent": 4.0,
+      "previous_date": "2025-09-17",
+      "previous_range_bps": [
+        400,
+        425
+      ],
+      "evidence": "the Committee decided to lower the target range for the federal funds rate by 1/4 percentage point to 3-3/4 to 4 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251029a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20251029-0.body",
+      "primary_sha256": "66305fde7042168efea9e1fb5a2369fce4df7a566092800a2e4c043571107838",
+      "checked_at": "2026-11-03T22:27:44.819560+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|October 29, 2025\n|align=\"right\" style=\"background:#FFE153\" | 3.75%–4.00%\n|align=\"right\" style=\"background:#FFE153\" | 4.00%"
+    },
+    {
+      "date": "2025-12-10",
+      "action": "cut",
+      "change_bps": -25,
+      "target_lower_percent": 3.5,
+      "target_upper_percent": 3.75,
+      "previous_date": "2025-10-29",
+      "previous_range_bps": [
+        375,
+        400
+      ],
+      "evidence": "the Committee decided to lower the target range for the federal funds rate by 1/4 percentage point to 3-1/2 to 3-3/4 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20251210a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20251210-0.body",
+      "primary_sha256": "af4a99f3e041ea70ce86d046143ef50c48d1884e7a354be5a61acaed51b7f0a4",
+      "checked_at": "2026-11-03T22:27:45.945475+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|December 10, 2025\n|align=\"right\" style=\"background:#FFE153\" | 3.50%–3.75%\n|align=\"right\" style=\"background:#FFE153\" | 3.75%"
+    },
+    {
+      "date": "2026-01-28",
+      "action": "hold",
+      "change_bps": 0,
+      "target_lower_percent": 3.5,
+      "target_upper_percent": 3.75,
+      "previous_date": "2025-12-10",
+      "previous_range_bps": [
+        350,
+        375
+      ],
+      "evidence": "the Committee decided to maintain the target range for the federal funds rate at 3-1/2 to 3-3/4 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260128a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20260128-0.body",
+      "primary_sha256": "0d6e84fbc672a3fae88a68cf24c7ce5c698a9215e3d5480fb505b5bd586c583f",
+      "checked_at": "2026-11-03T22:27:47.051185+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|January 28, 2026\n|align=\"right\" style=\"background:#C5FAA0\" | 3.50%–3.75%\n|align=\"right\" style=\"background:#C5FAA0\" | 3.75%"
+    },
+    {
+      "date": "2026-03-18",
+      "action": "hold",
+      "change_bps": 0,
+      "target_lower_percent": 3.5,
+      "target_upper_percent": 3.75,
+      "previous_date": "2026-01-28",
+      "previous_range_bps": [
+        350,
+        375
+      ],
+      "evidence": "the Committee decided to maintain the target range for the federal funds rate at 3-1/2 to 3-3/4 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260318a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20260318-0.body",
+      "primary_sha256": "31e9d9b82929b15af82e477324a21c2da3f6c079522566cb0d10a93b38a75e4e",
+      "checked_at": "2026-11-03T22:27:48.179676+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|March 18, 2026\n|align=\"right\" style=\"background:#C5FAA0\" | 3.50%–3.75%\n|align=\"right\" style=\"background:#C5FAA0\" | 3.75%"
+    },
+    {
+      "date": "2026-04-29",
+      "action": "hold",
+      "change_bps": 0,
+      "target_lower_percent": 3.5,
+      "target_upper_percent": 3.75,
+      "previous_date": "2026-03-18",
+      "previous_range_bps": [
+        350,
+        375
+      ],
+      "evidence": "the Committee decided to maintain the target range for the federal funds rate at 3-1/2 to 3-3/4 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260429a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20260429-0.body",
+      "primary_sha256": "213e722c16ebb219eb68c5d358a8216f2c4185aa9beaee7612d2297f65cfbb6a",
+      "checked_at": "2026-11-03T22:27:49.286245+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|April 29, 2026\n|align=\"right\" style=\"background:#C5FAA0\" | 3.50%–3.75%\n|align=\"right\" style=\"background:#C5FAA0\" | 3.75%"
+    },
+    {
+      "date": "2026-06-17",
+      "action": "hold",
+      "change_bps": 0,
+      "target_lower_percent": 3.5,
+      "target_upper_percent": 3.75,
+      "previous_date": "2026-04-29",
+      "previous_range_bps": [
+        350,
+        375
+      ],
+      "evidence": "The Committee decided to maintain the target range for the federal funds rate at 3-1/2 to 3-3/4 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260617a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20260617-0.body",
+      "primary_sha256": "87d8fbfce836868818faeacdc5c3426195a227ef9137ae476f770a106c362cc4",
+      "checked_at": "2026-11-03T22:27:50.389376+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|June 17, 2026\n|align=\"right\" style=\"background:#C5FAA0\" | 3.50%–3.75%\n|align=\"right\" style=\"background:#C5FAA0\" | 3.75%"
+    },
+    {
+      "date": "2026-07-29",
+      "action": "hold",
+      "change_bps": 0,
+      "target_lower_percent": 3.5,
+      "target_upper_percent": 3.75,
+      "previous_date": "2026-06-17",
+      "previous_range_bps": [
+        350,
+        375
+      ],
+      "evidence": "The Committee decided to maintain the target range for the federal funds rate at 3-1/2 to 3-3/4 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260729a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20260729-0.body",
+      "primary_sha256": "b61210815754c68a6f8da275173f354ebe475e9e3635df9b79d0a6fe24cb3163",
+      "checked_at": "2026-11-03T22:27:51.495941+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|July 29, 2026\n|align=\"right\" style=\"background:#C5FAA0\" | 3.50%–3.75%\n|align=\"right\" style=\"background:#C5FAA0\" | 3.75%"
+    },
+    {
+      "date": "2026-09-16",
+      "action": "raise",
+      "change_bps": 25,
+      "target_lower_percent": 3.75,
+      "target_upper_percent": 4.0,
+      "previous_date": "2026-07-29",
+      "previous_range_bps": [
+        350,
+        375
+      ],
+      "evidence": "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 3-3/4 to 4 percent.",
+      "sources": [
+        "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+        "https://en.wikipedia.org/w/index.php?oldid=1375252111"
+      ],
+      "primary_evidence": "out/raw/fed-20260916-0.body",
+      "primary_sha256": "301cf7461e85d3350b2607c21560f005f925b96dab2d735e326eadba3dc1d2ae",
+      "checked_at": "2026-11-03T22:27:52.587229+00:00",
+      "secondary_revision": 1375252111,
+      "secondary_excerpt": "|September 16, 2026\n| align=\"right\" style=\"background:#CCEEFF\"|3.75%–4.00%\n| align=\"right\" style=\"background:#CCEEFF\"|4.00%"
+    }
+  ],
+  "excluded": [
+    {
+      "date": "2020-03-23",
+      "reason": "('No unique supported primary decision', '2020-03-23', [])"
+    },
+    {
+      "date": "2020-08-27",
+      "reason": "('No unique supported primary decision', '2020-08-27', [])"
+    }
+  ],
+  "amended_at": "2026-11-09T20:36:41.987396+00:00",
+  "amendment_scope": "One official 2022-01-26 unchanged target-range announcement added after NY Fed corroboration; 2022-03-16 preceding statement link corrected without changing either rate or change."
+}

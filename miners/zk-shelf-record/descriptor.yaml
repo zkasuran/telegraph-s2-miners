@@ -1,0 +1,66 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/2f79de672fd8d7ef267a7a6dc1f6f917f99e8a03/s2/zk-shelf-record.yaml
+version: '1'
+kind: miner
+id: 7310991
+slug: zk-shelf-record
+protocol: generic
+name: MetricWire Source-Linked Shelf Observations
+description: Dated Open Prices shelf observations with exact product and retailer constraints. Retrieves arbitrary
+  price records on demand or the latest matching barcode observation. Returns source-linked major-currency prices;
+  historical records are not represented as guaranteed current in-store quotes. Open Prices and Open Food Facts
+  contributors, Open Database Licence 1.0.
+base_url: https://telegraph-metric.margyn.workers.dev
+endpoints:
+- path: /shelf
+  method: GET
+  description: Exact dated shelf observation for product and retailer. product accepts a barcode, a specific product
+    name, or the literal form price record N for any positive Open Prices record ID. store is the requested retailer
+    name; never substitute a different retailer. A missing match is unavailable.
+input_schema:
+  properties:
+    product:
+      maxLength: 256
+      minLength: 1
+      type: string
+    store:
+      maxLength: 256
+      minLength: 1
+      type: string
+  required:
+  - product
+  - store
+  type: object
+output_schema:
+  properties:
+    currency:
+      type: string
+    date:
+      type: string
+    price:
+      description: Exact observed price in major currency units.
+      type: number
+    product:
+      type: string
+    record_id:
+      type: integer
+    source_url:
+      type: string
+    status:
+      type: string
+    store:
+      type: string
+    summary:
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- LIVE_SHELF_PRICE_GENERAL
+docs:
+  documentation: https://prices.openfoodfacts.org/api/docs
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

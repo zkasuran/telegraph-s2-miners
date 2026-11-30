@@ -1,0 +1,83 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/1ca750f801227de8920210ab8141acb7bd88e89c/s2/zk-sla-elapsed.yaml
+version: '1'
+kind: miner
+id: 781346
+slug: zk-sla-elapsed
+protocol: generic
+name: Source-Verified Whole-Day Availability Durations
+description: Keyless public monitoring availability for Google homepage, English Wikipedia homepage, Hacker News
+  homepage and the GitHub API root. Explicit elapsed durations in whole days, hours, minutes or seconds are normalized
+  to supported day periods. Results are published statistics or estimates from source-rounded daily incident minutes,
+  with dates, source revisions, precision and ODbL attribution. Ambiguous first-day allocations return bounds and
+  null uptime, never a guessed point. These single-monitor observations are not provider-wide availability or customer-contract
+  SLA compliance.
+base_url: https://telegraph-ship.margyn.workers.dev
+endpoints:
+- path: /sla-compliance
+  method: GET
+  description: Availability of an explicitly named monitored endpoint. Period is last N days (1 to 365), an equivalent
+    last/past integer hours/minutes/seconds divisible into whole days, or a single-unit ISO duration PnD/PnW/PTnH/PTnM/
+    PTnS with the same bound. No partial, fractional or mixed duration is supported. Existing last 24 hours and
+    last 7 days source-reported homepage statistics are preserved. GitHub API root uses daily incident records and
+    cannot measure dates before its monitoring start. Ambiguous precision returns numeric bounds with uptime_pct
+    null. No contractual target is inferred. Exact source and window dates accompany each measurement.
+input_schema:
+  properties:
+    period:
+      type: string
+    service:
+      enum:
+      - Google homepage
+      - English Wikipedia homepage
+      - Hacker News homepage
+      - GitHub API root
+      type: string
+  required:
+  - service
+  - period
+  type: object
+output_schema:
+  properties:
+    data_license:
+      type: string
+    period:
+      type: string
+    service:
+      type: string
+    source:
+      type: string
+    source_as_of:
+      type: string
+    summary:
+      type: string
+    uptime_pct:
+      maximum: 100
+      minimum: 0
+      type:
+      - number
+      - 'null'
+    uptime_pct_bounds:
+      items:
+        type: number
+      type: array
+  required:
+  - service
+  - period
+  - uptime_pct
+  - source
+  - source_as_of
+  - data_license
+  - summary
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: source
+supported_intents:
+- SLA_COMPLIANCE_GENERAL
+docs:
+  website: https://demo.upptime.js.org/
+  documentation: https://github.com/upptime/upptime
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

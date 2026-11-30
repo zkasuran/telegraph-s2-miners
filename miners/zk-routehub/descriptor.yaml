@@ -1,0 +1,149 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/e0822cd0e83592ca5d20bb414d254a4fb976e1dd/s2/zk-routehub.yaml
+version: '1'
+kind: miner
+id: 78469
+slug: zk-routehub
+protocol: generic
+name: RouteHub Verified Ethereum Routing
+description: 'Block-pinned execution quotes for exactly 1 ETH into Ethereum USDC. Retains Uniswap V2/V3/V4, Pancake
+  V3 and Sushi V2 routes and adds native ETH/USDT/USDC V4 paths with disjoint 0.05-ETH allocations. Gives bounded
+  highest gross output, complete pool/token flows and simpler cost alternatives. Pool fees and market impact included;
+  network gas excluded.
+
+  '
+base_url: https://telegraph-s2-routehub.margyn.workers.dev
+endpoints:
+- path: /route
+  method: GET
+  description: 'Sell exactly 1000000000000000000 wei ETH for Ethereum mainnet USDC; send pair=ETH/USDC. amount_out
+    is integer USDC base units, 1000000 per USDC. Quotes include pool fees and market impact, exclude network gas.
+    Compares fifteen direct pools, DAI/USDT paths and sparse 0.05-ETH split allocations, including native-ETH V4
+    USDT/USDC two-hop routes. The shared final V4 pool is used at most once in any candidate. Native V4 uses ETH
+    directly; only WETH-route shares wrap ETH 1:1. Gives complete selected-route flows and simpler output/cost alternatives;
+    extra-cost budgets are gross differences, not gas estimates. One HTTP batch contains two simulations; both must
+    use the same block. Bare /route and literal {pair} probes use the fixed canonical trade.
+
+    '
+input_schema:
+  additionalProperties: false
+  properties:
+    pair:
+      enum:
+      - ETH/USDC
+      maxLength: 32
+      type: string
+  required:
+  - pair
+  type: object
+output_schema:
+  allOf:
+  - else:
+      not:
+        required:
+        - amount_out
+    if:
+      properties:
+        status:
+          const: ok
+    then:
+      required:
+      - amount_out
+      - readings
+      - observed_at
+      - evidence_path
+  properties:
+    amount_out:
+      maximum: 100000000000
+      minimum: 100000000
+      type: integer
+    as_of:
+      type:
+      - string
+      - 'null'
+    error:
+      type: object
+    evidence_path:
+      type: string
+    observed_at:
+      type: string
+    readings:
+      properties:
+        amount_in_wei:
+          const: '1000000000000000000'
+        block_number:
+          minimum: 1
+          type: integer
+        chain_id:
+          const: 1
+        execution_frontier:
+          items:
+            type: object
+          minItems: 1
+          type: array
+        gas_comparison:
+          type: object
+        pair:
+          const: ETH/USDC
+        selected_route:
+          properties:
+            amount_out:
+              type: integer
+            legs:
+              items:
+                type: object
+              minItems: 1
+              type: array
+            route_id:
+              type: string
+          required:
+          - route_id
+          - amount_out
+          - legs
+          type: object
+      required:
+      - pair
+      - chain_id
+      - amount_in_wei
+      - block_number
+      - selected_route
+      - execution_frontier
+      - gas_comparison
+      type: object
+    source:
+      type:
+      - string
+      - 'null'
+    status:
+      enum:
+      - ok
+      - unavailable
+      type: string
+    summary:
+      type: string
+  required:
+  - status
+  - summary
+  - source
+  - as_of
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- OPTIMAL_EXECUTION_ROUTE_GENERAL
+limitations:
+- code: ACCOUNT_QUOTA
+  message: This miner conservatively caps node traffic at 200 calls per day.
+  property: rate
+  value_num: 200
+  window_seconds: 86400
+- code: MAX_PARAM_SIZE
+  message: Fixed ETH/USDC enum only, at most 32 bytes.
+  param: pair
+  property: size_bytes
+  value_bytes: 32
+  operator: lte
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

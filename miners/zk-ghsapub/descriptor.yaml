@@ -1,0 +1,58 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/29cfa2fd119c5b027c13ace36743673a401771f4/s2/zk-ghsapub.yaml
+version: '1'
+kind: miner
+id: 731970
+slug: zk-ghsapub
+protocol: generic
+name: CodeWire Reviewed Advisory Publication Lookup
+description: Source-backed review of one standalone published CVE or reviewed GHSA ID. The CVE-associated path verifies
+  a unique reciprocal alias and a published CVE Program record. The no-CVE GHSA path corroborates source descriptions,
+  title, CWE, severity and aliases through OSV and GitHub's public advisory repository, explicitly reporting absent
+  structured CVE aliases without inferring an alias from prose. Those two distributions share the same advisory
+  database and do not establish independent authorship. Count means one retrieved advisory identity, never confirmed
+  vulnerabilities in an installed system. No code scan, applicability analysis, harmonized patch recommendation
+  or model-generated advisory facts.
+base_url: https://telegraph-code.margyn.workers.dev
+endpoints:
+- path: /security-review
+  method: GET
+  description: Review exactly one standalone CVE or GHSA publication ID in target. Errors are HTTP 502 and are not
+    vulnerability totals. For no-CVE GHSAs, cross_check explicitly reports no CVE publication was checked. Do not
+    supply arbitrary code, prose, package pins or an installed asset.
+input_schema:
+  properties:
+    target:
+      maxLength: 64
+      pattern: ^(?:CVE-\d{4}-\d{4,19}|GHSA-[23456789cfghjmpqrvwx]{4}-[23456789cfghjmpqrvwx]{4}-[23456789cfghjmpqrvwx]{4})$
+      type: string
+  required:
+  - target
+  type: object
+output_schema:
+  properties:
+    cross_check:
+      description: CVE publication evidence or explicitly scoped no-CVE distribution corroboration.
+      type: object
+    issues:
+      type: array
+    summary:
+      type: string
+    verdict:
+      description: Applicability and exposure verification remain necessary.
+      enum:
+      - Needs changes
+      type: string
+    vulnerability_count:
+      description: One retrieved advisory identity; aliases count once, not an asset total.
+      type: integer
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: verdict
+  reason_field: summary
+supported_intents:
+- SECURITY_REVIEW_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

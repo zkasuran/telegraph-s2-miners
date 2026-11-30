@@ -1,0 +1,91 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/6385c04ca9587b32a8ddc1fb5c4750490afbfdb4/s2/zk-routeproof.yaml
+version: '1'
+kind: miner
+id: 78463
+slug: zk-routeproof
+protocol: generic
+name: RouteProof Ethereum Pool Quotes
+description: 'Keyless block-pinned quotes for selling exactly 1 ETH into USDC on Ethereum. Compares four direct
+  Uniswap V3 fee tiers through a single read-only RPC call. Reports the highest quoted USDC output, pool fees and
+  price impact with evidence that a second RPC can reproduce at the same block.
+
+  '
+base_url: https://telegraph-s2-routeproof.margyn.workers.dev
+endpoints:
+- path: /route
+  method: GET
+  description: 'Quote exactly 1000000000000000000 wei of ETH sold for Ethereum USDC. Send pair=ETH/USDC. Returns
+    amount_out in integer USDC base units, not dollars. ETH wraps 1:1 into WETH; the largest output among four direct
+    Uniswap V3 pools is selected before network gas. Unsupported pairs are explicitly unavailable.
+
+    '
+input_schema:
+  additionalProperties: false
+  properties:
+    pair:
+      default: ETH/USDC
+      enum:
+      - ETH/USDC
+      maxLength: 32
+      type: string
+  type: object
+output_schema:
+  properties:
+    amount_out:
+      description: USDC base units, 1000000 units per USDC.
+      maximum: 100000000000
+      minimum: 100000000
+      type: integer
+    as_of:
+      type:
+      - string
+      - 'null'
+    attribution:
+      type: string
+    confidence:
+      maximum: 1
+      minimum: 0
+      type: number
+    error:
+      type: object
+    observed_at:
+      type: string
+    readings:
+      type: object
+    source:
+      type:
+      - string
+      - 'null'
+    status:
+      enum:
+      - ok
+      - unavailable
+      type: string
+    summary:
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- OPTIMAL_EXECUTION_ROUTE_GENERAL
+limitations:
+- code: ACCOUNT_QUOTA
+  message: This miner declares a conservative node-wide cap of 200 requests per day.
+  property: rate
+  value_num: 200
+  window_seconds: 86400
+- code: MAX_PARAM_SIZE
+  message: Pair is the fixed canonical ETH/USDC enum, at most 32 bytes.
+  param: pair
+  property: size_bytes
+  value_bytes: 32
+  operator: lte
+docs:
+  website: https://telegraph-s2-routeproof.margyn.workers.dev/health
+  documentation: https://docs.uniswap.org/contracts/v3/reference/deployments/ethereum-deployments
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

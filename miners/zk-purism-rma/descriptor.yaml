@@ -1,0 +1,66 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/0ff8a554f736efcf29800bb494c059407450cfd6/s2/zk-purism-rma.yaml
+version: '1'
+kind: miner
+id: 78031
+slug: zk-purism-rma
+protocol: generic
+name: Purism Primary Return Policy Candidate
+description: 'Source-extracted Purism product return and refund policy only. The numeric value is the RMA-request
+  deadline measured from delivery, with shipment deadlines, fees and exclusions preserved. Other retailers are unsupported.
+  No scenario eligibility or independent corroboration is claimed. Policy text is attributed to Purism under CC
+  BY-SA 4.0. This candidate is not deployed or registered.
+
+  '
+base_url: https://telegraph-trip.margyn.workers.dev
+endpoints:
+- path: /retailer-return-policy
+  method: GET
+  description: 'Current primary Purism product Returns and Refunds document only. Supply retailer=Purism. Returns
+    422 without a days value for unsupported retailers, and 503 without a days value if the primary document cannot
+    be verified.
+
+    '
+input_schema:
+  properties:
+    retailer:
+      enum:
+      - Purism
+      maxLength: 256
+      type: string
+  required:
+  - retailer
+  type: object
+output_schema:
+  properties:
+    conditions:
+      items:
+        type: string
+      type: array
+    retailer:
+      type: string
+    return_window_days:
+      maximum: 3650
+      minimum: 0
+      type: integer
+    sources:
+      items:
+        type: string
+      type: array
+    verified:
+      type: boolean
+  required:
+  - retailer
+  - return_window_days
+  - conditions
+  - verified
+  - sources
+  type: object
+signal_mapping:
+  label_field: return_window_days
+  reason_field: scope
+supported_intents:
+- RETURN_POLICY_VERIFY_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

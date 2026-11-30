@@ -1,0 +1,108 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://gateway.pinata.cloud/ipfs/Qmdn3mCwVdP3sdHPDJ92zLwVpC8jNUM5Ycn1YKksMqGbYH
+version: '1'
+kind: miner
+id: 7334
+slug: netwire-url-scan
+protocol: generic
+name: NetWire URL Scan
+description: 'A keyless read-only safety and health read of a URL. It does one manual-redirect request to the address
+  the caller supplies and reports the status code, whether the URL is https, any redirect Location, the server and
+  content-type headers and whether the host resolved. It also checks the public crt.sh transparency logs for the
+  host as a light reputation signal. This is honest about its scope: it is a live reachability, TLS and redirect
+  scan, not a malware verdict, because every keyless blocklist feed needs an API key. No port scanning, no path
+  probing, only the single request to the address named.
+
+  '
+base_url: https://telegraph-net.margyn.workers.dev
+endpoints:
+- path: /url-scan
+  method: GET
+  description: 'Scan for one URL, the URL as a query parameter (?url=https://example.com). Also accepts a whole
+    question in ?query=.
+
+    '
+- path: /url-scan/{url}
+  method: GET
+  description: 'Same answer with the URL in the path. An unsubstituted template resolves to https://example.com
+    rather than erroring.
+
+    '
+input_schema:
+  properties:
+    question:
+      description: 'The full natural-language question, verbatim, for example "Is https://example.com up and safe?".
+        The miner reads the URL from it, so passing the whole question works as well as naming the URL.
+
+        '
+      type: string
+    url:
+      description: Absolute URL to scan, for example https://example.com. A bare host works too.
+      type: string
+  required:
+  - url
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: ISO 8601 timestamp of the read.
+      type: string
+    confidence:
+      description: 0.95 for a reachable URL, 0.9 when the host did not respond.
+      type: number
+    content_type:
+      description: Content-Type header of the response.
+      type: string
+    crt_sh_records:
+      description: Count of unexpired certificates for the host in the crt.sh transparency logs.
+      type: integer
+    final_url:
+      description: Redirect target when the response is a redirect, else the URL that answered.
+      type: string
+    host_resolves:
+      description: Whether the host resolved and a connection could be made.
+      type: boolean
+    https:
+      description: Whether the URL uses https.
+      type: boolean
+    reachable:
+      description: Whether the host responded to a live request.
+      type: boolean
+    redirect_location:
+      description: The Location header when the response is a redirect.
+      type: string
+    server:
+      description: Server header of the response.
+      type: string
+    status_code:
+      description: HTTP status code of the immediate response.
+      type: integer
+    summary:
+      description: One sentence on reachability, https, status and redirect, then a Readings block.
+      type: string
+    tls_valid:
+      description: Whether an https handshake completed against a currently valid chain.
+      type: boolean
+    url:
+      description: The URL the answer refers to.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- URL_SCAN_VERDICT
+limitations:
+- code: MAX_PARAM_VALUE
+  message: url is an absolute http or https URL such as https://example.com. A bare host works too and https is
+    assumed. A whole question is accepted, the URL is read from it.
+  param: url
+  property: length
+  value_num: 2048
+  operator: lte
+docs:
+  documentation: https://telegraph-net.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

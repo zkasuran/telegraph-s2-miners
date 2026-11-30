@@ -1,0 +1,20 @@
+# Digital Allocation Stock
+
+Registration `202611201`, slug `zkasuran-s2-digital-stock`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+
+## What it does
+
+Reads current primary inventory for the zkasuran controlled digital store. Returns available allocations after reservations with revision and observation time. This is digital allocation inventory, not physical stock or external retailer data. Serves SKU_IN_STOCK. Mission fit: Consumer Automation, Consumer Platform (listed intent).
+
+## How to run it
+
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-s2-hashprice.margyn.workers.dev/stock?location=London&merchant=Acme+Corporation&sku=1001" 2. Expect a JSON answer; the endpoint and parameters are in the descriptor. 3. Through Telegraph the node routes SKU_IN_STOCK questions to this miner (registration 202611201, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: SKU identifiers are at most 128 characters.
+
+## Evidence
+
+Registration 202611201 (zkasuran-s2-digital-stock) is active on the Telegraph devnode since 2026-11-20, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: SKU_IN_STOCK: rank 16, score 0, epoch 67. The node counts 1 requests served by this miner. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zkasuran-s2-digital-stock.
+
+## Where the code is
+
+The Worker that serves this miner is `telegraph-s2-hashprice`. Its bundled modules are in `../../workers/telegraph-s2-hashprice/`.
+`descriptor.yaml` in this folder is the node's record of the miner. The descriptor file the node registered is https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/73172f2c17f7e8a93c5718e2d8c57fdad52ad13a/s2/seven-miners/sku-in-stock.yaml.

@@ -1,0 +1,91 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/176941a6d477a144640992558eab12e2b680154a/s2/zk-docgraph.yaml
+version: '1'
+kind: miner
+id: 731419
+slug: zk-docgraph
+protocol: generic
+name: ZK DocGraph PDF and Structured Document Extraction
+description: 'Extract requested source values using Mozilla PDF.js text-layer decoding, a parsed HTML DOM and CSS
+  selectors, and source-authored JSON-LD graphs with local @id reference traversal. Accepts public document URLs
+  and inline HTML, JSON, JSON-LD or labelled text. No generative model or paid reader. Values include source locations
+  and an honest retrieval timestamp.
+
+  '
+base_url: https://telegraph-s2-docgraph.margyn.workers.dev
+endpoints:
+- path: /extract
+  method: POST
+  description: 'Supply content and fields in a JSON body. content is the complete original document or its public
+    HTTP(S) URL. fields names the requested properties, separated by commas. Text uses literal labels; JSON accepts
+    property paths and JSON pointers. HTML supports source metadata and css:selector@attribute. JSON-LD supports
+    ld:property or ld:node-id|property.path, following local @id references. Text-layer PDFs support pdf.Title,
+    pdf.Subject, pages, page.1 and literal fields in decoded text. No OCR of scanned images. Documents are limited
+    to 2 MiB and PDFs to 24 pages. All complete values appear in extracted_fields; brief includes only complete
+    pairs fitting the canonical 80-character limit, with omissions listed explicitly.
+
+    '
+input_schema:
+  properties:
+    content:
+      minLength: 1
+      type: string
+    fields:
+      minLength: 1
+      type: string
+  required:
+  - content
+  - fields
+  type: object
+output_schema:
+  properties:
+    as_of:
+      format: date-time
+      type: string
+    brief:
+      maxLength: 80
+      type: string
+    brief_omitted_fields:
+      type: array
+    content:
+      type: string
+    entities:
+      type: array
+    evidence:
+      type: array
+    extracted_fields:
+      type: object
+    method:
+      type: string
+    missing_fields:
+      type: array
+    multi_value_fields:
+      type: array
+    source:
+      type: string
+    summary:
+      type: string
+    title:
+      type: string
+    url:
+      type: string
+  required:
+  - title
+  - content
+  - url
+  - entities
+  - brief
+  - extracted_fields
+  - evidence
+  - source
+  - as_of
+  - summary
+  type: object
+signal_mapping:
+  label_field: brief
+  reason_field: summary
+supported_intents:
+- CONTENT_EXTRACTION_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

@@ -1,0 +1,76 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-factwire-miner/main/factwire-document-authenticity.yaml
+version: '1'
+kind: miner
+id: 7434
+slug: factwire-document-authenticity
+protocol: generic
+name: FactWire Document Authenticity
+description: 'Authenticity assessment for a described document, produced by a language model at request time. Send
+  the document or the whole question and the miner returns a verdict (likely authentic, likely forged, likely altered
+  or uncertain) with one or two sentences naming the deciding features, for example inconsistent fonts, mismatched
+  metadata or dates, an altered total, an invalid seal or a hash that does not match a published checksum, then
+  states that this is an assessment of the described features rather than a forensic certification. The answer is
+  produced with MiniMax under a commercial plan held by the operator, so this miner is not keyless. Serves the DOCUMENT_AUTHENTICITY
+  intent.
+
+  '
+base_url: https://telegraph-fact.margyn.workers.dev
+endpoints:
+- path: /document-authenticity
+  method: GET
+  description: 'Authenticity assessment for one described document, the document as a query parameter (?document=...).
+    Also accepts the whole question in ?question= or ?text=.
+
+    '
+input_schema:
+  properties:
+    document:
+      description: The document text or its described features to assess for authenticity.
+      type: string
+    question:
+      description: 'The full natural-language question, verbatim, for example ''Is this contract authentic given
+        the signature date predates the letterhead''. The miner reads the document from it, so passing the whole
+        question works as well as passing the document on its own.
+
+        '
+      type: string
+    text:
+      description: The document or passage to assess for authenticity.
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: Timestamp the answer was produced.
+      type: string
+    confidence:
+      description: 0.8 for a direct model read, lower when the answer is degraded.
+      type: number
+    summary:
+      description: The verdict followed by one or two sentences naming the deciding features, with a note that this
+        is not a forensic certification.
+      type: string
+    verdict:
+      description: The authenticity verdict, one of Likely authentic, Likely forged, Likely altered or Uncertain.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- DOCUMENT_AUTHENTICITY_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: document is the document text or its described features to assess. Passing the whole question verbatim
+    works too. A single document, not a batch.
+  param: document
+  property: length
+  value_num: 8000
+  operator: lte
+docs:
+  documentation: https://telegraph-fact.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

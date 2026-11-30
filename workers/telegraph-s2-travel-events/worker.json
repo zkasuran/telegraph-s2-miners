@@ -1,0 +1,15 @@
+{
+ "worker": "telegraph-s2-travel-events",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2026-11-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "worker.js",
+   "bytes": 1586856,
+   "sha256": "d8d631d07ea4c5128c64e76bcc530bccddc4d2a74e44637f53311af7d2f6a31b"
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/master/verifywire-crypto-yield-rate.yaml
+version: '1'
+kind: miner
+id: 7372
+slug: verifywire-crypto-yield-rate
+protocol: generic
+name: VerifyWire Crypto Yield Rate
+description: 'Supply and variable borrow APY of a DeFi lending pool, read on-chain from the Aave v3 Pool contract
+  over public RPC. getReserveData returns the current liquidity and borrow rates, which compound to the APY figures
+  Aave''s own interface shows. Answers the CRYPTO_YIELD_RATE intent for Aave v3 on Ethereum, Base, Arbitrum, Optimism
+  and Polygon. This is the pool rate and excludes reward-token incentives. No API key, nothing cached that can go
+  stale.
+
+  '
+base_url: https://telegraph-verify.margyn.workers.dev
+endpoints:
+- path: /yield
+  method: GET
+  description: 'Lending pool yield for one asset as query parameters (?chain=ethereum&asset=USDC). Also accepts
+    a whole question in ?question= or ?query=.
+
+    '
+input_schema:
+  properties:
+    asset:
+      description: Token symbol or address of the reserve to read.
+      type: string
+    chain:
+      description: Chain the pool is on, one of ethereum, base, arbitrum, optimism, polygon.
+      type: string
+    question:
+      description: 'The full natural-language question, verbatim, for example "What is the USDC supply APY on Aave
+        v3 on Base?". The miner reads the asset and chain from it, so passing the whole question works as well as
+        the structured fields.
+
+        '
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: ISO 8601 timestamp of the read.
+      type: string
+    asset:
+      description: The reserve asset the answer is for.
+      type: string
+    asset_address:
+      description: Token contract of the reserve.
+      type: string
+    chain:
+      description: Chain the answer is for.
+      type: string
+    confidence:
+      description: 0.97 for a direct on-chain read.
+      type: number
+    protocol:
+      description: Lending protocol, Aave v3.
+      type: string
+    summary:
+      description: One sentence with the supply APY and the variable borrow APY.
+      type: string
+    supply_apr_percent:
+      description: Supply APR before compounding, as a percentage.
+      type: number
+    supply_apy_percent:
+      description: Annualized supply APY as a percentage.
+      type: number
+    variable_borrow_apy_percent:
+      description: Annualized variable borrow APY as a percentage.
+      type: number
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- CRYPTO_YIELD_RATE_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: asset is a token symbol such as USDC, USDT, DAI or WETH (or a token address) that is listed as an Aave
+    v3 reserve. chain is one of ethereum, base, arbitrum, optimism, polygon and defaults to ethereum.
+  param: asset
+  property: length
+  value_num: 80
+  operator: lte
+docs:
+  documentation: https://telegraph-verify.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

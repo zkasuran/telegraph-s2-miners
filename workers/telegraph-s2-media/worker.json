@@ -1,0 +1,40 @@
+{
+ "worker": "telegraph-s2-media",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2025-06-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "a8d51b763bfe18106b1ff6d94a47834e60de78c5-c2pa.wasm",
+   "bytes": 9003876,
+   "sha256": "e6a3817fc7a4d5dddc66a26e9e21d5159bc73f60e95f27e76e249b3e70a37b95"
+  },
+  {
+   "name": "geometry.js",
+   "bytes": 1133,
+   "sha256": "1b265877d236f0b4020bab529acd4d984c0948b3cfe875c8feaa0a9d2f841c7a"
+  },
+  {
+   "name": "improvement.js",
+   "bytes": 4886,
+   "sha256": "bb26ac1565814c8a18068071af3c4721f3738ebf27286b56825f788e69a850cb"
+  },
+  {
+   "name": "ingredient-history.js",
+   "bytes": 2851,
+   "sha256": "67f93575f2aae9ce6507a7ff0b734555a03ecd616d38d023575aaeed6de26025"
+  },
+  {
+   "name": "nasa.js",
+   "bytes": 15082,
+   "sha256": "3e90685307e0486c2a2426ba4f5cd2baac9aa8842eed4bc0ad405a2adf8de7b0"
+  },
+  {
+   "name": "worker.js",
+   "bytes": 156559,
+   "sha256": "c828eb1a8514595609d308f8c9bc7d33a676505de2ebe5a6fee44d33d43e81f1"
+  }
+ ]
+}

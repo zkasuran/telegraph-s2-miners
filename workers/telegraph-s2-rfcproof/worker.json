@@ -1,0 +1,15 @@
+{
+ "worker": "telegraph-s2-rfcproof",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2026-11-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "worker.js",
+   "bytes": 1696675,
+   "sha256": "a7007faf6552035224369b7df6a817eb1d2039a8279b93f5d7e16579f8c0a0cf"
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/master/flightwire-flight-availability.yaml
+version: '1'
+kind: miner
+id: 7614
+slug: flightwire-flight-availability
+protocol: generic
+name: FlightWire Flight Availability
+description: 'Live flight activity, read at request time from adsb.lol ADS-B data. Give a flight by its number or
+  callsign, an aircraft by registration or ICAO hex or an airport and the miner reports what is airborne now: whether
+  the flight is in the air with its position, altitude, speed and heading or how many aircraft are active near the
+  airport. Scope is stated in every answer: this is live flight operations, not airline seat or fare availability,
+  which needs a GDS or reservation system and is not keyless. The data is adsb.lol under ODbL 1.0, which permits
+  commercial use with attribution, so this miner is keyless. Serves the FLIGHT_AVAILABILITY intent.
+
+  '
+base_url: https://telegraph-flight.margyn.workers.dev
+endpoints:
+- path: /flight-availability
+  method: GET
+  description: 'Live flight activity for a flight or an airport, the flight as a query parameter (?flight=UAL1)
+    or the airport (?airport=JFK). Also accepts a whole question in ?question=.
+
+    '
+input_schema:
+  properties:
+    airport:
+      description: An airport code such as JFK or LAX, for traffic nearby.
+      type: string
+    callsign:
+      description: An ADS-B callsign.
+      type: string
+    flight:
+      description: A flight number or callsign such as UAL1 or BA117.
+      type: string
+    hex:
+      description: An aircraft ICAO 24-bit hex code.
+      type: string
+    lat:
+      description: Latitude of a point to read traffic around, paired with lon.
+      type: string
+    lon:
+      description: Longitude of a point to read traffic around, paired with lat.
+      type: string
+    question:
+      description: The full question, verbatim, for example 'is BA117 flying' or 'how busy is JFK'. The miner reads
+        the flight or airport from it.
+      type: string
+    reg:
+      description: An aircraft registration such as N12345 or G-ABCD.
+      type: string
+  type: object
+output_schema:
+  properties:
+    airborne_nearby:
+      description: Number of aircraft airborne near the airport.
+      type: integer
+    airport:
+      description: The airport the answer refers to, when one was named.
+      type: string
+    altitude_ft:
+      description: Altitude of the named flight in feet, when airborne.
+      type: integer
+    as_of:
+      description: Timestamp the answer was produced.
+      type: string
+    confidence:
+      description: 0.9 to 0.95 for a direct live read, lower when degraded.
+      type: number
+    ground_speed_knots:
+      description: Ground speed of the named flight in knots.
+      type: integer
+    summary:
+      description: The live flight-activity finding, with the scope note.
+      type: string
+    target:
+      description: The flight, registration or aircraft the answer refers to.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- FLIGHT_AVAILABILITY_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: name a flight number such as UAL1, a registration or an airport such as JFK. A whole question is accepted
+    too.
+  param: question
+  property: length
+  value_num: 300
+  operator: lte
+docs:
+  documentation: https://telegraph-flight.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

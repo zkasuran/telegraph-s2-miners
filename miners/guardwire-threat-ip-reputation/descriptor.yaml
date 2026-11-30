@@ -1,0 +1,98 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/master/guardwire-threat-ip-reputation.yaml
+version: '1'
+kind: miner
+id: 7355
+slug: guardwire-threat-ip-reputation
+protocol: generic
+name: GuardWire Threat IP Reputation
+description: 'Whether an IP address has an adverse reputation, read live at request time. It checks the address
+  against the Spamhaus DROP and ASN-DROP lists, the netblocks and networks Spamhaus rates as hijacked or criminal-controlled,
+  then adds the network context an IP reputation question wants (the origin AS and operator, the BGP prefix and
+  the registry country) from Team Cymru IP-to-ASN over DNS. Absence from DROP is stated as that, not as a clean
+  bill of health. Answers the THREAT_IP_REPUTATION intent. No API key. The Spamhaus lists are free to use including
+  commercially with attribution, which travels in every answer.
+
+  '
+base_url: https://telegraph-guard.margyn.workers.dev
+endpoints:
+- path: /ip-reputation
+  method: GET
+  description: 'Reputation for one IP address, the address as a query parameter (?ip=8.8.8.8). Also accepts a whole
+    question in ?query=.
+
+    '
+input_schema:
+  properties:
+    ip:
+      description: The IP address to check, for example 8.8.8.8.
+      type: string
+    question:
+      description: 'The full natural-language question, verbatim, for example "Does 185.220.101.1 have a bad reputation?".
+        The miner reads the IP address from it.
+
+        '
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_name:
+      description: The operator name of the origin AS.
+      type: string
+    as_of:
+      description: ISO 8601 timestamp of the read.
+      type: string
+    asn:
+      description: The origin autonomous system number.
+      type: integer
+    bgp_prefix:
+      description: The BGP prefix the address is announced in.
+      type: string
+    confidence:
+      description: 0.95 for a listing, 0.85 for not listed, 0.4 when the lists were unavailable.
+      type: number
+    hostname:
+      description: The reverse-DNS name of the address, when it has one.
+      type: string
+    ip:
+      description: The IP address the answer refers to.
+      type: string
+    listed:
+      description: Whether the address is on a Spamhaus do-not-route list. Null when the lists were unavailable.
+      type: boolean
+    lists:
+      description: Which lists the address is on, with the netblock or ASN that matched.
+      type: array
+    registry_country:
+      description: The registry country code for the address.
+      type: string
+    risk:
+      description: Risk band in words, high when listed, low when not listed, none for a special-use address, unknown
+        when unavailable.
+      type: string
+    sbl_reference:
+      description: The Spamhaus Block List reference for a DROP match, when present.
+      type: string
+    summary:
+      description: One answer with the reputation verdict and the network context behind it.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- THREAT_IP_REPUTATION_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: ip is an IPv4 or IPv6 address such as 8.8.8.8. A whole question is accepted too, the address is read
+    from it.
+  param: ip
+  property: length
+  value_num: 64
+  operator: lte
+docs:
+  documentation: https://telegraph-guard.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

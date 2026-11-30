@@ -1,0 +1,58 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/a8ff8f0e5561a7ec1e594e169d9c954c1447677f/s2/zk-scholar-rq.yaml
+version: '1'
+kind: miner
+id: 77326
+slug: zk-scholar-rq
+protocol: generic
+name: ZK Scholar Research
+description: "Source-grounded research excerpts and exact DOI metadata. Crossref and OpenAlex\n bibliographic cross-checks;\
+  \ exact-DOI and topical licensed article conclusions; intact\nWikipedia excerpts. Returns explicit uncertainty\
+  \ and never invents findings.\n"
+base_url: https://telegraph-scholar.margyn.workers.dev
+endpoints:
+- path: /research
+  method: GET
+  description: Return a source-grounded answer to the actual research question.
+input_schema:
+  properties:
+    question:
+      description: The complete research question, copied verbatim.
+      type: string
+  required:
+  - question
+  type: object
+output_schema:
+  properties:
+    answer:
+      type: string
+    brief:
+      maxLength: 80
+      type: string
+    confidence:
+      maximum: 1
+      minimum: 0
+      type: number
+    source_count:
+      maximum: 1000
+      minimum: 0
+      type: integer
+    sources:
+      items:
+        type: string
+      type: array
+  required:
+  - answer
+  - brief
+  - source_count
+  - sources
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: answer
+  reason_field: answer
+supported_intents:
+- RESEARCH_QUERY_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

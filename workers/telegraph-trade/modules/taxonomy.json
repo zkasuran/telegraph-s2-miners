@@ -1,0 +1,4287 @@
+[
+  {
+    "provider": "stripe",
+    "code": "acss_debit",
+    "name": "acss_debit",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "affirm",
+    "name": "affirm",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "afterpay_clearpay",
+    "name": "afterpay_clearpay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "alipay",
+    "name": "alipay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "alma",
+    "name": "alma",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "amazon_pay",
+    "name": "amazon_pay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "au_becs_debit",
+    "name": "au_becs_debit",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "bacs_debit",
+    "name": "bacs_debit",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "bancontact",
+    "name": "bancontact",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "billie",
+    "name": "billie",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "bizum",
+    "name": "bizum",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "blik",
+    "name": "blik",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "boleto",
+    "name": "boleto",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "card",
+    "name": "card",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "card_present",
+    "name": "card_present",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "cashapp",
+    "name": "cashapp",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "crypto",
+    "name": "crypto",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "custom",
+    "name": "custom",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "customer_balance",
+    "name": "customer_balance",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "eps",
+    "name": "eps",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "fpx",
+    "name": "fpx",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "giropay",
+    "name": "giropay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "grabpay",
+    "name": "grabpay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "ideal",
+    "name": "ideal",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "interac_present",
+    "name": "interac_present",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "kakao_pay",
+    "name": "kakao_pay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "klarna",
+    "name": "klarna",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "konbini",
+    "name": "konbini",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "kr_card",
+    "name": "kr_card",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "link",
+    "name": "link",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "mb_way",
+    "name": "mb_way",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "mobilepay",
+    "name": "mobilepay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "multibanco",
+    "name": "multibanco",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "naver_pay",
+    "name": "naver_pay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "nz_bank_account",
+    "name": "nz_bank_account",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "oxxo",
+    "name": "oxxo",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "p24",
+    "name": "p24",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "pay_by_bank",
+    "name": "pay_by_bank",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "payco",
+    "name": "payco",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "paynow",
+    "name": "paynow",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "paypal",
+    "name": "paypal",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "paypay",
+    "name": "paypay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "payto",
+    "name": "payto",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "pix",
+    "name": "pix",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "promptpay",
+    "name": "promptpay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "revolut_pay",
+    "name": "revolut_pay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "samsung_pay",
+    "name": "samsung_pay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "satispay",
+    "name": "satispay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "scalapay",
+    "name": "scalapay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "sepa_debit",
+    "name": "sepa_debit",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "sequra",
+    "name": "sequra",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "sofort",
+    "name": "sofort",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "sunbit",
+    "name": "sunbit",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "swish",
+    "name": "swish",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "twint",
+    "name": "twint",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "upi",
+    "name": "upi",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "us_bank_account",
+    "name": "us_bank_account",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "wechat_pay",
+    "name": "wechat_pay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "zip",
+    "name": "zip",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "amex_express_checkout",
+    "name": "amex_express_checkout",
+    "kind": "card_wallet",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method_card_wallet/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "apple_pay",
+    "name": "apple_pay",
+    "kind": "card_wallet",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method_card_wallet/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "google_pay",
+    "name": "google_pay",
+    "kind": "card_wallet",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method_card_wallet/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "link",
+    "name": "link",
+    "kind": "card_wallet",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method_card_wallet/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "masterpass",
+    "name": "masterpass",
+    "kind": "card_wallet",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method_card_wallet/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "samsung_pay",
+    "name": "samsung_pay",
+    "kind": "card_wallet",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method_card_wallet/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "stripe",
+    "code": "visa_checkout",
+    "name": "visa_checkout",
+    "kind": "card_wallet",
+    "source_url": "https://raw.githubusercontent.com/stripe/openapi/3376b56a42f68e2b0a8ba5e9aad7cd4cbe8d2ae2/openapi/spec3.json",
+    "pointer": "/components/schemas/payment_method_card_wallet/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "ach",
+    "name": "ACH Direct Debit",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/0",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "adyen_test_voucher",
+    "name": "Adyen Voucher",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/1",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "afterpay_default",
+    "name": "AfterPay Invoice",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/2",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "afterpay_directdebit",
+    "name": "AfterPay DirectDebit",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/3",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "afterpaytouch",
+    "name": "Afterpay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/4",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "scheme",
+    "name": "Cards",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/5",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "alipay",
+    "name": "AliPay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/6",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "alipay_hk",
+    "name": "AliPay HK",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/7",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "alipay_wap",
+    "name": "AliPay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/8",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "androidpay",
+    "name": "Android Pay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/9",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "applepay",
+    "name": "Apple Pay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/10",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "asiapay",
+    "name": "Credit Card via AsiaPay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/11",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "asiapay_unionpay",
+    "name": "China UnionPay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/12",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "babygiftcard",
+    "name": "Baby Gift Card",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/13",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "baloto",
+    "name": "Baloto",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/14",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "bancnet",
+    "name": "BancNet",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/15",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "bankTransfer_BG",
+    "name": "Bank Transfer (BG)",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/16",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "bankTransfer_CH",
+    "name": "Bank Transfer (CH)",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/17",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "bankTransfer_DE",
+    "name": "Bank Transfer (DE)",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/18",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "bankTransfer_FI",
+    "name": "Bank Transfer (FI)",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/19",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "bankTransfer_GB",
+    "name": "Bank Transfer (GB)",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/20",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "bankTransfer_HU",
+    "name": "Bank Transfer (HU)",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/21",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "bankTransfer_IBAN",
+    "name": "SEPA Bank Transfer",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/22",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "bankTransfer_IE",
+    "name": "Bank Transfer (IE)",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/23",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "bankTransfer_MX_linked",
+    "name": "Electronic Bank Transfer (MX)",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/24",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "bankTransfer_MX_offline",
+    "name": "Bank Transfer (MX)",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/25",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "bankTransfer_NL",
+    "name": "Bank Transfer (NL)",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/26",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "bankTransfer_PL",
+    "name": "Bank Transfer (PL)",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/27",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "bankTransfer_SE",
+    "name": "Bank Transfer (SE)",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/28",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "bankTransfer_US",
+    "name": "Bank Transfer (US)",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/29",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "bcmc_mobile",
+    "name": "Payconiq by Bancontact",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/30",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "bijcadeaucard",
+    "name": "Bijenkorf Cadeaucard",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/31",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "bill99",
+    "name": "99Bill",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/32",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "billdesk_online",
+    "name": "Online Banking India",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/33",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "billdesk_upi",
+    "name": "UPI",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/34",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "billdesk_wallet",
+    "name": "Wallets India",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/35",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "blik",
+    "name": "Blik",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/36",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "bloemengiftcard",
+    "name": "Bloemen Giftcard",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/37",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "boekenbon",
+    "name": "Boekenbon Giftcard",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/38",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "boleto",
+    "name": "Boleto",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/39",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "boletobancario_santander",
+    "name": "Boleto Bancario",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/40",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "bradesco",
+    "name": "Bradesco",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/41",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "cashticket",
+    "name": "Cash-Ticket",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/42",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "cashu",
+    "name": "CashU",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/43",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "ccavenue",
+    "name": "CCAvenue",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/44",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "cellulant",
+    "name": "Mula Checkout",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/45",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "chasingiftcard",
+    "name": "Chasin Giftcard",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/46",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "clearpay",
+    "name": "Clearpay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/47",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "clickandbuy",
+    "name": "ClickandBuy",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/48",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "cofinoga_3xcb",
+    "name": "Paiement en 3 fois par Cartes Bancaires",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/49",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "costesgiftcard",
+    "name": "Costes Giftcard",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/50",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "custom_settlement",
+    "name": "custom_settlement",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/51",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "dana",
+    "name": "DANA",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/52",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "dineromail",
+    "name": "DineroMail",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/53",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "directEbanking",
+    "name": "Online bank transfer.",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/54",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "directdebit_BR_bancodobrasil",
+    "name": "Direct Debit Brazil - Banco do Brazil",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/55",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "directdebit_BR_bradesco",
+    "name": "Direct Debit Brazil - Bradesco",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/56",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "directdebit_BR_caixa",
+    "name": "Direct Debit Brazil - Caixa Economica Federal",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/57",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "directdebit_BR_hsbc",
+    "name": "Direct Debit Brazil - HSBC",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/58",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "directdebit_BR_itau",
+    "name": "Direct Debit Brazil - Itau",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/59",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "directdebit_BR_santander",
+    "name": "Direct Debit Brazil - Santander",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/60",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "directdebit_GB",
+    "name": "BACS Direct Debit",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/61",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "doku_alfamart",
+    "name": "Alfamart",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/62",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "doku_bca_va",
+    "name": "BCA Bank Transfer",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/63",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "doku_bni_va",
+    "name": "BNI VA",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/64",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "doku_bri_va",
+    "name": "BRI VA",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/65",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "doku_cimb_va",
+    "name": "CIMB VA",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/66",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "doku_danamon_va",
+    "name": "Danamon VA",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/67",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "doku_indomaret",
+    "name": "Indomaret",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/68",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "doku_mandiri_va",
+    "name": "Mandiri VA",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/69",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "doku_ovo",
+    "name": "OVO",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/70",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "doku_permata_lite_atm",
+    "name": "Bank Transfer",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/71",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "doku_wallet",
+    "name": "DOKU wallet",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/72",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "dragonpay_credits",
+    "name": "Dragonpay Prepaid Credits",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/73",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "dragonpay_ebanking",
+    "name": "Online Banking",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/74",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "dragonpay_gcash",
+    "name": "GCash",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/75",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "dragonpay_otc_banking",
+    "name": "Over The Counter Banks",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/76",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "dragonpay_otc_non_banking",
+    "name": "OTC non-Bank via Dragonpay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/77",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "dragonpay_otc_philippines",
+    "name": "Convenience Stores",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/78",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "dragonpay_seveneleven",
+    "name": "7/11",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/79",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "eagleeye_voucher",
+    "name": "eagleeye_voucher",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/80",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "ebanking_FI",
+    "name": "Finnish E-Banking",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/81",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "econtext_atm",
+    "name": "Pay-easy ATM",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/82",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "econtext_online",
+    "name": "Online Banking",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/83",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "econtext_seven_eleven",
+    "name": "7-Eleven",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/84",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "econtext_stores",
+    "name": "Convenience Stores",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/85",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "eft_directdebit_CA",
+    "name": "eft_directdebit_CA",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/86",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "elv",
+    "name": "Lastschrift (ELV)",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/87",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "entercash",
+    "name": "Bank Payment",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/88",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "entertainmentcard",
+    "name": "Nationale Entertainment Card",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/89",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "eps",
+    "name": "EPS",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/90",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "expertgiftcard",
+    "name": "Expert Cadeaukaart",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/91",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "facilypay_3x",
+    "name": "3x Oney",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/92",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "facilypay_4x",
+    "name": "4x Oney",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/93",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "fashioncheque",
+    "name": "Fashioncheque",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/94",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "fawry",
+    "name": "Fawry",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/95",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "fijncadeau",
+    "name": "FijnCadeau",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/96",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "fleuropbloemenbon",
+    "name": "Fleurop Bloemenbon",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/97",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "fonqgiftcard",
+    "name": "Fonq Giftcard",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/98",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "gallgall",
+    "name": "Gall & Gall",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/99",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "gcash",
+    "name": "GCash",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/100",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "genericgiftcard",
+    "name": "Generic GiftCard",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/101",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "giftfor2card",
+    "name": "GiftFor2",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/102",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "givex",
+    "name": "Givex",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/103",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "globegcash",
+    "name": "Globe GCash",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/104",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "goldsmithscard",
+    "name": "Goldsmiths Card",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/105",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "gopay_wallet",
+    "name": "GoPay Wallet",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/106",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "grabpay_ID",
+    "name": "OVO",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/107",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "grabpay_PH",
+    "name": "GrabPay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/108",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "grabpay_SG",
+    "name": "GrabPay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/109",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "hallmarkcard",
+    "name": "Hallmark Card",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/110",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "hdfc",
+    "name": "HDFC",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/111",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "hmclub",
+    "name": "Hunkemoller Member Card",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/112",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "hmlingerie",
+    "name": "Hunkemoller Lingerie Card",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/113",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "ideal",
+    "name": "iDEAL",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/114",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "igive",
+    "name": "igive",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/115",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "inicisIniPay_accounttransfer",
+    "name": "Korean Account Transfer (IniPay)",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/116",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "inicisIniPay_creditcard",
+    "name": "Korean Credit Cards (IniPay)",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/117",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "inicisIniPay_mobilephone",
+    "name": "Korean Mobile Phone (IniPay)",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/118",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "inicisIniPay_virtualaccount",
+    "name": "Korean Virtual Account (IniPay)",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/119",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "inicisMobile_accounttransfer",
+    "name": "Korean Account Transfer (Mobile)",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/120",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "inicisMobile_creditcard",
+    "name": "Korean Credit Cards (Mobile)",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/121",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "inicisMobile_mobilephone",
+    "name": "Korean Mobile Phone (Mobile)",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/122",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "inicisMobile_virtualaccount",
+    "name": "Korean Virtual Account (Mobile)",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/123",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "inicis_creditcard",
+    "name": "Korean Credit Cards",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/124",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "interac",
+    "name": "Interac® Online",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/125",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "ipay",
+    "name": "Instant EFT",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/126",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "ipay88",
+    "name": "iPay88",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/127",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "isracard",
+    "name": "isracard",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/128",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "ivr",
+    "name": "Phone Payment",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/129",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "ivrLandline",
+    "name": "Landline phone",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/130",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "ivrMobile",
+    "name": "Mobile phone",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/131",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "kadowereld",
+    "name": "Kado Wereld",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/132",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "kakaopay",
+    "name": "KakaoPay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/133",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "karenmillen",
+    "name": "Karen Millen Card",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/134",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "karenmillengiftcard",
+    "name": "Karen Millen GiftCard",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/135",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "kcp_banktransfer",
+    "name": "Bank Transfer",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/136",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "kcp_creditcard",
+    "name": "Korea–issued cards",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/137",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "kcp_payco",
+    "name": "PayCo",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/138",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "kcp_naverpay",
+    "name": "Naver Pay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/139",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "kcp_va",
+    "name": "Virtual Account via KCP",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/140",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "klarna",
+    "name": "Pay later with Klarna.",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/141",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "klarna_account",
+    "name": "Pay over time with Klarna.",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/142",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "klarna_b2b",
+    "name": "Buy Now, Pay Later with Billie",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/143",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "klarna_paynow",
+    "name": "Pay now with Klarna.",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/144",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "leisurecard",
+    "name": "Leisure Card",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/145",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "lianlianpay_creditcard",
+    "name": "China Credit Card",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/146",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "lianlianpay_debitcard",
+    "name": "China Debit Card",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/147",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "lianlianpay_ebanking_credit",
+    "name": "China Online Banking - Credit Card",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/148",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "lianlianpay_ebanking_debit",
+    "name": "China Online Banking - Debit Card",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/149",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "lianlianpay_ebanking_enterprise",
+    "name": "China Online Banking - Enterprise",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/150",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "loods5giftcard",
+    "name": "Loods5 Cadeaukaart",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/151",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "loods5prepaidcard",
+    "name": "Loods5 Tegoedbon",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/152",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "love2shop",
+    "name": "Love2Shop GiftCard",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/153",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "mada",
+    "name": "mada",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/154",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "mappinwebbcard",
+    "name": "Mappin & Webb Card",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/155",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "mbway",
+    "name": "MB WAY",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/156",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "amazonpay",
+    "name": "Amazon Pay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/157",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "mercadopago",
+    "name": "Mercado Pago",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/158",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "mobilepay",
+    "name": "MobilePay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/159",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "molpay_alipay",
+    "name": "AliPay via Razer Merchant Services",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/160",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "molpay_cash",
+    "name": "7-Eleven",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/161",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "molpay_cimb_va",
+    "name": "CIMB Virtual Account",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/162",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "molpay_ebanking_MY",
+    "name": "Malaysia E-Banking via Razer Merchant Services",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/163",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "molpay_ebanking_VN",
+    "name": "Vietnam E-Banking",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/164",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "molpay_ebanking_fpx_MY",
+    "name": "Malaysia E-Banking",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/165",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "molpay_enetsd",
+    "name": "eNETS Debit",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/166",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "molpay_epay",
+    "name": "epay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/167",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "molpay_esapay",
+    "name": "Esapay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/168",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "molpay_fpx",
+    "name": "MyClear FPX",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/169",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "molpay_maybank2u",
+    "name": "Maybank2u",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/170",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "molpay_nganluong",
+    "name": "Nganluong",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/171",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "molpay_paysbuy",
+    "name": "Convenience Stores Thailand",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/172",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "molpay_points",
+    "name": "MOLPoints",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/173",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "molpay_rhb",
+    "name": "RHB Now",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/174",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "molpay_singpost",
+    "name": "SAM by SingPost",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/175",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "molpay_wallet",
+    "name": "MOLWallet",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/176",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "momo_atm",
+    "name": "MoMo ATM",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/177",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "momo_wallet",
+    "name": "Momo Wallet",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/178",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "moneybookers",
+    "name": "Moneybookers",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/179",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "multibanco",
+    "name": "Multibanco",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/180",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "musicalcard",
+    "name": "De Nationale Musicalcard",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/181",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "nationalebioscoopbon",
+    "name": "Nationale Bioscoopbon",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/182",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "nationaletuinbon",
+    "name": "Nationale Tuinbon",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/183",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "nationaleverwencadeaubon",
+    "name": "Nationale Verwen Cadeaubon",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/184",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "netaxept_bankaxess",
+    "name": "BankAxess",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/185",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "neteller",
+    "name": "NETELLER",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/186",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "onebip",
+    "name": "Onebip",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/187",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "onetwothree",
+    "name": "One Two Three",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/188",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "onlineBanking_PL",
+    "name": "Online Banking PL",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/189",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "openbanking_UK",
+    "name": "Online banking",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/190",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "oxxo",
+    "name": "Oxxo",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/191",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "pathegiftcard",
+    "name": "Pathe Giftcard",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/192",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "paybright",
+    "name": "PayBright",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/193",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "paymaya_wallet",
+    "name": "Maya Wallet",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/194",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "paypal",
+    "name": "PayPal",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/195",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "paysafecard",
+    "name": "Paysafecard",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/196",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "payshop",
+    "name": "Payshop",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/197",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "paythru_amt",
+    "name": "PayD AMT via Paythru",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/198",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "paythru_eft",
+    "name": "EFT via Paythru",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/199",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "paytm",
+    "name": "PayTM",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/200",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "payu_IN_upi",
+    "name": "PayU UPI",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/201",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "payu_ZA_eftpro",
+    "name": "EFT Pro via PayU",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/202",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "paywithgoogle",
+    "name": "Google Pay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/203",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "pix",
+    "name": "pix",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/204",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "plastix",
+    "name": "Plastix",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/205",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "pluimgiftcard",
+    "name": "Pluim",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/206",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "podiumcard",
+    "name": "Podium Card",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/207",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "poli",
+    "name": "POLi",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/208",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "pps",
+    "name": "PPS",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/209",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "primeracadeaucard",
+    "name": "Primera Cadeaukaart",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/210",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "prosodie_illicado",
+    "name": "Illicado Gift Card",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/211",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "pse",
+    "name": "PSE",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/212",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "qiwiwallet",
+    "name": "Qiwi Wallet",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/213",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "ratepay",
+    "name": "RatePay Invoice",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/214",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "ratepay_directdebit",
+    "name": "RatePay Direct Debit",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/215",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "rituals",
+    "name": "Rituals Giftcard",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/216",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "robpeetoomgiftcard",
+    "name": "Rob Peetoom Giftcard",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/217",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "safetypay",
+    "name": "SafetyPay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/218",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "safetypay_cash",
+    "name": "SafetyPay Cash",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/219",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "sagiftcard",
+    "name": "Shoes&Accessories Cadeau",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/220",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "scoregiftcard",
+    "name": "Score Giftcard",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/221",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "sebdirectpayment",
+    "name": "SEB Direktbetalning",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/222",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "sepadirectdebit",
+    "name": "SEPA Direct Debit",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/223",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "seveneleven",
+    "name": "7-Eleven",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/224",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "sms",
+    "name": "Premium SMS",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/225",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "svs",
+    "name": "SVS",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/226",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "swish",
+    "name": "Swish",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/227",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "tcstestgiftcard",
+    "name": "TCS Test GiftCard",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/228",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "tenpay",
+    "name": "TenPay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/229",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "thestinggiftcard",
+    "name": "The Sting Giftcard",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/230",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "truemoney",
+    "name": "TrueMoney",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/231",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "trustly",
+    "name": "Trustly",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/232",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "trustpay",
+    "name": "Online Banking by Trustpay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/233",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "twint",
+    "name": "TWINT",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/234",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "ukash",
+    "name": "Ukash",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/235",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "unionpay",
+    "name": "UnionPay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/236",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "upi_collect",
+    "name": "UPI Collect",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/237",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "valuelink",
+    "name": "Valuelink",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/238",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "vdcadeaucard",
+    "name": "V&D Cadeaukaart",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/239",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "vipps",
+    "name": "Vipps",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/240",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "visacheckout",
+    "name": "Visa Checkout",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/241",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "vvvcadeaubon",
+    "name": "VVV Cadeaubon",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/242",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "vvvgiftcard",
+    "name": "VVV Giftcard",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/243",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "webshopgiftcard",
+    "name": "Webshop Giftcard",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/244",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "wechatpayMiniProgram",
+    "name": "WeChat Pay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/245",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "wechatpayQR",
+    "name": "WeChat Pay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/246",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "wechatpayWeb",
+    "name": "WeChat Pay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/247",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "wefashiongiftcard",
+    "name": "WE Fashion Giftcard",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/248",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "westernunion",
+    "name": "Western Union",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/249",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "winkelcheque",
+    "name": "Winkel Cheque",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/250",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "woscard",
+    "name": "WOS Card",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/251",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "yandex_alfaclick",
+    "name": "Alfa-Click",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/252",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "yandex_bank_card",
+    "name": "Pay using bank card",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/253",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "yandex_cash",
+    "name": "Cash terminals",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/254",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "yandex_installments",
+    "name": "Pay using installments",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/255",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "yandex_money",
+    "name": "YooMoney",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/256",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "yandex_promsvyazbank",
+    "name": "Promsvyazbank",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/257",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "yandex_sberbank",
+    "name": "SberPay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/258",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "yandex_webmoney",
+    "name": "WebMoney",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/259",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "yourgift",
+    "name": "Your Gift",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/260",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "zip",
+    "name": "Zip",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/examples/post-paymentMethods-basic-200/value/paymentMethods/261",
+    "example": "post-paymentMethods-basic-200"
+  },
+  {
+    "provider": "Adyen",
+    "code": "ach_plaid",
+    "name": "ACH Direct Debit",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/AchDetails/properties/type/enum",
+    "example": null,
+    "name_evidence": {
+      "codes_in_provider_description": [
+        "ach"
+      ],
+      "description_pointer": "/components/schemas/AchDetails/properties/type/description",
+      "published_example": "post-paymentMethods-basic-200"
+    }
+  },
+  {
+    "provider": "Adyen",
+    "code": "affirm",
+    "name": "affirm",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/AffirmDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "afterpaytouch_US",
+    "name": "AfterPay Invoice",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/AfterpayDetails/properties/type/enum",
+    "example": null,
+    "name_evidence": {
+      "codes_in_provider_description": [
+        "afterpay_default"
+      ],
+      "description_pointer": "/components/schemas/AfterpayDetails/properties/type/description",
+      "published_example": "post-paymentMethods-basic-200"
+    }
+  },
+  {
+    "provider": "Adyen",
+    "code": "afterpay_b2b",
+    "name": "AfterPay Invoice",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/AfterpayDetails/properties/type/enum",
+    "example": null,
+    "name_evidence": {
+      "codes_in_provider_description": [
+        "afterpay_default"
+      ],
+      "description_pointer": "/components/schemas/AfterpayDetails/properties/type/description",
+      "published_example": "post-paymentMethods-basic-200"
+    }
+  },
+  {
+    "provider": "Adyen",
+    "code": "alma",
+    "name": "alma",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/AlmaDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "ancv",
+    "name": "ancv",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/AncvDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "aupay",
+    "name": "aupay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/AuPayDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "bcmc",
+    "name": "bcmc",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/CardDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "networkToken",
+    "name": "networkToken",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/CardDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "giftcard",
+    "name": "giftcard",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/CardDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "card",
+    "name": "card",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/CardDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "clicktopay",
+    "name": "clicktopay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/CardDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "cashapp",
+    "name": "cashapp",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/CashAppDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "dbarai",
+    "name": "dbarai",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/DBaraiDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "directdebit_AU",
+    "name": "directdebit_AU",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/DirectDebitAuDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "econtext",
+    "name": "econtext",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/EcontextVoucherDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "externalToken",
+    "name": "externalToken",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/ExternalTokenDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "fastlane",
+    "name": "fastlane",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/FastlaneDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "onlineBanking_SK",
+    "name": "onlineBanking_SK",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/GenericIssuerPaymentMethodDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "onlineBanking_CZ",
+    "name": "onlineBanking_CZ",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/GenericIssuerPaymentMethodDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "onlinebanking_IN",
+    "name": "onlinebanking_IN",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/GenericIssuerPaymentMethodDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "googlepay",
+    "name": "Google Pay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/GooglePayDetails/properties/type/enum",
+    "example": null,
+    "name_evidence": {
+      "codes_in_provider_description": [
+        "googlepay",
+        "paywithgoogle"
+      ],
+      "description_pointer": "/components/schemas/GooglePayDetails/properties/type/description",
+      "published_example": "post-paymentMethods-basic-200"
+    }
+  },
+  {
+    "provider": "Adyen",
+    "code": "klarnapayments",
+    "name": "Pay later with Klarna.",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/KlarnaDetails/properties/type/enum",
+    "example": null,
+    "name_evidence": {
+      "codes_in_provider_description": [
+        "klarna"
+      ],
+      "description_pointer": "/components/schemas/KlarnaDetails/properties/type/description",
+      "published_example": "post-paymentMethods-basic-200"
+    }
+  },
+  {
+    "provider": "Adyen",
+    "code": "klarnapayments_account",
+    "name": "Pay later with Klarna.",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/KlarnaDetails/properties/type/enum",
+    "example": null,
+    "name_evidence": {
+      "codes_in_provider_description": [
+        "klarna"
+      ],
+      "description_pointer": "/components/schemas/KlarnaDetails/properties/type/description",
+      "published_example": "post-paymentMethods-basic-200"
+    }
+  },
+  {
+    "provider": "Adyen",
+    "code": "klarnapayments_b2b",
+    "name": "Pay later with Klarna.",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/KlarnaDetails/properties/type/enum",
+    "example": null,
+    "name_evidence": {
+      "codes_in_provider_description": [
+        "klarna"
+      ],
+      "description_pointer": "/components/schemas/KlarnaDetails/properties/type/description",
+      "published_example": "post-paymentMethods-basic-200"
+    }
+  },
+  {
+    "provider": "Adyen",
+    "code": "klarna_network",
+    "name": "klarna_network",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/KlarnaNetworkDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "masterpass",
+    "name": "masterpass",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/MasterpassDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "molpay_ebanking_TH",
+    "name": "molpay_ebanking_TH",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/MolPayDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "openinvoice",
+    "name": "openinvoice",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/OpenInvoiceDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "atome_pos",
+    "name": "atome_pos",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/OpenInvoiceDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "paybybank_AIS_DD",
+    "name": "paybybank_AIS_DD",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PayByBankAISDirectDebitDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "paybybank_ca",
+    "name": "paybybank_ca",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PayByBankCADirectDebitDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "paybybank",
+    "name": "paybybank",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PayByBankDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "paypay",
+    "name": "paypay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PayPayDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "payto",
+    "name": "payto",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PayToDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "bankTransfer",
+    "name": "bankTransfer",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "paynow",
+    "name": "paynow",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "affirm_pos",
+    "name": "affirm_pos",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "iris",
+    "name": "iris",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "wero",
+    "name": "wero",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "trustlyvector",
+    "name": "trustlyvector",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "oney",
+    "name": "oney",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "facilypay",
+    "name": "facilypay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "facilypay_6x",
+    "name": "facilypay_6x",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "facilypay_10x",
+    "name": "facilypay_10x",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "facilypay_12x",
+    "name": "facilypay_12x",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "wechatpaySDK",
+    "name": "wechatpaySDK",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "molpay_boost",
+    "name": "molpay_boost",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "wallet_IN",
+    "name": "wallet_IN",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "payu_IN_cashcard",
+    "name": "payu_IN_cashcard",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "payu_IN_nb",
+    "name": "payu_IN_nb",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "molpay_ebanking_direct_MY",
+    "name": "molpay_ebanking_direct_MY",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "bizum",
+    "name": "bizum",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "walley",
+    "name": "walley",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "walley_b2b",
+    "name": "walley_b2b",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "paypo",
+    "name": "paypo",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "satispay",
+    "name": "satispay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "scalapay",
+    "name": "scalapay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "scalapay_3x",
+    "name": "scalapay_3x",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "scalapay_4x",
+    "name": "scalapay_4x",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "payme",
+    "name": "payme",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "payme_pos",
+    "name": "payme_pos",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "konbini",
+    "name": "konbini",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "boletobancario",
+    "name": "boletobancario",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "ikano",
+    "name": "ikano",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "oasis",
+    "name": "oasis",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "warehouse",
+    "name": "warehouse",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "primeiropay_boleto",
+    "name": "primeiropay_boleto",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "benefit",
+    "name": "benefit",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "knet",
+    "name": "knet",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "omannet",
+    "name": "omannet",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "atome",
+    "name": "atome",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "naps",
+    "name": "naps",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "nordea",
+    "name": "nordea",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "boletobancario_bradesco",
+    "name": "boletobancario_bradesco",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "boletobancario_itau",
+    "name": "boletobancario_itau",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "boletobancario_bancodobrasil",
+    "name": "boletobancario_bancodobrasil",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "boletobancario_hsbc",
+    "name": "boletobancario_hsbc",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "molpay_cimb",
+    "name": "molpay_cimb",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "molpay_amb",
+    "name": "molpay_amb",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "molpay_hlb",
+    "name": "molpay_hlb",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "molpay_affin_epg",
+    "name": "molpay_affin_epg",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "molpay_bankislam",
+    "name": "molpay_bankislam",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "molpay_publicbank",
+    "name": "molpay_publicbank",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "fpx_agrobank",
+    "name": "fpx_agrobank",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "touchngo",
+    "name": "touchngo",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "maybank2u_mae",
+    "name": "maybank2u_mae",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "duitnow",
+    "name": "duitnow",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "promptpay",
+    "name": "promptpay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "twint_pos",
+    "name": "twint_pos",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "alipay_hk_web",
+    "name": "alipay_hk_web",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "alipay_hk_wap",
+    "name": "alipay_hk_wap",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "balanceplatform",
+    "name": "balanceplatform",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PaymentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "paybybank_pix",
+    "name": "paybybank_pix",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PixPayByBankDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "pse_payulatam",
+    "name": "pse_payulatam",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/PseDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "rakutenpay",
+    "name": "rakutenpay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/RakutenPayDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "riverty",
+    "name": "riverty",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/RivertyDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "riverty_account",
+    "name": "riverty_account",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/RivertyDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "riverty_installments",
+    "name": "riverty_installments",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/RivertyDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "sepadirectdebit_riverty",
+    "name": "sepadirectdebit_riverty",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/RivertyDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "samsungpay",
+    "name": "samsungpay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/SamsungPayDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "sepadirectdebit_amazonpay",
+    "name": "SEPA Direct Debit",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/SepaDirectDebitDetails/properties/type/enum",
+    "example": null,
+    "name_evidence": {
+      "codes_in_provider_description": [
+        "sepadirectdebit"
+      ],
+      "description_pointer": "/components/schemas/SepaDirectDebitDetails/properties/type/description",
+      "published_example": "post-paymentMethods-basic-200"
+    }
+  },
+  {
+    "provider": "Adyen",
+    "code": "alipay_plus",
+    "name": "alipay_plus",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/StoredPaymentMethodDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "alipay_plus_alipay_cn",
+    "name": "alipay_plus_alipay_cn",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/StoredPaymentMethodDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "alipay_plus_alipay_hk",
+    "name": "alipay_plus_alipay_hk",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/StoredPaymentMethodDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "alipay_plus_dana",
+    "name": "alipay_plus_dana",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/StoredPaymentMethodDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "alipay_plus_gcash",
+    "name": "alipay_plus_gcash",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/StoredPaymentMethodDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "alipay_plus_kakaopay",
+    "name": "alipay_plus_kakaopay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/StoredPaymentMethodDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "alipay_plus_kplus",
+    "name": "alipay_plus_kplus",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/StoredPaymentMethodDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "alipay_plus_naverpay",
+    "name": "alipay_plus_naverpay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/StoredPaymentMethodDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "alipay_plus_rabbitlinepay",
+    "name": "alipay_plus_rabbitlinepay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/StoredPaymentMethodDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "alipay_plus_tosspay",
+    "name": "alipay_plus_tosspay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/StoredPaymentMethodDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "alipay_plus_touchngo",
+    "name": "alipay_plus_touchngo",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/StoredPaymentMethodDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "alipay_plus_truemoney",
+    "name": "alipay_plus_truemoney",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/StoredPaymentMethodDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "bcmc_mobile_QR",
+    "name": "bcmc_mobile_QR",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/StoredPaymentMethodDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "bcmc_mobile_app",
+    "name": "bcmc_mobile_app",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/StoredPaymentMethodDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "momo_wallet_app",
+    "name": "momo_wallet_app",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/StoredPaymentMethodDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "revolutpay",
+    "name": "revolutpay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/StoredPaymentMethodDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "grabpay_MY",
+    "name": "grabpay_MY",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/StoredPaymentMethodDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "grabpay_TH",
+    "name": "grabpay_TH",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/StoredPaymentMethodDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "grabpay_VN",
+    "name": "grabpay_VN",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/StoredPaymentMethodDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "upi_intent",
+    "name": "upi_intent",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/UpiIntentDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "upi_qr",
+    "name": "upi_qr",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/UpiQrDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "wechatpay",
+    "name": "wechatpay",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/WeChatPayDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "wechatpay_pos",
+    "name": "wechatpay_pos",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/WeChatPayDetails/properties/type/enum",
+    "example": null
+  },
+  {
+    "provider": "Adyen",
+    "code": "zip_pos",
+    "name": "Zip",
+    "kind": "provider_method",
+    "source_url": "https://raw.githubusercontent.com/Adyen/adyen-openapi/638b69a7b3757c5f823f5fbd08a4d7074b968a74/json/CheckoutService-v72.json",
+    "pointer": "/components/schemas/ZipDetails/properties/type/enum",
+    "example": null,
+    "name_evidence": {
+      "codes_in_provider_description": [
+        "zip"
+      ],
+      "description_pointer": "/components/schemas/ZipDetails/properties/type/description",
+      "published_example": "post-paymentMethods-basic-200"
+    }
+  },
+  {
+    "provider": "braintree",
+    "code": "visa",
+    "name": "Visa",
+    "kind": "card_network",
+    "source_url": "https://raw.githubusercontent.com/braintree/credit-card-type/b5130783e7ef172848965f97d145ae42640ca9b3/src/lib/card-types.ts",
+    "pointer": "niceType/type at byte 122",
+    "example": null
+  },
+  {
+    "provider": "braintree",
+    "code": "mastercard",
+    "name": "Mastercard",
+    "kind": "card_network",
+    "source_url": "https://raw.githubusercontent.com/braintree/credit-card-type/b5130783e7ef172848965f97d145ae42640ca9b3/src/lib/card-types.ts",
+    "pointer": "niceType/type at byte 329",
+    "example": null
+  },
+  {
+    "provider": "braintree",
+    "code": "american-express",
+    "name": "American Express",
+    "kind": "card_network",
+    "source_url": "https://raw.githubusercontent.com/braintree/credit-card-type/b5130783e7ef172848965f97d145ae42640ca9b3/src/lib/card-types.ts",
+    "pointer": "niceType/type at byte 609",
+    "example": null
+  },
+  {
+    "provider": "braintree",
+    "code": "diners-club",
+    "name": "Diners Club",
+    "kind": "card_network",
+    "source_url": "https://raw.githubusercontent.com/braintree/credit-card-type/b5130783e7ef172848965f97d145ae42640ca9b3/src/lib/card-types.ts",
+    "pointer": "niceType/type at byte 837",
+    "example": null
+  },
+  {
+    "provider": "braintree",
+    "code": "troy",
+    "name": "Troy",
+    "kind": "card_network",
+    "source_url": "https://raw.githubusercontent.com/braintree/credit-card-type/b5130783e7ef172848965f97d145ae42640ca9b3/src/lib/card-types.ts",
+    "pointer": "niceType/type at byte 1070",
+    "example": null
+  },
+  {
+    "provider": "braintree",
+    "code": "discover",
+    "name": "Discover",
+    "kind": "card_network",
+    "source_url": "https://raw.githubusercontent.com/braintree/credit-card-type/b5130783e7ef172848965f97d145ae42640ca9b3/src/lib/card-types.ts",
+    "pointer": "niceType/type at byte 2407",
+    "example": null
+  },
+  {
+    "provider": "braintree",
+    "code": "jcb",
+    "name": "JCB",
+    "kind": "card_network",
+    "source_url": "https://raw.githubusercontent.com/braintree/credit-card-type/b5130783e7ef172848965f97d145ae42640ca9b3/src/lib/card-types.ts",
+    "pointer": "niceType/type at byte 2630",
+    "example": null
+  },
+  {
+    "provider": "braintree",
+    "code": "unionpay",
+    "name": "UnionPay",
+    "kind": "card_network",
+    "source_url": "https://raw.githubusercontent.com/braintree/credit-card-type/b5130783e7ef172848965f97d145ae42640ca9b3/src/lib/card-types.ts",
+    "pointer": "niceType/type at byte 2860",
+    "example": null
+  },
+  {
+    "provider": "braintree",
+    "code": "maestro",
+    "name": "Maestro",
+    "kind": "card_network",
+    "source_url": "https://raw.githubusercontent.com/braintree/credit-card-type/b5130783e7ef172848965f97d145ae42640ca9b3/src/lib/card-types.ts",
+    "pointer": "niceType/type at byte 3484",
+    "example": null
+  },
+  {
+    "provider": "braintree",
+    "code": "elo",
+    "name": "Elo",
+    "kind": "card_network",
+    "source_url": "https://raw.githubusercontent.com/braintree/credit-card-type/b5130783e7ef172848965f97d145ae42640ca9b3/src/lib/card-types.ts",
+    "pointer": "niceType/type at byte 3845",
+    "example": null
+  },
+  {
+    "provider": "braintree",
+    "code": "mir",
+    "name": "Mir",
+    "kind": "card_network",
+    "source_url": "https://raw.githubusercontent.com/braintree/credit-card-type/b5130783e7ef172848965f97d145ae42640ca9b3/src/lib/card-types.ts",
+    "pointer": "niceType/type at byte 4567",
+    "example": null
+  },
+  {
+    "provider": "braintree",
+    "code": "hiper",
+    "name": "Hiper",
+    "kind": "card_network",
+    "source_url": "https://raw.githubusercontent.com/braintree/credit-card-type/b5130783e7ef172848965f97d145ae42640ca9b3/src/lib/card-types.ts",
+    "pointer": "niceType/type at byte 4783",
+    "example": null
+  },
+  {
+    "provider": "braintree",
+    "code": "hipercard",
+    "name": "Hipercard",
+    "kind": "card_network",
+    "source_url": "https://raw.githubusercontent.com/braintree/credit-card-type/b5130783e7ef172848965f97d145ae42640ca9b3/src/lib/card-types.ts",
+    "pointer": "niceType/type at byte 5040",
+    "example": null
+  },
+  {
+    "provider": "braintree",
+    "code": "naranja",
+    "name": "Naranja",
+    "kind": "card_network",
+    "source_url": "https://raw.githubusercontent.com/braintree/credit-card-type/b5130783e7ef172848965f97d145ae42640ca9b3/src/lib/card-types.ts",
+    "pointer": "niceType/type at byte 5251",
+    "example": null
+  },
+  {
+    "provider": "braintree",
+    "code": "verve",
+    "name": "Verve",
+    "kind": "card_network",
+    "source_url": "https://raw.githubusercontent.com/braintree/credit-card-type/b5130783e7ef172848965f97d145ae42640ca9b3/src/lib/card-types.ts",
+    "pointer": "niceType/type at byte 5472",
+    "example": null
+  }
+]

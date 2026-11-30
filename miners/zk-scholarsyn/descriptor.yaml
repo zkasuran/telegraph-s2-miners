@@ -1,0 +1,74 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/e97d152c0a2b44ef1492664b2c5ad5e7c8145f17/s2/zk-scholarsyn.yaml
+version: '1'
+kind: miner
+id: 7317327
+slug: zk-scholarsyn
+protocol: generic
+name: ScholarWire Source-Linked Research
+description: 'Keyless extractive research overview from Wikipedia background, reusable Europe PMC article abstracts
+  with primary NCBI licence checks, and Crossref bibliographic readings. Quotes source conclusions with named articles,
+  dates and reference URLs. No model-generated scientific claims or fabricated confidence. This is a bounded source-linked
+  overview, not a systematic review; no claim to cover every study or the latest evidence.
+
+  '
+base_url: https://telegraph-scholar.margyn.workers.dev
+endpoints:
+- path: /synthesis
+  method: GET
+  description: 'Pass the full research question verbatim as the required question query parameter. Returns source-attributed
+    excerpts, article findings and bibliographic reading metadata. A request with no usable sources returns HTTP
+    503 rather than an invented answer.
+
+    '
+input_schema:
+  properties:
+    question:
+      maxLength: 256
+      minLength: 1
+      type: string
+  required:
+  - question
+  type: object
+output_schema:
+  properties:
+    answer:
+      type: string
+    as_of:
+      type: string
+    brief:
+      maxLength: 80
+      type: string
+    citations:
+      type: array
+    confidence:
+      description: Unknown; no calibrated statistical confidence is available.
+      type: 'null'
+    findings:
+      type: array
+    source_count:
+      maximum: 1000
+      minimum: 0
+      type: integer
+    sources:
+      items:
+        type: string
+      type: array
+    summary:
+      type: string
+    works:
+      type: array
+  required:
+  - answer
+  - brief
+  - source_count
+  - sources
+  type: object
+signal_mapping:
+  label_field: answer
+  reason_field: answer
+supported_intents:
+- RESEARCH_SYNTHESIS_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

@@ -1,0 +1,265 @@
+{
+ "worker": "telegraph-verify",
+ "entrypoint": "eur-entry.js",
+ "compatibility_date": "2025-06-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [
+  {
+   "name": "BEACON_EVIDENCE",
+   "type": "durable_object_namespace"
+  }
+ ],
+ "modules": [
+  {
+   "name": "account-proof-verifier.js",
+   "bytes": 205431,
+   "sha256": "8f83448560aebf8d99c96ffb820f6d9d9e54654aec71033ca684318c811bb80a"
+  },
+  {
+   "name": "across-fill.js",
+   "bytes": 26771,
+   "sha256": "429bef06529cfdbc4ef9f5b90edfac3d477181e323afbaa4ded931b95590e47d"
+  },
+  {
+   "name": "base-sushi-reserve.js",
+   "bytes": 7452,
+   "sha256": "37b9a1fd570a0b73a1497c728a15461636ec2d4b7e680fa76fc98b3688ebd109"
+  },
+  {
+   "name": "beacon-availability.js",
+   "bytes": 5358,
+   "sha256": "5a2aae0e9cf490fb6db1811c590ca51e71f21fd3057a770aab701e5af6a3965b"
+  },
+  {
+   "name": "beacon-diagnostics.js",
+   "bytes": 633,
+   "sha256": "35f295b7dcd295620adf48a8b330f1d4dc4ec7f81c4fe9827c12e89d9ab838ef"
+  },
+  {
+   "name": "beacon-record-source.js",
+   "bytes": 2318,
+   "sha256": "1afb3ed90c8dbfa858bb26cb40555beeb894047a7f01a26b0e3b3c53e7dd5850"
+  },
+  {
+   "name": "beacon-shared-cache.js",
+   "bytes": 14817,
+   "sha256": "0a26f034088190df8ac4d00ab51e00acf3a6709aa7fc12ba7ef0ec5ae0617875"
+  },
+  {
+   "name": "block-magnitude.js",
+   "bytes": 2565,
+   "sha256": "8718fa9a3367d04a0100f38077e8317dc1ed60c1d3e0a95594f5807a9f8237ed"
+  },
+  {
+   "name": "block-metric.js",
+   "bytes": 7303,
+   "sha256": "8189a338bc309a73e96e645e226465f3e9288627cd3732c8f098e3dbef3001cb"
+  },
+  {
+   "name": "contract-metric.js",
+   "bytes": 13783,
+   "sha256": "3b10bc47bdb6dd510ae0e24abd0b1797a7dc7909983c37b94ed4c2e399144d01"
+  },
+  {
+   "name": "crosschain-format.js",
+   "bytes": 4047,
+   "sha256": "9efb8f41e66565e63f460f0f4d6ba06eedcaf53028a49ed49933bfade72832f0"
+  },
+  {
+   "name": "crosschain-snapshot.js",
+   "bytes": 44662,
+   "sha256": "9b52efc9977277b16132da58cd59779a7f9586047017d998b89446d5c2283e7f"
+  },
+  {
+   "name": "curve-feed-config.js",
+   "bytes": 1603,
+   "sha256": "138e7d54e5a4451d2bc8fcb3076b0105bbaa6c7d599ed8798019e73806f0c3bd"
+  },
+  {
+   "name": "curve-onchain.js",
+   "bytes": 7789,
+   "sha256": "d755fc379fa5fff79967d7d600bd7e32cf7673c3b8049756bdf359c956b4d4e5"
+  },
+  {
+   "name": "eur-entry.js",
+   "bytes": 1906,
+   "sha256": "1b8b5911c3c631db9cfd03c39b627894973232b20b00974d5d9cdb494ba2ca91"
+  },
+  {
+   "name": "eur-fallback.js",
+   "bytes": 9716,
+   "sha256": "c0ac42697f186075e87bbdb3959a68196e9dbaa6cd45af83c3420cdf2a91e9bf"
+  },
+  {
+   "name": "finalized-balance.js",
+   "bytes": 11919,
+   "sha256": "50e40f9842df69817401113464df71d10e4afd03b5f2d7e31c75e5b2a3f88f64"
+  },
+  {
+   "name": "fx-cad.js",
+   "bytes": 5847,
+   "sha256": "115562426815fc48c2eee1546054b9e8964bc92fa818f8621c5aceb9d8696379"
+  },
+  {
+   "name": "fx-compat.js",
+   "bytes": 9126,
+   "sha256": "beb84e52064dd962b895260713aef5bd23d8f0ebac53aabdf912a387d1052a68"
+  },
+  {
+   "name": "fx-ecb.js",
+   "bytes": 9953,
+   "sha256": "78f3e581a46368ddd83df04b74204b18987fb31962877a0e50181f97a14dd0dd"
+  },
+  {
+   "name": "fx-sek.js",
+   "bytes": 10148,
+   "sha256": "9d9a8e80cd9fb0a55f52e5721a9adca15cbda5fb32b12a2dcb59037865fdd973"
+  },
+  {
+   "name": "layerzero-discovery.js",
+   "bytes": 20371,
+   "sha256": "da548b4d13d6e4ecf03555d1ff0b73e5fb5cb95aff3a3ded51b9831282cb2df4"
+  },
+  {
+   "name": "layerzero-receipts.js",
+   "bytes": 14981,
+   "sha256": "7e234fe61cbfd366fbb1027d4e3ae432184babb2251c02ff9e5c9f2a110a83b0"
+  },
+  {
+   "name": "layerzero-reference.js",
+   "bytes": 4999,
+   "sha256": "9be1f348b4ae3508cb4d663a15f7e61d3f0ac7ecf65aed6924e4223771f289f8"
+  },
+  {
+   "name": "liquidity-depth.js",
+   "bytes": 38939,
+   "sha256": "d9ad4619d3fd36ba51aae45b069893df5f99bc4f6790de0a05f6706d119ebc2e"
+  },
+  {
+   "name": "liquidity-entry.js",
+   "bytes": 535,
+   "sha256": "760655d1c860d594912f37da87a3291ad2f5d9d96a00d3ea111a39d58e64942a"
+  },
+  {
+   "name": "metric-account.js",
+   "bytes": 3022,
+   "sha256": "8058b94d2cd629340d69102e795e2afbe97ccf68ef9fc5118547e20bbdc750b5"
+  },
+  {
+   "name": "metric-balance.js",
+   "bytes": 14966,
+   "sha256": "4f09e3e0ffdc4cfe075ae405dbb3ec0a6ea49ed15044359fb1036bad5c20c5cb"
+  },
+  {
+   "name": "metric-format.js",
+   "bytes": 8231,
+   "sha256": "bee9f4d4c773372e7609659ba3cf096c853a50caca0cd6053938a1d7ba161b53"
+  },
+  {
+   "name": "multichain-account.js",
+   "bytes": 12570,
+   "sha256": "8e230b993cb59aeffaf01defb46c8b28c96134e02b024a71c30f09fc7ff4e7f8"
+  },
+  {
+   "name": "native-chain.js",
+   "bytes": 1178,
+   "sha256": "617b91584b72eb371678bdc12beec478eea0539366198887986603b082a939b6"
+  },
+  {
+   "name": "proof-balance.js",
+   "bytes": 6190,
+   "sha256": "887a3cfca0b7e4413f2c1d65a40f646973ea645f45a700e389675b9cf6204cd0"
+  },
+  {
+   "name": "public-pin-inputs.js",
+   "bytes": 1690,
+   "sha256": "c858f6a993c925cd3e920f1612a9663faf86a497697f3ae1cedfa7c784993a40"
+  },
+  {
+   "name": "receipt-answer-cache.js",
+   "bytes": 2865,
+   "sha256": "adb27f75f770a2b0df8fb7c44774a987e94d050a50db632c7c7fc47dbefd3f5d"
+  },
+  {
+   "name": "receipt-delivery.js",
+   "bytes": 3874,
+   "sha256": "04a01ebe4f0b86a371e0161826869ef7dae8444876fb99006ce77f1ccf92e9a7"
+  },
+  {
+   "name": "receipt-metric.js",
+   "bytes": 15023,
+   "sha256": "348948efdd43edba7059f4b1892260e4c78e102e5671e526c083714e75d3782e"
+  },
+  {
+   "name": "request-ledger.js",
+   "bytes": 1597,
+   "sha256": "2bff08cf55fabdee5aeaa35b286bcf9827d6f4739be61aeffc3f03af544fd8e7"
+  },
+  {
+   "name": "reserve-attestation.js",
+   "bytes": 20062,
+   "sha256": "3b0d04bc1abfc11ab09eee962286850305b2e61e51e212227083fa18ad4cd72a"
+  },
+  {
+   "name": "supply-chain-id.js",
+   "bytes": 1385,
+   "sha256": "681a01c7e782faaccba0c9aa5841816841c9441d988c0a9f6cca28ee92650b6d"
+  },
+  {
+   "name": "supply-identities.js",
+   "bytes": 4013,
+   "sha256": "bcc671f042b2143a3e2a9fa42e72f08115f284a203c991a192d7aa8aa65377ce"
+  },
+  {
+   "name": "supply-shared-cache.js",
+   "bytes": 3368,
+   "sha256": "93fd6e270f5edc42c8b668a91862610c08e6438c26052a84d79da5840b260e12"
+  },
+  {
+   "name": "transfer-v3.js",
+   "bytes": 64265,
+   "sha256": "f05de50404dfdefe0f5ce9d4b7891075e2bf1537ca15b64587d7ec59a807f776"
+  },
+  {
+   "name": "v3-spot-reserve.js",
+   "bytes": 11509,
+   "sha256": "5d50c223db5b4fc1938511a366a69a0672a8ef50e02c1417577533d7b585e080"
+  },
+  {
+   "name": "wash-dispatch.js",
+   "bytes": 22291,
+   "sha256": "6b6ec73401f0b1b9027d77e0ae7e0c734df065f6c8c5b8be45facd989aa147ff"
+  },
+  {
+   "name": "wash-evidence.js",
+   "bytes": 15159,
+   "sha256": "0e33c656334d796fd21d97512f3c6eb7d5968cff83117d179bef2fb748f3dd46"
+  },
+  {
+   "name": "worker.js",
+   "bytes": 176642,
+   "sha256": "8db4bdb85fb1fbe193dbe5854a82e23a4b7337b556e53cb829a88f900998edff"
+  },
+  {
+   "name": "yield-avalanche.js",
+   "bytes": 989,
+   "sha256": "6417fe230f93d1058064ee31558f67c5bad11c774ab5b404fe8d35414594746e"
+  },
+  {
+   "name": "yield-config.js",
+   "bytes": 12133,
+   "sha256": "d0a75a43979b1cffb1937467d6d6e3bfa4035436cf5c7987e294ab8126e9e818"
+  },
+  {
+   "name": "yield-entry.js",
+   "bytes": 454,
+   "sha256": "33026acdfa24fb4a2c93f80d4b2251c11e787199d8c31ccd65cfbf46dcea9887"
+  },
+  {
+   "name": "yield-rate.js",
+   "bytes": 34266,
+   "sha256": "f59d0c5e7f166d8250207f8fd33986e6cfda4b8b22f4116d09e1283d7ca2cfd0"
+  }
+ ]
+}

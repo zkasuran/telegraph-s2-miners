@@ -1,0 +1,60 @@
+{
+ "worker": "telegraph-trust",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2025-06-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [
+  {
+   "name": "MINIMAX_API_KEY",
+   "type": "secret_text"
+  }
+ ],
+ "modules": [
+  {
+   "name": "authenticity-evidence.mjs",
+   "bytes": 5476,
+   "sha256": "efcc4beced26beda7aad4e9052082a5d63eb239d011248837f5cbee7e1696616"
+  },
+  {
+   "name": "fact-evidence-v3.mjs",
+   "bytes": 17484,
+   "sha256": "7a2ad918323a943626a33fb1ec97b6089a65064530b3013c48e2e268e3e7d46f"
+  },
+  {
+   "name": "openpgp.mjs",
+   "bytes": 395664,
+   "sha256": "05fc93ab2c58a5187b94f990cf5a496c6a6a0459bc7207364ed8c97800c9cace"
+  },
+  {
+   "name": "revision-evidence.mjs",
+   "bytes": 5920,
+   "sha256": "0ff3d90ff434fa83694fa3013b28964a8cd9f2671879eca4339b67bdbf51b962"
+  },
+  {
+   "name": "rfc-revisions.mjs",
+   "bytes": 153175,
+   "sha256": "ba54bc9be51a456e1a132f14957977e314f517260225f62054fb72eaf822459f"
+  },
+  {
+   "name": "signed-evidence.mjs",
+   "bytes": 10896,
+   "sha256": "b0876fa6b93ff727307474c75351c86272c27f5d21f296c6b6fa8f773968455f"
+  },
+  {
+   "name": "source-records.mjs",
+   "bytes": 35223,
+   "sha256": "95bbacbf95a5f69677a3e847d0df01a714841023f734202faedac5a9eb3da6cc"
+  },
+  {
+   "name": "statutory-snapshots.mjs",
+   "bytes": 21826,
+   "sha256": "8eed66d7123114074abaf876e07b8f0210875cc272d104f4b77bbe8712bdae0c"
+  },
+  {
+   "name": "worker.js",
+   "bytes": 12060,
+   "sha256": "422f681666d86846b639cdd2c48a69318bb4a3278c2a3586d1b9424596f0434d"
+  }
+ ]
+}

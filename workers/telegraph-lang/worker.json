@@ -1,0 +1,20 @@
+{
+ "worker": "telegraph-lang",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2025-06-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [
+  {
+   "name": "MINIMAX_API_KEY",
+   "type": "secret_text"
+  }
+ ],
+ "modules": [
+  {
+   "name": "worker.js",
+   "bytes": 49410,
+   "sha256": "73646c94aafc125da458b83598575fbca393560664e5ad762e0fc852d44c1abe"
+  }
+ ]
+}

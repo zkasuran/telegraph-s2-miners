@@ -1,0 +1,90 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/6d7c7a7fbaab1de0e4ef89c12d3daa6929ad254a/s2/metricwire-air-quality-index.yaml
+version: '1'
+kind: miner
+id: 1900999008
+slug: metricwire-air-quality-index
+protocol: generic
+name: MetricWire Air Quality Index
+description: 'The US EPA air quality index for a place, computed live from the nearest Sensor.Community citizen
+  particulate sensors (Open Database Licence). The official AQI feeds need an API key or bar commercial reuse, so
+  this keyless paid miner computes the index from open PM2.5 and PM10 readings instead. It says they are instantaneous
+  nowcast values rather than a 24-hour regulatory mean. The AQI, its category and the driving pollutant are reported.
+  Answers the AIR_QUALITY_INDEX intent.
+
+  '
+base_url: https://telegraph-metric.margyn.workers.dev
+endpoints:
+- path: /aqi
+  method: GET
+  description: 'The air quality index for a place as a query parameter (?city=Berlin) or a point (?lat=52.52&lon=13.405).
+    Also accepts a whole question in ?question= or ?query=.
+
+    '
+input_schema:
+  properties:
+    city:
+      description: Place name, for example Berlin, Paris or Delhi.
+      type: string
+    lat:
+      description: Latitude for a precise point, used with lon.
+      type: number
+    lon:
+      description: Longitude for a precise point, used with lat.
+      type: number
+    question:
+      description: 'The full natural-language question, verbatim, for example "What is the air quality index in
+        Berlin?". The miner reads the place from it.
+
+        '
+      type: string
+  type: object
+output_schema:
+  properties:
+    aqi:
+      description: The US EPA air quality index, the higher of the PM2.5 and PM10 sub-indices.
+      type: number
+    as_of:
+      description: ISO 8601 timestamp of the read.
+      type: string
+    category:
+      description: The AQI category, for example Good, Moderate or Unhealthy.
+      type: string
+    confidence:
+      description: 0.8 for a nowcast from citizen sensors, lower when no sensor is nearby.
+      type: number
+    dominant_pollutant:
+      description: The pollutant driving the index, PM2.5 or PM10.
+      type: string
+    location:
+      description: The place the index is for.
+      type: string
+    pm10_ug_m3:
+      description: Median PM10 concentration from nearby sensors, micrograms per cubic metre.
+      type: number
+    pm25_ug_m3:
+      description: Median PM2.5 concentration from nearby sensors, micrograms per cubic metre.
+      type: number
+    summary:
+      description: One sentence with the AQI, its category and the driving pollutant concentration.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- AIR_QUALITY_INDEX_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: city is a place name. Pass lat and lon for any point. A whole question is accepted too. Defaults to Berlin.
+    Coverage follows Sensor.Community, which is densest across Europe.
+  param: city
+  property: length
+  value_num: 64
+  operator: lte
+docs:
+  documentation: https://telegraph-metric.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

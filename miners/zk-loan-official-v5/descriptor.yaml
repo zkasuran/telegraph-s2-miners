@@ -1,0 +1,65 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/764f69ec9535418b646383bae58172c4fade328e/s2/zk-loan-official-v5.yaml
+version: '1'
+kind: miner
+id: 720055
+slug: zk-loan-official-v5
+protocol: generic
+name: ZK Official Published Loan Benchmarks
+description: Reads the named published rate in annual percent with its source and actual observation date. Supports
+  US prime, effective federal funds, primary credit, Fed target upper/lower bounds and administered IORB/repo rates;
+  overnight SOFR and OBFR via Treasury OFR's licensed NY Fed republication; NY Fed compounded SOFR averages when
+  its source is available; Freddie Mac 30-year PMMS through its permitted RSS; Federal Reserve G.19 specified consumer
+  survey terms; Canadian prime/policy/Bank/deposit rates; ECB and Bank of England policy references; and explicitly
+  labelled World Bank annual lending indicators. Unsupported products, nominal/APR conversions and individual offers
+  are not substituted with different rates. Source data is available without charge at the cited official publishers;
+  no affiliation or endorsement is implied.
+base_url: https://telegraph-metric.margyn.workers.dev
+endpoints:
+- path: /loan
+  method: GET
+  description: Supply the full canonical rate selector verbatim. Returns the exact named published percentage or
+    explicit unavailability, never another instrument.
+input_schema:
+  properties:
+    rate:
+      description: Full published-rate name, country, tenor and account population verbatim.
+      maxLength: 256
+      type: string
+  required:
+  - rate
+  type: object
+output_schema:
+  properties:
+    effective_date:
+      type:
+      - string
+      - 'null'
+    observation_date:
+      type: string
+    publication_date:
+      type:
+      - string
+      - 'null'
+    rate_name:
+      type: string
+    rate_pct:
+      type:
+      - number
+      - 'null'
+    source:
+      type: string
+    status:
+      type: string
+    summary:
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: source
+supported_intents:
+- LOAN_INTEREST_RATE_QUOTE_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

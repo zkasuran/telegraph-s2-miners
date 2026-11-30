@@ -1,0 +1,104 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://gateway.pinata.cloud/ipfs/QmezW3wHpNXhrzRg79CQDmYhrckxZq8DyfBLSTvypPGQ2c
+version: '1'
+kind: miner
+id: 7328
+slug: newswire-headlines
+protocol: generic
+name: NewsWire Top Headlines
+description: 'Top current news headlines for a topic or category, read live from Google News RSS at request time.
+  Name a topic such as bitcoin, ai or elections and it returns the single leading headline in one sentence, then
+  the top five with source and publish date. With no topic it falls back to the Google News top-stories feed. No
+  API key, nothing cached that can go stale.
+
+  '
+base_url: https://telegraph-news.margyn.workers.dev
+endpoints:
+- path: /headlines
+  method: GET
+  description: 'Top headlines for one topic, topic as a query parameter (?topic=bitcoin). Also accepts a whole question
+    in ?question= or ?query=. Returns top stories when no topic is given.
+
+    '
+- path: /headlines/{topic}
+  method: GET
+  description: 'Same answer with the topic in the path. An unsubstituted template resolves to top stories rather
+    than erroring.
+
+    '
+input_schema:
+  properties:
+    question:
+      description: 'The full natural-language question, verbatim, for example "What are the top headlines about
+        bitcoin today?". The miner reads the topic from it, so passing the whole question works as well as naming
+        the topic.
+
+        '
+      type: string
+    topic:
+      description: Subject or category to report headlines for, for example bitcoin, technology or elections. Leave
+        empty for top stories.
+      type: string
+  required:
+  - topic
+  type: object
+output_schema:
+  properties:
+    articles:
+      description: The top headlines, each with title, source, url and publish date.
+      type: array
+    as_of:
+      description: ISO 8601 timestamp of the read.
+      type: string
+    confidence:
+      description: 0.96 for a fresh feed read, 0.9 when a topic returns no headlines.
+      type: number
+    headline:
+      description: Title of the single leading headline.
+      type: string
+    published_at:
+      description: Publish date of the leading headline, stated as the feed gives it.
+      type: string
+    published_unix:
+      description: Publish time of the leading headline as a Unix timestamp in seconds.
+      type: integer
+    result_count:
+      description: Number of headlines returned in the readings, up to five.
+      type: integer
+    source:
+      description: Publisher of the leading headline.
+      type: string
+    source_feed:
+      description: Which Google News feed produced the answer.
+      type: string
+    summary:
+      description: One sentence naming the leading headline, then Readings listing the top five with source and
+        date.
+      type: string
+    topic:
+      description: Topic the headlines are for ("top stories" when none was given).
+      type: string
+    url:
+      description: Link to the leading headline.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- NEWS_HEADLINES_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: topic is a subject or category such as bitcoin, technology or "world news". A whole question is accepted
+    too. An empty topic returns top stories.
+  param: topic
+  property: length
+  value_num: 120
+  operator: lte
+docs:
+  documentation: https://telegraph-news.margyn.workers.dev/
+  repository: https://github.com/zkasuran/telegraph-newswire-miner
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

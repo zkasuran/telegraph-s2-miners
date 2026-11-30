@@ -1,0 +1,15 @@
+{
+ "worker": "telegraph-s2-code-evidence",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2025-06-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "worker.js",
+   "bytes": 16410,
+   "sha256": "1d23e9d01b36beb65f32c3732b69f295898c0bf489df15466b9885681c861bfb"
+  }
+ ]
+}

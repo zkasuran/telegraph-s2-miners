@@ -1,0 +1,49 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/729ca046528ca2a8a1aa29bbdab2758576d06034/s2/zk-qa-proof.yaml
+version: '1'
+kind: miner
+id: 780031
+slug: zk-qa-proof
+protocol: generic
+name: ZK Verbatim QA Proof Candidate
+description: Unpromoted source-only QA implementation candidate. Deployment required before registration. Verbatim
+  Wikipedia or supplied-context spans with source sentences, offsets, revisions and CC BY-SA attribution; lexical
+  relevance, not verified general reasoning. Unsupported current facts and comparisons abstain.
+base_url: https://telegraph-text.margyn.workers.dev
+endpoints:
+- path: /answer
+  method: GET
+  description: Complete original question in question. Optional context/passages are the only evidence when supplied.
+    Source excerpts with citations and offsets; no model generation or calibrated confidence.
+input_schema:
+  properties:
+    context:
+      maxLength: 40000
+      type: string
+    question:
+      maxLength: 8000
+      type: string
+  type: object
+output_schema:
+  properties:
+    answer:
+      type: string
+    citations:
+      type: array
+    evidence:
+      type: array
+    summary:
+      type: string
+    upstream:
+      type: array
+    verdict:
+      type: string
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- QUESTION_ANSWERING_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

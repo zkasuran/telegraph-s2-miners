@@ -1,0 +1,68 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/eadf8b60bc758d2d51c23bd7d194c4bc76bb1364/s2/zk-ticket-curl-g4.yaml
+version: '1'
+kind: miner
+id: 77943
+slug: zk-ticket-curl-g4
+protocol: generic
+name: Licensed curl Ticket Guidance
+description: 'Finds published guidance for 24 reviewed curl/libcurl FAQ topics and returns verbatim licensed documentation
+  with source URLs. Accepts an exact FAQ heading, with a curl: product prefix for headings that do not identify
+  curl or libcurl. resolved means documented guidance was found, not verified customer recovery. Unrecognized tickets
+  retain the existing worker''s legacy MiniMax assessment fallback, which is model-produced and does not provide
+  these source-backed canonical resolution fields. This descriptor targets the independently checked candidate worker
+  and must be registered only after that candidate is released.
+
+  '
+base_url: https://telegraph-assist.margyn.workers.dev
+endpoints:
+- path: /ticket-resolution
+  method: GET
+  description: 'Find documented guidance for one supported curl/libcurl FAQ heading. Send the customer''s problem
+    as the ticket query parameter, verbatim. Generic headings require the curl: prefix. Short option letter case
+    is significant. Other requests receive the legacy model assessment fallback.
+
+    '
+input_schema:
+  properties:
+    ticket:
+      minLength: 1
+      type: string
+  required:
+  - ticket
+  type: object
+output_schema:
+  properties:
+    brief:
+      maxLength: 80
+      type: string
+    customer_recovery_verified:
+      type: boolean
+    license_notice:
+      type: string
+    resolution:
+      type: string
+    resolved:
+      type: boolean
+    sources:
+      items:
+        type: string
+      type: array
+    steps:
+      items:
+        type: string
+      type: array
+    summary:
+      type: string
+  type: object
+signal_mapping:
+  label_field: resolution
+  reason_field: resolution
+supported_intents:
+- CUSTOMER_TICKET_RESOLUTION_GENERAL
+docs:
+  website: https://telegraph-assist.margyn.workers.dev/
+  documentation: https://curl.se/docs/faq.html
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

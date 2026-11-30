@@ -1,0 +1,17 @@
+{
+ "worker": "telegraph-s2-astsec",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2026-11-01",
+ "compatibility_flags": [
+  "nodejs_compat"
+ ],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "worker.js",
+   "bytes": 4275437,
+   "sha256": "e00f1c5f9586bc9631e19b42fb090355890fb9cc1dba6e994bea325348f5822c"
+  }
+ ]
+}

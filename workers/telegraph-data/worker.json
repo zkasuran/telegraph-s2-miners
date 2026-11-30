@@ -1,0 +1,405 @@
+{
+ "worker": "telegraph-data",
+ "entrypoint": "worker.mjs",
+ "compatibility_date": "2025-06-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [
+  {
+   "name": "MINIMAX_API_KEY",
+   "type": "secret_text"
+  }
+ ],
+ "modules": [
+  {
+   "name": "alias-reviewed.mjs",
+   "bytes": 1206595,
+   "sha256": "b4f56ee181781c356ecac2828495e4fac61e1f7d9074722493a04929c229e0c3"
+  },
+  {
+   "name": "alias-strength.mjs",
+   "bytes": 30943,
+   "sha256": "e8efe743494c051314d8c79cd8adacd51fda9ab58fca1755533bdf07444267f3"
+  },
+  {
+   "name": "annual-observations.mjs",
+   "bytes": 17934,
+   "sha256": "82e04d693db0d3bf11104114b9960ace9da0182c829c614d33e8a6a25a2e475b"
+  },
+  {
+   "name": "attack-actors.mjs",
+   "bytes": 192507,
+   "sha256": "d1ad9f0269ac657a5ac0fc591aeb2187104a36db55b10ae6c92f53942e49ed51"
+  },
+  {
+   "name": "attack-malware-complete.mjs",
+   "bytes": 598318,
+   "sha256": "745e3c4925738770ec2b25b49863ff1c182466d391c2aa074728254ccc45af07"
+  },
+  {
+   "name": "commerce-reviewed.mjs",
+   "bytes": 401048,
+   "sha256": "8e65491798f2cde7533c381fed8e948fedcffc469497a1659bc68edc6f349476"
+  },
+  {
+   "name": "corporate.mjs",
+   "bytes": 20036,
+   "sha256": "50ba31feac070069c48d2a46eff4c663719ee1afa162ac0fa0788f011a57fb74"
+  },
+  {
+   "name": "dns-reputation.mjs",
+   "bytes": 9578,
+   "sha256": "c5c6b2a3d1fec7b5563a5af12ee63de608c22d5134812202c1fabd51c5f6d2e8"
+  },
+  {
+   "name": "drop-snapshot.mjs",
+   "bytes": 113868,
+   "sha256": "e44b43a06094a071ff8243b539a363bd7b639aa6289c3b0d5cc45115573b2076"
+  },
+  {
+   "name": "ebury-records.mjs",
+   "bytes": 150242,
+   "sha256": "dc73d405af9194c17de64fbb56bb77882b4845f5fb7821b1c2e5f0e53c91e2b9"
+  },
+  {
+   "name": "employee-tables.mjs",
+   "bytes": 4336,
+   "sha256": "df1d0266f61a2ae3d189c984765a48c8d9de880e31a0d0e4b45da1a0155862d3"
+  },
+  {
+   "name": "enrichment.mjs",
+   "bytes": 64494,
+   "sha256": "eeb25c6fb0e06d24d60e20a2b94c95713ceadec90136846acf29775238eb5453"
+  },
+  {
+   "name": "eset-hashes.mjs",
+   "bytes": 86805,
+   "sha256": "f59e7f21911b5f01309bfa2aa3ea18dfcfec0c85053dd03f6a3bcab239fa8070"
+  },
+  {
+   "name": "grandoreiro-records.mjs",
+   "bytes": 26861,
+   "sha256": "60482dab21000140a1755976f0013047f719a66695949609143a5bc04677a1cc"
+  },
+  {
+   "name": "identity-cache.mjs",
+   "bytes": 1469,
+   "sha256": "bcd73fc2bcdab513f85ca2ec9ede5dcc0137d64e008bbda1be507c5c9ee41ad1"
+  },
+  {
+   "name": "identity-io.mjs",
+   "bytes": 5406,
+   "sha256": "ff7fd941e64968932cbb74ad11043042547c7ab6f3c3e579dd0751076b41f6a2"
+  },
+  {
+   "name": "infrastructure-reputation.mjs",
+   "bytes": 3237,
+   "sha256": "4333d970833c58631d67fcb3d994724c74a5e87f9207484feaf8c22621a66ef2"
+  },
+  {
+   "name": "kev-source.mjs",
+   "bytes": 1588,
+   "sha256": "8710ddb3e064d627e51c1f2767cecc5ca906c25cc100b0647a242cbb1794d204"
+  },
+  {
+   "name": "macro.mjs",
+   "bytes": 9217,
+   "sha256": "c73032a3c4210016b642da2c46f6622581f4fd6152568b4d1832f983d3bf4cb3"
+  },
+  {
+   "name": "malware-additions.mjs",
+   "bytes": 27728,
+   "sha256": "5aa262fbd933b3a694ccea4638fd7a8b1888b2110ca36c1f3c0e46004126894c"
+  },
+  {
+   "name": "malware-catalog.mjs",
+   "bytes": 32653,
+   "sha256": "056bbd3969cfd4184345279ce5f0073a39ce03eb9ed47fbfd1e2a789c29a1c98"
+  },
+  {
+   "name": "malware-extension.mjs",
+   "bytes": 19044,
+   "sha256": "ca8380e2e5d615de796573285053f605d4a78c576cbeac79ff8cf29170459536"
+  },
+  {
+   "name": "national-identity.mjs",
+   "bytes": 10193,
+   "sha256": "e24fbc8c000fb0c342c1e6a41366352069a6eaf3c83e60f98e9bc1b84cf4fe1a"
+  },
+  {
+   "name": "non-sdn-snapshot.mjs",
+   "bytes": 291656,
+   "sha256": "56ce26221caabb5ebe3a6cebe4e477a6c04252fb94f2fadb8a6557584d1ed9e0"
+  },
+  {
+   "name": "ofac-snapshot.mjs",
+   "bytes": 5834253,
+   "sha256": "a843e30699f66c68999c873c5bc45201bf78a039d25455e96a157eae80056fdc"
+  },
+  {
+   "name": "publisher-hashes-2026.mjs",
+   "bytes": 16166,
+   "sha256": "fcb47d237fb145f359cbd8a80dbf9225b5d11f74afa7b868ec2955abe7e7e357"
+  },
+  {
+   "name": "publisher-infrastructure.mjs",
+   "bytes": 55437,
+   "sha256": "a701dc43d0df424748ac846e4876b8d2eac78d615593dcee139311c506989bd2"
+  },
+  {
+   "name": "publisher-misp-records.mjs",
+   "bytes": 180494,
+   "sha256": "ea27fa825dcfc9208b1338a9ee4e7f27f68935004d0b1eddec708147574acdd7"
+  },
+  {
+   "name": "registry-input.mjs",
+   "bytes": 2649,
+   "sha256": "da0cf0be9fb94adfafa9f22632f2a186d91b92e884dbea97d8ec3119bbaf24b8"
+  },
+  {
+   "name": "registry-v4.mjs",
+   "bytes": 12030,
+   "sha256": "7d555a2977e32e8d124ece05b5c7760e064c62908bad855c28d7b103604e1e64"
+  },
+  {
+   "name": "report-indicators.mjs",
+   "bytes": 205226,
+   "sha256": "5f5e133320a3fd643ce498bd898825fd662e4751e10039aabde43113758626cc"
+  },
+  {
+   "name": "threat-domain-input.mjs",
+   "bytes": 2184,
+   "sha256": "084bc207405a93623a4e8b03b9e337ea9efb24f337183a819c62f91e0e18f46a"
+  },
+  {
+   "name": "threat-input.mjs",
+   "bytes": 485,
+   "sha256": "713143726f7265a2d40883977e1177b775b5f08ffce73ed81ac9b5fbea250f83"
+  },
+  {
+   "name": "threat-ip-input.mjs",
+   "bytes": 2114,
+   "sha256": "05365fd7c9ae7a674abe2364410422be299efbcc13f7b7e1c60db15e355006b1"
+  },
+  {
+   "name": "threat-observation-period.mjs",
+   "bytes": 10264,
+   "sha256": "2616b71a51c04d7e8892dcade5d3779c9ec187251e0567ef7e7d113a4c485e83"
+  },
+  {
+   "name": "threat-v10.mjs",
+   "bytes": 4088,
+   "sha256": "3eedfcde11d3a4410b16f7c9206c3c432503287197b66f3e22e07152f269719f"
+  },
+  {
+   "name": "threat-v11.mjs",
+   "bytes": 2255,
+   "sha256": "b7d8517c8050e149fac62e6351ce0b07e6e5ffe9f095b052577a53c94a8928f6"
+  },
+  {
+   "name": "threat-v12.mjs",
+   "bytes": 3563,
+   "sha256": "5771ba19bbb092ce110fa1709b07006b672d7d37a01338f9a789fbb18d647f88"
+  },
+  {
+   "name": "threat-v13.mjs",
+   "bytes": 2863,
+   "sha256": "5f7743a9dafd3cb7b8ca6a09f3ca91f3477ca9e980e3ae6f12ecf808e99e9e0f"
+  },
+  {
+   "name": "threat-v14.mjs",
+   "bytes": 989,
+   "sha256": "13b34bb14dbe0c775edc7aba7aafb6bd5ec7a06f23388cd1a8ae1d75aebdd24b"
+  },
+  {
+   "name": "threat-v15.mjs",
+   "bytes": 429,
+   "sha256": "94affcf2fb5fec64be11c5769c69b7da255b46dd6a8e2055b54183ddc948d8f3"
+  },
+  {
+   "name": "threat-v16.mjs",
+   "bytes": 2937,
+   "sha256": "7cff9c9ca9783027b7aca8f6d9229256465ff1d5f6f751a7d4aa81897f363e86"
+  },
+  {
+   "name": "threat-v17.mjs",
+   "bytes": 3252,
+   "sha256": "cae98e9790693a614b0c37671b2448f93ca63bc3c754e4934a9ea2c21c772f38"
+  },
+  {
+   "name": "threat-v2.mjs",
+   "bytes": 16684,
+   "sha256": "4d3fce5fa3b08e329fe8a1dabddee4b7c4d7d2fb73c5837cd98df77ec60323e1"
+  },
+  {
+   "name": "threat-v3.mjs",
+   "bytes": 3280,
+   "sha256": "157a25461d45763f31fb2a584c5cddffc8f9ef79825a7ebff6f15c86100cb0eb"
+  },
+  {
+   "name": "threat-v4.mjs",
+   "bytes": 3261,
+   "sha256": "8dbe9dd5456b6cc70aba9efa7d2c2fa5c7c2adf2b43e05c186c372a172e97ccd"
+  },
+  {
+   "name": "threat-v5.mjs",
+   "bytes": 3761,
+   "sha256": "1e6f8a4b4dd28e342ee6b7adb96129db8a0fbcbb243cba01a7381689eb54c0fc"
+  },
+  {
+   "name": "threat-v6.mjs",
+   "bytes": 2921,
+   "sha256": "abff2b9007b36f9f41d648724df93179f390ea4b4afef6e3b4892aef44f5e356"
+  },
+  {
+   "name": "threat-v7.mjs",
+   "bytes": 3291,
+   "sha256": "e9b7551fb4b87246d06b160f6a483ff98c9acde66b4afda57f6f4054d718db33"
+  },
+  {
+   "name": "threat-v8.mjs",
+   "bytes": 3697,
+   "sha256": "aab8cace58ee002e2d77821ccb38930f8b019ee3d8a57abeb9a20381f22c71f7"
+  },
+  {
+   "name": "threat-v9.mjs",
+   "bytes": 3533,
+   "sha256": "7014f3d88ea09aef893cb7123919bb949329334c90d98b8675a11a3bb7c65353"
+  },
+  {
+   "name": "vat-finland.mjs",
+   "bytes": 10675,
+   "sha256": "c1fe96b429c8ef57d7fa830811ba9b9dce841e9aa0624da6a7d9cd44840a93bc"
+  },
+  {
+   "name": "vat-germany-format.mjs",
+   "bytes": 4239,
+   "sha256": "e6088f806cc6ff74d933dd14927a9a282f985aaf3a61c37bac1673c73db934ab"
+  },
+  {
+   "name": "vat-poland.mjs",
+   "bytes": 10528,
+   "sha256": "65c1462dca5363671e6cef657d6bb3f23a9d39dbac41725dac1b7d50772c2880"
+  },
+  {
+   "name": "vat.mjs",
+   "bytes": 27861,
+   "sha256": "4a2df040546237d0ecdac7653eb10758ee48517d53dfae52891d7abaa94a2c89"
+  },
+  {
+   "name": "vendor-alias-category.mjs",
+   "bytes": 152,
+   "sha256": "8d6a120f46c8d80a47a85acdeff1dc26605b8271245192144f4d9a1aedf1e6a6"
+  },
+  {
+   "name": "vendor-alias-live.mjs",
+   "bytes": 12437,
+   "sha256": "606dd06441be02564d65819025bdb33c1ccf488076e77242c4e1d0931c2000a8"
+  },
+  {
+   "name": "vendor-commerce-current.mjs",
+   "bytes": 12506,
+   "sha256": "eeeb94edfd2e5e9969f4792fe6513a81376157bb9d448556c57d8d9ba36940ff"
+  },
+  {
+   "name": "vendor-commerce-exact.mjs",
+   "bytes": 5317,
+   "sha256": "46ac1bd630539c0619d303b52d1b65bcff08bfddd9dcd629e9f8a303c133e530"
+  },
+  {
+   "name": "vendor-commerce.mjs",
+   "bytes": 8557,
+   "sha256": "5125d50da58c0f1f427a712cdb8845b3638cfa76f7d79089a761a73936a788b5"
+  },
+  {
+   "name": "vendor-countries.mjs",
+   "bytes": 9061,
+   "sha256": "f5d161bdacf9eabf1fae9d66e1073a9da0116fa79b05f409e3cbb8d9b58440b2"
+  },
+  {
+   "name": "vendor-finnish-auxiliary.mjs",
+   "bytes": 3174,
+   "sha256": "dcfeaef18a85a22245482c37935957810f294b76ecb1c58bb39c6f6690c3d796"
+  },
+  {
+   "name": "vendor-identity.mjs",
+   "bytes": 9274,
+   "sha256": "cb6e04312286c577c05aa2039113e8635dc667f0ad44f87b254cdee17b544206"
+  },
+  {
+   "name": "vendor-index.mjs",
+   "bytes": 3799,
+   "sha256": "cd6214efc96e5d01d4a94026c8239d08c35d9d49bae01646567394c1f963759d"
+  },
+  {
+   "name": "vendor-input.mjs",
+   "bytes": 6712,
+   "sha256": "6f9325f82fa1ad76a72332fcb5a9a60f41167e9f1c906ac80925bd1c833731f6"
+  },
+  {
+   "name": "vendor-name-history.mjs",
+   "bytes": 3169,
+   "sha256": "c38ccd0d9afdb43eb2ca344a997ee3ea1bef81c43a5d830a1403a9bb15c6d34f"
+  },
+  {
+   "name": "vendor-national-uk.mjs",
+   "bytes": 12192,
+   "sha256": "6d286a862cb286332454c08400d0bfd8b91ce3b366c62832be03826f6e2f3320"
+  },
+  {
+   "name": "vendor-nonsdn.mjs",
+   "bytes": 7018,
+   "sha256": "078f62eadf3f6632777c511278b694588e0359048238f21026849626e84ad404"
+  },
+  {
+   "name": "vendor-registration-input.mjs",
+   "bytes": 1422,
+   "sha256": "ad72a2e00d4ff6e270c35ec79771daea30fd706d979279be006a409b043ec694"
+  },
+  {
+   "name": "vendor-screen.mjs",
+   "bytes": 8114,
+   "sha256": "174b6c7d948e0ef68c8bd5cac1873d84b20198fbed5ae4502e2670e570092eb4"
+  },
+  {
+   "name": "vendor-tax-identity.mjs",
+   "bytes": 6979,
+   "sha256": "2ed5adbbe3c4df5e5b7e1c429f4167adea3b8bfaa98aca432cfe3810e0717a91"
+  },
+  {
+   "name": "vendor-tax-lei-input.mjs",
+   "bytes": 1904,
+   "sha256": "74c670bb5396a884c0a2a6e4c2bb98d346e1070d6c15569c1dc1bd98487e0514"
+  },
+  {
+   "name": "vendor-tax-norway.mjs",
+   "bytes": 5572,
+   "sha256": "9c260cc95aab055cb5a9f37dcae31d5c325aa76fa129a27d766ba90ccd2209ea"
+  },
+  {
+   "name": "vendor-tax-poland.mjs",
+   "bytes": 7983,
+   "sha256": "6259d3d1a9997cacf1a9b8ffa3e562ade9e92254f224a649e8cd9a1abf877418"
+  },
+  {
+   "name": "vendor-tax-question.mjs",
+   "bytes": 2229,
+   "sha256": "9be5efa1df925e1bf04a344f79ee072aaedc6f4bf66311172370e32eadee3107"
+  },
+  {
+   "name": "vendor-tax-screen.mjs",
+   "bytes": 5759,
+   "sha256": "cf6995ad3aea7a204677bc2bf845262be7d151961c9f2ec073a3b59bdcf28126"
+  },
+  {
+   "name": "vendor-tax.mjs",
+   "bytes": 15450,
+   "sha256": "d613b903550dc8772d2c6d2e8289f7407e0e01221a4fc25e84083aa27a3e6b87"
+  },
+  {
+   "name": "worker.mjs",
+   "bytes": 76740,
+   "sha256": "ff28336b89446bcb7e403575105fb1981daa691e7166546d2a568a98c93772f0"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/3d220fe6e206b5f926c33b0e471560dd14cfbd98/s2/zk-caisodamplus.yaml
+version: '1'
+kind: miner
+id: 714107
+slug: zk-caisodamplus
+protocol: generic
+name: ZK CAISO Day-Ahead Hub Prices Plus
+description: Published California ISO day-ahead LMP at NP15, SP15 and ZP26 generation trading hubs from the free
+  Kardashev Labs hosted feed, in USD per MWh. Exact hourly intervals, no forecasts or gap filling. Historical coverage
+  depends on published upstream observations.
+base_url: https://telegraph-s2-caisodam.margyn.workers.dev
+endpoints:
+- path: /price
+  method: GET
+  description: Retrieve the exact CAISO day-ahead hourly LMP at NP15, SP15 or ZP26, in USD per MWh. Accept a hub
+    alias or the exact TH_*_GEN-APND node ID. interval_start is the start of the requested hour, with an explicit
+    RFC3339 UTC offset or Z. Preserve the requested node and date; return an error when the exact source observation
+    is absent. Only California ISO DAM is available; other markets and tariff rates are unsupported.
+input_schema:
+  properties:
+    interval_start:
+      pattern: ^\d{4}-\d{2}-\d{2}T(?:[01]\d|2[0-3]):00:00(?:\.000)?(?:Z|[+-](?:[01]\d|2[0-3]):[0-5]\d)$
+      type: string
+    node_or_zone:
+      maxLength: 100
+      type: string
+  required:
+  - node_or_zone
+  - interval_start
+  type: object
+output_schema:
+  properties:
+    as_of:
+      format: date-time
+      type: string
+    currency:
+      enum:
+      - USD
+      type: string
+    interval_start:
+      format: date-time
+      type: string
+    lmp_usd_per_mwh:
+      maximum: 20000
+      minimum: -2000
+      type: number
+    market:
+      enum:
+      - DAM
+      type: string
+    node_or_zone:
+      type: string
+    source:
+      format: uri
+      type: string
+    summary:
+      type: string
+  required:
+  - lmp_usd_per_mwh
+  - node_or_zone
+  - market
+  - interval_start
+  - currency
+  - summary
+  - source
+  - as_of
+  type: object
+signal_mapping:
+  label_field: lmp_usd_per_mwh
+  reason_field: summary
+supported_intents:
+- GRID_POWER_PRICE_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

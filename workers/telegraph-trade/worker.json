@@ -1,0 +1,625 @@
+{
+ "worker": "telegraph-trade",
+ "entrypoint": "worker.mjs",
+ "compatibility_date": "2025-06-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [
+  {
+   "name": "MINIMAX_API_KEY",
+   "type": "secret_text"
+  }
+ ],
+ "modules": [
+  {
+   "name": "THIRD-PARTY-NOTICES.txt",
+   "bytes": 4731,
+   "sha256": "63bf119da3c20d630439548880b31853818e02d4375281285453e58e07db1d81"
+  },
+  {
+   "name": "awards-source.mjs",
+   "bytes": 6961,
+   "sha256": "f085ef80c9f2a470a30d71bd7d32f3f0dcab9f3bb19692eba11692603f396bd8"
+  },
+  {
+   "name": "awards-verified.json",
+   "bytes": 35485,
+   "sha256": "022ed068b3603eb4459d987523296f224cbfad474439d34b5dffb3785539a5a7"
+  },
+  {
+   "name": "classification-source.mjs",
+   "bytes": 13454,
+   "sha256": "698e0365e34cfe344d11962de9204575a1470c035fe2643516a81e243b5c9f67"
+  },
+  {
+   "name": "classifications.json",
+   "bytes": 751754,
+   "sha256": "18df35f51005a0d63bd4c80e244fdb317612b01e8a44a417738f3e0b886d1853"
+  },
+  {
+   "name": "club-identity.mjs",
+   "bytes": 1631,
+   "sha256": "5dc5aaa80b87b220c3134d26be7128410dd54a8d9923ed20a8e4ed9e9f2b81bc"
+  },
+  {
+   "name": "conditional-source.mjs",
+   "bytes": 1785,
+   "sha256": "d8b108e84c9b8f11113d0824b3050c94474927bc62c227f54429901e237b4828"
+  },
+  {
+   "name": "dated-sessions.mjs",
+   "bytes": 3282,
+   "sha256": "1b48caa595a313128bf52a13a076aa9627897389284535145579d01d1f6c63df"
+  },
+  {
+   "name": "dbm-source.mjs",
+   "bytes": 9511,
+   "sha256": "42f12debe164e3a6d46f9cc79075432b43db4a4fe13ff06670aed1064a84d7e3"
+  },
+  {
+   "name": "earthquake-source.mjs",
+   "bytes": 10879,
+   "sha256": "ff64d91fdb3a385d56a74312cf60f9b4752fd48a29704d7fbced0359dbe3518d"
+  },
+  {
+   "name": "election-popular.mjs",
+   "bytes": 6934,
+   "sha256": "092437ce033035fed71c7afb08d5dbb3760649181e479e83d5083c5f9db43808"
+  },
+  {
+   "name": "election-share.mjs",
+   "bytes": 7311,
+   "sha256": "fe68ede905013c58f219889f7e249b0ec3bcb554f7f2e6aab182f31b8ee1e4a7"
+  },
+  {
+   "name": "election-source.mjs",
+   "bytes": 14299,
+   "sha256": "e840533717d6a161936789e40f10ec6bf518bd747dd435f267d2ecdbc3aa095d"
+  },
+  {
+   "name": "elections-verified.json",
+   "bytes": 45773,
+   "sha256": "7d90506a812f347b9ef1174964265321c890d667b940d846481157a9b3746efc"
+  },
+  {
+   "name": "eligibility-previous-worker.mjs",
+   "bytes": 1907,
+   "sha256": "bb2e3e88ff5e90d5c4f74827e1486e27f6fb322c7c42cd7ee2d5091334ae7ca8"
+  },
+  {
+   "name": "eligibility.json",
+   "bytes": 28623,
+   "sha256": "a259568a3d57368eba248cb872765a648ed0784d489aea316477df75871f7aa5"
+  },
+  {
+   "name": "event-extended.mjs",
+   "bytes": 13185,
+   "sha256": "f5c65c83aab2ea65cd2b8bbace7ed5767aba174c809b77241f10aa8cd4a71d79"
+  },
+  {
+   "name": "event-input.mjs",
+   "bytes": 10698,
+   "sha256": "ef9b6c304370eca928b0d41609fe283cf9239b193ad44b2074fedabd62eefbc6"
+  },
+  {
+   "name": "event-language.mjs",
+   "bytes": 10549,
+   "sha256": "aed108454187475c1b6e6057990ad415f4ef5a72068fd9e7390e59cb2ab47a8a"
+  },
+  {
+   "name": "f1-2019.json",
+   "bytes": 48722,
+   "sha256": "cfeadc43af647158b0408ae7db8ec8b7ecddc864402b3b11d02a225457a1d7ae"
+  },
+  {
+   "name": "f1-expanded.json",
+   "bytes": 365971,
+   "sha256": "09c5d4c8ba175607b1365570401402ae053423c7c8f640e89fca198d82793282"
+  },
+  {
+   "name": "f1-source.mjs",
+   "bytes": 7298,
+   "sha256": "a8db4d699fa4196d6887d2173bfc56676c57a97ea5b6188d63a63e9085a886c7"
+  },
+  {
+   "name": "f1-verified.json",
+   "bytes": 36197,
+   "sha256": "53f3cc457256d4dad3d82c2f064a85013a66328d086ed679202230a82a5dc9db"
+  },
+  {
+   "name": "fastest-source.mjs",
+   "bytes": 9167,
+   "sha256": "3347b8ea655ab00cf50dd3f98c263f4baea7a000da6bee52c8200a19b8bac1af"
+  },
+  {
+   "name": "fastest-verified.json",
+   "bytes": 38197,
+   "sha256": "022e7a008b88e134e501848c4a59629b2a433869ec698067ed7d5fd1eaf25a74"
+  },
+  {
+   "name": "final-prose.mjs",
+   "bytes": 1888,
+   "sha256": "2c2fe56fab5887489d8c2e162e3efcb943027b5cd06026fd108086e7caf76a89"
+  },
+  {
+   "name": "finals-corroborated.json",
+   "bytes": 1777,
+   "sha256": "ed184300bfdb99f5f8ff6a05437df03337183f000ebc6572e8837ccf63f8a342"
+  },
+  {
+   "name": "finish-status-verified.json",
+   "bytes": 237467,
+   "sha256": "c2bd444c0123435292b9d7a3a4d17cde3f3059e13fbc427df77aafd1c13c2bfd"
+  },
+  {
+   "name": "fomc-period.mjs",
+   "bytes": 8691,
+   "sha256": "ac5916918d46c06ac0afac46b98bfb9753a9c960db3ae3b2c56d61ca69e9593e"
+  },
+  {
+   "name": "fomc-periods.json",
+   "bytes": 6159,
+   "sha256": "1ca8904ee9fa1ca24045f3551ae31a75aac5e06699e68d53405003ed7af9c178"
+  },
+  {
+   "name": "fomc-policy-change.mjs",
+   "bytes": 9033,
+   "sha256": "0cbdb9cdc64098de87ab1955a784662555443ac784b74b043aeb151912cbec46"
+  },
+  {
+   "name": "fomc-range.mjs",
+   "bytes": 6668,
+   "sha256": "ed56612f4314f7e1a993ad878d17068ff1700548389c50b6d0822357871e6f76"
+  },
+  {
+   "name": "fomc-source.mjs",
+   "bytes": 9097,
+   "sha256": "79e012d58e6253eadce851ab8ed059d35feb52601e35a9cd0385ae355726ee26"
+  },
+  {
+   "name": "fomc-temporal.mjs",
+   "bytes": 9014,
+   "sha256": "265469d05c72a874faf75d7352d1567d727e1b6d018287c388d393e5b561b596"
+  },
+  {
+   "name": "fomc-verified.json",
+   "bytes": 55668,
+   "sha256": "17cc1c475a7b4113f224fce267080b1adcf365e27b855ca6b07b9753276aa46c"
+  },
+  {
+   "name": "football-compose.mjs",
+   "bytes": 2795,
+   "sha256": "5c605687c09420a6fbd9f32f5d3c120ec851149244c6b55cb72078823900e030"
+  },
+  {
+   "name": "football-game.mjs",
+   "bytes": 2781,
+   "sha256": "f5df5f0a3f0c7bd8d05322ff4249f79b5b4fff830cb43b5733c55203bf10f0ab"
+  },
+  {
+   "name": "football-matchday.mjs",
+   "bytes": 3751,
+   "sha256": "451d0a1339688f3b3de8e92ecc53df7d660f893aef04303609d7861b3c260393"
+  },
+  {
+   "name": "football-predicates.mjs",
+   "bytes": 2668,
+   "sha256": "0f3d77d31836972c943853ddfc0b1c99ddcf640e5e8fa2bd6aba0d15ec95bd7e"
+  },
+  {
+   "name": "football-selectors.mjs",
+   "bytes": 3670,
+   "sha256": "85f3c346f4e32780d6eff1387c7dffad30c4a4a05ff3e5ef759c16bdbebf7842"
+  },
+  {
+   "name": "football-source.mjs",
+   "bytes": 9144,
+   "sha256": "727cecc91d8963a73e44d92903cd4ac3ab517916f768d4bf8bc5200f5f3de503"
+  },
+  {
+   "name": "football-verified.json",
+   "bytes": 1392954,
+   "sha256": "09ae454bb3e0b8dccf86b454582a23b4b3c48c0a0ed829a6bf97d3a95d934af2"
+  },
+  {
+   "name": "format-previous-worker.mjs",
+   "bytes": 6190,
+   "sha256": "0d1fa4ffb4b98ee67146df2facf1d1a0ec33fbb15ea44ada98898e6c4527874d"
+  },
+  {
+   "name": "format-sources.json",
+   "bytes": 502,
+   "sha256": "ddf12e24f8e33b4f3dee090403a6e664321cb6b2608a977b3de14040320be37a"
+  },
+  {
+   "name": "forward-source.mjs",
+   "bytes": 1127,
+   "sha256": "e85ad749101af78f2867123efe37132f3c7496cc22635aa5632f790508cf3ca6"
+  },
+  {
+   "name": "ibantools.mjs",
+   "bytes": 47384,
+   "sha256": "2f4bc64c1cdb90e82a56d0f69eb7112c5f33fe5ebae62b6257824494ab213fc2"
+  },
+  {
+   "name": "invoice-input.mjs",
+   "bytes": 13547,
+   "sha256": "3805948b11f71a65b2b7d47b52ec4c542aa01eb90caa6b49dfaaa60eec6ae39b"
+  },
+  {
+   "name": "invoice-reconcile.mjs",
+   "bytes": 18924,
+   "sha256": "8213512e6c1917e6b753dc8bc1ea5a638c3ac1ddd752ce08c130ee831af7c6e0"
+  },
+  {
+   "name": "invoice-structured.mjs",
+   "bytes": 25294,
+   "sha256": "9ae51dc3f6133792653fe76658aef89a59a8dfb9c47c3cbeff533cc517ee504c"
+  },
+  {
+   "name": "invoice-ubl.mjs",
+   "bytes": 22323,
+   "sha256": "78450ab679cb6f9def74b8030762457dce906179069c3498d3c170cfe4981788"
+  },
+  {
+   "name": "knockout-source.mjs",
+   "bytes": 10139,
+   "sha256": "a88bb8d9ddac77ca192e0b0d74107e810163ccc1d79b3f27c21919b0cde68ac5"
+  },
+  {
+   "name": "knockout-verified.json",
+   "bytes": 43475,
+   "sha256": "51065d6e70a735c10716f2eabe97ff270b2ddbbf7871369fe6488a5d6dfc5c2d"
+  },
+  {
+   "name": "league-verified.json",
+   "bytes": 22382,
+   "sha256": "c4544a88696fcd4bc5a8b4c648d5689f046427ab96fbf6a2bbded74232f11f6b"
+  },
+  {
+   "name": "margin-source.mjs",
+   "bytes": 5398,
+   "sha256": "b3ec67bd0c309fe29aa30b379c431f1adcf15bafc1b373cf745d23d2f23726b8"
+  },
+  {
+   "name": "margins-verified.json",
+   "bytes": 39873,
+   "sha256": "76276736493ae70c3e820cec4df22f52315069a0ebe2cf01d19dce2afc23652c"
+  },
+  {
+   "name": "named-event-date.mjs",
+   "bytes": 4170,
+   "sha256": "de6193f29f5d65361702aebd990e09f7f140e45442def9bd70372564d9a2de8d"
+  },
+  {
+   "name": "nobel-announcements.json",
+   "bytes": 11480,
+   "sha256": "c6a6072f40b31d25d639c0549fea6f953e887d4f353a57b0e62e504d3ff116e5"
+  },
+  {
+   "name": "nobel-source.mjs",
+   "bytes": 14973,
+   "sha256": "a249bda87e9c5fa40bcaa6f5a396a4e5360e912f6c7815c362696c2ba1005d87"
+  },
+  {
+   "name": "nobel-verified.json",
+   "bytes": 631875,
+   "sha256": "ddb5abaf1ea9f63171d5067a9de35e539850c61d8bdc71e5a0c0e67a4e9816c7"
+  },
+  {
+   "name": "official-race-dates.json",
+   "bytes": 3675,
+   "sha256": "c91dbdd59c1a72731914316c34ecac51feeca5df615ab908f6af8dac4b06bbcd"
+  },
+  {
+   "name": "original/arithmetic.mjs",
+   "bytes": 3119,
+   "sha256": "e91973e3781d5ed4704c15fb0fc8480123e3c4f70514355be54a3c3cecd792a7"
+  },
+  {
+   "name": "original/bin_corroboration.json",
+   "bytes": 1092,
+   "sha256": "7bfd57564fa7552b228aab8bcbe1f3041512dbbc4b2be6677e2d3af3107178d2"
+  },
+  {
+   "name": "original/bin_dictionary.json",
+   "bytes": 2208039,
+   "sha256": "356a7ccdb7f66c4ddff5437379da6ad5696ce9dfe167f5c1ab12e509d14b5c94"
+  },
+  {
+   "name": "original/bins.gz",
+   "bytes": 948752,
+   "sha256": "afcd152463f7d902e00a38fb4827f549d3f3867d29df8a6e3b825b85891e3174"
+  },
+  {
+   "name": "original/bot-source.mjs",
+   "bytes": 58850,
+   "sha256": "858ba7257d9c6bfaa2cfc5175c97119bf3f08191fa8c4d3ee081459651470a6a"
+  },
+  {
+   "name": "original/card_rules.json",
+   "bytes": 2544,
+   "sha256": "7376f1e4526bf2050ca003f600232355c9c26978b6d484b521718f7b3c3355c7"
+  },
+  {
+   "name": "original/contributions-aliases.json",
+   "bytes": 3803,
+   "sha256": "405ae294a3a09cb51e3b8e1b396aeba3396a41e6f130f6f6ea47ca7fb040afcd"
+  },
+  {
+   "name": "original/event.mjs",
+   "bytes": 7063,
+   "sha256": "fa8949214cd6a87dab509f9ff30e791fcbbdccdf31850630c2a8c23989191efb"
+  },
+  {
+   "name": "original/fixtures.json",
+   "bytes": 815773,
+   "sha256": "a947873b4a394cf09a25d28d3feeddab8c756b041663b5e76908273fe3c279fc"
+  },
+  {
+   "name": "original/mastodon-source.mjs",
+   "bytes": 7839,
+   "sha256": "ee7593f3da5c9574876cb0b7a63b9e384097cf1e37215682202a421ca95674d8"
+  },
+  {
+   "name": "original/payment.mjs",
+   "bytes": 8842,
+   "sha256": "15e880d2e14a81f255ddb525debed52066ac0278014846c1af38bf59bd091215"
+  },
+  {
+   "name": "original/race-checks.json",
+   "bytes": 12020,
+   "sha256": "1050fc08a487a2692e652c7179b9e4ff9c8455e51a6228bb5f73a0f9d91d917c"
+  },
+  {
+   "name": "original/snapshot-manifest.json",
+   "bytes": 769,
+   "sha256": "0e44482c3ab5862819a54cd6421139dcfc0a0e9ad0f4208f9c171f9f8e020064"
+  },
+  {
+   "name": "original/worker.mjs",
+   "bytes": 41891,
+   "sha256": "c8c98d6b7102c56656989441773d07dedc84cc7ffd1cf5d07e3aef949052356f"
+  },
+  {
+   "name": "payment-eligibility.mjs",
+   "bytes": 7025,
+   "sha256": "18052ff82620ec23c8688e967e7e5adeed669d59f5ec9af6d23744f997ec5284"
+  },
+  {
+   "name": "payment-format.mjs",
+   "bytes": 7916,
+   "sha256": "69cbfb0c5657f4b059763b7c0829bd0f88f1cfdbb39f46d177a8a0117d3acb6d"
+  },
+  {
+   "name": "payment-taxonomy.mjs",
+   "bytes": 8410,
+   "sha256": "d8498a08d234561ba8ae0ce5a352bbfe18444cdf58ada91d609d7d06b43cc7aa"
+  },
+  {
+   "name": "po-arithmetic.mjs",
+   "bytes": 17043,
+   "sha256": "617441290e3d3df6395f6c3f249073bf73168a5f2b8bd9fc50edd577018261db"
+  },
+  {
+   "name": "po-cache.mjs",
+   "bytes": 2192,
+   "sha256": "5fc63827c3cfaed1c6b687b859093d49c4439d36fd158e62714ecc73679ff76a"
+  },
+  {
+   "name": "po-source.mjs",
+   "bytes": 29641,
+   "sha256": "d11e3e4d9ea6cf8c9c3a58f4bdf3789bd05a1fcc6ac19761a2634385c55f929f"
+  },
+  {
+   "name": "po-ubl.mjs",
+   "bytes": 17780,
+   "sha256": "4d8f79e654870e510620c2a49e2eb496550ad2cf40a8f9b5ca66ff4b787d63b2"
+  },
+  {
+   "name": "popular-verified.json",
+   "bytes": 59894,
+   "sha256": "d9ff50606407f869aeb0a747e4751416f8c915c03f75f8405b50fc2e6bd93aff"
+  },
+  {
+   "name": "previous-worker.mjs",
+   "bytes": 10207,
+   "sha256": "f1fc733b0ccb60dea7dd2484a97d6d125bdaebcd798672f287fc94a357a28049"
+  },
+  {
+   "name": "purchase-cache-previous-worker.mjs",
+   "bytes": 5259,
+   "sha256": "039dda63cb73e89e498d29bc2eee54557a9b8b245c6599447957e5a210010180"
+  },
+  {
+   "name": "purchase-cache.mjs",
+   "bytes": 5505,
+   "sha256": "f3567f5da564aca7d39a7addda9335329bb60d316eaa35d0e4e9517cbc70cf08"
+  },
+  {
+   "name": "purchase-input-original.mjs",
+   "bytes": 3769,
+   "sha256": "74d5619b92f840e2c72ef21ac03966e54e0604fd86d7a7524c45fe54fcbbda03"
+  },
+  {
+   "name": "purchase-input-previous-worker.mjs",
+   "bytes": 1567,
+   "sha256": "36b1d3c270a7ff703d74db5c29ccd232ac6b8bdb569b6938b1819d262f0f7464"
+  },
+  {
+   "name": "purchase-input.mjs",
+   "bytes": 5260,
+   "sha256": "e128adc8cd2c7db8f3da75f3fdab4a9a5a5142588cd66c5f6bd62550a0f64537"
+  },
+  {
+   "name": "purchase-previous-worker.mjs",
+   "bytes": 1037,
+   "sha256": "2ae4e26b1486d62a08fd2f8af7a5652d2064c62882e3a845d3ab4227d468bc82"
+  },
+  {
+   "name": "purchase-snapshot.gz",
+   "bytes": 77776,
+   "sha256": "f25b00cc41f92ea93f61fb22dd2d04f3cf23ab9a9403db1c4f94bcc10487c013"
+  },
+  {
+   "name": "purchase-source-g6-original.mjs",
+   "bytes": 13678,
+   "sha256": "7e97d13e5f117cc2b9814c306f6476868dda7ec166bc214ca1ab9098675dfc6a"
+  },
+  {
+   "name": "purchase-source.mjs",
+   "bytes": 1408,
+   "sha256": "74c10a686b32abc13109e4f0662397fb16d8663e21bcd7daefb50f5d90ef4224"
+  },
+  {
+   "name": "qualifying-source.mjs",
+   "bytes": 7168,
+   "sha256": "ba63020e272c5e7a586906c97e929c6ee95af19ae39eefe9a1f0dbdb61d53b4a"
+  },
+  {
+   "name": "qualifying-verified.json",
+   "bytes": 186521,
+   "sha256": "5afcb59cfcbace52984de979876cdbc12e05384bfd0a02bf76ebfc59e66b05d1"
+  },
+  {
+   "name": "race-alias-metadata.json",
+   "bytes": 383,
+   "sha256": "d8d3f2f31a80d3f5a1b3761c726b38793f18f9dec9709b3b03ff62fbb5b047c0"
+  },
+  {
+   "name": "race-aliases.mjs",
+   "bytes": 3800,
+   "sha256": "b05688dcc6f4fad214b928804479e0a24912b3615a4e45394c2fddf2295a051a"
+  },
+  {
+   "name": "race-date-previous-worker.mjs",
+   "bytes": 840,
+   "sha256": "dbf21754eb1f30de2a22d03933193808c27c9ce5d9901ef88289ee76606b48cf"
+  },
+  {
+   "name": "race-date.mjs",
+   "bytes": 3545,
+   "sha256": "d65e8908ea24ea68a00a560e0c705fb04fa6a83c99bc17a152e9da7cf90a0597"
+  },
+  {
+   "name": "referenda-source.mjs",
+   "bytes": 4525,
+   "sha256": "5a86529c1877c0264a9acd28a71c5e9a8a1a6f7821b23e69a3a53594e820609a"
+  },
+  {
+   "name": "referenda-verified.json",
+   "bytes": 3669,
+   "sha256": "e2d80e918f0a2bb212dd46a9934d0b4aceb3d3409ba0860f321a0fa96f240eff"
+  },
+  {
+   "name": "response-format.mjs",
+   "bytes": 1288,
+   "sha256": "8f0e75775aa5a8124b464336c2973f41bacb10157f885cd5a9701dfb982cea96"
+  },
+  {
+   "name": "rochdale-archive.mjs",
+   "bytes": 46356,
+   "sha256": "e8d6288a391fe1654176f7e1bdc50779d55cc3073cc7d22fe66e7fd692d56fa5"
+  },
+  {
+   "name": "rochdale-source.mjs",
+   "bytes": 2773,
+   "sha256": "d1f7beca73bb7f21fbdc34bbe9998c657099c1f7529a9d7940e61f041063c513"
+  },
+  {
+   "name": "schema-order.mjs",
+   "bytes": 5379,
+   "sha256": "9438e2ec306495a276dcd5b8692b646e8798369f28a8a6ec192c5d2c2180ce0d"
+  },
+  {
+   "name": "session-wording.mjs",
+   "bytes": 2574,
+   "sha256": "aee46fd29fbc18452e05e875bb2ed13519a5935167cfdece38a3552b2318f3a9"
+  },
+  {
+   "name": "sprint-source.mjs",
+   "bytes": 8985,
+   "sha256": "0173229d405163ca72ddf8d2ce0a4f7d010e95fa2ecb7e78e4e0cf4331ae2fcf"
+  },
+  {
+   "name": "sprints-verified.json",
+   "bytes": 113530,
+   "sha256": "330b3ca26f39adb9353e25c57c2cd4a5be995cd3c8a906c57a4c535d0b036e3c"
+  },
+  {
+   "name": "state-source.mjs",
+   "bytes": 14953,
+   "sha256": "e9a0c2a2d152f7e561832c0b11de06ab22e2d977a33f776fda12e99a0e593b15"
+  },
+  {
+   "name": "states-2020-verified.json",
+   "bytes": 1827177,
+   "sha256": "af026af2d98ad3734546cd2688abe0f6c01ce872f24623dd210011766073fadf"
+  },
+  {
+   "name": "states-verified.json",
+   "bytes": 418341,
+   "sha256": "75021cf60f2056c6be0dc02195ec7aa98cf9c3786d482d91afdabcd88f6131dc"
+  },
+  {
+   "name": "stockport-archive.mjs",
+   "bytes": 146703,
+   "sha256": "1290c8dc7ba208f9be4e106e7e5a1b162faff4084c1d1a5b78a56dfeedd6aee5"
+  },
+  {
+   "name": "stockport-source.mjs",
+   "bytes": 3238,
+   "sha256": "8998a0ada1e45e4fcab7c43e03e57ac8ba4b776f46b78fb6dddfde063dfbfc82"
+  },
+  {
+   "name": "taxonomy.json",
+   "bytes": 182798,
+   "sha256": "5ec8f20bf1faccd5f3eca0992ea0579f150912a2daadd7628106c0576c02b6be"
+  },
+  {
+   "name": "team-results-verified.json",
+   "bytes": 1431356,
+   "sha256": "490c37a3c15f0bf89226855fa74096f6855831469eda930906182e62ef86fb89"
+  },
+  {
+   "name": "team-source.mjs",
+   "bytes": 6646,
+   "sha256": "3885663002f20f7b76d7e25688391e804fe255ac66747d0d0b73b18062e3a599"
+  },
+  {
+   "name": "tennis-date-selector.mjs",
+   "bytes": 1690,
+   "sha256": "df313cc9f9e8ff76fa069d9ca7830ea348c7547ed3a94ce2bf93a74f5e979d4b"
+  },
+  {
+   "name": "tennis-dates.json",
+   "bytes": 8183,
+   "sha256": "af9df3727bd997c72380ab09050a5a687f5db6af4f2ca792447582694dd7ada3"
+  },
+  {
+   "name": "tennis-source.mjs",
+   "bytes": 14801,
+   "sha256": "152d21fa8ac82a0d6f1c9aa11d137dc5a7769652c9584a80dd9d3c08e494de5d"
+  },
+  {
+   "name": "tennis-verified.json",
+   "bytes": 63202,
+   "sha256": "753a8fbfecadcb56d120e8b05529a25674964c9d52f4bd32921cd6f5cda5dbc3"
+  },
+  {
+   "name": "worker.mjs",
+   "bytes": 8113,
+   "sha256": "8c05f019ccf663ceb80fdf1b54577c0ccdb34848e29c63bbb0998b0c0185f663"
+  },
+  {
+   "name": "world-series-source.mjs",
+   "bytes": 7928,
+   "sha256": "f5c46d528ddb8fe9c084f44b14a06da6639c1cdd138153ed0d798deb632b1f56"
+  },
+  {
+   "name": "world-series-verified.json",
+   "bytes": 31900,
+   "sha256": "27704ba8836ef0830bbd9353b224be0dfc906c75fe9a4713c34d7df44dba4751"
+  }
+ ]
+}

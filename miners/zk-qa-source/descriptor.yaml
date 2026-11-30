@@ -1,0 +1,54 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/cc1544684408718d40fd60112f9d9f74e9267e48/s2/zk-qa-source.yaml
+version: '1'
+kind: miner
+id: 780019
+slug: zk-qa-source
+protocol: generic
+name: ZK Source-Excerpt QA Candidate
+description: Candidate source-excerpt retrieval for QUESTION_ANSWERING_GENERAL. Quotes complete sentences from a
+  fetched English Wikipedia article, or a caller-supplied passage. Selection is lexical, not model-generated; it
+  does not guarantee entailment, multi-hop reasoning or independent current-world verification. Not deployed or
+  registered.
+base_url: https://telegraph-text.margyn.workers.dev
+endpoints:
+- path: /answer
+  method: GET
+  description: 'Quotes source evidence for one question. question must contain the complete original wording. Optional
+    context is the only source when supplied. Inline passages must use Context: ... Question: ... or the reverse
+    on separate lines. Returns summary and answer containing verbatim source sentences, citations, evidence and
+    source receipts. source_excerpt is not a claim that semantic correctness was verified.'
+input_schema:
+  properties:
+    context:
+      maxLength: 40000
+      type: string
+    question:
+      maxLength: 8000
+      type: string
+  type: object
+output_schema:
+  properties:
+    answer:
+      type: string
+    as_of:
+      type: string
+    citations:
+      type: array
+    evidence:
+      type: array
+    summary:
+      type: string
+    upstream:
+      type: array
+    verdict:
+      type: string
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- QUESTION_ANSWERING_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

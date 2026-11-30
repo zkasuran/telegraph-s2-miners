@@ -1,0 +1,15 @@
+{
+ "worker": "telegraph-s2-infobox",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2026-11-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "worker.js",
+   "bytes": 14154,
+   "sha256": "459a99d50885954194db820ac5cdb0b01b66ca1276ecd5badff93cae9ec5858c"
+  }
+ ]
+}

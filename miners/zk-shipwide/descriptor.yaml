@@ -1,0 +1,38 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/5c94a918b34135e58ea4611a2e38049ffb0c85d3/s2/zk-shipwide.yaml
+version: '1'
+kind: miner
+id: 7310289
+slug: zk-shipwide
+protocol: generic
+name: ZK La Poste Expanded Prepaid Tariffs
+description: 'Source-backed 2026 La Poste prepaid-package tariffs from metropolitan France to metropolitan France,
+  EU countries, United Kingdom and eight listed OM1 territories. Domestic/EU M or L and UK Monde L support up to
+  5 kg; OM1 XL supports up to 7 kg. Contents must fit the stated package. Indicative working-day ETA is conditional
+  on handover today and is not a live booking, cheapest-carrier comparison or guarantee.
+
+  '
+base_url: https://telegraph-s2-shiptariff.margyn.workers.dev
+endpoints:
+- path: /quote
+  method: GET
+  description: 'Published retail prepaid-package quote; origin must be metropolitan France. Preserve explicit country
+    or territory, e.g. Paris, France; London, United Kingdom; Saint-Pierre, Saint-Pierre-et-Miquelon, France; Basse-Terre,
+    Guadeloupe, France. Bare Paris and Lyon use a disclosed French-service default; other bare places are unsupported.
+    OM1 destinations: Guadeloupe, Martinique, Guyane/French Guiana, Réunion, Mayotte, Saint-Pierre-et-Miquelon,
+    Saint-Martin, Saint-Barthélemy. Weight is positive, up to 5 kg or up to 7 kg for OM1, at most three decimals.
+    Rate includes the prepaid package, excluding destination duties/taxes and optional services. ETA uses the preserved
+    2026 calendar; customs and destination holidays can add time. OM1 reports the open dataset''s 6–18 working-day
+    window and discloses the April booklet''s differing 5–11 days excluding customs. Tariff expires December 2026.
+
+    '
+signal_mapping:
+  label_field: rate
+  reason_field: summary
+supported_intents:
+- SHIP_RATE_ETA_GENERAL
+docs:
+  documentation: https://data.laposte.fr/datasets/tarifs-postaux-particuliers-2026
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

@@ -1,0 +1,43 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/7aef3d1c161cea388b0cb86f3bc0e536b9f97b8f/s2/seven-miners/video-verification.yaml
+version: '1'
+kind: miner
+id: 202611204
+slug: zkasuran-s2-video-check
+protocol: generic
+name: Short Video Visual Assessment
+description: Multimodal assessment of fetched short MP4 bytes, sampled at one frame per second. At most 256 KiB
+  and eight seconds in the movie header. Audio and forensic provenance are not evaluated; model confidence is uncalibrated.
+base_url: https://telegraph-vision.margyn.workers.dev
+endpoints:
+- path: /video
+  method: GET
+  description: Multimodal assessment of fetched short MP4 bytes, sampled at one frame per second. At most 256 KiB
+    and eight seconds in the movie header. Audio and forensic provenance are not evaluated; model confidence is
+    uncalibrated.
+input_schema:
+  additionalProperties: false
+  properties:
+    video_url:
+      maxLength: 256
+      minLength: 1
+      type: string
+  required:
+  - video_url
+  type: object
+signal_mapping:
+  label_field: verdict
+supported_intents:
+- VIDEO_VERIFICATION_GENERAL
+limitations:
+- code: MAX_PARAM_SIZE
+  message: The request value is at most 256 UTF-8 bytes.
+  param: video_url
+  property: size_bytes
+  value_bytes: 256
+  operator: lte
+docs:
+  repository: https://github.com/zkasuran/telegraph-catalog-miners
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

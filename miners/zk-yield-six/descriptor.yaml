@@ -1,0 +1,99 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/ba66be3379d1636ac28d614bb6d8692a5cf90652/s2/zk-yield-six.yaml
+version: '1'
+kind: miner
+id: 795529
+slug: zk-yield-six
+protocol: generic
+name: VerifyWire Six-Network Contract Yield
+description: 'Current constant-rate lending supply APY in basis points, independently computed from Aave V3 and
+  Compound V3 contract rates. Two named public RPC services must agree on chain ID, block hash, timestamp and exact
+  raw rates. Aave serves the existing five networks and eight independently corroborated Avalanche reserves: USDC,
+  USDt, DAI.e, WETH.e, WBTC.e, WAVAX, sAVAX and BTC.b. Native and bridged assets are distinct. Frozen reserve restrictions
+  are disclosed. Pool interest excludes reward incentives, staking-token appreciation and historical means. Compound/Avalanche
+  is unsupported and rejected. No invented or stale fallback.
+
+  '
+base_url: https://telegraph-verify.margyn.workers.dev
+endpoints:
+- path: /yield
+  method: GET
+  description: 'Send project, symbol and chain unchanged. Returns basis-point supply_apy, exact raw rates, pinned-block
+    evidence, corroboration and reserve flags. Aave/Avalanche supports USDC, USDt, DAI.e, WETH.e, WBTC.e, WAVAX,
+    sAVAX and BTC.b. Compound/Avalanche and unsupported base markets fail explicitly.
+
+    '
+input_schema:
+  properties:
+    chain:
+      enum:
+      - Ethereum
+      - Base
+      - Arbitrum
+      - Optimism
+      - Polygon
+      - Avalanche
+      type: string
+    project:
+      enum:
+      - aave-v3
+      - compound-v3
+      type: string
+    symbol:
+      description: Requested reserve symbol or full address; preserve dots and bridge suffixes.
+      type: string
+  required:
+  - project
+  - symbol
+  - chain
+  type: object
+output_schema:
+  properties:
+    block_hash:
+      type: string
+    block_number:
+      type: integer
+    chain:
+      type: string
+    project:
+      type: string
+    sources:
+      items:
+        type: string
+      type: array
+    summary:
+      type: string
+    supply_apy:
+      maximum: 100000
+      minimum: 0
+      type: number
+    symbol:
+      type: string
+    unit:
+      enum:
+      - basis points
+      type: string
+    verified:
+      type: boolean
+  required:
+  - supply_apy
+  - unit
+  - project
+  - chain
+  - symbol
+  - block_number
+  - block_hash
+  - sources
+  - verified
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- CRYPTO_YIELD_RATE_GENERAL
+docs:
+  website: https://aave.com/docs
+  documentation: https://docs.compound.finance/interest-rates/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

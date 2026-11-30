@@ -1,0 +1,107 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/master/audiowire-text-to-speech.yaml
+version: '1'
+kind: miner
+id: 7449
+slug: audiowire-text-to-speech
+protocol: generic
+name: AudioWire Text to Speech
+description: 'Synthesize natural spoken voice from text. Send the text or the whole question with an optional ?voice=.
+  The miner returns a short summary of what it synthesized plus the audio itself as base64 mp3 and its measured
+  length. The audio is produced with MiniMax speech-02-hd under a commercial plan held by the operator, so this
+  miner is not keyless. Serves the TEXT_TO_SPEECH intent.
+
+  '
+base_url: https://telegraph-audio.margyn.workers.dev
+endpoints:
+- path: /synthesize
+  method: GET
+  description: 'Speech synthesis for one text, the text as ?text= with an optional ?voice=. Also accepts a whole
+    question in ?question=.
+
+    '
+input_schema:
+  properties:
+    question:
+      description: 'The full natural-language question, verbatim. The miner reads the media URL from it, so passing
+        the whole question works as well as the structured field.
+
+        '
+      type: string
+    text:
+      description: 'The text to speak.
+
+        '
+      type: string
+    voice:
+      description: 'An optional MiniMax voice id, defaulting to a neutral English voice.
+
+        '
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: 'ISO 8601 timestamp the answer was produced.
+
+        '
+      type: string
+    audio_base64:
+      description: 'The synthesized speech as base64-encoded mp3.
+
+        '
+      type: string
+    confidence:
+      description: '0.9 for a completed analysis, lower when the media could not be read.
+
+        '
+      type: number
+    duration_ms:
+      description: 'Measured length of the audio in milliseconds.
+
+        '
+      type: integer
+    format:
+      description: 'Audio container format, mp3.
+
+        '
+      type: string
+    input_text:
+      description: 'The text that was spoken.
+
+        '
+      type: string
+    model:
+      description: 'The multimodal model that produced the reading.
+
+        '
+      type: string
+    summary:
+      description: 'One sentence describing the synthesized speech. This is the graded field.
+
+        '
+      type: string
+    voice:
+      description: 'The voice id used.
+
+        '
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- TEXT_TO_SPEECH_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: text is the text to speak. voice is an optional MiniMax voice id. A whole question is accepted too.
+  param: text
+  property: length
+  value_num: 5000
+  operator: lte
+docs:
+  documentation: https://telegraph-audio.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

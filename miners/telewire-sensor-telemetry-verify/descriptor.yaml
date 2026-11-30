@@ -1,0 +1,78 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/master/telewire-sensor-telemetry-verify.yaml
+version: '1'
+kind: miner
+id: 7612
+slug: telewire-sensor-telemetry-verify
+protocol: generic
+name: TeleWire Sensor Telemetry Verify
+description: 'Sensor telemetry check, answered by a language model at request time over the data in the request.
+  The readings are supplied in the question (temperature, pressure, vibration, voltage, current, flow, level, humidity,
+  gas concentration or position) with the expected range or calibration and the miner returns a clear verdict (within
+  range, out of range, anomalous or insufficient information) naming the reading that decides it, its value, the
+  threshold and the margin or breach and flags a reading that is physically implausible or stuck. It judges only
+  on the numbers given, so no device feed is called. The answer is produced with MiniMax under a commercial plan
+  held by the operator, so this miner is not keyless. Serves the SENSOR_TELEMETRY_VERIFY intent.
+
+  '
+base_url: https://telegraph-tele.margyn.workers.dev
+endpoints:
+- path: /sensor-telemetry-verify
+  method: GET
+  description: 'Telemetry check for one sensor set, the readings as a query parameter (?question=...). Also accepts
+    ?query=, ?text=, ?data= or ?readings=.
+
+    '
+input_schema:
+  properties:
+    data:
+      description: The sensor readings to check.
+      type: string
+    query:
+      description: The subject to assess, if sent on its own rather than inside a question.
+      type: string
+    question:
+      description: The full natural-language question, verbatim. The miner reads the subject from it, so passing
+        the whole question works as well as passing the subject on its own.
+      type: string
+    readings:
+      description: The sensor readings and the expected range.
+      type: string
+    text:
+      description: The subject text to assess.
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: Timestamp the answer was produced.
+      type: string
+    confidence:
+      description: 0.96 for a direct model answer, lower when the answer is degraded.
+      type: number
+    summary:
+      description: 'The answer the node grades: the verdict or figure followed by one or two sentences of reasoning.'
+      type: string
+    verdict:
+      description: The verdict, one of within range, out of range, anomalous or insufficient information.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- SENSOR_TELEMETRY_VERIFY_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: question is the sensor readings and the expected range. Passing the whole question verbatim works too.
+    A single passage, not a batch.
+  param: question
+  property: length
+  value_num: 8000
+  operator: lte
+docs:
+  documentation: https://telegraph-tele.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

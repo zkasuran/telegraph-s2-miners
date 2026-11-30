@@ -1,0 +1,64 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/373fb10f617cef8b4426afa16d4e1c5e0a98a000/s2/zk-wikibot-eight.yaml
+version: '1'
+kind: miner
+id: 731060
+slug: zk-wikibot-eight
+protocol: generic
+name: ZK Wiki Registered Automation — Eight Projects
+description: 'Check one Wikimedia account''s public project-local bot-group membership. Supports English, German,
+  French, Spanish, Italian, Portuguese and Dutch Wikipedia and Wikimedia Commons. A bot verdict means declared registered
+  automation, not maliciousness, activity or behavioural bot probability. Missing flags, unsupported accounts and
+  unavailable sources are inconclusive. No model-generated labels or probabilities. Existing English/German/French/
+  Commons mobile aliases supported; use desktop hosts for the four new projects.
+
+  '
+base_url: https://telegraph-trade.margyn.workers.dev
+endpoints:
+- path: /bot-detect
+  method: GET
+  description: 'Fetch exact local bot-group membership for one supported Wikimedia account URL. Accepts localized
+    User namespaces and index.php title URLs. Returns canonical account, verdict and signals with source URLs and
+    observation time. No evidence means inconclusive, never a human guess.
+
+    '
+input_schema:
+  properties:
+    account:
+      description: One complete supported Wikimedia User-namespace URL.
+      type: string
+  required:
+  - account
+  type: object
+output_schema:
+  properties:
+    account:
+      type: string
+    bot_score:
+      description: Null because no calibrated probability is available.
+      type:
+      - number
+      - 'null'
+    signals:
+      items:
+        type: string
+      type: array
+    summary:
+      type: string
+    verdict:
+      enum:
+      - bot
+      - likely_bot
+      - inconclusive
+      - likely_human
+      - human
+      type: string
+  type: object
+signal_mapping:
+  label_field: verdict
+  reason_field: summary
+supported_intents:
+- SOCIAL_BOT_DETECTION_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

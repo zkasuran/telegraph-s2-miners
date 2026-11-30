@@ -1,0 +1,270 @@
+{
+  "license": "CC-BY-4.0",
+  "commit": "98d8d7ca498d546acf9e45c76bd80e9c422615e6",
+  "races": [
+    {
+      "year": 2024,
+      "round": 1,
+      "date": "2024-03-02",
+      "winner_id": "max-verstappen",
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/01-bahrain/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/01-bahrain/race-results.yml"
+      ],
+      "checked_at": "2026-11-03T01:18:56.101373+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 2,
+      "date": "2024-03-09",
+      "winner_id": "max-verstappen",
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/02-saudi-arabia/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/02-saudi-arabia/race-results.yml"
+      ],
+      "checked_at": "2026-11-03T01:18:57.692726+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 3,
+      "date": "2024-03-24",
+      "winner_id": "carlos-sainz-jr",
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/03-australia/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/03-australia/race-results.yml"
+      ],
+      "checked_at": "2026-11-03T01:18:59.250757+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 4,
+      "date": "2024-04-07",
+      "winner_id": "max-verstappen",
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/04-japan/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/04-japan/race-results.yml"
+      ],
+      "checked_at": "2026-11-03T01:19:00.793681+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 5,
+      "date": "2024-04-21",
+      "winner_id": "max-verstappen",
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/05-china/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/05-china/race-results.yml"
+      ],
+      "checked_at": "2026-11-03T01:19:02.376954+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 6,
+      "date": "2024-05-05",
+      "winner_id": "lando-norris",
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/06-miami/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/06-miami/race-results.yml"
+      ],
+      "checked_at": "2026-11-03T01:19:04.009588+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 7,
+      "date": "2024-05-19",
+      "winner_id": "max-verstappen",
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/07-emilia-romagna/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/07-emilia-romagna/race-results.yml"
+      ],
+      "checked_at": "2026-11-03T01:19:05.559707+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 8,
+      "date": "2024-05-26",
+      "winner_id": "charles-leclerc",
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/08-monaco/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/08-monaco/race-results.yml"
+      ],
+      "checked_at": "2026-11-03T01:19:07.158147+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 9,
+      "date": "2024-06-09",
+      "winner_id": "max-verstappen",
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/09-canada/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/09-canada/race-results.yml"
+      ],
+      "checked_at": "2026-11-03T01:19:08.737066+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 10,
+      "date": "2024-06-23",
+      "winner_id": "max-verstappen",
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/10-spain/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/10-spain/race-results.yml"
+      ],
+      "checked_at": "2026-11-03T01:19:10.367573+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 11,
+      "date": "2024-06-30",
+      "winner_id": "george-russell",
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/11-austria/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/11-austria/race-results.yml"
+      ],
+      "checked_at": "2026-11-03T01:19:12.737357+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 12,
+      "date": "2024-07-07",
+      "winner_id": "lewis-hamilton",
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/12-great-britain/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/12-great-britain/race-results.yml"
+      ],
+      "checked_at": "2026-11-03T01:19:14.312120+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 13,
+      "date": "2024-07-21",
+      "winner_id": "oscar-piastri",
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/13-hungary/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/13-hungary/race-results.yml"
+      ],
+      "checked_at": "2026-11-03T01:19:16.682970+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 14,
+      "date": "2024-07-28",
+      "winner_id": "lewis-hamilton",
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/14-belgium/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/14-belgium/race-results.yml"
+      ],
+      "checked_at": "2026-11-03T01:19:18.234124+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 15,
+      "date": "2024-08-25",
+      "winner_id": "lando-norris",
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/15-netherlands/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/15-netherlands/race-results.yml"
+      ],
+      "checked_at": "2026-11-03T01:19:19.811062+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 16,
+      "date": "2024-09-01",
+      "winner_id": "charles-leclerc",
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/16-italy/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/16-italy/race-results.yml"
+      ],
+      "checked_at": "2026-11-03T01:19:21.383966+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 17,
+      "date": "2024-09-15",
+      "winner_id": "oscar-piastri",
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/17-azerbaijan/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/17-azerbaijan/race-results.yml"
+      ],
+      "checked_at": "2026-11-03T01:19:22.963561+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 18,
+      "date": "2024-09-22",
+      "winner_id": "lando-norris",
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/18-singapore/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/18-singapore/race-results.yml"
+      ],
+      "checked_at": "2026-11-03T01:19:24.520578+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 19,
+      "date": "2024-10-20",
+      "winner_id": "charles-leclerc",
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/19-united-states/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/19-united-states/race-results.yml"
+      ],
+      "checked_at": "2026-11-03T01:19:26.071651+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 20,
+      "date": "2024-10-27",
+      "winner_id": "carlos-sainz-jr",
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/20-mexico/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/20-mexico/race-results.yml"
+      ],
+      "checked_at": "2026-11-03T01:19:27.646445+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 21,
+      "date": "2024-11-03",
+      "winner_id": "max-verstappen",
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/21-sao-paulo/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/21-sao-paulo/race-results.yml"
+      ],
+      "checked_at": "2026-11-03T01:19:29.227539+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 22,
+      "date": "2024-11-24",
+      "winner_id": "george-russell",
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/22-las-vegas/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/22-las-vegas/race-results.yml"
+      ],
+      "checked_at": "2026-11-03T01:19:30.795696+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 23,
+      "date": "2024-12-01",
+      "winner_id": "max-verstappen",
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/23-qatar/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/23-qatar/race-results.yml"
+      ],
+      "checked_at": "2026-11-03T01:19:32.369324+00:00"
+    },
+    {
+      "year": 2024,
+      "round": 24,
+      "date": "2024-12-08",
+      "winner_id": "lando-norris",
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/24-abu-dhabi/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/24-abu-dhabi/race-results.yml"
+      ],
+      "checked_at": "2026-11-03T01:19:33.928533+00:00"
+    }
+  ]
+}

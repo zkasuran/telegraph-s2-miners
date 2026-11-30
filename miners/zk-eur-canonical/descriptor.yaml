@@ -1,0 +1,70 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/25a081138380e626bfa65c4289be6e8baac8074c/s2/zk-eur-canonical.yaml
+version: '1'
+kind: miner
+id: 78222
+slug: zk-eur-canonical
+protocol: generic
+name: VerifyWire EUR Canonical ECB Reference
+description: 'Latest published European Central Bank daily EUR/USD reference fixing, delivered as EUR per one US
+  dollar by computing the reciprocal of the published USD-per-EUR denominator without intermediate decimal rounding.
+  Retrieved via Frankfurter with direct ECB XML and SDMX recovery. This is an attributed daily reference, not an
+  intraday executable market quote. Fixing date, source, calculation and free-source notice accompany the rate.
+
+  '
+base_url: https://telegraph-verify.margyn.workers.dev
+endpoints:
+- path: /fxnow
+  method: GET
+  description: 'Fetch the latest published ECB daily reference fixing for USD/EUR. Required currency=EUR selects
+    EUR per one USD; no pair-direction guessing. Read the numeric rate field, with fixing_date and data_notice preserved.
+
+    '
+input_schema:
+  additionalProperties: false
+  properties:
+    currency:
+      description: EUR priced against one USD; this miner serves FX_NOW_EUR only.
+      enum:
+      - EUR
+      type: string
+  required:
+  - currency
+  type: object
+output_schema:
+  properties:
+    data_notice:
+      type: string
+    fixing_date:
+      description: Date of the ECB observation, distinct from retrieval time.
+      pattern: ^\d{4}-\d{2}-\d{2}$
+      type: string
+    rate:
+      description: EUR per one USD, reciprocal of the published ECB USD-per-EUR fixing.
+      maximum: 100000
+      minimum: 0.0001
+      type: number
+    rate_unit:
+      enum:
+      - EUR per USD
+      type: string
+    summary:
+      type: string
+  required:
+  - rate
+  - rate_unit
+  - fixing_date
+  - summary
+  - data_notice
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- FX_NOW_EUR
+docs:
+  documentation: https://telegraph-verify.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

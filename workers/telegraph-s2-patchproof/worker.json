@@ -1,0 +1,25 @@
+{
+ "worker": "telegraph-s2-patchproof",
+ "entrypoint": "repair.mjs",
+ "compatibility_date": "2026-11-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "public-ci.mjs",
+   "bytes": 16646,
+   "sha256": "13bd138cd3f1e852f5c9c15c21244f20de1442639e0f70069c45201ba95d24d4"
+  },
+  {
+   "name": "repair.mjs",
+   "bytes": 2866,
+   "sha256": "a5c51208413b1bc4e81d7fc3b4a18dec203ab26c8ad07b36b40f69a1818e32cf"
+  },
+  {
+   "name": "worker.js",
+   "bytes": 14210,
+   "sha256": "dee58cf5e76086b2098814b6c68bc2aa4889ae0efaa4f1cfe396ee453a0e9ea9"
+  }
+ ]
+}

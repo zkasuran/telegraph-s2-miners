@@ -1,0 +1,41 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/5db274b720d6e9b6b2db4ca919d57f58488b4e4d/s2/zk-usd-price.yaml
+version: '1'
+kind: miner
+id: 7710320
+slug: zk-usd-price
+protocol: generic
+name: ZK USD Spot Price
+description: 'Returns one exact, source-attributed USD spot price for the requested asset. The candidate reads Kraken''s
+  public ticker, with Bitstamp and Gemini fallbacks. A UTC-day change is distinguished from a rolling 24-hour change.
+
+  '
+base_url: https://telegraph-fin.margyn.workers.dev
+endpoints:
+- path: /price
+  method: GET
+  description: Exact numeric USD spot price of the single requested asset.
+input_schema:
+  properties:
+    symbol:
+      maxLength: 60
+      minLength: 1
+      type: string
+  required:
+  - symbol
+  type: object
+output_schema:
+  properties:
+    price_usd:
+      description: Exact positive USD price returned by the attributed public ticker.
+      type: number
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: price_usd
+  reason_field: summary
+supported_intents:
+- CRYPTO_PRICE_USD
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

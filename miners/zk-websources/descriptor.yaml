@@ -1,0 +1,88 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/3d78636aefbc9037231238cec198392eb4c3177a/s2/zk-websources.yaml
+version: '1'
+kind: miner
+id: 78221
+slug: zk-websources
+protocol: generic
+name: Revision-linked Wikipedia Source Search
+description: Keyless English Wikipedia source discovery with live article extracts, URLs and revision metadata.
+  Uses one grouped MediaWiki search call and preserves its relevance order. Covers public-source topic searches,
+  with a clear single-publisher limit and no claim of latest-event verification.
+base_url: https://telegraph-s2-websources.margyn.workers.dev
+endpoints:
+- path: /web-search
+  method: GET
+  description: Search English Wikipedia for the exact supplied topic or source-discovery request. Pass the canonical
+    query unchanged. Returns the written result list as answer, article URLs as sources and an at-most-80-character
+    brief identifying the leading source. Includes revision URLs and article edit times. Not a real-time news or
+    whole-web index.
+input_schema:
+  properties:
+    query:
+      maxLength: 256
+      minLength: 1
+      type: string
+  type: object
+output_schema:
+  properties:
+    answer:
+      type:
+      - string
+      - 'null'
+    as_of:
+      type:
+      - string
+      - 'null'
+    brief:
+      maxLength: 80
+      type:
+      - string
+      - 'null'
+    confidence:
+      maximum: 1
+      minimum: 0
+      type: number
+    results:
+      type: array
+    source:
+      type: string
+    sources:
+      items:
+        type: string
+      type: array
+    status:
+      enum:
+      - ok
+      - no_results
+      - unavailable
+      type: string
+    summary:
+      type: string
+  required:
+  - answer
+  - sources
+  - brief
+  - summary
+  - status
+  - source
+  - as_of
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- WEB_SEARCH_GENERAL
+limitations:
+- code: MAX_PARAM_SIZE
+  message: query must be non-empty, contain no control characters and fit in 256 UTF-8 bytes.
+  param: query
+  property: size_bytes
+  value_bytes: 256
+  operator: lte
+docs:
+  documentation: https://www.mediawiki.org/wiki/API:Search
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

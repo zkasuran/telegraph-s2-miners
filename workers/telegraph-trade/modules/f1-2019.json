@@ -1,0 +1,1306 @@
+{
+  "license": "CC-BY-4.0",
+  "commit": "5a75028ba285854d18f6bbe9b3d512c5915b57f9",
+  "built_at": "2026-11-13T19:58:30.485887+00:00",
+  "source_kind": "dataset",
+  "modifications": "Selected 2019 race calendar dates, podiums and participant identities from pinned F1DB; retained only after independent official table agreement. No model-derived facts or rival data.",
+  "drivers": {
+    "alexander-albon": {
+      "name": "Alexander Albon",
+      "first_name": "Alexander",
+      "last_name": "Albon",
+      "full_name": "Alexander Philippe Albon Ansusinha",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/drivers/alexander-albon.yml"
+    },
+    "antonio-giovinazzi": {
+      "name": "Antonio Giovinazzi",
+      "first_name": "Antonio",
+      "last_name": "Giovinazzi",
+      "full_name": "Antonio Maria Giovinazzi",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/drivers/antonio-giovinazzi.yml"
+    },
+    "carlos-sainz-jr": {
+      "name": "Carlos Sainz Jr.",
+      "first_name": "Carlos",
+      "last_name": "Sainz Jr.",
+      "full_name": "Carlos Sainz Vázquez de Castro",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/drivers/carlos-sainz-jr.yml"
+    },
+    "charles-leclerc": {
+      "name": "Charles Leclerc",
+      "first_name": "Charles",
+      "last_name": "Leclerc",
+      "full_name": "Charles Marc Hervé Perceval Leclerc",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/drivers/charles-leclerc.yml"
+    },
+    "daniel-ricciardo": {
+      "name": "Daniel Ricciardo",
+      "first_name": "Daniel",
+      "last_name": "Ricciardo",
+      "full_name": "Daniel Joseph Ricciardo",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/drivers/daniel-ricciardo.yml"
+    },
+    "daniil-kvyat": {
+      "name": "Daniil Kvyat",
+      "first_name": "Daniil",
+      "last_name": "Kvyat",
+      "full_name": "Daniil Vyacheslavovich Kvyat",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/drivers/daniil-kvyat.yml"
+    },
+    "george-russell": {
+      "name": "George Russell",
+      "first_name": "George",
+      "last_name": "Russell",
+      "full_name": "George William Russell",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/drivers/george-russell.yml"
+    },
+    "kevin-magnussen": {
+      "name": "Kevin Magnussen",
+      "first_name": "Kevin",
+      "last_name": "Magnussen",
+      "full_name": "Kevin Jan Magnussen",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/drivers/kevin-magnussen.yml"
+    },
+    "kimi-raikkonen": {
+      "name": "Kimi Räikkönen",
+      "first_name": "Kimi",
+      "last_name": "Räikkönen",
+      "full_name": "Kimi-Matias Räikkönen",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/drivers/kimi-raikkonen.yml"
+    },
+    "lance-stroll": {
+      "name": "Lance Stroll",
+      "first_name": "Lance",
+      "last_name": "Stroll",
+      "full_name": "Lance Strulovitch",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/drivers/lance-stroll.yml"
+    },
+    "lando-norris": {
+      "name": "Lando Norris",
+      "first_name": "Lando",
+      "last_name": "Norris",
+      "full_name": "Lando Norris",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/drivers/lando-norris.yml"
+    },
+    "lewis-hamilton": {
+      "name": "Lewis Hamilton",
+      "first_name": "Lewis",
+      "last_name": "Hamilton",
+      "full_name": "Lewis Carl Davidson Hamilton",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/drivers/lewis-hamilton.yml"
+    },
+    "max-verstappen": {
+      "name": "Max Verstappen",
+      "first_name": "Max",
+      "last_name": "Verstappen",
+      "full_name": "Max Emilian Verstappen",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/drivers/max-verstappen.yml"
+    },
+    "nico-hulkenberg": {
+      "name": "Nico Hülkenberg",
+      "first_name": "Nico",
+      "last_name": "Hülkenberg",
+      "full_name": "Nicolas Hülkenberg",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/drivers/nico-hulkenberg.yml"
+    },
+    "pierre-gasly": {
+      "name": "Pierre Gasly",
+      "first_name": "Pierre",
+      "last_name": "Gasly",
+      "full_name": "Pierre Jean-Jacques Gasly",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/drivers/pierre-gasly.yml"
+    },
+    "robert-kubica": {
+      "name": "Robert Kubica",
+      "first_name": "Robert",
+      "last_name": "Kubica",
+      "full_name": "Robert Józef Kubica",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/drivers/robert-kubica.yml"
+    },
+    "romain-grosjean": {
+      "name": "Romain Grosjean",
+      "first_name": "Romain",
+      "last_name": "Grosjean",
+      "full_name": "Romain David Jeremie Grosjean",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/drivers/romain-grosjean.yml"
+    },
+    "sebastian-vettel": {
+      "name": "Sebastian Vettel",
+      "first_name": "Sebastian",
+      "last_name": "Vettel",
+      "full_name": "Sebastian Vettel",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/drivers/sebastian-vettel.yml"
+    },
+    "sergio-perez": {
+      "name": "Sergio Pérez",
+      "first_name": "Sergio",
+      "last_name": "Pérez",
+      "full_name": "Sergio Michel Pérez Mendoza",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/drivers/sergio-perez.yml"
+    },
+    "valtteri-bottas": {
+      "name": "Valtteri Bottas",
+      "first_name": "Valtteri",
+      "last_name": "Bottas",
+      "full_name": "Valtteri Viktor Bottas",
+      "source": "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/drivers/valtteri-bottas.yml"
+    }
+  },
+  "races": [
+    {
+      "title": "2019 Australian Grand Prix",
+      "year": 2019,
+      "round": 1,
+      "date": "2019-03-17",
+      "utc_date": null,
+      "timezone": null,
+      "podium": [
+        "Valtteri Bottas",
+        "Lewis Hamilton",
+        "Max Verstappen"
+      ],
+      "podium_ids": [
+        "valtteri-bottas",
+        "lewis-hamilton",
+        "max-verstappen"
+      ],
+      "participant_ids": [
+        "valtteri-bottas",
+        "lewis-hamilton",
+        "max-verstappen",
+        "sebastian-vettel",
+        "charles-leclerc",
+        "kevin-magnussen",
+        "nico-hulkenberg",
+        "kimi-raikkonen",
+        "lance-stroll",
+        "daniil-kvyat",
+        "pierre-gasly",
+        "lando-norris",
+        "sergio-perez",
+        "alexander-albon",
+        "antonio-giovinazzi",
+        "george-russell",
+        "robert-kubica",
+        "romain-grosjean",
+        "daniel-ricciardo",
+        "carlos-sainz-jr"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/01-australia/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/01-australia/race-results.yml",
+        "https://www.formula1.com/en/results/2019/races/1000/australia/race-result"
+      ],
+      "source_revision": null,
+      "checked_at": "2026-11-13T19:58:07.437263+00:00",
+      "snapshot_built_at": "2026-11-13T19:58:07.437277+00:00",
+      "source_kind": "official-corroborated-f1db",
+      "source_snapshot_hash": "d7f563941264d3106ef432be8e17820910308383c83e27e2fac4bf5e592e3fd3",
+      "attribution": "F1DB (https://www.f1db.com), CC BY 4.0. Independently checked against Formula 1 official final race results and season calendar. Selected names, dates and podiums reformatted; no endorsement.",
+      "response_text_license": "CC-BY-4.0",
+      "record_license_urls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "title": "2019 Bahrain Grand Prix",
+      "year": 2019,
+      "round": 2,
+      "date": "2019-03-31",
+      "utc_date": null,
+      "timezone": null,
+      "podium": [
+        "Lewis Hamilton",
+        "Valtteri Bottas",
+        "Charles Leclerc"
+      ],
+      "podium_ids": [
+        "lewis-hamilton",
+        "valtteri-bottas",
+        "charles-leclerc"
+      ],
+      "participant_ids": [
+        "lewis-hamilton",
+        "valtteri-bottas",
+        "charles-leclerc",
+        "max-verstappen",
+        "sebastian-vettel",
+        "lando-norris",
+        "kimi-raikkonen",
+        "pierre-gasly",
+        "alexander-albon",
+        "sergio-perez",
+        "antonio-giovinazzi",
+        "daniil-kvyat",
+        "kevin-magnussen",
+        "lance-stroll",
+        "george-russell",
+        "robert-kubica",
+        "nico-hulkenberg",
+        "daniel-ricciardo",
+        "carlos-sainz-jr",
+        "romain-grosjean"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/02-bahrain/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/02-bahrain/race-results.yml",
+        "https://www.formula1.com/en/results/2019/races/1001/bahrain/race-result"
+      ],
+      "source_revision": null,
+      "checked_at": "2026-11-13T19:58:08.589714+00:00",
+      "snapshot_built_at": "2026-11-13T19:58:08.589733+00:00",
+      "source_kind": "official-corroborated-f1db",
+      "source_snapshot_hash": "942df490655baa201251c192177e445d53edf631a22b9d2491327bb1698205c6",
+      "attribution": "F1DB (https://www.f1db.com), CC BY 4.0. Independently checked against Formula 1 official final race results and season calendar. Selected names, dates and podiums reformatted; no endorsement.",
+      "response_text_license": "CC-BY-4.0",
+      "record_license_urls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "title": "2019 Chinese Grand Prix",
+      "year": 2019,
+      "round": 3,
+      "date": "2019-04-14",
+      "utc_date": null,
+      "timezone": null,
+      "podium": [
+        "Lewis Hamilton",
+        "Valtteri Bottas",
+        "Sebastian Vettel"
+      ],
+      "podium_ids": [
+        "lewis-hamilton",
+        "valtteri-bottas",
+        "sebastian-vettel"
+      ],
+      "participant_ids": [
+        "lewis-hamilton",
+        "valtteri-bottas",
+        "sebastian-vettel",
+        "max-verstappen",
+        "charles-leclerc",
+        "pierre-gasly",
+        "daniel-ricciardo",
+        "sergio-perez",
+        "kimi-raikkonen",
+        "alexander-albon",
+        "romain-grosjean",
+        "lance-stroll",
+        "kevin-magnussen",
+        "carlos-sainz-jr",
+        "antonio-giovinazzi",
+        "george-russell",
+        "robert-kubica",
+        "lando-norris",
+        "daniil-kvyat",
+        "nico-hulkenberg"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/03-china/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/03-china/race-results.yml",
+        "https://www.formula1.com/en/results/2019/races/1002/china/race-result"
+      ],
+      "source_revision": null,
+      "checked_at": "2026-11-13T19:58:09.737116+00:00",
+      "snapshot_built_at": "2026-11-13T19:58:09.737135+00:00",
+      "source_kind": "official-corroborated-f1db",
+      "source_snapshot_hash": "b1a7dc4899cb2c78068d129147656186ee05c784f8eb461f7c7b55dc481a0502",
+      "attribution": "F1DB (https://www.f1db.com), CC BY 4.0. Independently checked against Formula 1 official final race results and season calendar. Selected names, dates and podiums reformatted; no endorsement.",
+      "response_text_license": "CC-BY-4.0",
+      "record_license_urls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "title": "2019 Azerbaijan Grand Prix",
+      "year": 2019,
+      "round": 4,
+      "date": "2019-04-28",
+      "utc_date": null,
+      "timezone": null,
+      "podium": [
+        "Valtteri Bottas",
+        "Lewis Hamilton",
+        "Sebastian Vettel"
+      ],
+      "podium_ids": [
+        "valtteri-bottas",
+        "lewis-hamilton",
+        "sebastian-vettel"
+      ],
+      "participant_ids": [
+        "valtteri-bottas",
+        "lewis-hamilton",
+        "sebastian-vettel",
+        "max-verstappen",
+        "charles-leclerc",
+        "sergio-perez",
+        "carlos-sainz-jr",
+        "lando-norris",
+        "lance-stroll",
+        "kimi-raikkonen",
+        "alexander-albon",
+        "antonio-giovinazzi",
+        "kevin-magnussen",
+        "nico-hulkenberg",
+        "george-russell",
+        "robert-kubica",
+        "pierre-gasly",
+        "romain-grosjean",
+        "daniil-kvyat",
+        "daniel-ricciardo"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/04-azerbaijan/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/04-azerbaijan/race-results.yml",
+        "https://www.formula1.com/en/results/2019/races/1003/azerbaijan/race-result"
+      ],
+      "source_revision": null,
+      "checked_at": "2026-11-13T19:58:10.890945+00:00",
+      "snapshot_built_at": "2026-11-13T19:58:10.890958+00:00",
+      "source_kind": "official-corroborated-f1db",
+      "source_snapshot_hash": "610e7eb86b2f35d27b69dc54c9bf269f68e04de08f8b21ce075acbb8c4e25417",
+      "attribution": "F1DB (https://www.f1db.com), CC BY 4.0. Independently checked against Formula 1 official final race results and season calendar. Selected names, dates and podiums reformatted; no endorsement.",
+      "response_text_license": "CC-BY-4.0",
+      "record_license_urls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "title": "2019 Spanish Grand Prix",
+      "year": 2019,
+      "round": 5,
+      "date": "2019-05-12",
+      "utc_date": null,
+      "timezone": null,
+      "podium": [
+        "Lewis Hamilton",
+        "Valtteri Bottas",
+        "Max Verstappen"
+      ],
+      "podium_ids": [
+        "lewis-hamilton",
+        "valtteri-bottas",
+        "max-verstappen"
+      ],
+      "participant_ids": [
+        "lewis-hamilton",
+        "valtteri-bottas",
+        "max-verstappen",
+        "sebastian-vettel",
+        "charles-leclerc",
+        "pierre-gasly",
+        "kevin-magnussen",
+        "carlos-sainz-jr",
+        "daniil-kvyat",
+        "romain-grosjean",
+        "alexander-albon",
+        "daniel-ricciardo",
+        "nico-hulkenberg",
+        "kimi-raikkonen",
+        "sergio-perez",
+        "antonio-giovinazzi",
+        "george-russell",
+        "robert-kubica",
+        "lance-stroll",
+        "lando-norris"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/05-spain/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/05-spain/race-results.yml",
+        "https://www.formula1.com/en/results/2019/races/1004/spain/race-result"
+      ],
+      "source_revision": null,
+      "checked_at": "2026-11-13T19:58:12.042877+00:00",
+      "snapshot_built_at": "2026-11-13T19:58:12.042893+00:00",
+      "source_kind": "official-corroborated-f1db",
+      "source_snapshot_hash": "2274098ec21226976e002fd3e462bef54352f03ff4a2695b2a4e3e6c8eb14b3b",
+      "attribution": "F1DB (https://www.f1db.com), CC BY 4.0. Independently checked against Formula 1 official final race results and season calendar. Selected names, dates and podiums reformatted; no endorsement.",
+      "response_text_license": "CC-BY-4.0",
+      "record_license_urls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "title": "2019 Monaco Grand Prix",
+      "year": 2019,
+      "round": 6,
+      "date": "2019-05-26",
+      "utc_date": null,
+      "timezone": null,
+      "podium": [
+        "Lewis Hamilton",
+        "Sebastian Vettel",
+        "Valtteri Bottas"
+      ],
+      "podium_ids": [
+        "lewis-hamilton",
+        "sebastian-vettel",
+        "valtteri-bottas"
+      ],
+      "participant_ids": [
+        "lewis-hamilton",
+        "sebastian-vettel",
+        "valtteri-bottas",
+        "max-verstappen",
+        "pierre-gasly",
+        "carlos-sainz-jr",
+        "daniil-kvyat",
+        "alexander-albon",
+        "daniel-ricciardo",
+        "romain-grosjean",
+        "lando-norris",
+        "sergio-perez",
+        "nico-hulkenberg",
+        "kevin-magnussen",
+        "george-russell",
+        "lance-stroll",
+        "kimi-raikkonen",
+        "robert-kubica",
+        "antonio-giovinazzi",
+        "charles-leclerc"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/06-monaco/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/06-monaco/race-results.yml",
+        "https://www.formula1.com/en/results/2019/races/1005/monaco/race-result"
+      ],
+      "source_revision": null,
+      "checked_at": "2026-11-13T19:58:13.179625+00:00",
+      "snapshot_built_at": "2026-11-13T19:58:13.179645+00:00",
+      "source_kind": "official-corroborated-f1db",
+      "source_snapshot_hash": "4fc8faa3768a5daabfed275a01811dac7f89c1aab630f6017dacd8bd27a0a438",
+      "attribution": "F1DB (https://www.f1db.com), CC BY 4.0. Independently checked against Formula 1 official final race results and season calendar. Selected names, dates and podiums reformatted; no endorsement.",
+      "response_text_license": "CC-BY-4.0",
+      "record_license_urls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "title": "2019 Canadian Grand Prix",
+      "year": 2019,
+      "round": 7,
+      "date": "2019-06-09",
+      "utc_date": null,
+      "timezone": null,
+      "podium": [
+        "Lewis Hamilton",
+        "Sebastian Vettel",
+        "Charles Leclerc"
+      ],
+      "podium_ids": [
+        "lewis-hamilton",
+        "sebastian-vettel",
+        "charles-leclerc"
+      ],
+      "participant_ids": [
+        "lewis-hamilton",
+        "sebastian-vettel",
+        "charles-leclerc",
+        "valtteri-bottas",
+        "max-verstappen",
+        "daniel-ricciardo",
+        "nico-hulkenberg",
+        "pierre-gasly",
+        "lance-stroll",
+        "daniil-kvyat",
+        "carlos-sainz-jr",
+        "sergio-perez",
+        "antonio-giovinazzi",
+        "romain-grosjean",
+        "kimi-raikkonen",
+        "george-russell",
+        "kevin-magnussen",
+        "robert-kubica",
+        "alexander-albon",
+        "lando-norris"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/07-canada/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/07-canada/race-results.yml",
+        "https://www.formula1.com/en/results/2019/races/1006/canada/race-result"
+      ],
+      "source_revision": null,
+      "checked_at": "2026-11-13T19:58:14.356702+00:00",
+      "snapshot_built_at": "2026-11-13T19:58:14.356720+00:00",
+      "source_kind": "official-corroborated-f1db",
+      "source_snapshot_hash": "df35414cb7f60b7b75e07664a7b465ab0b9e3b149a515f46a53ce00449acd025",
+      "attribution": "F1DB (https://www.f1db.com), CC BY 4.0. Independently checked against Formula 1 official final race results and season calendar. Selected names, dates and podiums reformatted; no endorsement.",
+      "response_text_license": "CC-BY-4.0",
+      "record_license_urls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "title": "2019 French Grand Prix",
+      "year": 2019,
+      "round": 8,
+      "date": "2019-06-23",
+      "utc_date": null,
+      "timezone": null,
+      "podium": [
+        "Lewis Hamilton",
+        "Valtteri Bottas",
+        "Charles Leclerc"
+      ],
+      "podium_ids": [
+        "lewis-hamilton",
+        "valtteri-bottas",
+        "charles-leclerc"
+      ],
+      "participant_ids": [
+        "lewis-hamilton",
+        "valtteri-bottas",
+        "charles-leclerc",
+        "max-verstappen",
+        "sebastian-vettel",
+        "carlos-sainz-jr",
+        "kimi-raikkonen",
+        "nico-hulkenberg",
+        "lando-norris",
+        "pierre-gasly",
+        "daniel-ricciardo",
+        "sergio-perez",
+        "lance-stroll",
+        "daniil-kvyat",
+        "alexander-albon",
+        "antonio-giovinazzi",
+        "kevin-magnussen",
+        "robert-kubica",
+        "george-russell",
+        "romain-grosjean"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/08-france/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/08-france/race-results.yml",
+        "https://www.formula1.com/en/results/2019/races/1007/france/race-result"
+      ],
+      "source_revision": null,
+      "checked_at": "2026-11-13T19:58:15.517450+00:00",
+      "snapshot_built_at": "2026-11-13T19:58:15.517462+00:00",
+      "source_kind": "official-corroborated-f1db",
+      "source_snapshot_hash": "40aee0209fa6be60fc654af847bffb75cdab0ef8868c792bc91886b108748d7e",
+      "attribution": "F1DB (https://www.f1db.com), CC BY 4.0. Independently checked against Formula 1 official final race results and season calendar. Selected names, dates and podiums reformatted; no endorsement.",
+      "response_text_license": "CC-BY-4.0",
+      "record_license_urls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "title": "2019 Austrian Grand Prix",
+      "year": 2019,
+      "round": 9,
+      "date": "2019-06-30",
+      "utc_date": null,
+      "timezone": null,
+      "podium": [
+        "Max Verstappen",
+        "Charles Leclerc",
+        "Valtteri Bottas"
+      ],
+      "podium_ids": [
+        "max-verstappen",
+        "charles-leclerc",
+        "valtteri-bottas"
+      ],
+      "participant_ids": [
+        "max-verstappen",
+        "charles-leclerc",
+        "valtteri-bottas",
+        "sebastian-vettel",
+        "lewis-hamilton",
+        "lando-norris",
+        "pierre-gasly",
+        "carlos-sainz-jr",
+        "kimi-raikkonen",
+        "antonio-giovinazzi",
+        "sergio-perez",
+        "daniel-ricciardo",
+        "nico-hulkenberg",
+        "lance-stroll",
+        "alexander-albon",
+        "romain-grosjean",
+        "daniil-kvyat",
+        "george-russell",
+        "kevin-magnussen",
+        "robert-kubica"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/09-austria/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/09-austria/race-results.yml",
+        "https://www.formula1.com/en/results/2019/races/1008/austria/race-result"
+      ],
+      "source_revision": null,
+      "checked_at": "2026-11-13T19:58:16.648721+00:00",
+      "snapshot_built_at": "2026-11-13T19:58:16.648738+00:00",
+      "source_kind": "official-corroborated-f1db",
+      "source_snapshot_hash": "75bc94daec87ca43eb3b8d230a344f9647ccab99eb33565a8129894758c5f639",
+      "attribution": "F1DB (https://www.f1db.com), CC BY 4.0. Independently checked against Formula 1 official final race results and season calendar. Selected names, dates and podiums reformatted; no endorsement.",
+      "response_text_license": "CC-BY-4.0",
+      "record_license_urls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "title": "2019 British Grand Prix",
+      "year": 2019,
+      "round": 10,
+      "date": "2019-07-14",
+      "utc_date": null,
+      "timezone": null,
+      "podium": [
+        "Lewis Hamilton",
+        "Valtteri Bottas",
+        "Charles Leclerc"
+      ],
+      "podium_ids": [
+        "lewis-hamilton",
+        "valtteri-bottas",
+        "charles-leclerc"
+      ],
+      "participant_ids": [
+        "lewis-hamilton",
+        "valtteri-bottas",
+        "charles-leclerc",
+        "pierre-gasly",
+        "max-verstappen",
+        "carlos-sainz-jr",
+        "daniel-ricciardo",
+        "kimi-raikkonen",
+        "daniil-kvyat",
+        "nico-hulkenberg",
+        "lando-norris",
+        "alexander-albon",
+        "lance-stroll",
+        "george-russell",
+        "robert-kubica",
+        "sebastian-vettel",
+        "sergio-perez",
+        "antonio-giovinazzi",
+        "romain-grosjean",
+        "kevin-magnussen"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/10-great-britain/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/10-great-britain/race-results.yml",
+        "https://www.formula1.com/en/results/2019/races/1009/great-britain/race-result"
+      ],
+      "source_revision": null,
+      "checked_at": "2026-11-13T19:58:17.788105+00:00",
+      "snapshot_built_at": "2026-11-13T19:58:17.788127+00:00",
+      "source_kind": "official-corroborated-f1db",
+      "source_snapshot_hash": "0e85a0aa85d68da37aa0aec1352d247d3601c784845a739f192d5be63d643db3",
+      "attribution": "F1DB (https://www.f1db.com), CC BY 4.0. Independently checked against Formula 1 official final race results and season calendar. Selected names, dates and podiums reformatted; no endorsement.",
+      "response_text_license": "CC-BY-4.0",
+      "record_license_urls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "title": "2019 German Grand Prix",
+      "year": 2019,
+      "round": 11,
+      "date": "2019-07-28",
+      "utc_date": null,
+      "timezone": null,
+      "podium": [
+        "Max Verstappen",
+        "Sebastian Vettel",
+        "Daniil Kvyat"
+      ],
+      "podium_ids": [
+        "max-verstappen",
+        "sebastian-vettel",
+        "daniil-kvyat"
+      ],
+      "participant_ids": [
+        "max-verstappen",
+        "sebastian-vettel",
+        "daniil-kvyat",
+        "lance-stroll",
+        "carlos-sainz-jr",
+        "alexander-albon",
+        "romain-grosjean",
+        "kevin-magnussen",
+        "lewis-hamilton",
+        "robert-kubica",
+        "george-russell",
+        "kimi-raikkonen",
+        "antonio-giovinazzi",
+        "pierre-gasly",
+        "valtteri-bottas",
+        "nico-hulkenberg",
+        "charles-leclerc",
+        "lando-norris",
+        "daniel-ricciardo",
+        "sergio-perez"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/11-germany/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/11-germany/race-results.yml",
+        "https://www.formula1.com/en/results/2019/races/1010/germany/race-result"
+      ],
+      "source_revision": null,
+      "checked_at": "2026-11-13T19:58:18.939180+00:00",
+      "snapshot_built_at": "2026-11-13T19:58:18.939194+00:00",
+      "source_kind": "official-corroborated-f1db",
+      "source_snapshot_hash": "b27aca891c9fc0d80acd9b89b130fdc11e3ac999fec53d226b37838ba25d647a",
+      "attribution": "F1DB (https://www.f1db.com), CC BY 4.0. Independently checked against Formula 1 official final race results and season calendar. Selected names, dates and podiums reformatted; no endorsement.",
+      "response_text_license": "CC-BY-4.0",
+      "record_license_urls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "title": "2019 Hungarian Grand Prix",
+      "year": 2019,
+      "round": 12,
+      "date": "2019-08-04",
+      "utc_date": null,
+      "timezone": null,
+      "podium": [
+        "Lewis Hamilton",
+        "Max Verstappen",
+        "Sebastian Vettel"
+      ],
+      "podium_ids": [
+        "lewis-hamilton",
+        "max-verstappen",
+        "sebastian-vettel"
+      ],
+      "participant_ids": [
+        "lewis-hamilton",
+        "max-verstappen",
+        "sebastian-vettel",
+        "charles-leclerc",
+        "carlos-sainz-jr",
+        "pierre-gasly",
+        "kimi-raikkonen",
+        "valtteri-bottas",
+        "lando-norris",
+        "alexander-albon",
+        "sergio-perez",
+        "nico-hulkenberg",
+        "kevin-magnussen",
+        "daniel-ricciardo",
+        "daniil-kvyat",
+        "george-russell",
+        "lance-stroll",
+        "antonio-giovinazzi",
+        "robert-kubica",
+        "romain-grosjean"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/12-hungary/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/12-hungary/race-results.yml",
+        "https://www.formula1.com/en/results/2019/races/1011/hungary/race-result"
+      ],
+      "source_revision": null,
+      "checked_at": "2026-11-13T19:58:20.070427+00:00",
+      "snapshot_built_at": "2026-11-13T19:58:20.070442+00:00",
+      "source_kind": "official-corroborated-f1db",
+      "source_snapshot_hash": "5e75c859bd20801419cd83e40593822f9dac5e21a3eb544d5b7f33c0148dcce1",
+      "attribution": "F1DB (https://www.f1db.com), CC BY 4.0. Independently checked against Formula 1 official final race results and season calendar. Selected names, dates and podiums reformatted; no endorsement.",
+      "response_text_license": "CC-BY-4.0",
+      "record_license_urls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "title": "2019 Belgian Grand Prix",
+      "year": 2019,
+      "round": 13,
+      "date": "2019-09-01",
+      "utc_date": null,
+      "timezone": null,
+      "podium": [
+        "Charles Leclerc",
+        "Lewis Hamilton",
+        "Valtteri Bottas"
+      ],
+      "podium_ids": [
+        "charles-leclerc",
+        "lewis-hamilton",
+        "valtteri-bottas"
+      ],
+      "participant_ids": [
+        "charles-leclerc",
+        "lewis-hamilton",
+        "valtteri-bottas",
+        "sebastian-vettel",
+        "alexander-albon",
+        "sergio-perez",
+        "daniil-kvyat",
+        "nico-hulkenberg",
+        "pierre-gasly",
+        "lance-stroll",
+        "lando-norris",
+        "kevin-magnussen",
+        "romain-grosjean",
+        "daniel-ricciardo",
+        "george-russell",
+        "kimi-raikkonen",
+        "robert-kubica",
+        "antonio-giovinazzi",
+        "carlos-sainz-jr",
+        "max-verstappen"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/13-belgium/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/13-belgium/race-results.yml",
+        "https://www.formula1.com/en/results/2019/races/1012/belgium/race-result"
+      ],
+      "source_revision": null,
+      "checked_at": "2026-11-13T19:58:21.197597+00:00",
+      "snapshot_built_at": "2026-11-13T19:58:21.197611+00:00",
+      "source_kind": "official-corroborated-f1db",
+      "source_snapshot_hash": "3ab43d2999d09ad174e452446e3c3f6fdf1e71bf0f92b230692c5f64c726a8b6",
+      "attribution": "F1DB (https://www.f1db.com), CC BY 4.0. Independently checked against Formula 1 official final race results and season calendar. Selected names, dates and podiums reformatted; no endorsement.",
+      "response_text_license": "CC-BY-4.0",
+      "record_license_urls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "title": "2019 Italian Grand Prix",
+      "year": 2019,
+      "round": 14,
+      "date": "2019-09-08",
+      "utc_date": null,
+      "timezone": null,
+      "podium": [
+        "Charles Leclerc",
+        "Valtteri Bottas",
+        "Lewis Hamilton"
+      ],
+      "podium_ids": [
+        "charles-leclerc",
+        "valtteri-bottas",
+        "lewis-hamilton"
+      ],
+      "participant_ids": [
+        "charles-leclerc",
+        "valtteri-bottas",
+        "lewis-hamilton",
+        "daniel-ricciardo",
+        "nico-hulkenberg",
+        "alexander-albon",
+        "sergio-perez",
+        "max-verstappen",
+        "antonio-giovinazzi",
+        "lando-norris",
+        "pierre-gasly",
+        "lance-stroll",
+        "sebastian-vettel",
+        "george-russell",
+        "kimi-raikkonen",
+        "romain-grosjean",
+        "robert-kubica",
+        "kevin-magnussen",
+        "daniil-kvyat",
+        "carlos-sainz-jr"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/14-italy/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/14-italy/race-results.yml",
+        "https://www.formula1.com/en/results/2019/races/1013/italy/race-result"
+      ],
+      "source_revision": null,
+      "checked_at": "2026-11-13T19:58:22.417663+00:00",
+      "snapshot_built_at": "2026-11-13T19:58:22.417684+00:00",
+      "source_kind": "official-corroborated-f1db",
+      "source_snapshot_hash": "dad1b600db6391a8b72418a159f15e67174475c5ff4bf575183c891a627f5971",
+      "attribution": "F1DB (https://www.f1db.com), CC BY 4.0. Independently checked against Formula 1 official final race results and season calendar. Selected names, dates and podiums reformatted; no endorsement.",
+      "response_text_license": "CC-BY-4.0",
+      "record_license_urls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "title": "2019 Singapore Grand Prix",
+      "year": 2019,
+      "round": 15,
+      "date": "2019-09-22",
+      "utc_date": null,
+      "timezone": null,
+      "podium": [
+        "Sebastian Vettel",
+        "Charles Leclerc",
+        "Max Verstappen"
+      ],
+      "podium_ids": [
+        "sebastian-vettel",
+        "charles-leclerc",
+        "max-verstappen"
+      ],
+      "participant_ids": [
+        "sebastian-vettel",
+        "charles-leclerc",
+        "max-verstappen",
+        "lewis-hamilton",
+        "valtteri-bottas",
+        "alexander-albon",
+        "lando-norris",
+        "pierre-gasly",
+        "nico-hulkenberg",
+        "antonio-giovinazzi",
+        "romain-grosjean",
+        "carlos-sainz-jr",
+        "lance-stroll",
+        "daniel-ricciardo",
+        "daniil-kvyat",
+        "robert-kubica",
+        "kevin-magnussen",
+        "kimi-raikkonen",
+        "sergio-perez",
+        "george-russell"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/15-singapore/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/15-singapore/race-results.yml",
+        "https://www.formula1.com/en/results/2019/races/1014/singapore/race-result"
+      ],
+      "source_revision": null,
+      "checked_at": "2026-11-13T19:58:23.590013+00:00",
+      "snapshot_built_at": "2026-11-13T19:58:23.590035+00:00",
+      "source_kind": "official-corroborated-f1db",
+      "source_snapshot_hash": "fc347a586f93611a9c7207dbb72647385f13ef38f87b6106d94ebeb521d91f01",
+      "attribution": "F1DB (https://www.f1db.com), CC BY 4.0. Independently checked against Formula 1 official final race results and season calendar. Selected names, dates and podiums reformatted; no endorsement.",
+      "response_text_license": "CC-BY-4.0",
+      "record_license_urls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "title": "2019 Russian Grand Prix",
+      "year": 2019,
+      "round": 16,
+      "date": "2019-09-29",
+      "utc_date": null,
+      "timezone": null,
+      "podium": [
+        "Lewis Hamilton",
+        "Valtteri Bottas",
+        "Charles Leclerc"
+      ],
+      "podium_ids": [
+        "lewis-hamilton",
+        "valtteri-bottas",
+        "charles-leclerc"
+      ],
+      "participant_ids": [
+        "lewis-hamilton",
+        "valtteri-bottas",
+        "charles-leclerc",
+        "max-verstappen",
+        "alexander-albon",
+        "carlos-sainz-jr",
+        "sergio-perez",
+        "lando-norris",
+        "kevin-magnussen",
+        "nico-hulkenberg",
+        "lance-stroll",
+        "daniil-kvyat",
+        "kimi-raikkonen",
+        "pierre-gasly",
+        "antonio-giovinazzi",
+        "robert-kubica",
+        "george-russell",
+        "sebastian-vettel",
+        "daniel-ricciardo",
+        "romain-grosjean"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/16-russia/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/16-russia/race-results.yml",
+        "https://www.formula1.com/en/results/2019/races/1015/russia/race-result"
+      ],
+      "source_revision": null,
+      "checked_at": "2026-11-13T19:58:24.729350+00:00",
+      "snapshot_built_at": "2026-11-13T19:58:24.729376+00:00",
+      "source_kind": "official-corroborated-f1db",
+      "source_snapshot_hash": "6f3b72cf487737ceedf5a86e4520b554c9be4c2179041589d049556c0a47cc15",
+      "attribution": "F1DB (https://www.f1db.com), CC BY 4.0. Independently checked against Formula 1 official final race results and season calendar. Selected names, dates and podiums reformatted; no endorsement.",
+      "response_text_license": "CC-BY-4.0",
+      "record_license_urls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "title": "2019 Japanese Grand Prix",
+      "year": 2019,
+      "round": 17,
+      "date": "2019-10-13",
+      "utc_date": null,
+      "timezone": null,
+      "podium": [
+        "Valtteri Bottas",
+        "Sebastian Vettel",
+        "Lewis Hamilton"
+      ],
+      "podium_ids": [
+        "valtteri-bottas",
+        "sebastian-vettel",
+        "lewis-hamilton"
+      ],
+      "participant_ids": [
+        "valtteri-bottas",
+        "sebastian-vettel",
+        "lewis-hamilton",
+        "alexander-albon",
+        "carlos-sainz-jr",
+        "charles-leclerc",
+        "pierre-gasly",
+        "sergio-perez",
+        "lance-stroll",
+        "daniil-kvyat",
+        "lando-norris",
+        "kimi-raikkonen",
+        "romain-grosjean",
+        "antonio-giovinazzi",
+        "kevin-magnussen",
+        "george-russell",
+        "robert-kubica",
+        "max-verstappen",
+        "daniel-ricciardo",
+        "nico-hulkenberg"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/17-japan/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/17-japan/race-results.yml",
+        "https://www.formula1.com/en/results/2019/races/1016/japan/race-result"
+      ],
+      "source_revision": null,
+      "checked_at": "2026-11-13T19:58:25.890649+00:00",
+      "snapshot_built_at": "2026-11-13T19:58:25.890664+00:00",
+      "source_kind": "official-corroborated-f1db",
+      "source_snapshot_hash": "a7e9e60af704e6905f90aac07c3ceb57d1da5ee115c2126fc622be062057f980",
+      "attribution": "F1DB (https://www.f1db.com), CC BY 4.0. Independently checked against Formula 1 official final race results and season calendar. Selected names, dates and podiums reformatted; no endorsement.",
+      "response_text_license": "CC-BY-4.0",
+      "record_license_urls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "title": "2019 Mexican Grand Prix",
+      "year": 2019,
+      "round": 18,
+      "date": "2019-10-27",
+      "utc_date": null,
+      "timezone": null,
+      "podium": [
+        "Lewis Hamilton",
+        "Sebastian Vettel",
+        "Valtteri Bottas"
+      ],
+      "podium_ids": [
+        "lewis-hamilton",
+        "sebastian-vettel",
+        "valtteri-bottas"
+      ],
+      "participant_ids": [
+        "lewis-hamilton",
+        "sebastian-vettel",
+        "valtteri-bottas",
+        "charles-leclerc",
+        "alexander-albon",
+        "max-verstappen",
+        "sergio-perez",
+        "daniel-ricciardo",
+        "pierre-gasly",
+        "nico-hulkenberg",
+        "daniil-kvyat",
+        "lance-stroll",
+        "carlos-sainz-jr",
+        "antonio-giovinazzi",
+        "kevin-magnussen",
+        "george-russell",
+        "romain-grosjean",
+        "robert-kubica",
+        "kimi-raikkonen",
+        "lando-norris"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/18-mexico/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/18-mexico/race-results.yml",
+        "https://www.formula1.com/en/results/2019/races/1017/mexico/race-result"
+      ],
+      "source_revision": null,
+      "checked_at": "2026-11-13T19:58:27.058655+00:00",
+      "snapshot_built_at": "2026-11-13T19:58:27.058667+00:00",
+      "source_kind": "official-corroborated-f1db",
+      "source_snapshot_hash": "1679964ba13ebfdb24104d7130c43a018fa85647e16b67b0d499f1cfd2918bbc",
+      "attribution": "F1DB (https://www.f1db.com), CC BY 4.0. Independently checked against Formula 1 official final race results and season calendar. Selected names, dates and podiums reformatted; no endorsement.",
+      "response_text_license": "CC-BY-4.0",
+      "record_license_urls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "title": "2019 United States Grand Prix",
+      "year": 2019,
+      "round": 19,
+      "date": "2019-11-03",
+      "utc_date": null,
+      "timezone": null,
+      "podium": [
+        "Valtteri Bottas",
+        "Lewis Hamilton",
+        "Max Verstappen"
+      ],
+      "podium_ids": [
+        "valtteri-bottas",
+        "lewis-hamilton",
+        "max-verstappen"
+      ],
+      "participant_ids": [
+        "valtteri-bottas",
+        "lewis-hamilton",
+        "max-verstappen",
+        "charles-leclerc",
+        "alexander-albon",
+        "daniel-ricciardo",
+        "lando-norris",
+        "carlos-sainz-jr",
+        "nico-hulkenberg",
+        "sergio-perez",
+        "kimi-raikkonen",
+        "daniil-kvyat",
+        "lance-stroll",
+        "antonio-giovinazzi",
+        "romain-grosjean",
+        "pierre-gasly",
+        "george-russell",
+        "kevin-magnussen",
+        "robert-kubica",
+        "sebastian-vettel"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/19-united-states/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/19-united-states/race-results.yml",
+        "https://www.formula1.com/en/results/2019/races/1018/united-states/race-result"
+      ],
+      "source_revision": null,
+      "checked_at": "2026-11-13T19:58:28.202734+00:00",
+      "snapshot_built_at": "2026-11-13T19:58:28.202764+00:00",
+      "source_kind": "official-corroborated-f1db",
+      "source_snapshot_hash": "4e19c0a4d8f2578a32ebcc111eaff394ebf00f661176eb65659fbfc76c53ed27",
+      "attribution": "F1DB (https://www.f1db.com), CC BY 4.0. Independently checked against Formula 1 official final race results and season calendar. Selected names, dates and podiums reformatted; no endorsement.",
+      "response_text_license": "CC-BY-4.0",
+      "record_license_urls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "title": "2019 Brazilian Grand Prix",
+      "year": 2019,
+      "round": 20,
+      "date": "2019-11-17",
+      "utc_date": null,
+      "timezone": null,
+      "podium": [
+        "Max Verstappen",
+        "Pierre Gasly",
+        "Carlos Sainz Jr."
+      ],
+      "podium_ids": [
+        "max-verstappen",
+        "pierre-gasly",
+        "carlos-sainz-jr"
+      ],
+      "participant_ids": [
+        "max-verstappen",
+        "pierre-gasly",
+        "carlos-sainz-jr",
+        "kimi-raikkonen",
+        "antonio-giovinazzi",
+        "daniel-ricciardo",
+        "lewis-hamilton",
+        "lando-norris",
+        "sergio-perez",
+        "daniil-kvyat",
+        "kevin-magnussen",
+        "george-russell",
+        "romain-grosjean",
+        "alexander-albon",
+        "nico-hulkenberg",
+        "robert-kubica",
+        "sebastian-vettel",
+        "charles-leclerc",
+        "lance-stroll",
+        "valtteri-bottas"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/20-brazil/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/20-brazil/race-results.yml",
+        "https://www.formula1.com/en/results/2019/races/1019/brazil/race-result"
+      ],
+      "source_revision": null,
+      "checked_at": "2026-11-13T19:58:29.350400+00:00",
+      "snapshot_built_at": "2026-11-13T19:58:29.350426+00:00",
+      "source_kind": "official-corroborated-f1db",
+      "source_snapshot_hash": "b428806be1ca97a09c6cc44378084bc4610a43ae258fdc29f0976b2ef4371b6a",
+      "attribution": "F1DB (https://www.f1db.com), CC BY 4.0. Independently checked against Formula 1 official final race results and season calendar. Selected names, dates and podiums reformatted; no endorsement.",
+      "response_text_license": "CC-BY-4.0",
+      "record_license_urls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    },
+    {
+      "title": "2019 Abu Dhabi Grand Prix",
+      "year": 2019,
+      "round": 21,
+      "date": "2019-12-01",
+      "utc_date": null,
+      "timezone": null,
+      "podium": [
+        "Lewis Hamilton",
+        "Max Verstappen",
+        "Charles Leclerc"
+      ],
+      "podium_ids": [
+        "lewis-hamilton",
+        "max-verstappen",
+        "charles-leclerc"
+      ],
+      "participant_ids": [
+        "lewis-hamilton",
+        "max-verstappen",
+        "charles-leclerc",
+        "valtteri-bottas",
+        "sebastian-vettel",
+        "alexander-albon",
+        "sergio-perez",
+        "lando-norris",
+        "daniil-kvyat",
+        "carlos-sainz-jr",
+        "daniel-ricciardo",
+        "nico-hulkenberg",
+        "kimi-raikkonen",
+        "kevin-magnussen",
+        "romain-grosjean",
+        "antonio-giovinazzi",
+        "george-russell",
+        "pierre-gasly",
+        "robert-kubica",
+        "lance-stroll"
+      ],
+      "sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/21-abu-dhabi/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/5a75028ba285854d18f6bbe9b3d512c5915b57f9/src/data/seasons/2019/races/21-abu-dhabi/race-results.yml",
+        "https://www.formula1.com/en/results/2019/races/1020/abu-dhabi/race-result"
+      ],
+      "source_revision": null,
+      "checked_at": "2026-11-13T19:58:30.485857+00:00",
+      "snapshot_built_at": "2026-11-13T19:58:30.485878+00:00",
+      "source_kind": "official-corroborated-f1db",
+      "source_snapshot_hash": "fdab0a86ef2de653fb7d0d7df0dd966ada1673298a7706eb0f3bb4109b5285a1",
+      "attribution": "F1DB (https://www.f1db.com), CC BY 4.0. Independently checked against Formula 1 official final race results and season calendar. Selected names, dates and podiums reformatted; no endorsement.",
+      "response_text_license": "CC-BY-4.0",
+      "record_license_urls": [
+        "https://creativecommons.org/licenses/by/4.0/"
+      ]
+    }
+  ]
+}

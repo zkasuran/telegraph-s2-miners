@@ -1,0 +1,220 @@
+{
+ "worker": "telegraph-tele",
+ "entrypoint": "worker.mjs",
+ "compatibility_date": "2025-06-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [
+  {
+   "name": "MINIMAX_API_KEY",
+   "type": "secret_text"
+  }
+ ],
+ "modules": [
+  {
+   "name": "aau-data.mjs",
+   "bytes": 2852600,
+   "sha256": "1a77130f31bb1c61d702c8c9cb7c03a2628e68c1d9793a90c51e44d0aa6e7ec2"
+  },
+  {
+   "name": "aau-load25-data.mjs",
+   "bytes": 4455004,
+   "sha256": "bc0d60140a0a0aec404e13753b227ff139209aacda6cdc670cf8987578bc7cfd"
+  },
+  {
+   "name": "aau-load50-data.mjs",
+   "bytes": 3778752,
+   "sha256": "c3b68c16796a89d56d7bde4a8cc725f35cd6061bb9943b6aaac5a808f600d2fb"
+  },
+  {
+   "name": "aau-load75-data.mjs",
+   "bytes": 4413856,
+   "sha256": "6fc76cdc918de1e09868b1d9bd7243b6fcc181e664f71ac01da6a29052cd50c2"
+  },
+  {
+   "name": "azure-metering.mjs",
+   "bytes": 27042,
+   "sha256": "bf6299bcf2780a760f2a67177f7162652a7b0a6b9c6d39bb295f361f80318592"
+  },
+  {
+   "name": "azure-storage.mjs",
+   "bytes": 12518,
+   "sha256": "22ccb3d221c5c9f4b48aad024427f1b4585b487e03bc5734d6693ca85ebcc7b1"
+  },
+  {
+   "name": "baseline-worker.mjs",
+   "bytes": 9819,
+   "sha256": "42ba70614920a25a72b66ba7c7c2ae26f72b138b2720391adb261f9991e2ebd3"
+  },
+  {
+   "name": "cloud-base.mjs",
+   "bytes": 22203,
+   "sha256": "7926c2f446e6c0b3efc9c49c31634651f3a134e53173e2b085914dd5ee8b9a66"
+  },
+  {
+   "name": "cloud-v3.mjs",
+   "bytes": 8591,
+   "sha256": "355b6165ac879681989bee92feee8bd7b2ddafcb458acb7c8786903b23ecb3f3"
+  },
+  {
+   "name": "cloud-v4.mjs",
+   "bytes": 289,
+   "sha256": "b7f93aba51c2b76e7d00d9f0dd32cfb0a6055fc7957c44c3ac030c6c0eaae404"
+  },
+  {
+   "name": "cloud-v5.mjs",
+   "bytes": 8695,
+   "sha256": "8c4ceb39d4886816cf41ba2ac9e65f80b78cb770f8e4dbb92c6ad98342b77c7b"
+  },
+  {
+   "name": "cloud.mjs",
+   "bytes": 1114,
+   "sha256": "b464e6758f09ab3af142d4ef261583fdcdafade0ba9b7fe1a0850c58e2bba74a"
+  },
+  {
+   "name": "coops.mjs",
+   "bytes": 11197,
+   "sha256": "95fa4826842c78ab9d1a4f2b1f733552da302f09b04984b3fef01b7eebf0d238"
+  },
+  {
+   "name": "dc-assessment.mjs",
+   "bytes": 18501,
+   "sha256": "ab036d75a11e9e3b96cf6343ef8a3a047786548b0d937cb8d3570e4753c848f1"
+  },
+  {
+   "name": "github-health.mjs",
+   "bytes": 14815,
+   "sha256": "56785e49c5baed27e953041ccd736f889918475895c1f8d8e95a95f25734c047"
+  },
+  {
+   "name": "github-native.mjs",
+   "bytes": 8585,
+   "sha256": "cb93296332044b20e3217f221d3f0fcfa43b9320f3ce61abbd7f5c5403522635"
+  },
+  {
+   "name": "kubernetes.mjs",
+   "bytes": 18365,
+   "sha256": "382308356c207adabfdaa010c7f1c183df24526acce8939af23342ed9a55fa13"
+  },
+  {
+   "name": "meter-numbers.mjs",
+   "bytes": 2061,
+   "sha256": "9a12dcb707403d8e7f1c3ddc3b83e81597fa07ae61b3c953751a1b8678944c38"
+  },
+  {
+   "name": "native-operation.mjs",
+   "bytes": 2443,
+   "sha256": "210ea79f81b2459f97c22a40eb1fc1225261b1fb15a14dbce182d95d2d582e30"
+  },
+  {
+   "name": "native-units.mjs",
+   "bytes": 4619,
+   "sha256": "062f8f8606a3619307b0fd0850b26cf8eb2ca0cbfc3e01be4836589e22649b08"
+  },
+  {
+   "name": "ndbc.mjs",
+   "bytes": 8911,
+   "sha256": "0d3a9f519d24697e4b8c0e48d700e8b5abb7f73f77438b206597a52ca48b5577"
+  },
+  {
+   "name": "nws-record.mjs",
+   "bytes": 9306,
+   "sha256": "e3d9f6d09ccee80096040f0238533591a5e2cf39ba79f71dba5ab336239c6804"
+  },
+  {
+   "name": "nws-temporal.mjs",
+   "bytes": 11392,
+   "sha256": "ce7adaee28fe571a135d939c6c5478a7460e16b97fee309209e3afb7f79b3df7"
+  },
+  {
+   "name": "pressure-fallback.mjs",
+   "bytes": 4819,
+   "sha256": "5c3809cf3b14d289d047ded9bee7eea84525b0eded674cc80cdd3d199269b3f6"
+  },
+  {
+   "name": "prometheus-public.mjs",
+   "bytes": 18720,
+   "sha256": "3ca8148ba20f6a599b0b442615ea84aa9c001461c7a5054bb5718952d9258de0"
+  },
+  {
+   "name": "public-observations.mjs",
+   "bytes": 24413,
+   "sha256": "46487e0d3a1c5f1f46be69075ab779bdbf41fdc502fd7d5f4afc40b11fca3270"
+  },
+  {
+   "name": "public-quota.mjs",
+   "bytes": 10594,
+   "sha256": "cd277788518fda54e667f419f6954c6a1c57e4a072030cbc657d35ec4cb0768b"
+  },
+  {
+   "name": "quake.mjs",
+   "bytes": 9716,
+   "sha256": "1bc9e45c45dee8edb838380c2c1af10ecb2466a9307485dd5d9ed17193095588"
+  },
+  {
+   "name": "quota-language.mjs",
+   "bytes": 5882,
+   "sha256": "9ceece905ec6b41c9699ff78328d57e900cc2b2e8165f8bb3f406761d755c1e3"
+  },
+  {
+   "name": "rounded-reading.mjs",
+   "bytes": 7854,
+   "sha256": "576b5789720bce4c72bc3f85f4e3edcdb4128085b7184ca908bbaf5eff6bcc88"
+  },
+  {
+   "name": "sensor-assessment.mjs",
+   "bytes": 17981,
+   "sha256": "472f9b2c5db3b8d7b779ac37dbb8303227ee1f8be0501af1ac92f0a7582b2322"
+  },
+  {
+   "name": "sensor-averages.mjs",
+   "bytes": 10977,
+   "sha256": "b156b7de6c58cbe8fdc71bd81537c173301dd9880553d6f22f4ba3056604e3b8"
+  },
+  {
+   "name": "sensor-prose.mjs",
+   "bytes": 2641,
+   "sha256": "4f5b4e0f6fa802eef235f6391cb14a02d1cb9d4771b3231c8141327da756b58c"
+  },
+  {
+   "name": "sensor-public.mjs",
+   "bytes": 11947,
+   "sha256": "92a5e9b8fdc60ec1aa721269f3ea1e596acb068f3b712d8892e89c4e136a7c20"
+  },
+  {
+   "name": "sensor.mjs",
+   "bytes": 19470,
+   "sha256": "75919d3c3180467383ba87400dda21894d93b54627a6fe84331bb5d4aaf5fa0a"
+  },
+  {
+   "name": "telemetry-data.mjs",
+   "bytes": 4081,
+   "sha256": "15f8b9361be089500157f474bff41ac113f360fb7312b519db7ede5e9706d1b4"
+  },
+  {
+   "name": "telemetry.mjs",
+   "bytes": 49426,
+   "sha256": "43f04b868651134febe94b358ee9b92d7f56e583ff10df03c432c298f0038de8"
+  },
+  {
+   "name": "trace.mjs",
+   "bytes": 6073,
+   "sha256": "e14dac1ec347b430ac5c9642927bad5cccaaa6a357084883493e0e631364bab9"
+  },
+  {
+   "name": "unit-symbols.mjs",
+   "bytes": 911,
+   "sha256": "886c7584448e6e3745f6011fd38cd9edd9699aae8f2de0d564d4895515dcf3d0"
+  },
+  {
+   "name": "usgs-url.mjs",
+   "bytes": 4725,
+   "sha256": "ceb97bdc602653dd2d90f832eaaaed23008be902d4c2135e1e7d61401cec0b09"
+  },
+  {
+   "name": "worker.mjs",
+   "bytes": 24715,
+   "sha256": "5ea7e5fc8ad4b7c1215d35241d1d78c3678a286967bcb940f86796fbe3cc161c"
+  }
+ ]
+}

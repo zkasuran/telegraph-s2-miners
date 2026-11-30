@@ -1,0 +1,92 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/e97d152c0a2b44ef1492664b2c5ad5e7c8145f17/s2/zk-sky-storm.yaml
+version: '1'
+kind: miner
+id: 78306
+slug: zk-sky-storm
+protocol: generic
+name: SkyWire Sourced Storm Screening
+description: 'Location-specific weather-disruption screening from MET Norway forecasts and, within US coverage,
+  independent NWS gridpoint forecasts and active warnings. Returns the exact requested 1–240 hour window, canonical
+  risk fields, source timestamps, per-variable coverage and source differences. Risk is an explicitly disclosed
+  heuristic severity index, not a calibrated storm probability or an official warning. Missing gusts and forecast
+  periods are never replaced by zero.
+
+  '
+base_url: https://telegraph-sky.margyn.workers.dev
+endpoints:
+- path: /storm
+  method: GET
+  description: 'Assess a named place or decimal latitude,longitude coordinate pair during the next window_hours
+    (1–240 hours). A forecast can end before the requested window; in that case per-variable coverage and limitations
+    say so, full-window unavailable values are null, and risk is a known-evidence lower bound.
+
+    '
+input_schema:
+  properties:
+    location:
+      maxLength: 256
+      minLength: 1
+      type: string
+    question:
+      type: string
+    window_hours:
+      maximum: 240
+      minimum: 1
+      type: integer
+  required:
+  - location
+  - window_hours
+  type: object
+output_schema:
+  properties:
+    coverage:
+      type: object
+    limitations:
+      type: array
+    location:
+      type: string
+    peak_gust_kmh:
+      type:
+      - number
+      - 'null'
+    precipitation_mm:
+      type:
+      - number
+      - 'null'
+    risk_level:
+      enum:
+      - LOW
+      - MODERATE
+      - HIGH
+      - SEVERE
+      type: string
+    risk_score:
+      maximum: 1
+      minimum: 0
+      type: number
+    sources:
+      type: array
+    summary:
+      type: string
+    window:
+      type: string
+  required:
+  - location
+  - risk_score
+  - risk_level
+  - window
+  - summary
+  - sources
+  - coverage
+  type: object
+signal_mapping:
+  label_field: risk_level
+  reason_field: summary
+supported_intents:
+- STORM_ALERT_GENERAL
+docs:
+  documentation: https://telegraph-sky.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

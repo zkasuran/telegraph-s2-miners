@@ -1,0 +1,84 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/2faa48e60b8d51062c1fcab6b0b836d09d457bb8/s2/zk-vessel-area.yaml
+version: '1'
+kind: miner
+id: 71268
+slug: zk-vessel-area
+protocol: generic
+name: VesselWire Bounded AIS Area Reports
+description: 'Reports Fintraffic Digitraffic AIS records around an explicitly requested latitude and longitude within
+  a radius greater than zero and at most 50 km. Returns at most 50 distinct MMSIs, newest records first, with normalized
+  telemetry, per-record timestamps, freshness and available static metadata. Provider-filtered records use the documented
+  default 24-hour window. They are not a current fleet census, proof of physical presence or absence, or independent
+  vessel verification. Coverage is Fintraffic AIS reception, not worldwide. Fintraffic / digitraffic.fi data is
+  CC BY 4.0 with attribution.
+
+  '
+base_url: https://telegraph-vessel.margyn.workers.dev
+endpoints:
+- path: /vessel-telemetry-verify
+  method: GET
+  description: 'Report, List or Show AIS vessel telemetry within a stated radius in km of latitude and longitude.
+    The complete question must follow the documented grammar. Other conditions are not silently dropped. No guessed
+    vessel identities, default vessel, per-vessel upstream fan-out or independent presence/absence assertion.
+
+    '
+input_schema:
+  properties:
+    question:
+      description: 'Verbatim explicit area request, for example ''Report AIS vessel telemetry within 5 km of latitude
+        60.17 longitude 24.94.'' Use Report, List or Show; decimal-degree latitude -90..90 and longitude -180..180.
+        No vessel identity constraint, historical/future condition, or verification claim.
+
+        '
+      maxLength: 400
+      type: string
+  required:
+  - question
+  type: object
+output_schema:
+  properties:
+    as_of:
+      type: string
+    attribution:
+      type: string
+    independently_verified:
+      type: boolean
+    intent:
+      type: string
+    matching_identity_count:
+      type: integer
+    query_scope:
+      type: string
+    returned_vessel_count:
+      type: integer
+    source_url:
+      type: string
+    summary:
+      type: string
+    truncated:
+      type: boolean
+    verdict:
+      type: string
+    vessels:
+      items:
+        type: object
+      type: array
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- VESSEL_TELEMETRY_VERIFY_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: Explicit information-only area request; at most 400 characters.
+  param: question
+  property: length
+  value_num: 400
+  operator: lte
+docs:
+  website: https://www.digitraffic.fi/en/marine-traffic/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

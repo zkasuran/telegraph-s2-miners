@@ -1,0 +1,83 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/4a86e4ffd6718bc46d860dfb74e1bded3ad2e0f7/s2/zk-cvss.yaml
+version: '1'
+kind: miner
+id: 79437336
+slug: zk-cvss
+protocol: generic
+name: SecWire Source-Verified CVSS v3
+description: 'Look up one CVE and return its NVD-published CVSS v3 base score, severity, original vulnerability
+  description, publication date and references. Prefer v3.1 to v3.0 and the NVD primary assessment within that version.
+  Independently fetch the CVE Program record via CIRCL and disclose differing assessments. Source failures, rejected
+  identifiers and missing v3 scores are explicit HTTP errors. No default CVE, invented scores or language-model
+  generated vulnerability facts. Source data is cached for at most five minutes.
+
+  '
+base_url: https://telegraph-sec.margyn.workers.dev
+endpoints:
+- path: /cve
+  method: GET
+  description: 'Supply exactly one CVE identifier as cve_id. Returns cvss_score in CVSS points (0-10), cvss_version,
+    severity and source provenance. A v2-only or v4-only record is not a CVSS v3 answer.
+
+    '
+input_schema:
+  properties:
+    cve_id:
+      maxLength: 28
+      pattern: ^CVE-[0-9]{4}-[0-9]{4,19}$
+      type: string
+  required:
+  - cve_id
+  type: object
+output_schema:
+  properties:
+    as_of:
+      type: string
+    cve_id:
+      type: string
+    cvss_score:
+      maximum: 10
+      minimum: 0
+      type: number
+    cvss_version:
+      enum:
+      - '3.1'
+      - '3.0'
+      type: string
+    description:
+      type: string
+    published:
+      type: string
+    references:
+      items:
+        type: string
+      type: array
+    severity:
+      enum:
+      - NONE
+      - LOW
+      - MEDIUM
+      - HIGH
+      - CRITICAL
+      type: string
+    summary:
+      type: string
+  required:
+  - cve_id
+  - cvss_score
+  - cvss_version
+  - severity
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: description
+supported_intents:
+- CVE_LOOKUP_CVSS
+docs:
+  website: https://nvd.nist.gov/
+  documentation: https://telegraph-sec.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

@@ -1,0 +1,47 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/5c94a918b34135e58ea4611a2e38049ffb0c85d3/s2/zk-vat-nofi.yaml
+version: '1'
+kind: miner
+id: 73110605
+slug: zk-vat-nofi
+protocol: generic
+name: DataWire Norway and Finland Domestic VAT Registry
+description: 'Source-backed domestic VAT registration checks for Norwegian NO organization numbers and Finnish FI
+  VAT numbers, using official BRREG and PRH/YTJ records. Returns the registry''s VAT validity, legal name, address
+  and source timestamp. The Finnish check is domestic VAT-liability registration, not VIES cross-border validity.
+  Unknown jurisdictions, missing PRH scope, ambiguous records and notification-only or group-only VAT entries return
+  an explicit error without a validity boolean. Vendor identity and sanctions clearance are separate.
+
+  '
+base_url: https://telegraph-data.margyn.workers.dev
+endpoints:
+- path: /vendor-verify
+  method: GET
+  description: 'Check domestic VAT registration by supplied vendor and vat_number. Norway: NO plus 9-digit organization
+    number, optional MVA. Finland: FI plus 8-digit Business ID without dash. Preserves source observations and distinguishes
+    exact vendor-name matching from VAT validity. Not a VIES or sanctions check.
+
+    '
+input_schema:
+  properties:
+    vat_number:
+      maxLength: 256
+      minLength: 1
+      pattern: ^(NO[0-9]{9}(MVA)?|FI[0-9]{8})$
+      type: string
+    vendor:
+      maxLength: 256
+      minLength: 1
+      type: string
+  required:
+  - vendor
+  - vat_number
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- VENDOR_VERIFY_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

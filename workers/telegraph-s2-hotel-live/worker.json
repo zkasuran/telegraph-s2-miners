@@ -1,0 +1,20 @@
+{
+ "worker": "telegraph-s2-hotel-live",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2026-11-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [
+  {
+   "name": "QUOTE_GATE",
+   "type": "durable_object_namespace"
+  }
+ ],
+ "modules": [
+  {
+   "name": "worker.js",
+   "bytes": 1562638,
+   "sha256": "61fbe09cda6488e42bc4a2cdf75c72df6d37be1c26d2520b8e2547420101c6c1"
+  }
+ ]
+}

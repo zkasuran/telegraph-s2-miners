@@ -1,0 +1,49 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/be1aa5cfae8c57dea6e0beb9a2a64a63e89946b1/s2/zk-fr-net.yaml
+version: '1'
+kind: miner
+id: 73013
+slug: zk-fr-net
+protocol: generic
+name: IGN France Network Driving ETA
+description: 'Keyless source-backed driving estimates on IGN''s France road network, including documented overseas
+  departments. Resolves French names and postal-qualified municipalities or accepts longitude,latitude points. Newly
+  covered routes require typed source road steps and refuse confirmed ferry/maritime crossings without a driving-only
+  duration. Municipality points are not building entrances. No live traffic or worldwide coverage; published resource
+  bounds do not guarantee roads.
+
+  '
+base_url: https://telegraph-s2-france-eta.margyn.workers.dev
+endpoints:
+- path: /eta
+  method: GET
+  description: 'Driving time in whole seconds on IGN''s France road network including overseas departments. Supply
+    French names, postal-qualified municipalities, full addresses or longitude,latitude decimal-degree strings.
+    No live traffic. Newly covered routes require complete typed source road steps and refuse ferry/maritime crossings
+    without a driving-only duration. The original mainland/Corsica request does not verify crossings. Ambiguity,
+    missing nearby roads and unsupported routes return status error.
+
+    '
+signal_mapping:
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- ROUTE_ETA_GENERAL
+limitations:
+- code: MAX_PARAM_SIZE
+  message: Origin must be at most 256 UTF-8 bytes.
+  param: origin
+  property: size_bytes
+  value_bytes: 256
+  operator: lte
+- code: MAX_PARAM_SIZE
+  message: Destination must be at most 256 UTF-8 bytes.
+  param: destination
+  property: size_bytes
+  value_bytes: 256
+  operator: lte
+docs:
+  documentation: https://cartes.gouv.fr/aide/fr/guides-utilisateur/utiliser-les-services-de-la-geoplateforme/calcul-itineraire/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

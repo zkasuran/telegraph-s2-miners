@@ -1,0 +1,35 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/190f4f1fbb9dca3154ca837e2c337dd259877193/s2/zk-finseries.yaml
+version: '1'
+kind: miner
+id: 79343
+slug: zk-finseries
+protocol: generic
+name: FinWire Official Financial Series
+description: Official BLS monthly CPI and unemployment, New York Fed overnight reference rates, World Bank annual
+  indicators and SEC accounting. Figures identify units, observation periods and sources. Unsupported figures stay
+  unavailable. Crypto market capitalization is currently unavailable.
+base_url: https://telegraph-fin.margyn.workers.dev
+endpoints:
+- path: /financial
+  method: GET
+  description: Supply the full financial question as asset. Include the country, metric, observation period and
+    adjustment when relevant, such as US CPI index September 2025 not seasonally adjusted, US GDP 2024, or Apple
+    FY2025 revenue. The source and observation date are explicit. No forecasts or historical release vintages are
+    fabricated.
+input_schema:
+  properties:
+    asset:
+      maxLength: 256
+      type: string
+  required:
+  - asset
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- FINANCIAL_DATA_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

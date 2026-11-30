@@ -1,0 +1,416 @@
+{
+  "built_at": "2026-11-11T23:23:57.705260+00:00",
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "attribution": "Official Nobel Prize API, CC0 under API service terms. Laureate identities independently checked against attributed Wikipedia editions. Official press releases consulted for checking; no publisher prose redistributed. Inherited laureate aliases and their selection: English Wikipedia contributors and Official Nobel Prize API; CC BY-SA 4.0 for the derivative compilation, official API date fields CC0.",
+  "date_scope": "Award selection announcement calendar date from dateAwarded; not ceremony, acceptance, or market settlement time.",
+  "records": [
+    {
+      "year": 2024,
+      "category": "Chemistry",
+      "announcement_date": "2024-10-09",
+      "laureate_ids": [
+        "1039",
+        "1040",
+        "1041"
+      ],
+      "laureates": [
+        {
+          "id": "1039",
+          "name": "David Baker",
+          "aliases": [
+            "David Baker"
+          ]
+        },
+        {
+          "id": "1040",
+          "name": "Demis Hassabis",
+          "aliases": [
+            "Demis Hassabis"
+          ]
+        },
+        {
+          "id": "1041",
+          "name": "John Jumper",
+          "aliases": [
+            "John Jumper",
+            "John M. Jumper"
+          ]
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/nobelPrizes?nobelPrizeYear=2024&yearTo=2025&limit=20",
+        "https://www.nobelprize.org/prizes/chemistry/2024/press-release/",
+        "https://en.wikipedia.org/w/index.php?oldid=1377827611"
+      ],
+      "checked_at": "2026-11-11T23:14:20.760901+00:00",
+      "official_page_date_agrees": true
+    },
+    {
+      "year": 2024,
+      "category": "Economic Sciences",
+      "announcement_date": "2024-10-14",
+      "laureate_ids": [
+        "1044",
+        "1045",
+        "1046"
+      ],
+      "laureates": [
+        {
+          "id": "1044",
+          "name": "Daron Acemoglu",
+          "aliases": [
+            "Daron Acemoglu"
+          ]
+        },
+        {
+          "id": "1045",
+          "name": "Simon Johnson",
+          "aliases": [
+            "Simon Johnson",
+            "Simon Henry Roberts Johnson"
+          ]
+        },
+        {
+          "id": "1046",
+          "name": "James A. Robinson",
+          "aliases": [
+            "James A. Robinson"
+          ]
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/nobelPrizes?nobelPrizeYear=2024&yearTo=2025&limit=20",
+        "https://www.nobelprize.org/prizes/economic-sciences/2024/press-release/",
+        "https://en.wikipedia.org/w/index.php?oldid=1377827611"
+      ],
+      "checked_at": "2026-11-11T23:14:21.809550+00:00",
+      "official_page_date_agrees": true
+    },
+    {
+      "year": 2024,
+      "category": "Literature",
+      "announcement_date": "2024-10-10",
+      "laureate_ids": [
+        "1042"
+      ],
+      "laureates": [
+        {
+          "id": "1042",
+          "name": "Han Kang",
+          "aliases": [
+            "Han Kang"
+          ]
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/nobelPrizes?nobelPrizeYear=2024&yearTo=2025&limit=20",
+        "https://www.nobelprize.org/prizes/literature/2024/press-release/",
+        "https://en.wikipedia.org/w/index.php?oldid=1377827611"
+      ],
+      "checked_at": "2026-11-11T23:14:22.837221+00:00",
+      "official_page_date_agrees": true
+    },
+    {
+      "year": 2024,
+      "category": "Peace",
+      "announcement_date": "2024-10-11",
+      "laureate_ids": [
+        "1043"
+      ],
+      "laureates": [
+        {
+          "id": "1043",
+          "name": "Nihon Hidankyo",
+          "aliases": [
+            "Nihon Hidankyo"
+          ]
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/nobelPrizes?nobelPrizeYear=2024&yearTo=2025&limit=20",
+        "https://www.nobelprize.org/prizes/peace/2024/press-release/",
+        "https://en.wikipedia.org/w/index.php?oldid=1377827611"
+      ],
+      "checked_at": "2026-11-11T23:14:24.337830+00:00",
+      "official_page_date_agrees": true
+    },
+    {
+      "year": 2024,
+      "category": "Physics",
+      "announcement_date": "2024-10-08",
+      "laureate_ids": [
+        "1037",
+        "1038"
+      ],
+      "laureates": [
+        {
+          "id": "1037",
+          "name": "John J. Hopfield",
+          "aliases": [
+            "John J. Hopfield",
+            "John Hopfield"
+          ]
+        },
+        {
+          "id": "1038",
+          "name": "Geoffrey Hinton",
+          "aliases": [
+            "Geoffrey Hinton"
+          ]
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/nobelPrizes?nobelPrizeYear=2024&yearTo=2025&limit=20",
+        "https://www.nobelprize.org/prizes/physics/2024/press-release/",
+        "https://en.wikipedia.org/w/index.php?oldid=1377827611"
+      ],
+      "checked_at": "2026-11-11T23:14:25.385608+00:00",
+      "official_page_date_agrees": true
+    },
+    {
+      "year": 2024,
+      "category": "Physiology or Medicine",
+      "announcement_date": "2024-10-07",
+      "laureate_ids": [
+        "1035",
+        "1036"
+      ],
+      "laureates": [
+        {
+          "id": "1035",
+          "name": "Victor Ambros",
+          "aliases": [
+            "Victor Ambros"
+          ]
+        },
+        {
+          "id": "1036",
+          "name": "Gary Ruvkun",
+          "aliases": [
+            "Gary Ruvkun"
+          ]
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/nobelPrizes?nobelPrizeYear=2024&yearTo=2025&limit=20",
+        "https://www.nobelprize.org/prizes/medicine/2024/press-release/",
+        "https://en.wikipedia.org/w/index.php?oldid=1377827611"
+      ],
+      "checked_at": "2026-11-11T23:14:26.419463+00:00",
+      "official_page_date_agrees": true
+    },
+    {
+      "year": 2025,
+      "category": "Chemistry",
+      "announcement_date": "2025-10-08",
+      "laureate_ids": [
+        "1053",
+        "1054",
+        "1055"
+      ],
+      "laureates": [
+        {
+          "id": "1053",
+          "name": "Susumu Kitagawa",
+          "aliases": [
+            "Susumu Kitagawa"
+          ]
+        },
+        {
+          "id": "1054",
+          "name": "Richard Robson",
+          "aliases": [
+            "Richard Robson"
+          ]
+        },
+        {
+          "id": "1055",
+          "name": "Omar M. Yaghi",
+          "aliases": [
+            "Omar M. Yaghi"
+          ]
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/nobelPrizes?nobelPrizeYear=2024&yearTo=2025&limit=20",
+        "https://www.nobelprize.org/prizes/chemistry/2025/press-release/",
+        "https://en.wikipedia.org/w/index.php?oldid=1382239569"
+      ],
+      "checked_at": "2026-11-11T23:14:27.457041+00:00",
+      "official_page_date_agrees": true
+    },
+    {
+      "year": 2025,
+      "category": "Economic Sciences",
+      "announcement_date": "2025-10-13",
+      "laureate_ids": [
+        "1058",
+        "1059",
+        "1060"
+      ],
+      "laureates": [
+        {
+          "id": "1058",
+          "name": "Joel Mokyr",
+          "aliases": [
+            "Joel Mokyr"
+          ]
+        },
+        {
+          "id": "1059",
+          "name": "Philippe Aghion",
+          "aliases": [
+            "Philippe Aghion"
+          ]
+        },
+        {
+          "id": "1060",
+          "name": "Peter Howitt",
+          "aliases": [
+            "Peter Howitt"
+          ]
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/nobelPrizes?nobelPrizeYear=2024&yearTo=2025&limit=20",
+        "https://www.nobelprize.org/prizes/economic-sciences/2025/press-release/",
+        "https://en.wikipedia.org/w/index.php?oldid=1382239569"
+      ],
+      "checked_at": "2026-11-11T23:14:28.498717+00:00",
+      "official_page_date_agrees": true
+    },
+    {
+      "year": 2025,
+      "category": "Literature",
+      "announcement_date": "2025-10-09",
+      "laureate_ids": [
+        "1056"
+      ],
+      "laureates": [
+        {
+          "id": "1056",
+          "name": "László Krasznahorkai",
+          "aliases": [
+            "László Krasznahorkai"
+          ]
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/nobelPrizes?nobelPrizeYear=2024&yearTo=2025&limit=20",
+        "https://www.nobelprize.org/prizes/literature/2025/press-release/",
+        "https://en.wikipedia.org/w/index.php?oldid=1382239569"
+      ],
+      "checked_at": "2026-11-11T23:14:30.220173+00:00",
+      "official_page_date_agrees": true
+    },
+    {
+      "year": 2025,
+      "category": "Peace",
+      "announcement_date": "2025-10-10",
+      "laureate_ids": [
+        "1057"
+      ],
+      "laureates": [
+        {
+          "id": "1057",
+          "name": "Maria Corina Machado",
+          "aliases": [
+            "Maria Corina Machado",
+            "María Corina Machado"
+          ]
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/nobelPrizes?nobelPrizeYear=2024&yearTo=2025&limit=20",
+        "https://www.nobelprize.org/prizes/peace/2025/press-release/",
+        "https://en.wikipedia.org/w/index.php?oldid=1382239569"
+      ],
+      "checked_at": "2026-11-11T23:14:31.839497+00:00",
+      "official_page_date_agrees": true
+    },
+    {
+      "year": 2025,
+      "category": "Physics",
+      "announcement_date": "2025-10-07",
+      "laureate_ids": [
+        "1050",
+        "1051",
+        "1052"
+      ],
+      "laureates": [
+        {
+          "id": "1050",
+          "name": "John Clarke",
+          "aliases": [
+            "John Clarke"
+          ]
+        },
+        {
+          "id": "1051",
+          "name": "Michel H. Devoret",
+          "aliases": [
+            "Michel H. Devoret",
+            "Michel Devoret"
+          ]
+        },
+        {
+          "id": "1052",
+          "name": "John M. Martinis",
+          "aliases": [
+            "John M. Martinis"
+          ]
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/nobelPrizes?nobelPrizeYear=2024&yearTo=2025&limit=20",
+        "https://www.nobelprize.org/prizes/physics/2025/press-release/",
+        "https://en.wikipedia.org/w/index.php?oldid=1382239569"
+      ],
+      "checked_at": "2026-11-11T23:14:32.874636+00:00",
+      "official_page_date_agrees": true
+    },
+    {
+      "year": 2025,
+      "category": "Physiology or Medicine",
+      "announcement_date": "2025-10-06",
+      "laureate_ids": [
+        "1047",
+        "1048",
+        "1049"
+      ],
+      "laureates": [
+        {
+          "id": "1047",
+          "name": "Mary E. Brunkow",
+          "aliases": [
+            "Mary E. Brunkow"
+          ]
+        },
+        {
+          "id": "1048",
+          "name": "Fred Ramsdell",
+          "aliases": [
+            "Fred Ramsdell",
+            "Frederick J. Ramsdell"
+          ]
+        },
+        {
+          "id": "1049",
+          "name": "Shimon Sakaguchi",
+          "aliases": [
+            "Shimon Sakaguchi"
+          ]
+        }
+      ],
+      "sources": [
+        "https://api.nobelprize.org/2.1/nobelPrizes?nobelPrizeYear=2024&yearTo=2025&limit=20",
+        "https://www.nobelprize.org/prizes/medicine/2025/press-release/",
+        "https://en.wikipedia.org/w/index.php?oldid=1382239569"
+      ],
+      "checked_at": "2026-11-11T23:14:33.946569+00:00",
+      "official_page_date_agrees": true
+    }
+  ],
+  "date_source_license": "CC0-1.0"
+}

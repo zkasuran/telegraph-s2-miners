@@ -1,0 +1,149 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/bd645586ed0241ac9d4174b0db461ab50516a17f/s2/zk-routeguard.yaml
+version: '1'
+kind: miner
+id: 78467
+slug: zk-routeguard
+protocol: generic
+name: RouteGuard Verified Ethereum Routing
+description: 'Keyless block-pinned quotes for exactly 1 ETH into Ethereum USDC. Compares ten direct pools, DAI/USDT
+  hub routes and sparse 0.05-ETH split allocations. Returns the highest gross output in a bounded search, integer
+  USDC base units, complete pool/token flows, an exact output-versus-pool-count frontier and break-even extra gas-cost
+  budgets; actual network gas is excluded.
+
+  '
+base_url: https://telegraph-s2-routeguard.margyn.workers.dev
+endpoints:
+- path: /route
+  method: GET
+  description: 'Sell exactly 1000000000000000000 wei ETH for Ethereum mainnet USDC; send pair=ETH/USDC. amount_out
+    is integer USDC base units, 1000000 per USDC. Includes pool fees and price impact, excludes network gas. Compares
+    Uniswap V2/V3, Pancake V3 and Sushi V2 direct pools, Uniswap DAI/USDT two-hop paths and sparse 0.05-ETH splits.
+    Shared hub inputs aggregate before the final swap. Provides complete selected-route flows and simpler alternatives
+    with exact extra-cost break-even budgets, not transaction gas estimates. ETH wraps to WETH 1:1. Bare /route
+    and literal {pair} query probes use this fixed canonical trade.
+
+    '
+input_schema:
+  additionalProperties: false
+  properties:
+    pair:
+      enum:
+      - ETH/USDC
+      maxLength: 32
+      type: string
+  required:
+  - pair
+  type: object
+output_schema:
+  allOf:
+  - else:
+      not:
+        required:
+        - amount_out
+    if:
+      properties:
+        status:
+          const: ok
+    then:
+      required:
+      - amount_out
+      - readings
+      - observed_at
+      - evidence_path
+  properties:
+    amount_out:
+      description: USDC base units; 1000000 base units equal 1 USDC.
+      maximum: 100000000000
+      minimum: 100000000
+      type: integer
+    as_of:
+      type:
+      - string
+      - 'null'
+    error:
+      type: object
+    evidence_path:
+      type: string
+    observed_at:
+      type: string
+    readings:
+      properties:
+        amount_in_wei:
+          const: '1000000000000000000'
+        block_number:
+          minimum: 1
+          type: integer
+        chain_id:
+          const: 1
+        execution_frontier:
+          items:
+            type: object
+          minItems: 1
+          type: array
+        gas_comparison:
+          type: object
+        pair:
+          const: ETH/USDC
+        selected_route:
+          properties:
+            amount_out:
+              type: integer
+            legs:
+              items:
+                type: object
+              minItems: 1
+              type: array
+            route_id:
+              type: string
+          required:
+          - route_id
+          - amount_out
+          - legs
+          type: object
+      required:
+      - pair
+      - chain_id
+      - amount_in_wei
+      - block_number
+      - selected_route
+      - execution_frontier
+      - gas_comparison
+      type: object
+    source:
+      type:
+      - string
+      - 'null'
+    status:
+      enum:
+      - ok
+      - unavailable
+      type: string
+    summary:
+      type: string
+  required:
+  - status
+  - summary
+  - source
+  - as_of
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- OPTIMAL_EXECUTION_ROUTE_GENERAL
+limitations:
+- code: ACCOUNT_QUOTA
+  message: This miner conservatively caps node traffic at 200 calls per day.
+  property: rate
+  value_num: 200
+  window_seconds: 86400
+- code: MAX_PARAM_SIZE
+  message: Fixed ETH/USDC enum only, at most 32 bytes.
+  param: pair
+  property: size_bytes
+  value_bytes: 32
+  operator: lte
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

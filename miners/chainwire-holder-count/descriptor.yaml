@@ -1,0 +1,89 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://gateway.pinata.cloud/ipfs/QmSVAgbPQViu3cLA5rSS3iLM9za54xnpb2tAVmgUeGEPJr
+version: '1'
+kind: miner
+id: 7302
+slug: chainwire-holder-count
+protocol: generic
+name: ChainWire Token Holder Count
+description: 'Distinct holder-address count for an ERC-20 token on a named EVM chain, read live from the public
+  Blockscout API at request time. Answers the TOKEN_HOLDER_COUNT intent for Ethereum, Base, Arbitrum and Polygon.
+  Give it a contract address or a known symbol; the figure is Blockscout''s own holders_count, no API key and nothing
+  cached that can silently go stale.
+
+  '
+base_url: https://telegraph-chain.margyn.workers.dev
+endpoints:
+- path: /holders
+  method: GET
+  description: 'Holder count for one token, chain and token as query parameters (?chain=base&token=usdc). Also accepts
+    a whole question in ?query=.
+
+    '
+- path: /holders/{chain}/{token}
+  method: GET
+  description: 'Same answer with chain and token in the path. An unsubstituted template resolves to ethereum rather
+    than erroring.
+
+    '
+input_schema:
+  properties:
+    chain:
+      description: EVM chain name, one of ethereum, base, arbitrum, polygon.
+      type: string
+    token:
+      description: ERC-20 contract address (0x...) or a known symbol such as USDC, USDT, DAI, WETH.
+      type: string
+  required:
+  - chain
+  - token
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: ISO 8601 timestamp of the read.
+      type: string
+    chain:
+      description: Canonical chain name the answer refers to.
+      type: string
+    chain_id:
+      description: EVM chain id.
+      type: integer
+    confidence:
+      description: 0.95, an explorer-reported figure that drifts block to block.
+      type: number
+    contract_address:
+      description: The token contract the count is for.
+      type: string
+    holders:
+      description: Number of distinct addresses holding the token.
+      type: integer
+    source:
+      description: Which Blockscout instance produced the figure.
+      type: string
+    summary:
+      description: One sentence naming the token, the chain and the holder count.
+      type: string
+    symbol:
+      description: Token symbol as reported by the explorer.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- TOKEN_HOLDER_COUNT_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: chain must be one of ethereum, base, arbitrum, polygon (the chains with a public Blockscout instance).
+    Token is a 0x contract address or a known symbol.
+  param: chain
+  property: length
+  value_num: 40
+  operator: lte
+docs:
+  documentation: https://telegraph-chain.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

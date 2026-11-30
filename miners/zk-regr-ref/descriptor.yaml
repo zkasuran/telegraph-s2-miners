@@ -1,0 +1,63 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/e5fc25cb3e2162023d5e93c3f58af85c734a6d9a/s2/zk-regr-ref.yaml
+version: '1'
+kind: miner
+id: 77311911
+slug: zk-regr-ref
+protocol: generic
+name: CodeWire Public Change CI Evidence
+description: Source-bound GitHub Actions evidence for an exact public run, job, check, commit or pull request. PR
+  heads and commit identities are resolved from publisher records. Complete passing CI supports only a scoped pass,
+  never general absence of regressions. Failed or incomplete CI is inconclusive without a comparable baseline. Inline
+  diffs and arbitrary code are unsupported.
+base_url: https://telegraph-code.margyn.workers.dev
+endpoints:
+- path: /regression-verify
+  method: GET
+  description: Preserve change verbatim. Accept one public GitHub Actions run, job or Actions-backed check URL,
+    commit URL, PR URL, or owner/repo@commit reference. Preserve explicit run attempts. Commit/PR evidence covers
+    every Actions run shown in the exact-commit checks index, up to eight runs and below the publisher's 25-suite
+    cap, with complete attempt-bound jobs. External checks and merge-commit tests are excluded. Scoped passes expose
+    regression_found=false; other CI outcomes omit that boolean and return verdict=inconclusive. Coverage-limited
+    commit/PR responses may retain partial evidence with HTTP 200 and an inconclusive verdict. Source/identity errors
+    use non-200 status.
+input_schema:
+  properties:
+    change:
+      maxLength: 20000
+      minLength: 1
+      type: string
+  required:
+  - change
+  type: object
+output_schema:
+  properties:
+    checks:
+      type: array
+    evidence:
+      type: array
+    failing_tests:
+      description: No test is labelled newly regressed without comparable before/after evidence.
+      type: array
+    regression_found:
+      description: False only for a complete scoped CI pass; omitted for inconclusive evidence.
+      type: boolean
+    summary:
+      type: string
+    verdict:
+      enum:
+      - pass
+      - inconclusive
+      type: string
+  required:
+  - verdict
+  - summary
+  type: object
+signal_mapping:
+  label_field: verdict
+  reason_field: summary
+supported_intents:
+- REGRESSION_VERIFY_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

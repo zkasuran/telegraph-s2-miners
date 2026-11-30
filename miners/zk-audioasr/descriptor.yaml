@@ -1,0 +1,95 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/140c35e99efb7cb0ed50ab5be7e2347fecc8301c/s2/zk-audioasr.yaml
+version: '1'
+kind: miner
+id: 73107448
+slug: zk-audioasr
+protocol: generic
+name: AudioWire Speech to Text V2
+description: 'Transcribe a supplied public audio recording with the operator''s existing authorized MiniMax ASR
+  asr-1.0 service. Returns the actual uncorrected provider transcript, audio duration in seconds, sentence timestamps
+  and provider speaker metadata when supplied. Accepts an exact audio URL or a question containing it. Supports
+  SPEECH_TO_TEXT_GENERAL. Requires the operator''s provider account.
+
+  '
+base_url: https://telegraph-audio.margyn.workers.dev
+endpoints:
+- path: /transcribe
+  method: GET
+  description: 'Transcribe the supplied public http(s) recording. Put the full exact recording URL in audio_url,
+    preserving every signed query parameter. Alternatively pass the complete user''s transcription question containing
+    the recording URL in question. At least one is needed. audio_url takes precedence. Fetches up to 25 MiB; returns
+    HTTP 400 for missing audio and non-2xx for fetch or provider failure. A news or documentation page is not audio;
+    do not invent a recording URL for a question without one.
+
+    '
+input_schema:
+  anyOf:
+  - required:
+    - audio_url
+  - required:
+    - question
+  properties:
+    audio_url:
+      description: Exact recording URL, not surrounding transcription instructions.
+      minLength: 1
+      type: string
+    question:
+      description: Full question containing the recording URL.
+      minLength: 1
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: ISO 8601 response creation timestamp.
+      type: string
+    attribution:
+      type: string
+    audio_url:
+      description: Recording URL actually submitted to ASR.
+      type:
+      - string
+      - 'null'
+    confidence:
+      description: Service completion indicator; not a calibrated transcription-accuracy probability.
+      type: number
+    duration:
+      description: Provider audio duration in seconds when supplied.
+      type: number
+    error:
+      description: Present on transcription failure with non-2xx HTTP status.
+      type: string
+    language:
+      description: Provider detected language only when supplied.
+      type: string
+    model:
+      type: string
+    n_speakers:
+      description: Provider detected speaker count when supplied.
+      type: integer
+    segments:
+      description: Provider sentence timestamps in seconds and speaker labels when supplied.
+      type: array
+    source:
+      type: string
+    summary:
+      description: Actual transcription text on success; diagnostic on failure.
+      type: string
+    transcript:
+      description: Uncorrected provider transcript; absent or null on failure.
+      type:
+      - string
+      - 'null'
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- SPEECH_TO_TEXT_GENERAL
+docs:
+  documentation: https://telegraph-audio.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

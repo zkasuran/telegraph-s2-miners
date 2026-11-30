@@ -1,0 +1,73 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/0e3802547e011e85a085b6202aff732e8c708e9a/s2/codewire-code-review.yaml
+version: '1'
+kind: miner
+id: 1900999004
+slug: codewire-code-review
+protocol: generic
+name: CodeWire Code Review
+description: 'CODE_REVIEW answers that review code and report its issues, produced by a language model at request
+  time. Send the code as the code parameter or pass the whole question. The miner states whether the code is correct
+  then names each bug, security flaw, performance problem and style issue by its technical term with the concrete
+  fix, covering correctness, security, performance and clarity.
+
+  The answer is produced with MiniMax under a commercial plan held by the operator, so this miner is not keyless.
+  Serves the CODE_REVIEW intent.
+
+  '
+base_url: https://telegraph-code.margyn.workers.dev
+endpoints:
+- path: /code-review
+  method: GET
+  description: 'Answer one request, the input as a query parameter (?code=...). Also accepts the whole question
+    in ?question= or ?query=.
+
+    '
+input_schema:
+  properties:
+    code:
+      description: The code to review, if supplied on its own.
+      type: string
+    question:
+      description: 'The full natural-language question, verbatim. The miner reads the input from it, so passing
+        the whole question works as well as passing the input on its own.
+
+        '
+      type: string
+    snippet:
+      description: The code snippet to review, an alternative name for the code.
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: Timestamp the answer was produced.
+      type: string
+    confidence:
+      description: 0.95 for a direct model answer, lower when the answer is degraded.
+      type: number
+    headline:
+      description: The first sentence of the answer, a short label for a reader.
+      type: string
+    summary:
+      description: The CODE_REVIEW answer the node grades.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- CODE_REVIEW_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: code is the input to work on. A single request, not a batch.
+  param: code
+  property: length
+  value_num: 20000
+  operator: lte
+docs:
+  documentation: https://telegraph-code.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

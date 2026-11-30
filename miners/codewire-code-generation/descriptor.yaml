@@ -1,0 +1,74 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/ba2d13b8445fdf19837ba40e44a485a4b2ec57f9/s2/codewire-code-generation.yaml
+version: '1'
+kind: miner
+id: 1900999002
+slug: codewire-code-generation
+protocol: generic
+name: CodeWire Code Generation
+description: 'CODE_GENERATION answers that write working code for a request, produced by a language model at request
+  time. Send the request as the spec parameter or pass the whole question. The miner returns one sentence saying
+  what the code does then the complete code in a single fenced block, implementing every requirement the request
+  names.
+
+  The answer is produced with MiniMax under a commercial plan held by the operator, so this miner is not keyless.
+  Serves the CODE_GENERATION intent.
+
+  '
+base_url: https://telegraph-code.margyn.workers.dev
+endpoints:
+- path: /code-gen
+  method: GET
+  description: 'Answer one request, the input as a query parameter (?spec=...). Also accepts the whole question
+    in ?question= or ?query=.
+
+    '
+input_schema:
+  properties:
+    question:
+      description: 'The full natural-language question, verbatim. The miner reads the input from it, so passing
+        the whole question works as well as passing the input on its own.
+
+        '
+      type: string
+    requirements:
+      description: The requirements to implement, an alternative name for the request.
+      type: string
+    spec:
+      description: The coding request, if supplied on its own, for example 'a Python function that reverses a linked
+        list'.
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: Timestamp the answer was produced.
+      type: string
+    confidence:
+      description: 0.95 for a direct model answer, lower when the answer is degraded.
+      type: number
+    headline:
+      description: The first sentence of the answer, a short label for a reader.
+      type: string
+    summary:
+      description: The CODE_GENERATION answer the node grades.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- CODE_GENERATION_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: spec is the input to work on. A single request, not a batch.
+  param: spec
+  property: length
+  value_num: 12000
+  operator: lte
+docs:
+  documentation: https://telegraph-code.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

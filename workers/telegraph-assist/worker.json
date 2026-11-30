@@ -1,0 +1,245 @@
+{
+ "worker": "telegraph-assist",
+ "entrypoint": "task-format-annotation-entry.mjs",
+ "compatibility_date": "2025-06-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [
+  {
+   "name": "MINIMAX_API_KEY",
+   "type": "secret_text"
+  }
+ ],
+ "modules": [
+  {
+   "name": "annotations.mjs",
+   "bytes": 6163,
+   "sha256": "05d275ad891699578fec331c0c60f3b558374c8ab1db9af7aa3d24babddadf6d"
+  },
+  {
+   "name": "base-entry.mjs",
+   "bytes": 9678,
+   "sha256": "367138a4a44529584532e91fa0f82723c50ef8aab2437bf9008c7212cb154759"
+  },
+  {
+   "name": "composite-annotations.mjs",
+   "bytes": 4223,
+   "sha256": "4f87eb3921e05ff0c062b8ea0c90c504a7896afeea11b8b1adb012c2b4f87caa"
+  },
+  {
+   "name": "composite-schema.mjs",
+   "bytes": 8278,
+   "sha256": "7373b03e5ab6c0d22756c9ab402b03d2f856e37475c07d75f5125fc6585646db"
+  },
+  {
+   "name": "composite-validator.mjs",
+   "bytes": 9787,
+   "sha256": "91e77742e34ad83168387c63af8b916bb6dba3ae15f13040ac52eeb0c04d1ba6"
+  },
+  {
+   "name": "dependencies-entry.mjs",
+   "bytes": 8036,
+   "sha256": "dc6af92e5984e599b0add3ae766b769d615b2b8d452d29ba5cf8ac4c281caf02"
+  },
+  {
+   "name": "entry.mjs",
+   "bytes": 1145,
+   "sha256": "cf0d7b3d806368519b81cb66dab5a64c976299d8acad0cc04c221d147c758378"
+  },
+  {
+   "name": "exact-output-entry.mjs",
+   "bytes": 2809,
+   "sha256": "fbab1d8062dfad0c6229ba6f20901bf7d7c909b027a023bc6123f93cef352746"
+  },
+  {
+   "name": "frame-entry.mjs",
+   "bytes": 3576,
+   "sha256": "4f05b835f02d611e2490af100751da4e22875e8de99ad4744c6fb5bb7b08e822"
+  },
+  {
+   "name": "g64-original-entry.mjs",
+   "bytes": 8390,
+   "sha256": "6ecae0181c15c55a15ef77e4e1612f6a314e93a0df00c21470d2c883e457f67b"
+  },
+  {
+   "name": "g65-entry.mjs",
+   "bytes": 4827,
+   "sha256": "09428d97cc1eb33c2328ef5d304472e30dded573ac9553fd5bf8300be81b50a6"
+  },
+  {
+   "name": "g66-entry.mjs",
+   "bytes": 5190,
+   "sha256": "b5f5832357a2b9759ce23629834b704cacdc51be08f4b7d7fc32da1f11f4e5a5"
+  },
+  {
+   "name": "g67-entry.mjs",
+   "bytes": 5507,
+   "sha256": "1b5dbb47b83d7b9346e71cbe43c108192d96c5de06410f34c9e976c6a5c3b5a5"
+  },
+  {
+   "name": "g68-entry.mjs",
+   "bytes": 6114,
+   "sha256": "6e9bbb77f7073ed7b6de5eb856d4e4d17dc10a6a1029a90ddbb5565467a23645"
+  },
+  {
+   "name": "g69-entry.mjs",
+   "bytes": 4467,
+   "sha256": "5ae09b3ec40f14f01f6962c100d958e103902c6b928d4482f97135776cb76dae"
+  },
+  {
+   "name": "g70-entry.mjs",
+   "bytes": 4502,
+   "sha256": "53bb1fa69cb20df17afd3dec93741c7613d8d2e9a3a1e23f2a35968d8ea57477"
+  },
+  {
+   "name": "g71-entry.mjs",
+   "bytes": 2494,
+   "sha256": "e933108a74327b3e7db8a1bfa050e3c04717e8bad1d85094b3b7572a3ec77e2b"
+  },
+  {
+   "name": "output-bridge.mjs",
+   "bytes": 6185,
+   "sha256": "6dd5ea5f16e6a562ecba4a02180aeb92076d52b96055892f3cfebe18e9606dcc"
+  },
+  {
+   "name": "output-envelope-entry.mjs",
+   "bytes": 1307,
+   "sha256": "c63c14efe41cf5377631514e4034cca1af41d42f4adb6ea498324f1caa20da7b"
+  },
+  {
+   "name": "previous-entry.mjs",
+   "bytes": 7634,
+   "sha256": "05111b2d22b71923446e3d8dfcff84905c67c0b6e4075fb91e14d59c8297056f"
+  },
+  {
+   "name": "reference-graph.mjs",
+   "bytes": 7741,
+   "sha256": "03e2f88010ad4f2d87e26dc2ddc3f57bc4b29840afbbd9d90a2525a411457ef9"
+  },
+  {
+   "name": "reference-validator.mjs",
+   "bytes": 12732,
+   "sha256": "4f9e90b3faac2c5bf0e214572191a8a3f0a5d0f08d11a2ee4567cd2afdb9e8b3"
+  },
+  {
+   "name": "refs-entry.mjs",
+   "bytes": 12746,
+   "sha256": "3941af18daaebe953da8601e2b0f7a61e91b1c5f79b569654f3519505a9cb433"
+  },
+  {
+   "name": "regex.mjs",
+   "bytes": 4704,
+   "sha256": "91bad2c005250e10be2e1404b919b986b6aaf79dcc26989022aaa2fdb972172c"
+  },
+  {
+   "name": "repair-entry.mjs",
+   "bytes": 442,
+   "sha256": "57562316842f64664d64f3d7b8ad4b3ae23abb053283c81135d2e08518d337d2"
+  },
+  {
+   "name": "resource-schema.mjs",
+   "bytes": 8143,
+   "sha256": "e94ca32b8b2e77992c8b6ddbeb1a056c39af98fc84a770153fcd02343b53a6ec"
+  },
+  {
+   "name": "saved-entry.mjs",
+   "bytes": 9190,
+   "sha256": "bede983b9827d763cb9476acef319181e1b6e86d726825d894dc14809d3c1c9c"
+  },
+  {
+   "name": "schema-pattern.mjs",
+   "bytes": 9452,
+   "sha256": "e42fbfdb776a2f26503241b744d902080e069f1d2b142d33c8bc0452e13af296"
+  },
+  {
+   "name": "schema.mjs",
+   "bytes": 12946,
+   "sha256": "6fae05a9e29b6be429b72f2f071e6765a868410fc74a1c0670f2f33109bbdc63"
+  },
+  {
+   "name": "standard-graph.mjs",
+   "bytes": 8041,
+   "sha256": "ff19535bc5cf3d1d7acbe857c6190acadb9f0dcebdd5e5a7e8aa2e7a79bd71b1"
+  },
+  {
+   "name": "standard-resources.mjs",
+   "bytes": 25599,
+   "sha256": "50a277eb2dd7e19c53a86b8685656673ee5b471c9255520726751de3a3b455b5"
+  },
+  {
+   "name": "task-composite-entry.mjs",
+   "bytes": 4610,
+   "sha256": "9f807239dbfaedfac164da01edf602e9e8b52aaebfd96888aaeb8301c95bd798"
+  },
+  {
+   "name": "task-entry.mjs",
+   "bytes": 4447,
+   "sha256": "28b6483df959bc79ba17e1a3e4546fef3273047051df1d022efb75376004b8a9"
+  },
+  {
+   "name": "task-evaluated-entry.mjs",
+   "bytes": 3981,
+   "sha256": "3fdb97c9da856d3f86d4eb73e84ce1075fd18b72e302f79f092f1c603faf5624"
+  },
+  {
+   "name": "task-format-annotation-entry.mjs",
+   "bytes": 6799,
+   "sha256": "ce598e07e42a009577340bf1d62790357b896e547cb7b99fbae007693f336710"
+  },
+  {
+   "name": "task-framing-entry.mjs",
+   "bytes": 4487,
+   "sha256": "6fda697c36a426fc49cef3c4d67f2e20fda3a56900ddb1ee674aa4a0c70f2dce"
+  },
+  {
+   "name": "task-json-format-entry.mjs",
+   "bytes": 5274,
+   "sha256": "096ace056645138b4503c8c12c6c2997fbe6dba85034c864f70c889ced6f9846"
+  },
+  {
+   "name": "task-output-envelope-entry.mjs",
+   "bytes": 1263,
+   "sha256": "b4307657b9ca5ae912c5698d046e1463da06ea35982ad5a76f1104096e699a59"
+  },
+  {
+   "name": "task-pattern-entry.mjs",
+   "bytes": 6591,
+   "sha256": "e4e25497a791b86ff8cc9bf1167a893c2ff7b2b6d612b438238ade7076503397"
+  },
+  {
+   "name": "task-reference-entry.mjs",
+   "bytes": 6614,
+   "sha256": "bf07e74169d0b55e155fd48c8e60115673ff5b49e7b99780f9743179f3d4d5d2"
+  },
+  {
+   "name": "task-result-entry.mjs",
+   "bytes": 3936,
+   "sha256": "8f9da9bbc6f8b8d365d330eedbfb2c6a65866ec6610dd9e3e36aeb3fb347faaa"
+  },
+  {
+   "name": "task-standard-alias-entry.mjs",
+   "bytes": 3263,
+   "sha256": "0f1ede8f36652c4074806bd5f8d45b58c7cedd61ccb3a57f7890ecc0bd10edf5"
+  },
+  {
+   "name": "unevaluated-annotations.mjs",
+   "bytes": 4270,
+   "sha256": "246ee69d8b835d8a253efccd43bd89ff2dad6a221051dd484ad46b41829a1192"
+  },
+  {
+   "name": "unevaluated-schema.mjs",
+   "bytes": 8327,
+   "sha256": "a3ec10c4ac4930b0f52e4211b5bf1f2a863884f3aba7bcd9aebd014e4b5991cf"
+  },
+  {
+   "name": "unevaluated-validator.mjs",
+   "bytes": 13144,
+   "sha256": "701205d9ffae807536cbfab35d87b615ff18dde3b0b869832c94d8c184f51cb5"
+  },
+  {
+   "name": "worker.js",
+   "bytes": 871851,
+   "sha256": "76c4c31785f1955b6a239ee5c6f6da692b179dd40c6b817707ccf9fe3ef1bb15"
+  }
+ ]
+}

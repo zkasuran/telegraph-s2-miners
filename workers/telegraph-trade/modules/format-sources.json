@@ -1,0 +1,12 @@
+{
+  "iban": {
+    "source_url": "https://cdn.jsdelivr.net/npm/ibantools@4.5.4/jsnext/ibantools.js",
+    "sha256": "2f4bc64c1cdb90e82a56d0f69eb7112c5f33fe5ebae62b6257824494ab213fc2",
+    "fetched_at": "2026-11-05T22:08:04.364368+00:00"
+  },
+  "card": {
+    "source_url": "https://raw.githubusercontent.com/braintree/credit-card-type/main/src/lib/card-types.ts",
+    "sha256": "52c4aaf2fc11b3ca43f1fc11d121385506ca94c38d7170c56bc2c49bd7d170d8",
+    "fetched_at": "2026-11-05T22:08:00.085323+00:00"
+  }
+}

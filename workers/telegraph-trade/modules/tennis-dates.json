@@ -1,0 +1,216 @@
+{
+  "built_at": "2026-11-10T16:13:50.218790+00:00",
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "records": [
+    {
+      "title": "2024 Wimbledon men's singles",
+      "event_date": "2024-07-14",
+      "winner": "Carlos Alcaraz",
+      "runner_up": "Novak Djokovic",
+      "score": "6–2, 6–2, 7–6",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1334188539",
+        "https://www.bbc.co.uk/sport/tennis/articles/c8864j5815go"
+      ],
+      "source_revision": 1334188539,
+      "checked_at": "2026-11-10T16:13:50.170618+00:00"
+    },
+    {
+      "title": "2024 Wimbledon women's singles",
+      "event_date": "2024-07-13",
+      "winner": "Barbora Krejčíková",
+      "runner_up": "Jasmine Paolini",
+      "score": "6–2, 2–6, 6–4",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1334188539",
+        "https://www.tntsports.co.uk/tennis/wimbledon-women/2024/wimbledon-2024-best-day-of-my-life-barbora-krejcikova-crowned-champion-after-beating-jasmine-paolini-in-three-sets_sto20017662/story.shtml"
+      ],
+      "source_revision": 1334188539,
+      "checked_at": "2026-11-10T16:13:50.174627+00:00"
+    },
+    {
+      "title": "2024 French Open men's singles",
+      "event_date": "2024-06-09",
+      "winner": "Carlos Alcaraz",
+      "runner_up": "Alexander Zverev",
+      "score": "6–3, 2–6, 5–7, 6–1, 6–2",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1308007243",
+        "https://www.rolandgarros.com/en-us/article/rg2024-alcaraz-outlasts-zverev-for-first-roland-garros-crown"
+      ],
+      "source_revision": 1308007243,
+      "checked_at": "2026-11-10T16:13:50.177807+00:00"
+    },
+    {
+      "title": "2024 French Open women's singles",
+      "event_date": "2024-06-08",
+      "winner": "Iga Świątek",
+      "runner_up": "Jasmine Paolini",
+      "score": "6–2, 6–1",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1308007243",
+        "https://www.wtatennis.com/news/4035147/takeaways-swiatek-beats-paolini-for-french-open-three-peat"
+      ],
+      "source_revision": 1308007243,
+      "checked_at": "2026-11-10T16:13:50.181682+00:00"
+    },
+    {
+      "title": "2025 Wimbledon men's singles",
+      "event_date": "2025-07-13",
+      "winner": "Jannik Sinner",
+      "runner_up": "Carlos Alcaraz",
+      "score": "4–6, 6–4, 6–4, 6–4",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1372142791",
+        "https://www.bbc.co.uk/sport/tennis/articles/c5ykw5n0p7no"
+      ],
+      "source_revision": 1372142791,
+      "checked_at": "2026-11-10T16:13:50.184117+00:00"
+    },
+    {
+      "title": "2025 Wimbledon women's singles",
+      "event_date": "2025-07-12",
+      "winner": "Iga Świątek",
+      "runner_up": "Amanda Anisimova",
+      "score": "6–0, 6–0",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1383813038",
+        "https://www.wtatennis.com/news/4310066/swiatek-storms-past-anisimova-to-first-wimbledon-title"
+      ],
+      "source_revision": 1383813038,
+      "checked_at": "2026-11-10T16:13:50.186399+00:00"
+    },
+    {
+      "title": "2025 French Open men's singles",
+      "event_date": "2025-06-08",
+      "winner": "Carlos Alcaraz",
+      "runner_up": "Jannik Sinner",
+      "score": "4–6, 6–7, 6–4, 7–6, 7–6",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1373426670",
+        "https://www.tennis.com/news/articles/carlos-alcaraz-jannik-sinner-french-open-final-match-of-the-decade"
+      ],
+      "source_revision": 1373426670,
+      "checked_at": "2026-11-10T16:13:50.188089+00:00"
+    },
+    {
+      "title": "2025 French Open women's singles",
+      "event_date": "2025-06-07",
+      "winner": "Coco Gauff",
+      "runner_up": "Aryna Sabalenka",
+      "score": "6–7, 6–2, 6–4",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1373323544",
+        "https://www.bbc.co.uk/sport/tennis/articles/c20xyyv18d3o"
+      ],
+      "source_revision": 1373323544,
+      "checked_at": "2026-11-10T16:13:50.189198+00:00"
+    },
+    {
+      "title": "2024 Australian Open men's singles",
+      "winner": "Jannik Sinner",
+      "runner_up": "Daniil Medvedev",
+      "score": "3–6, 3–6, 6–4, 6–4, 6–3",
+      "event_date": "2024-01-28",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1316587260",
+        "https://www.theguardian.com/sport/2024/jan/28/jannik-sinner-daniil-medvedev-australian-open-final-mens-singles-tennis"
+      ],
+      "source_revision": 1316587260,
+      "checked_at": "2026-11-10T17:35:48.399112+00:00"
+    },
+    {
+      "title": "2024 Australian Open women's singles",
+      "winner": "Aryna Sabalenka",
+      "runner_up": "Zheng Qinwen",
+      "score": "6–3, 6–2",
+      "event_date": "2024-01-27",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1316587260",
+        "https://www.theguardian.com/sport/2024/jan/27/aryna-sabalenka-thrashes-zheng-qinwen-to-retain-australian-open-title"
+      ],
+      "source_revision": 1316587260,
+      "checked_at": "2026-11-10T17:35:48.399112+00:00"
+    },
+    {
+      "title": "2024 US Open men's singles",
+      "winner": "Jannik Sinner",
+      "runner_up": "Taylor Fritz",
+      "score": "6–3, 6–4, 7–5",
+      "event_date": "2024-09-08",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1374315964",
+        "https://www.theguardian.com/sport/article/2024/sep/08/jannik-sinner-holds-firm-against-taylor-fritz-to-clinch-first-us-open-title"
+      ],
+      "source_revision": 1374315964,
+      "checked_at": "2026-11-10T17:35:48.399112+00:00"
+    },
+    {
+      "title": "2024 US Open women's singles",
+      "winner": "Aryna Sabalenka",
+      "runner_up": "Jessica Pegula",
+      "score": "7–5, 7–5",
+      "event_date": "2024-09-07",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1337466598",
+        "https://www.wtatennis.com/news/4108753/sabalenka-overcomes-pegula-in-us-open-final-wins-third-grand-slam-title"
+      ],
+      "source_revision": 1337466598,
+      "checked_at": "2026-11-10T17:35:48.399112+00:00"
+    },
+    {
+      "title": "2025 Australian Open men's singles",
+      "winner": "Jannik Sinner",
+      "runner_up": "Alexander Zverev",
+      "score": "6–3, 7–6, 6–3",
+      "event_date": "2025-01-26",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1375011277",
+        "https://www.bbc.co.uk/sport/tennis/articles/cvge3kp6801o"
+      ],
+      "source_revision": 1375011277,
+      "checked_at": "2026-11-10T17:35:48.399112+00:00"
+    },
+    {
+      "title": "2025 Australian Open women's singles",
+      "winner": "Madison Keys",
+      "runner_up": "Aryna Sabalenka",
+      "score": "6–3, 2–6, 7–5",
+      "event_date": "2025-01-25",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1375011277",
+        "https://www.wtatennis.com/news/4203760/keys-edges-sabalenka-in-australian-open-final-thriller-for-first-slam-title"
+      ],
+      "source_revision": 1375011277,
+      "checked_at": "2026-11-10T17:35:48.399112+00:00"
+    },
+    {
+      "title": "2025 US Open men's singles",
+      "winner": "Carlos Alcaraz",
+      "runner_up": "Jannik Sinner",
+      "score": "6–2, 3–6, 6–1, 6–4",
+      "event_date": "2025-09-07",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1375885542",
+        "https://www.bbc.co.uk/sport/tennis/articles/c8xrpd5jeveo"
+      ],
+      "source_revision": 1375885542,
+      "checked_at": "2026-11-10T17:35:48.399112+00:00"
+    },
+    {
+      "title": "2025 US Open women's singles",
+      "winner": "Aryna Sabalenka",
+      "runner_up": "Amanda Anisimova",
+      "score": "6–3, 7–6",
+      "event_date": "2025-09-06",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1378578720",
+        "https://www.bbc.co.uk/sport/tennis/articles/c4gzpd3ln3wo"
+      ],
+      "source_revision": 1378578720,
+      "checked_at": "2026-11-10T17:35:48.399112+00:00"
+    }
+  ],
+  "extended_at": "2026-11-10T17:35:48.399112+00:00"
+}

@@ -1,0 +1,83 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/bff0a22369c58b949e0d830210e73d9bc737cc10/s2/zk-ship-risk-general.yaml
+version: '1'
+kind: miner
+id: 76552
+slug: zk-ship-risk-general
+protocol: generic
+name: ShipWire General Shipment Delay Evidence
+description: 'SHIPMENT_DELAY_RISK_GENERAL routing configuration for the existing ShipWire worker. Verified public
+  port calls and supported carrier advisories return source evidence and its limits. Vessel arrival times do not
+  establish a shipment delivery commitment, a calibrated delay probability or a risk grade. Unsupported requests
+  retain the existing worker''s MiniMax model fallback; this configuration does not certify those generated assessments
+  as source truth. The response''s legacy intent tag is SHIPMENT_DELAY_RISK, the family serving the canonical SHIPMENT_DELAY_RISK_GENERAL
+  intent. This is a new identity and does not replace or modify the registered ShipWire YAML.
+
+  '
+base_url: https://telegraph-ship.margyn.workers.dev
+endpoints:
+- path: /shipment-delay-risk
+  method: GET
+  description: 'Assess SHIPMENT_DELAY_RISK_GENERAL using the full shipment description as ?shipment=, copied verbatim.
+    Verified public evidence states its source and limits; do not infer a parcel-delivery outcome from a vessel
+    arrival.
+
+    '
+input_schema:
+  properties:
+    shipment:
+      description: 'The entire shipment, route or tracking description, verbatim. Include actual source references
+        when available. An arbitrary tracking number alone is not access to a proprietary carrier tracking feed.
+
+        '
+      maxLength: 8000
+      minLength: 1
+      type: string
+  required:
+  - shipment
+  type: object
+output_schema:
+  properties:
+    as_of:
+      type: string
+    factors:
+      description: Source evidence objects when the source handler supplies them.
+      items:
+        type: object
+      type: array
+    intent:
+      description: Legacy family tag; routing is SHIPMENT_DELAY_RISK_GENERAL.
+      enum:
+      - SHIPMENT_DELAY_RISK
+      type: string
+    model:
+      description: none for source-only replies; otherwise the existing provider model.
+      type: string
+    source:
+      type: string
+    source_lookup:
+      type: string
+    summary:
+      description: Existing assessment or verified source evidence and its limits.
+      type: string
+    verdict:
+      description: 'Existing worker verdict. Insufficient Information is not one of the canonical low/moderate/high/severe
+        grades and is not mapped to one.
+
+        '
+      type: string
+  required:
+  - intent
+  - verdict
+  - summary
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- SHIPMENT_DELAY_RISK_GENERAL
+docs:
+  documentation: https://telegraph-ship.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

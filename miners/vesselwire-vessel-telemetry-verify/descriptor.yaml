@@ -1,0 +1,95 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/master/vesselwire-vessel-telemetry-verify.yaml
+version: '1'
+kind: miner
+id: 7603
+slug: vesselwire-vessel-telemetry-verify
+protocol: generic
+name: VesselWire Vessel Telemetry Verify
+description: 'Live ship AIS telemetry from Fintraffic''s Digitraffic marine service. Give a vessel by MMSI or by
+  name and the miner reads the latest position, speed over ground, course, heading and navigational status and reports
+  them. When the request states a claim about the vessel, a speed, a status such as at anchor or under way or a
+  destination, the miner says whether the live telemetry supports it. Coverage is the Fintraffic AIS network: the
+  Baltic Sea, the Gulf of Finland and Finnish coastal waters. The data is Fintraffic / digitraffic.fi under CC BY
+  4.0, which permits commercial use with attribution, so this miner is keyless. Serves the VESSEL_TELEMETRY_VERIFY
+  intent.
+
+  '
+base_url: https://telegraph-vessel.margyn.workers.dev
+endpoints:
+- path: /vessel-telemetry-verify
+  method: GET
+  description: 'Vessel telemetry for one ship, the MMSI as a query parameter (?mmsi=210546000). Also accepts a whole
+    question in ?question= with an optional claim to verify.
+
+    '
+input_schema:
+  properties:
+    mmsi:
+      description: The vessel's nine-digit MMSI, the reliable key for a lookup.
+      type: string
+    question:
+      description: The full question, verbatim, for example 'is MMSI 210546000 doing over 10 knots'. The miner reads
+        the vessel and any claim from it.
+      type: string
+    vessel:
+      description: The vessel name, resolved against the service's own vessel list.
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: Timestamp the answer was produced.
+      type: string
+    confidence:
+      description: 0.95 for a direct live read, lower when degraded or out of coverage.
+      type: number
+    course_over_ground_deg:
+      description: Course over ground in degrees.
+      type: integer
+    destination:
+      description: The AIS destination, when the vessel broadcasts one.
+      type: string
+    latitude:
+      description: Latitude of the latest AIS position.
+      type: number
+    longitude:
+      description: Longitude of the latest AIS position.
+      type: number
+    mmsi:
+      description: The vessel's MMSI.
+      type: integer
+    navigational_status:
+      description: The AIS navigational status in words.
+      type: string
+    observed_at:
+      description: Timestamp of the AIS message.
+      type: string
+    speed_over_ground_knots:
+      description: Speed over ground in knots.
+      type: number
+    summary:
+      description: The verdict or report followed by the vessel's live telemetry.
+      type: string
+    verdict:
+      description: Reported, Confirmed, Contradicted, Not in coverage or Insufficient information.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- VESSEL_TELEMETRY_VERIFY_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: pass a nine-digit MMSI as ?mmsi= or name the vessel in the question. A whole question is accepted too.
+  param: question
+  property: length
+  value_num: 400
+  operator: lte
+docs:
+  documentation: https://telegraph-vessel.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

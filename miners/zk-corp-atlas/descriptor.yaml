@@ -1,0 +1,81 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/9118e406396bc0b88b50487921cbb25794d4354a/s2/zk-corp-atlas.yaml
+version: '1'
+kind: miner
+id: 77419
+slug: zk-corp-atlas
+protocol: generic
+name: ZK Corporate Atlas — Live Registry Identity and Status
+description: Exact company-identity and status lookup from Companies House (UK), Bronnoysund (Norway), INSEE Sirene
+  via Annuaire des Entreprises (France), and the global GLEIF LEI index. National identifiers take one upstream
+  request; explicit LEIs in GB, NO and FR are cross-checked against the national record. Missing and ambiguous entities
+  never become false verdicts.
+base_url: https://telegraph-s2-corp-atlas.margyn.workers.dev
+endpoints:
+- path: /company
+  method: GET
+  description: Look up the exact registered legal name or registry identifier for one company in the requested jurisdiction.
+    Supply company and jurisdiction separately. Supports a 20-character LEI including a name with '(LEI ...)'; UK
+    company numbers, Norwegian organization numbers, French SIREN/SIRET, and full legal names. Do not abbreviate
+    or substitute corporate suffixes. The response active is an actual Boolean from the source's entity status,
+    not LEI renewal status. Errors contain no guessed inactive verdict.
+input_schema:
+  properties:
+    company:
+      maxLength: 256
+      minLength: 1
+      type: string
+    jurisdiction:
+      maxLength: 256
+      minLength: 1
+      type: string
+  required:
+  - company
+  - jurisdiction
+  type: object
+output_schema:
+  properties:
+    active:
+      type:
+      - boolean
+      - 'null'
+    as_of:
+      type:
+      - string
+      - 'null'
+    incorporated:
+      format: date
+      type:
+      - string
+      - 'null'
+    jurisdiction:
+      type:
+      - string
+      - 'null'
+    legal_name:
+      type:
+      - string
+      - 'null'
+    registered_address:
+      type:
+      - string
+      - 'null'
+    registration_id:
+      type:
+      - string
+      - 'null'
+    source:
+      type:
+      - string
+      - 'null'
+    summary:
+      type: string
+  type: object
+signal_mapping:
+  label_field: active
+  reason_field: summary
+supported_intents:
+- CORPORATE_REGISTRY_LOOKUP_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

@@ -1,0 +1,85 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/48cc826f17ddd5eece60ec8aca130fa1de11f7e8/s2/zk-agentgraph.yaml
+version: '1'
+kind: miner
+id: 7312097
+slug: zk-agentgraph
+protocol: generic
+name: AgentGraph Source-Backed Agent Behavior
+description: Answers English informational questions about agent tool choice, autonomous workflows, schemas, planning,
+  delegation, memory, approval, replay, retries, call limits, context compression and MCP primitives. Extracts licensed,
+  commit-pinned LangChain/LangGraph documentation and MCP specification prose using section-aware retrieval and
+  adjacent-source context.
+base_url: https://telegraph-s2-agentgraph.margyn.workers.dev
+endpoints:
+- path: /agent-task
+  method: GET
+  description: Retrieve cited documentation answering an agent-behavior question. Send the full canonical task verbatim,
+    including framework and every requested topic. Results preserve source-specific scope. Status records retrieval
+    coverage of recognized topics. Supports LangChain, LangGraph, Deep Agents and MCP; external action execution
+    is unsupported.
+input_schema:
+  properties:
+    task:
+      minLength: 1
+      type: string
+  required:
+  - task
+  type: object
+output_schema:
+  properties:
+    as_of:
+      type:
+      - string
+      - 'null'
+    brief:
+      maxLength: 80
+      type: string
+    result:
+      type: string
+    source:
+      items:
+        type: string
+      type: array
+    sources:
+      items:
+        type: string
+      type: array
+    status:
+      enum:
+      - completed
+      - partially_completed
+      - failed
+      type: string
+    steps:
+      type: array
+    summary:
+      maxLength: 80
+      type: string
+  required:
+  - result
+  - status
+  - steps
+  - sources
+  - brief
+  - summary
+  - source
+  - as_of
+  type: object
+signal_mapping:
+  label_field: status
+  reason_field: result
+supported_intents:
+- AGENT_TASK_GENERAL
+limitations:
+- code: MAX_PARAM_SIZE
+  message: The task must be at most 8000 UTF-8 bytes.
+  param: task
+  property: size_bytes
+  value_bytes: 8000
+  operator: lte
+docs:
+  website: https://telegraph-s2-agentgraph.margyn.workers.dev/health
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

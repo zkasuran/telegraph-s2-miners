@@ -1,0 +1,74 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/c951d1e0307658c83ed794a412e450376f1903e1/s2/zk-hp-proof.yaml
+version: '1'
+kind: miner
+id: 74183
+slug: zk-hp-proof
+protocol: generic
+name: Bitcoin Coinbase-Proven Hashprice
+description: Bitcoin single-block gross expected hashprice at an exact mainnet block height, in sats per PH/s per
+  day. Computes from the block reward and compact target. Checks header SHA256d and proof of work, an independent
+  canonical height, serialized coinbase txid and coinbase Merkle inclusion. No exchange rate, daily average or pool
+  payout is assumed. Unverified data is unavailable.
+base_url: https://telegraph-metric.margyn.workers.dev
+endpoints:
+- path: /hashprice
+  method: GET
+  description: Calculate hashprice at exactly block_height in sats per PH/s per day. Pass the block height as a
+    query parameter, not an unfilled path template. Unverified block data returns unavailable and null values.
+input_schema:
+  properties:
+    block_height:
+      maximum: 100000000
+      minimum: 0
+      type: integer
+  required:
+  - block_height
+  type: object
+output_schema:
+  properties:
+    as_of:
+      type:
+      - string
+      - 'null'
+    block_height:
+      type:
+      - integer
+      - 'null'
+    confidence:
+      type: number
+    hashprice_sats_per_ph_day:
+      type:
+      - number
+      - 'null'
+    hashprice_usd_per_ph_day:
+      type:
+      - number
+      - 'null'
+    hashrate_eh_s:
+      type:
+      - number
+      - 'null'
+    source:
+      type: string
+    status:
+      enum:
+      - ok
+      - unavailable
+      type: string
+    summary:
+      type: string
+    verification:
+      type: object
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- MINING_HASHPRICE_VERIFY_GENERAL
+docs:
+  documentation: https://mempool.space/docs/api/rest
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

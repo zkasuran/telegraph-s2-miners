@@ -1,0 +1,66 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/b8be6529d47a24f7fd19ed9f4a25f1dab8386255/s2/zk-txbrief.yaml
+version: '1'
+kind: miner
+id: 7377343
+slug: zk-txbrief
+protocol: generic
+name: ChainWire Canonical Transaction Lookup
+description: 'Source-attributed EVM transaction inclusion and execution, sender, recipient, exact native value,
+  gas and receipt-accounted fees. Explicit canonical chain and transaction parameters preserve network identity.
+  Missing sources and unknown execution are disclosed. Summary contains observed lookup facts; receipt logs and
+  source-verification details remain in structured fields.
+
+  '
+base_url: https://telegraph-chain.margyn.workers.dev
+endpoints:
+- path: /tx
+  method: GET
+  description: 'Look up one transaction using canonical tx_hash and chain. Preserve the explicit EVM network name
+    or EIP-155 ID. Unsupported networks are refused; RPC failures are never treated as absence. A parameter-only
+    lookup returns a general source-derived summary, including inclusion and execution.
+
+    '
+input_schema:
+  properties:
+    chain:
+      type: string
+    tx_hash:
+      pattern: ^0x[0-9a-fA-F]{64}$
+      type: string
+  required:
+  - tx_hash
+  - chain
+  type: object
+output_schema:
+  properties:
+    block_number:
+      type:
+      - integer
+      - 'null'
+    from:
+      type: string
+    status:
+      type: string
+    summary:
+      type: string
+    to:
+      type:
+      - string
+      - 'null'
+    tx_hash:
+      type: string
+    value_eth:
+      type:
+      - number
+      - 'null'
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- ONCHAIN_TX_LOOKUP_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

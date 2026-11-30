@@ -1,0 +1,71 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-factwire-miner/main/factwire-content-verification.yaml
+version: '1'
+kind: miner
+id: 7428
+slug: factwire-content-verification
+protocol: generic
+name: FactWire Content Verification
+description: 'Content verification for a claim or a piece of content, answered by a language model at request time.
+  Send the claim or the whole question and the miner returns a one word verdict, Accurate or Inaccurate, followed
+  by a short factual explanation naming the correct facts. The answer is produced with MiniMax under a commercial
+  plan held by the operator, so this miner is not keyless. Serves the CONTENT_VERIFICATION intent.
+
+  '
+base_url: https://telegraph-fact.margyn.workers.dev
+endpoints:
+- path: /verify
+  method: GET
+  description: 'Verify one claim, the claim as a query parameter (?text=...). Also accepts a whole question in ?question=
+    or ?query= or the claim in ?claim=.
+
+    '
+input_schema:
+  properties:
+    claim:
+      description: The claim to verify, if supplied on its own.
+      type: string
+    question:
+      description: 'The full natural-language question, verbatim, for example ''Verify whether the following claim
+        is accurate: "..."''. The miner reads the claim from it, so passing the whole question works as well as
+        passing the claim on its own.
+
+        '
+      type: string
+    text:
+      description: The claim or content whose accuracy should be verified.
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: Timestamp the answer was produced.
+      type: string
+    confidence:
+      description: 0.96 for a direct model answer, lower when the answer is degraded.
+      type: number
+    summary:
+      description: The verdict followed by a short factual explanation naming the correct facts.
+      type: string
+    verdict:
+      description: The one word verdict the answer leads with, Accurate or Inaccurate.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- CONTENT_VERIFICATION_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: text is the claim to verify or the whole question. A single passage, not a batch.
+  param: text
+  property: length
+  value_num: 8000
+  operator: lte
+docs:
+  documentation: https://telegraph-fact.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

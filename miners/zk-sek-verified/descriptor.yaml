@@ -1,0 +1,73 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/c95448485d2b787de3527980277e055236fb1b7c/s2/zk-sek-verified.yaml
+version: '1'
+kind: miner
+id: 794005
+slug: zk-sek-verified
+protocol: generic
+name: VerifyWire Verified SEK Reference
+description: 'Latest published USD/SEK ECB daily reference fixing via Frankfurter, with equivalent direct ECB XML
+  fallback and an independent Bank of Canada daily-average comparison. The benchmarks are never averaged. Daily
+  fixing, not a live executable quote. ECB information is freely available at https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml
+  and BoC data at https://www.bankofcanada.ca/valet/observations/FXUSDCAD,FXSEKCAD/json?recent=3 . Any fee pays
+  for retrieval, verification and formatting; neither bank endorses this service. Source terms and calculations
+  are disclosed in each answer.
+
+  '
+base_url: https://telegraph-verify.margyn.workers.dev
+endpoints:
+- path: /fxnow
+  method: GET
+  description: 'Request currency=SEK. rate is Swedish kronor per one USD from the stated latest ECB fixing; fixing_date
+    is observation date and as_of is fetch time. Rejects stale or future observations. Independent cross_check is
+    analytical BoC daily-average data, never the scored rate. Fiat bid/ask/spread are null.
+
+    '
+input_schema:
+  properties:
+    currency:
+      enum:
+      - SEK
+      type: string
+  required:
+  - currency
+  type: object
+output_schema:
+  properties:
+    base:
+      enum:
+      - USD
+      type: string
+    fixing_date:
+      pattern: ^\d{4}-\d{2}-\d{2}$
+      type: string
+    quote:
+      enum:
+      - SEK
+      type: string
+    rate:
+      maximum: 100000
+      minimum: 0.0001
+      type: number
+    rate_unit:
+      enum:
+      - SEK per USD
+      type: string
+    source_url:
+      type: string
+  required:
+  - rate
+  - rate_unit
+  - fixing_date
+  - base
+  - quote
+  - source_url
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: data_notice
+supported_intents:
+- FX_NOW_SEK
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

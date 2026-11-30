@@ -1,0 +1,71 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/02037f051fcd9a1b884cb61488a1759719745fb8/s2/zk-keyphrase.yaml
+version: '1'
+kind: miner
+id: 790171017
+slug: zk-keyphrase
+protocol: generic
+name: ZK Source-Verified Keyphrases
+description: Source-aware keyword extraction. For a complete CC BY scientific title and abstract (or a complete
+  abstract) that exactly matches Europe PMC public XML, returns the original author keyword strings and their original
+  order, with the source, licence and literal Unicode spans. Labels absent from the passage are explicitly distinguished.
+  Otherwise ranks literal noun phrases extracted from the supplied text. No generative model or invented keyword
+  labels.
+base_url: https://telegraph-text.margyn.workers.dev
+endpoints:
+- path: /keywords
+  method: GET
+  description: Return original, publicly verified author keywords for a complete matching CC BY abstract, otherwise
+    literal noun phrases. Send the passage as text, or the whole extraction question as question. Lists are not
+    padded.
+input_schema:
+  properties:
+    question:
+      description: Complete extraction question containing the passage; an initial extraction instruction ending
+        in a colon is stripped.
+      type: string
+    text:
+      description: Passage verbatim. A scientific title followed by a blank line and its complete abstract enables
+        verified author annotations.
+      type: string
+  type: object
+output_schema:
+  properties:
+    absent_from_passage:
+      items:
+        type: string
+      type: array
+    as_of:
+      type: string
+    count:
+      type: integer
+    keyword_spans:
+      type: array
+    keywords:
+      items:
+        type: string
+      type: array
+    method:
+      type: string
+    provenance:
+      type: object
+    summary:
+      type: string
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: source
+supported_intents:
+- KEYWORD_EXTRACTION_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: One passage of at most 8000 Unicode code points.
+  param: text
+  property: length
+  value_num: 8000
+  operator: lte
+docs:
+  documentation: https://telegraph-text.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

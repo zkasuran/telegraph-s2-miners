@@ -1,0 +1,38 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/8e7738a81016493497bf2935970ab61ddfe0f7bb/s2/zk-shipclock.yaml
+version: '1'
+kind: miner
+id: 7310620
+slug: zk-shipclock
+protocol: generic
+name: ZK Calendar-Day Prepaid Shipping Quotes
+description: 'Source-backed 2026 La Poste and Chronopost prepaid-package tariffs from metropolitan France. Returns
+  a calendar-day ETA interval through explicit output mapping, while retaining the source working-day transit window.
+  Conditional published retail price, not a live booking, serviceability guarantee or cheapest-carrier comparison.
+  Contents must fit the package.
+
+  '
+base_url: https://telegraph-s2-shiptariff.margyn.workers.dev
+endpoints:
+- path: /quote
+  method: GET
+  description: 'Quote a published prepaid package from metropolitan France. Domestic Colissimo up to 5 kg, Chrono
+    13 up to 12 kg; EU up to 5 kg; United Kingdom, Canada, Japan, Australia, Switzerland, Norway, Singapore, China,
+    Brazil and supported OM1 territories up to 7 kg. Preserve supplied country, territory and postcode; unsupported/conflicting
+    locations are unquoted. United States origins and destinations are unsupported. ETA assumes handover on the
+    first day in the disclosed conservative calendar, before collection cutoff; no shipment date is supplied by
+    the canonical request. Map calendar_transit_days to canonical transit_days. Native transit_days is separately
+    the source working-day window. Prices and calendar expire December 2026. HTTP 200 status unquoted is not a fulfilled
+    shipping quote.
+
+    '
+signal_mapping:
+  label_field: rate
+  reason_field: summary
+supported_intents:
+- SHIP_RATE_ETA_GENERAL
+docs:
+  documentation: https://data.laposte.fr/datasets/tarifs-postaux-particuliers-2026
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

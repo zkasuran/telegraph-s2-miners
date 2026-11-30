@@ -1,0 +1,101 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://gateway.pinata.cloud/ipfs/Qmb2tWGYXzJzMvT1aJXQmtHYxWM9cNpPwc1MmTSczGv3yu
+version: '1'
+kind: miner
+id: 7306
+slug: skywire-storm-alert
+protocol: generic
+name: SkyWire Storm Alert
+description: 'Active or upcoming severe weather for a named place, derived live from the open-meteo hourly forecast.
+  Answers the STORM_ALERT intent: it flags thunderstorms, high wind gusts, heavy rain or snow and temperature extremes
+  over the next window (default 24 hours, up to 48), grades each against advisory and warning thresholds that line
+  up with how national weather services phrase things, and when nothing is severe it says so plainly. No API key,
+  nothing cached that can go stale.
+
+  '
+base_url: https://telegraph-sky.margyn.workers.dev
+endpoints:
+- path: /storm
+  method: GET
+  description: 'Severe-weather outlook for one place, location as a query parameter (?location=Miami&hours=24).
+    Also accepts a whole question in ?query=.
+
+    '
+input_schema:
+  properties:
+    hours:
+      description: Look-ahead window in hours, 1 to 48, default 24.
+      type: integer
+    location:
+      description: Place name to assess for severe weather, for example Miami or Manila.
+      type: string
+    question:
+      description: 'The full natural-language question, verbatim, for example "Is a storm expected in Miami in the
+        next 48 hours?". The miner reads the place and the window from it, so passing the whole question works as
+        well as the structured fields.
+
+        '
+      type: string
+  type: object
+output_schema:
+  properties:
+    breach:
+      description: True when any hazard reaches at least advisory level in the window.
+      type: boolean
+    confidence:
+      description: 0.95 for a direct open-meteo read.
+      type: number
+    country:
+      description: Country of the resolved place.
+      type: string
+    hazards:
+      description: Per-hazard type, level, detail and timing.
+      type: array
+    level:
+      description: none, advisory or warning, the most severe hazard in the window.
+      type: string
+    location:
+      description: Canonical place name the alert refers to.
+      type: string
+    peak_gust_kmh:
+      description: Highest wind gust in the window, km/h.
+      type: number
+    risk:
+      description: Confidence in the assessment, 0 to 1.
+      type: number
+    summary:
+      description: One sentence stating whether severe weather is expected and, if so, what and when.
+      type: string
+    thunderstorms:
+      description: Whether thunderstorms appear anywhere in the window.
+      type: boolean
+    total_precip_mm:
+      description: Total precipitation expected over the window, mm.
+      type: number
+    total_snowfall_cm:
+      description: Total snowfall expected over the window, cm.
+      type: number
+    window_hours:
+      description: Number of hours looked ahead.
+      type: integer
+  type: object
+signal_mapping:
+  confidence_field: risk
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- STORM_ALERT_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: location is a place name such as Miami, Manila or Tokyo. hours is 1 to 48 and defaults to 24. A whole
+    question is accepted too.
+  param: location
+  property: length
+  value_num: 80
+  operator: lte
+docs:
+  documentation: https://telegraph-sky.margyn.workers.dev/
+  repository: https://github.com/zkasuran/telegraph-skywire-miner
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

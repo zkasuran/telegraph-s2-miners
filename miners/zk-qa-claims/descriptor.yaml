@@ -1,0 +1,38 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/08a5d168ec24791aa36de2bea3295c2121ba2bd0/s2/zk-qa-claims.yaml
+version: '1'
+kind: miner
+id: 7310082
+slug: zk-qa-claims
+protocol: generic
+name: ZK Structured Source QA
+description: 'Bounded source-only lookup of capitals, authors, atomic numbers and birth dates or places through
+  canonical encyclopedia entities and Wikidata statements. Unsupported, context-dependent, ambiguous and unavailable
+  requests abstain.
+
+  '
+base_url: https://telegraph-text.margyn.workers.dev
+endpoints:
+- path: /answer
+  method: GET
+  description: 'Source-only single factual question. Supported forms ask what is the capital or atomic number of
+    an entity, who wrote a work, or when/where a person was born. Does not generate answers or read caller context.
+    Source failures use HTTP 503; unsupported questions use HTTP 422.
+
+    '
+input_schema:
+  properties:
+    question:
+      maxLength: 2000
+      type: string
+  required:
+  - question
+  type: object
+signal_mapping:
+  label_field: answer
+  reason_field: summary
+supported_intents:
+- QUESTION_ANSWERING_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

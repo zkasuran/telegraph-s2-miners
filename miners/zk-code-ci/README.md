@@ -1,0 +1,20 @@
+# Code Evidence CI
+
+Registration `71621`, slug `zk-code-ci`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+
+## What it does
+
+Read the reported result of one exact public GitHub Actions run or run attempt. Pass a plain HTTPS github.com OWNER/REPO/actions/runs/ID URL, optionally ending /attempts/N. No code is run by this miner. This checks the selected workflow only and does not prove a defect fix or all repository tests. Serves CODE_PATCH_VERIFY. Mission fit: Model Economy, Web3 Native and DeFi (listed intent).
+
+## How to run it
+
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-s2-code-evidence.margyn.workers.dev/" 2. Expect a JSON answer; the endpoint and parameters are in the descriptor. 3. Through Telegraph the node routes CODE_PATCH_VERIFY questions to this miner (registration 71621, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: Input is limited to 512 UTF-8 bytes. At most 15 calls per hour for this descriptor. Both descriptors share a keyless GitHub API source.
+
+## Evidence
+
+Registration 71621 (zk-code-ci) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CODE_PATCH_VERIFY: rank 25, score 0, epoch 67. Checked on 2026-11-30: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-code-ci.
+
+## Where the code is
+
+The Worker that serves this miner is `telegraph-s2-code-evidence`. Its bundled modules are in `../../workers/telegraph-s2-code-evidence/`.
+`descriptor.yaml` in this folder is the node's record of the miner. The descriptor file the node registered is https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/4184b788bc9845ca6b0787d8354c6ddcd90c9064/s2/zk-code-ci.yaml.

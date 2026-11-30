@@ -1,0 +1,20 @@
+{
+ "worker": "telegraph-audio",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2025-06-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [
+  {
+   "name": "MINIMAX_API_KEY",
+   "type": "secret_text"
+  }
+ ],
+ "modules": [
+  {
+   "name": "worker.js",
+   "bytes": 39427,
+   "sha256": "a46851968471e839de67d8ac5e31972a22098296aeaaa256a86af832efba8bbc"
+  }
+ ]
+}

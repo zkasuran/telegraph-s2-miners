@@ -1,0 +1,15 @@
+{
+ "worker": "telegraph-s2-commonsforensic",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2026-11-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "worker.js",
+   "bytes": 16762,
+   "sha256": "03c85de38a736b0e8f7fe09c555c10af66134bdb86797072a405445629e836d3"
+  }
+ ]
+}

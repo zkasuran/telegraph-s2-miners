@@ -1,0 +1,129 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/5dc5f9745b234d9d5f1ac736b2adad3ac4e05284/s2/zk-routebytes.yaml
+version: '1'
+kind: miner
+id: 78476
+slug: zk-routebytes
+protocol: generic
+name: RouteBytes Verified Execution Plans
+description: 'Exactly 1 ETH to Ethereum USDC: block-hash-pinned Uniswap V2/V3/V4, Pancake V3 and Sushi V2 bounded
+  route/split search. Two public RPC operators reproduce all 416 results. Atomic inline proofs retain plain bytes
+  across requests, fixing request-scoped stream reuse. Exact input allocations, fees and conditional extra-cost
+  plan; gross quotes before gas.'
+base_url: https://telegraph-s2-routebytes.margyn.workers.dev
+endpoints:
+- path: /route
+  method: GET
+  description: 'Sell exactly 1000000000000000000 wei ETH on Ethereum into USDC; send pair=ETH/USDC. amount_out is
+    integer USDC base units, 1000000 per USDC. Exact allocations, token paths, fees, wrapping and conditional cost
+    decision. Pool fees and impact included; network gas unmeasured. Bounded gross maximum. Bare path and literal
+    {pair} quote the fixed trade. Optional amount is exact input size: at most 100 ETH/WETH or 10 WBTC. BTC alias
+    means WBTC held on Ethereum, excluding native Bitcoin/bridges. Canonical requests always fix amount=1. Header
+    X-Telegraph-Evidence: inline is optional audit mode, not required for normal JSON answers.'
+input_schema:
+  additionalProperties: false
+  allOf:
+  - if:
+      properties:
+        pair:
+          enum:
+          - WBTC/USDC
+          - BTC/USDC
+    then:
+      properties:
+        amount:
+          maximum: 10
+  properties:
+    amount:
+      exclusiveMinimum: 0
+      maximum: 100
+      type: number
+    pair:
+      enum:
+      - ETH/USDC
+      - WETH/USDC
+      - WBTC/USDC
+      - BTC/USDC
+      maxLength: 32
+      type: string
+  required:
+  - pair
+  type: object
+output_schema:
+  allOf:
+  - else:
+      not:
+        required:
+        - amount_out
+    if:
+      properties:
+        status:
+          const: ok
+    then:
+      required:
+      - amount_out
+      - answer
+      - block_number
+      - block_hash
+      - confirmed_sources
+      - evidence_path
+  properties:
+    amount_out:
+      maximum: 9007199254740991
+      minimum: 1
+      type: integer
+    answer:
+      type: string
+    as_of:
+      type:
+      - string
+      - 'null'
+    block_hash:
+      pattern: ^0x[0-9a-fA-F]{64}$
+      type: string
+    block_number:
+      type: integer
+    confirmed_sources:
+      items:
+        type: string
+      maxItems: 2
+      minItems: 2
+      type: array
+      uniqueItems: true
+    error:
+      type: object
+    evidence_path:
+      type: string
+    source:
+      type:
+      - string
+      - 'null'
+    source_evidence:
+      type: object
+    status:
+      enum:
+      - ok
+      - unavailable
+      type: string
+    summary:
+      type: string
+  required:
+  - status
+  - summary
+  - source
+  - as_of
+  type: object
+signal_mapping:
+  label_field: answer
+  reason_field: summary
+supported_intents:
+- OPTIMAL_EXECUTION_ROUTE_GENERAL
+limitations:
+- code: ACCOUNT_QUOTA
+  message: Conservative operating cap of 200 node calls per day.
+  property: rate
+  value_num: 200
+  window_seconds: 86400
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

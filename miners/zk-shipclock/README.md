@@ -1,0 +1,20 @@
+# ZK Calendar-Day Prepaid Shipping Quotes
+
+Registration `7310620`, slug `zk-shipclock`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+
+## What it does
+
+Source-backed 2026 La Poste and Chronopost prepaid-package tariffs from metropolitan France. Returns a calendar-day ETA interval through explicit output mapping, while retaining the source working-day transit window. Conditional published retail price, not a live booking, serviceability guarantee or cheapest-carrier comparison. Contents must fit the package. Serves SHIP_RATE_ETA. Mission fit: Commodities, Personal Agent, Resources and Agriculture (listed intent).
+
+## How to run it
+
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-s2-shiptariff.margyn.workers.dev/quote?origin=Paris+Gare+du+Nord&destination=Paris+Gare+de+Lyon&weight_kg=2" 2. Expect a JSON answer; the endpoint and parameters are in the descriptor. 3. Through Telegraph the node routes SHIP_RATE_ETA questions to this miner (registration 7310620, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
+
+## Evidence
+
+Registration 7310620 (zk-shipclock) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: SHIP_RATE_ETA: rank 8, score 0.0766, epoch 68. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-shipclock.
+
+## Where the code is
+
+The Worker that serves this miner is `telegraph-s2-shiptariff`. Its bundled modules are in `../../workers/telegraph-s2-shiptariff/`.
+`descriptor.yaml` in this folder is the node's record of the miner. The descriptor file the node registered is https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/8e7738a81016493497bf2935970ab61ddfe0f7bb/s2/zk-shipclock.yaml.

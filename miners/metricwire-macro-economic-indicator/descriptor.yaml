@@ -1,0 +1,87 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/dea34e650353fd3afef84ae9cb603c8c5eda9013/s2/metricwire-macro-economic-indicator.yaml
+version: '1'
+kind: miner
+id: 1900999012
+slug: metricwire-macro-economic-indicator
+protocol: generic
+name: MetricWire Macro Economic Indicator
+description: 'A national macroeconomic figure, read live from World Bank Open Data (CC BY 4.0): inflation, GDP,
+  GDP growth, GDP per capita, unemployment, population, government debt and the current account. The most recent
+  annual observation for a country and an indicator is returned, with the observation year stated because World
+  Bank series lag. Answers the MACRO_ECONOMIC_INDICATOR intent. No API key. Defaults to US consumer-price inflation.
+  The figure is stated at several grains.
+
+  '
+base_url: https://telegraph-metric.margyn.workers.dev
+endpoints:
+- path: /macro
+  method: GET
+  description: 'A macroeconomic indicator for one country as query parameters (?country=US&indicator=inflation).
+    Also accepts a whole question in ?question= or ?query=.
+
+    '
+input_schema:
+  properties:
+    country:
+      description: Country name or ISO code, for example US, Germany or JP.
+      type: string
+    indicator:
+      description: The indicator named, for example inflation, GDP, GDP growth or unemployment.
+      type: string
+    question:
+      description: 'The full natural-language question, verbatim, for example "What is the current inflation rate
+        in the United States?". The miner reads the country and indicator from it.
+
+        '
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: ISO 8601 timestamp of the read.
+      type: string
+    confidence:
+      description: 0.95 for a World Bank observation.
+      type: number
+    country:
+      description: The country the figure is for.
+      type: string
+    country_code:
+      description: ISO code of the country.
+      type: string
+    indicator:
+      description: The World Bank indicator name.
+      type: string
+    indicator_code:
+      description: The World Bank indicator code, for example FP.CPI.TOTL.ZG.
+      type: string
+    summary:
+      description: One sentence with the value at several grains, the indicator, the country and the year.
+      type: string
+    value:
+      description: The most recent observed value.
+      type: number
+    year:
+      description: The observation year.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- MACRO_ECONOMIC_INDICATOR_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: country is a name or ISO code such as US, Germany or JP. The indicator names the figure (inflation, GDP,
+    GDP growth, unemployment, population, debt). A whole question is accepted too. Defaults to US inflation.
+  param: indicator
+  property: length
+  value_num: 64
+  operator: lte
+docs:
+  documentation: https://telegraph-metric.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

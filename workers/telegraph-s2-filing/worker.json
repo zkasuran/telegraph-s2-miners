@@ -1,0 +1,85 @@
+{
+ "worker": "telegraph-s2-filing",
+ "entrypoint": "repair/worker.mjs",
+ "compatibility_date": "2026-10-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "deployed/deployed/companies-house.mjs",
+   "bytes": 28462,
+   "sha256": "379757a3326a6fd700745490d9eecd9af7632bde10924f173f3223eeb7bb0458"
+  },
+  {
+   "name": "deployed/deployed/fiscal-period.mjs",
+   "bytes": 4176,
+   "sha256": "885e25e1349c674e02cc0ea7e7e68a006a80eadd2d58b519c50394fe0efb6ead"
+  },
+  {
+   "name": "deployed/deployed/issuer-name.mjs",
+   "bytes": 1144,
+   "sha256": "24efcf2717d4699b6b8be14a977e6182f23c2237b5437ca93cec9978f2f2b207"
+  },
+  {
+   "name": "deployed/deployed/worker.mjs",
+   "bytes": 60816,
+   "sha256": "947aae6912dd403b3bcd6cb17536a6beb1340e84f29c35fab20b4da4850ce8ce"
+  },
+  {
+   "name": "deployed/out/sec-search.mjs",
+   "bytes": 12103,
+   "sha256": "978fca5844f98f3a058ee98bfadbc08381a5c4ce01874509615187ac87921823"
+  },
+  {
+   "name": "deployed/out/worker.mjs",
+   "bytes": 1889,
+   "sha256": "c8c58e623031406dfde9579c89683069cadaa7bd3df9f6668962d5001a477766"
+  },
+  {
+   "name": "out/adr-identity.mjs",
+   "bytes": 8078,
+   "sha256": "59459f56c2aa5153046ce94b6ae0cf041a0544e940fb3398b07a981192d25ff8"
+  },
+  {
+   "name": "out/issuer-directory.mjs",
+   "bytes": 11905,
+   "sha256": "527ae3a838b3f8ba01f94c62e0d31fd9033514c26cd37f5cba139296c4ae0916"
+  },
+  {
+   "name": "out/worker.mjs",
+   "bytes": 7908,
+   "sha256": "c4aea3102b717e6aee74e5d7cc072b6c893e372bba6e1b01c8053048d6cd33d5"
+  },
+  {
+   "name": "repair/answer-object.mjs",
+   "bytes": 579,
+   "sha256": "086e5db082c5a85f911a81e4cb4a921fb176bfee9c507545aff3f5f0b8b9f177"
+  },
+  {
+   "name": "repair/historical-format.mjs",
+   "bytes": 1302,
+   "sha256": "8e5dd3965de9280aee69e2688858378d48545f1e1704b06ae1225e77af24ecbf"
+  },
+  {
+   "name": "repair/sec-retry.mjs",
+   "bytes": 808,
+   "sha256": "8e17abbb22dbfeea8e527bdaed0a8d93de6e9237f7dcc59d31b0a0c0a6d447d3"
+  },
+  {
+   "name": "repair/snapshot-repair.mjs",
+   "bytes": 8747,
+   "sha256": "aa3942d4c43a9fc7af4375f036681f6dad9c16336495c1d2e23bb726b663f933"
+  },
+  {
+   "name": "repair/source-snapshot.mjs",
+   "bytes": 7211,
+   "sha256": "93a66a36af98cf0c2c3f48e7e47cf12f78bdec0c98a82a7e205c62d5391061d8"
+  },
+  {
+   "name": "repair/worker.mjs",
+   "bytes": 5636,
+   "sha256": "e444a2042102eb875d4d642cc55dbf1866e93d44cd755c391515eba0753425ef"
+  }
+ ]
+}

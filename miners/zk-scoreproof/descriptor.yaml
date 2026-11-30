@@ -1,0 +1,74 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/f3ab66480613f777d44d6d098ec1fd94c91f4e3a/s2/zk-scoreproof.yaml
+version: '1'
+kind: miner
+id: 73737
+slug: zk-scoreproof
+protocol: generic
+name: SportWire Verified Scores
+description: 'Source-derived sports scores with date, teams, units, finality and attribution. Exact NFL gameday
+  scoreboards and source-resolved latest completed NFL results are independently corroborated using nflverse and
+  Wikipedia season tables. Also serves the deployed licensed Bundesliga, NHL and historical finals routes. Does
+  not estimate live clocks or silently substitute a different fixture; unsupported or unverified requests return
+  an explicit HTTP error.
+
+  '
+base_url: https://telegraph-sport.margyn.workers.dev
+endpoints:
+- path: /score
+  method: GET
+  description: 'SPORTS_SCORE_GENERAL. Pass the caller''s full original question verbatim in question, including
+    every team, league, date and time qualifier. Do not replace it with keywords or strip live/current constraints.
+    Answers exact source-published completed scores; exact dated league requests may return multiple games with
+    coverage_complete and unverified_games. Unverified live scores are refused rather than replaced by completed
+    historical games.
+
+    '
+input_schema:
+  properties:
+    question:
+      minLength: 1
+      type: string
+  required:
+  - question
+  type: object
+output_schema:
+  properties:
+    as_of:
+      type: string
+    away_score:
+      type: integer
+    away_team:
+      type: string
+    coverage_complete:
+      type: boolean
+    date:
+      type: string
+    final:
+      type: boolean
+    games:
+      type: array
+    home_score:
+      type: integer
+    home_team:
+      type: string
+    league:
+      type: string
+    score_unit:
+      type: string
+    summary:
+      type: string
+    unverified_games:
+      type: array
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- SPORTS_SCORE_GENERAL
+docs:
+  documentation: https://telegraph-sport.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

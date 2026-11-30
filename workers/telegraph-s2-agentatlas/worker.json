@@ -1,0 +1,15 @@
+{
+ "worker": "telegraph-s2-agentatlas",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2026-11-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "worker.js",
+   "bytes": 1846816,
+   "sha256": "450c77d50a081e9973bd3a51cbd0d1b1abfb7c2243a3c934d1a37be7240c6a3b"
+  }
+ ]
+}

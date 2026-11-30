@@ -1,0 +1,15 @@
+{
+ "worker": "telegraph-s2-friendsec",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2026-11-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "worker.js",
+   "bytes": 14107,
+   "sha256": "ddbddec5b2ada98259e83eda92f9913e375e40afe5ae77a1a2b475ddd5208f1e"
+  }
+ ]
+}

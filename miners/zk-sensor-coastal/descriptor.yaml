@@ -1,0 +1,64 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/a689fa2765d3469e3626930e85b07dd494091514/s2/zk-sensor-coastal.yaml
+version: '1'
+kind: miner
+id: 7317615
+slug: zk-sensor-coastal
+protocol: generic
+name: ZK Publisher-backed Coastal and Sensor Observations
+description: 'Original numeric publisher observations for explicitly identified Sensor.Community sensors, NOAA NDBC
+  buoys, NWS stations, USGS sites and NOAA CO-OPS stations. CO-OPS water levels require an explicit vertical datum,
+  such as water level MLLW. Reports station barometric pressure, air and water temperature, and wind speed, gust
+  and direction with source units and timestamps. Preserves preliminary flags, outlier counts and USGS method identities.
+  No model-generated readings, invented calibration assurance or measurement for an unidentified device.
+
+  '
+base_url: https://telegraph-tele.margyn.workers.dev
+endpoints:
+- path: /sensor-telemetry-verify
+  method: GET
+  description: One publisher-reported sensor quantity, preserving scope, units, datum, age and quality. No value
+    for missing/stale/ambiguous data.
+input_schema:
+  properties:
+    metric:
+      description: One quantity, e.g. water level MLLW, air temperature Fahrenheit, barometric pressure Pa or wind
+        speed m/s. USGS gage height requires method identification when ambiguous.
+      maxLength: 256
+      type: string
+    sensor:
+      description: Exactly one explicit publisher/device identity, e.g. NOAA CO-OPS station 8518750.
+      maxLength: 256
+      type: string
+  required:
+  - sensor
+  - metric
+  type: object
+output_schema:
+  properties:
+    metric:
+      type: string
+    observed_at:
+      format: date-time
+      type: string
+    ok:
+      type: boolean
+    sensor:
+      type: string
+    summary:
+      type: string
+    unit:
+      type: string
+    value:
+      type: number
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- SENSOR_TELEMETRY_VERIFY_GENERAL
+docs:
+  documentation: https://telegraph-tele.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

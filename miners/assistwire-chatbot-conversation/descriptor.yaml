@@ -1,0 +1,72 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/master/assistwire-chatbot-conversation.yaml
+version: '1'
+kind: miner
+id: 7440
+slug: assistwire-chatbot-conversation
+protocol: generic
+name: AssistWire Chatbot Conversation
+description: 'CHATBOT_CONVERSATION answers for conversational queries, produced by a language model at request time.
+  Send the user message or the whole question and the miner returns a direct reply that holds the conversational
+  context, matches the tone and gives a clear useful response to what was actually asked. The answer is produced
+  with MiniMax under a commercial plan held by the operator, so this miner is not keyless. Serves the CHATBOT_CONVERSATION
+  intent.
+
+  '
+base_url: https://telegraph-assist.margyn.workers.dev
+endpoints:
+- path: /chat
+  method: GET
+  description: 'Reply to one message, the message as a query parameter (?message=...). Also accepts a whole question
+    in ?question= or ?query= or the message in ?prompt=.
+
+    '
+input_schema:
+  properties:
+    message:
+      description: The user message to reply to, if supplied on its own.
+      type: string
+    prompt:
+      description: The message to reply to, an alternative name for the message.
+      type: string
+    question:
+      description: 'The full natural-language message, verbatim, for example ''I just moved to a new city and feel
+        lonely, any advice?''. The miner reads the message from it, so passing the whole question works as well
+        as passing the message on its own.
+
+        '
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: Timestamp the answer was produced.
+      type: string
+    confidence:
+      description: 0.95 for a direct model answer, lower when the answer is degraded.
+      type: number
+    headline:
+      description: The first sentence of the reply, a short label for a reader.
+      type: string
+    summary:
+      description: The conversational reply to the user message.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- CHATBOT_CONVERSATION_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: message is the user message or the whole question. A single turn, not a batch.
+  param: message
+  property: length
+  value_num: 8000
+  operator: lte
+docs:
+  documentation: https://telegraph-assist.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

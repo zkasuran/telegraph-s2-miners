@@ -1,0 +1,73 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/cef3da1a5ba63ad8662a2dc37bbe5b3f29fc4684/s2/zk-regr-ci.yaml
+version: '1'
+kind: miner
+id: 731076
+slug: zk-regr-ci
+protocol: generic
+name: ZK Public CI Regression Verifier
+description: 'Verify public GitHub Actions CI outcomes for an exact run or commit. Compare source-backed CI outcomes
+  with explicit evidence levels: detailed REST job comparisons, or public workflow-summary comparisons when REST
+  is limited. Report scoped CI passes and abstain on missing evidence; do not infer software causality or individual
+  assertions from workflow summaries.'
+base_url: https://telegraph-s2-regr-ci.margyn.workers.dev
+endpoints:
+- path: /verify
+  method: GET
+  description: Verify the change using published GitHub Actions CI job and step results. Pass the canonical change
+    string verbatim. Preferred input is a public https://github.com/owner/repo/actions/runs/123 URL; optionally
+    provide baseline_run_URL -> current_run_URL in that order for the same repository. Also accepts a public commit
+    URL, pull-request URL, or owner/repo@commitSHA. To select the keyless public-page route explicitly, include
+    the words "public workflow summary" in change before the run URL(s). Public-summary comparisons require an explicit
+    earlier-created same-branch push baseline and report workflow-level outcomes only, not individual jobs or tests.
+    On the REST route, a successful executed job supports a scoped CI pass; a job regression requires a uniquely
+    matched previously successful check. No scored boolean is emitted when verification is inconclusive.
+input_schema:
+  properties:
+    change:
+      maxLength: 16000
+      minLength: 1
+      type: string
+  required:
+  - change
+  type: object
+output_schema:
+  properties:
+    as_of:
+      type:
+      - string
+      - 'null'
+    failing_tests:
+      items:
+        type: object
+      type: array
+    regression_found:
+      description: Present only for a verifiable scoped CI pass or check regression.
+      type: boolean
+    source:
+      type:
+      - string
+      - 'null'
+    summary:
+      type: string
+    verdict:
+      enum:
+      - pass
+      - fail
+      - inconclusive
+      type: string
+  required:
+  - verdict
+  - failing_tests
+  - summary
+  - source
+  - as_of
+  type: object
+signal_mapping:
+  label_field: verdict
+  reason_field: summary
+supported_intents:
+- REGRESSION_VERIFY_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

@@ -1,0 +1,70 @@
+{
+ "worker": "telegraph-task",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2025-06-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [
+  {
+   "name": "MINIMAX_API_KEY",
+   "type": "secret_text"
+  }
+ ],
+ "modules": [
+  {
+   "name": "js-yaml.mjs",
+   "bytes": 108834,
+   "sha256": "9f9bb3a1874b849dc68f2b0590e8528b1d3e37cf7c2f61a204b68dd96deae199"
+  },
+  {
+   "name": "toml-date.mjs",
+   "bytes": 4937,
+   "sha256": "1714c5a11cca0eb99f11f176a35ee969a19cd5fcbf65eacb29360ea83704260d"
+  },
+  {
+   "name": "toml-error.mjs",
+   "bytes": 2787,
+   "sha256": "28dbfc2871c0707f97cebb5a8be7e343a9cee58250b5814813d748b90d9e0d3b"
+  },
+  {
+   "name": "toml-extract.mjs",
+   "bytes": 4711,
+   "sha256": "3bc2842c0c2abcc8fde46c23ae441b31d3a06d2abe015c0728fcc6f917c6061b"
+  },
+  {
+   "name": "toml-index.mjs",
+   "bytes": 1907,
+   "sha256": "cbab1fe75295d8e6a7938fdd959de98a59b6ceefa6b95b623324530a9022da75"
+  },
+  {
+   "name": "toml-parse.mjs",
+   "bytes": 5718,
+   "sha256": "85df0ae14f4eff5046c7440206405aeedb036d4adf14e853059c87f64f8eeb21"
+  },
+  {
+   "name": "toml-primitive.mjs",
+   "bytes": 6550,
+   "sha256": "d80f9a249147a2dbfcc82409ce54be4ff12ac87f519156fd1731e337dada4087"
+  },
+  {
+   "name": "toml-stringify.mjs",
+   "bytes": 6187,
+   "sha256": "bc9a7cfbf0c90e394d77a78fbe83c46318418107036d92147345de910e2db1f2"
+  },
+  {
+   "name": "toml-struct.mjs",
+   "bytes": 7699,
+   "sha256": "f8fe9f8ce694a886fe1c06f80cdcc5e2adbc860ed3f4c6d5a5d7213e3671b4ac"
+  },
+  {
+   "name": "toml-util.mjs",
+   "bytes": 3991,
+   "sha256": "d54705cbf6c45dde80b403335db47348ef20aa7e7afd1df29965574971646170"
+  },
+  {
+   "name": "worker.js",
+   "bytes": 111611,
+   "sha256": "341ddd8b7af60910bf1cc612796408fcf92866cffbe1a84824a204ba90d3d048"
+  }
+ ]
+}

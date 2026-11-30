@@ -1,0 +1,90 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/f6eb7a88c09a7e596c3ad94d5b8c2ddf1725a768/s2/zk-reuse-multi.yaml
+version: '1'
+kind: miner
+id: 780141
+slug: zk-reuse-multi
+protocol: generic
+name: ZK Multi-Source Text Reuse
+description: Compare supplied suspect text with up to five literal reference documents using deterministic Unicode
+  lexical alignment and supporting spans. Per-document exact and normalized containment, longest matches, trigram
+  containment and union coverage retain original offsets. Duplicate references never inflate union coverage, and
+  reference boundaries never create matching trigrams. Quotation and citation syntax are observable context, not
+  verified attribution. Text reuse is measured; plagiarism probability and originality are undetermined.
+base_url: https://telegraph-text.margyn.workers.dev
+endpoints:
+- path: /plagiarism
+  method: GET
+  description: 'Supply text and comparison_documents for a literal corpus comparison. comparison_documents is a
+    JSON-encoded array of one to five nonempty strings or objects with a text string; URLs are not fetched and metadata
+    is not treated as evidence. Alternatively send question containing a JSON object with text and comparison_documents.
+    Existing source/suspect pairs and labeled Source:/Suspect: question inputs remain supported. Each passage is
+    at most 8000 UTF-16 code units, corpus plus suspect at most 32000; actual GET URL transport limits may be smaller.
+    No truncation is performed. Repeated parameters, missing/empty reference texts, over five documents, and mixed
+    pair/corpus modes return 400; excessive text returns 413. A lone passage without references is inconclusive.
+    No external corpus or semantic paraphrase model is used. Offsets index the original literal text; document_index
+    is zero-based. Confidence remains null.'
+input_schema:
+  properties:
+    comparison_documents:
+      type: string
+    question:
+      type: string
+    source:
+      maxLength: 8000
+      type: string
+    suspect:
+      maxLength: 8000
+      type: string
+    text:
+      maxLength: 8000
+      type: string
+  type: object
+output_schema:
+  properties:
+    confidence:
+      type: 'null'
+    distinct_literal_documents:
+      type: integer
+    document_index_base:
+      type: integer
+    documents:
+      type: array
+    documents_checked:
+      type: integer
+    evidence:
+      type: array
+    evidence_truncated:
+      type: boolean
+    external_corpus_searched:
+      type: boolean
+    offset_unit:
+      type: string
+    plagiarism_status:
+      type: string
+    summary:
+      type: string
+    suspect_token_coverage_from_matching_trigrams:
+      type:
+      - number
+      - 'null'
+    suspect_trigram_containment:
+      type:
+      - number
+      - 'null'
+    verdict:
+      type: string
+  required:
+  - summary
+  - verdict
+  - confidence
+  - external_corpus_searched
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- PLAGIARISM_DETECTION_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

@@ -1,0 +1,15 @@
+{
+ "worker": "telegraph-s2-routeplan",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2026-11-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "worker.js",
+   "bytes": 94237,
+   "sha256": "97b8bd1ab9a4e2aacc94ed7ca4e1bdc9c2e7038a1fe4ae9bf3255ca1e85874fc"
+  }
+ ]
+}

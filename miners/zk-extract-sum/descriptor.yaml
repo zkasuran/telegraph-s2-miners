@@ -1,0 +1,68 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/39b48272446185e6b8025a8af31269bd7afddd73/s2/zk-extract-sum.yaml
+version: '1'
+kind: miner
+id: 710921
+slug: zk-extract-sum
+protocol: generic
+name: Source-Extractive Summarization
+description: 'Deterministic extractive summary of supplied source prose. Selects whole sentences verbatim with source
+  offsets, preserving numbers, names and wording. No model generation or external lookup. Default is up to four
+  sentences within 160 words; sentence counts, bullet points and word limits in question are supported when whole
+  source sentences can satisfy them. constraints_met reports unmet requests.
+
+  '
+base_url: https://telegraph-text.margyn.workers.dev
+endpoints:
+- path: /summarize
+  method: GET
+  description: 'Supply source prose as text. Optionally put formatting instructions in question. If text is omitted,
+    question must contain the passage after a clearly delimited summary-task header. This endpoint does not fetch
+    URLs.
+
+    '
+input_schema:
+  properties:
+    question:
+      type: string
+    text:
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      type: string
+    constraints_met:
+      type: boolean
+    input_chars:
+      type: integer
+    method:
+      type: string
+    selected_sentences:
+      type: array
+    sentence_count:
+      type: integer
+    source_fidelity:
+      type: number
+    source_fidelity_scope:
+      type: string
+    summary:
+      type: string
+    word_count:
+      type: integer
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- TEXT_SUMMARIZATION_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: Supplied text must be no longer than 8000 JavaScript UTF-16 code units.
+  param: text
+  property: length
+  value_num: 8000
+  operator: lte
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

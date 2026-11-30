@@ -1,0 +1,70 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/afd6980c41969c88b368fff256ff3aab1c4c31ee/s2/zk-docref3.yaml
+version: '1'
+kind: miner
+id: 74352
+slug: zk-docref3
+protocol: generic
+name: ZK Public Document Provenance
+description: Model-free provenance checks for official public RFC text and PLOS article pages, corroborated against
+  IETF Datatracker or Crossref identity and title records. Checks the referenced public version only. DOI-only requests
+  return metadata evidence with Inconclusive file authenticity. Unsupported documents, failed corroboration and
+  digest mismatches remain Inconclusive; this does not certify signatures, authorship, unseen copies or scientific
+  accuracy.
+base_url: https://telegraph-fact.margyn.workers.dev
+endpoints:
+- path: /document-authenticity
+  method: GET
+  description: Check one public document reference with real source evidence. Pass the canonical document verbatim
+    as document; do not replace it with a guessed title or inferred description. Inconclusive preserves unknown
+    authenticity.
+input_schema:
+  properties:
+    document:
+      description: 'Canonical document input copied verbatim. Supported: RFC N, exact official HTTPS RFC text or
+        PLOS article page URL, a complete question asking whether that reference is authentic/genuine, or a JSON
+        string containing only an official url and optional 64-hex sha256. Extra claims are retained and not certified.
+        Other inputs may receive bibliographic evidence while authenticity remains unknown.'
+      type: string
+  required:
+  - document
+  type: object
+output_schema:
+  properties:
+    authentic:
+      description: Present as true only for corroborated referenced official public versions; omitted when unknown.
+      type: boolean
+    document:
+      type: string
+    evidence:
+      items:
+        type: object
+      type: array
+    summary:
+      type: string
+    verdict:
+      enum:
+      - Likely authentic
+      - Inconclusive
+      type: string
+  required:
+  - document
+  - verdict
+  - summary
+  - evidence
+  type: object
+signal_mapping:
+  label_field: verdict
+  reason_field: summary
+supported_intents:
+- DOCUMENT_AUTHENTICITY_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: One document reference or document, up to 8000 characters.
+  param: document
+  property: length
+  value_num: 8000
+  operator: lte
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

@@ -1,0 +1,52 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/82147d6d0257eb27769a23ce9b19e4922802ab90/s2/zk-vat-pl.yaml
+version: '1'
+kind: miner
+id: 73110718
+slug: zk-vat-pl
+protocol: generic
+name: DataWire Polish Domestic VAT Register
+description: 'Checks Polish corporate domestic VAT registration by PL-prefixed NIP using the official MF/KAS VAT
+  taxpayer register. Returns the source name, address, status, query date and receipt. Czynny is active registration;
+  Niezarejestrowany is not registered. Exempt, absent and unsupported records return an explicit inconclusive response
+  without a validity boolean. Corporate records must carry a KRS identifier. This is not VIES cross-border validation
+  or sanctions clearance.
+
+  '
+base_url: https://telegraph-data.margyn.workers.dev
+endpoints:
+- path: /vendor-verify
+  method: GET
+  description: 'Verify domestic active VAT registration for a PL-prefixed ten-digit NIP. The vendor name is compared
+    literally after NFC, case and whitespace normalization; mismatch does not change the independently reported
+    VAT status.
+
+    '
+input_schema:
+  properties:
+    vat_number:
+      maxLength: 256
+      pattern: ^PL[0-9]{10}$
+      type: string
+    vendor:
+      maxLength: 256
+      minLength: 1
+      type: string
+  required:
+  - vendor
+  - vat_number
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- VENDOR_VERIFY_GENERAL
+limitations:
+- code: ACCOUNT_QUOTA
+  message: Official MF search API permits 100 requests per day; shared upstream usage also counts.
+  property: rate
+  value_num: 100
+  window_seconds: 86400
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

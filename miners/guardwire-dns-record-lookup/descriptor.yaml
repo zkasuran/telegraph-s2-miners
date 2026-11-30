@@ -1,0 +1,92 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/master/guardwire-dns-record-lookup.yaml
+version: '1'
+kind: miner
+id: 7350
+slug: guardwire-dns-record-lookup
+protocol: generic
+name: GuardWire DNS Record Lookup
+description: 'DNS records for a name, read live over DNS-over-HTTPS at request time. It resolves the record type
+  asked (A, AAAA, MX, TXT, NS, CNAME, SOA, CAA, SRV or PTR, default A) through Cloudflare 1.1.1.1 with Google dns.google
+  as the fallback, then returns the values and their count in one sentence. Answers the DNS_RECORD_LOOKUP intent.
+  No API key, nothing cached that can go stale. DNS is a protocol lookup of the name''s own published zone, so no
+  third-party dataset licence is involved.
+
+  '
+base_url: https://telegraph-guard.margyn.workers.dev
+endpoints:
+- path: /dns
+  method: GET
+  description: 'Records for one name, the name as a query parameter (?name=example.com) and the record type in ?type=.
+    Also accepts a whole question in ?query=.
+
+    '
+input_schema:
+  properties:
+    name:
+      description: Domain name to look up, for example example.com. A full URL works too, the host is read from
+        it.
+      type: string
+    question:
+      description: 'The full natural-language question, verbatim, for example "What are the MX records for github.com?".
+        The miner reads the name and the record type from it, so passing the whole question works as well as naming
+        them.
+
+        '
+      type: string
+    type:
+      description: Record type to resolve, for example A, AAAA, MX, TXT, NS or CNAME. Defaults to A.
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: ISO 8601 timestamp of the read.
+      type: string
+    cname_chain:
+      description: Any CNAME aliases seen in front of the answer.
+      type: array
+    confidence:
+      description: 0.97 for records found, 0.95 for NXDOMAIN, 0.9 for none of that type.
+      type: number
+    dns_status:
+      description: The DNS response code, for example NOERROR or NXDOMAIN.
+      type: string
+    name:
+      description: The domain name the answer refers to.
+      type: string
+    record_count:
+      description: Number of records of that type.
+      type: integer
+    record_type:
+      description: The record type resolved.
+      type: string
+    records:
+      description: The record values as strings (objects with priority and host for MX).
+      type: array
+    resolver:
+      description: Which public resolver answered, Cloudflare 1.1.1.1 or Google dns.google.
+      type: string
+    summary:
+      description: One sentence naming the domain, the record type, the count and the values.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- DNS_RECORD_LOOKUP_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: name is a domain such as example.com or github.com. A full URL or a whole question is accepted too, the
+    name is read from it. type is a record type such as A, AAAA, MX, TXT, NS or CNAME.
+  param: name
+  property: length
+  value_num: 253
+  operator: lte
+docs:
+  documentation: https://telegraph-guard.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

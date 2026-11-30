@@ -1,0 +1,15 @@
+{
+ "worker": "telegraph-s2-pegelsensor",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2026-11-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "worker.js",
+   "bytes": 114160,
+   "sha256": "265c27671eced9d32e0c46a61344df87ebcd21d13428c9e2fe4fce2338a280dc"
+  }
+ ]
+}

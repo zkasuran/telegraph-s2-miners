@@ -1,0 +1,17 @@
+{
+ "worker": "telegraph-s2-docgraph",
+ "entrypoint": "src.js",
+ "compatibility_date": "2026-11-01",
+ "compatibility_flags": [
+  "nodejs_compat"
+ ],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "src.js",
+   "bytes": 3560259,
+   "sha256": "533e9e4970b26779adbf70d99a3400edd2b52991d5f2b71b24a9148d2e7658ab"
+  }
+ ]
+}

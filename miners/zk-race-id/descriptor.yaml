@@ -1,0 +1,73 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/e2f30580d227dee9ca656acbcf0066ee378268c0/s2/zk-race-id.yaml
+version: '1'
+kind: miner
+id: 752076
+slug: zk-race-id
+protocol: generic
+name: ZK Source-Checked Race and Fixture Identity
+description: Resolve complete supported public event propositions from independently corroborated records. Preserve
+  participants, edition, date, negation and every condition. Explicit f1db:<year>:<round>:race IDs identify archived
+  finished Formula One races; openligadb:<matchID> IDs identify corroborated Bundesliga fixtures. Unknown, unsupported
+  and conflicting identities return HTTP 404 and unresolved, never a guessed NO. Dates are local event days, not
+  market settlement timestamps. No API key and no model-generated factual answers.
+base_url: https://telegraph-trade.margyn.workers.dev
+endpoints:
+- path: /event-outcome
+  method: GET
+  description: Copy the entire original event or question into event verbatim. Accepted inputs include a complete
+    textual proposition, f1db:<year>:<round>:race, openligadb:<matchID>, or JSON with string-valued event/event_name,
+    date/event_date and event_id/match_id, optionally under params. Textual aliases question/query/q are accepted.
+    Preserve every selector; unknown members, duplicate JSON keys and conflicting identities abstain. F1 IDs denote
+    race sessions only; qualifying, sprint and market IDs are distinct.
+input_schema:
+  properties:
+    event:
+      description: Complete original event input with every criterion.
+      type: string
+  required:
+  - event
+  type: object
+output_schema:
+  properties:
+    event:
+      type: string
+    outcome:
+      enum:
+      - 'yes'
+      - 'no'
+      - unresolved
+      type: string
+    resolved:
+      type: boolean
+    resolved_at:
+      type:
+      - string
+      - 'null'
+    resolved_yes:
+      description: Explicit Boolean only for a source-resolved proposition; absent on not-found.
+      type: boolean
+    sources:
+      items:
+        type: string
+      type: array
+    winner:
+      type:
+      - string
+      - 'null'
+  required:
+  - event
+  - resolved
+  - outcome
+  - sources
+  type: object
+signal_mapping:
+  label_field: outcome
+  reason_field: summary
+supported_intents:
+- EVENT_OUTCOME_RESOLUTION_GENERAL
+docs:
+  documentation: https://telegraph-trade.margyn.workers.dev/event-outcome
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

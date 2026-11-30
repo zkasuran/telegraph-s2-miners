@@ -1,0 +1,250 @@
+{
+ "worker": "telegraph-scholar",
+ "entrypoint": "worker.mjs",
+ "compatibility_date": "2025-06-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "academic-v16.mjs",
+   "bytes": 72520,
+   "sha256": "c7ba25ef569f2181473eaa3dbef061240f2c297bb4e26de4aeb7179fb46aed99"
+  },
+  {
+   "name": "academic.mjs",
+   "bytes": 20062,
+   "sha256": "5e7fa06611a2d12ea806b7231e9cc5d64e341a31ef2cf06514832013fde3e2c3"
+  },
+  {
+   "name": "academic_dates.mjs",
+   "bytes": 5781,
+   "sha256": "7b9e1820b422f9c11bc8a970d24e07debbabaf29ef52eee4b84dfcc16b011bc6"
+  },
+  {
+   "name": "answer_citations.mjs",
+   "bytes": 678,
+   "sha256": "2fa5516b26a117f1f58c33fc2cbafde33467a921084bc7549e815a470ba1d12b"
+  },
+  {
+   "name": "bounded_text.mjs",
+   "bytes": 1030,
+   "sha256": "0365a5539aa9297cf0ceb3b899782fc51250723fba1e92b49eea3e612997b2f9"
+  },
+  {
+   "name": "climate_brief.mjs",
+   "bytes": 2507,
+   "sha256": "f93dfd2bc8419e6ef3cdbda7870ae547abf4bbb9c43f4d44788317fefdccaffd"
+  },
+  {
+   "name": "climate_products.mjs",
+   "bytes": 1323,
+   "sha256": "c31353c589b22b3b080fca4df17e828116ff404a9d2faa3d6d881aa29eeca48a"
+  },
+  {
+   "name": "discovery_dates.mjs",
+   "bytes": 3046,
+   "sha256": "6d13ce8fcde95422cd60ee71b295752e6be04cd6c6b41a96b2c506cc0900925d"
+  },
+  {
+   "name": "discovery_event_dates.mjs",
+   "bytes": 4557,
+   "sha256": "f2e3a0cf48779e00a5faca8407149a3b532b631fab41305bc06a2cb1e35cd5d5"
+  },
+  {
+   "name": "encyclopedic_relations.mjs",
+   "bytes": 16576,
+   "sha256": "1f9c4068791f7869d4195098c16fd72cc58854eaec867f0c3f98ed2888428e15"
+  },
+  {
+   "name": "epmc_transport.mjs",
+   "bytes": 968,
+   "sha256": "0d962a0c50df44ebbec6bbe05994da140cb3cdd2e52bf8eabffbd53160123220"
+  },
+  {
+   "name": "exact_doi_batch.mjs",
+   "bytes": 1811,
+   "sha256": "08219ca4f084b02c94b424d5714a9b19b095237ebec389e0674d367e8821dee5"
+  },
+  {
+   "name": "exact_primary.mjs",
+   "bytes": 5289,
+   "sha256": "67346f11b343459ff9172355974e8f5fe56be0aef418ed9c6723706cd8fa214b"
+  },
+  {
+   "name": "factual_presentation.mjs",
+   "bytes": 2925,
+   "sha256": "f4f7a7faf75e6d86fc82f9fe19a2b5bb1f6fd9a7da2de08c506cb0c501af5fd1"
+  },
+  {
+   "name": "factual_request.mjs",
+   "bytes": 3395,
+   "sha256": "55ab8c7ef9106e34e3748e4894d83c76f892cb1625e2c26aa7fa28da08769e56"
+  },
+  {
+   "name": "federal_registry.mjs",
+   "bytes": 10826,
+   "sha256": "fd83b8ea2072ee5f918d9fd8aede6728c950c5c822b04676dd2c8486f101f39f"
+  },
+  {
+   "name": "frozen_snapshot.mjs",
+   "bytes": 8281,
+   "sha256": "2d2abe241cd7660dbcd7565dbc7644b9a21cd8c44504f408eb796855612c5548"
+  },
+  {
+   "name": "legacy-worker.mjs",
+   "bytes": 40039,
+   "sha256": "e2e1ae90688483f1d32cf90f620ae5f29baba2da9031e09665aa9c9c2ced5536"
+  },
+  {
+   "name": "multi_doi_findings.mjs",
+   "bytes": 3110,
+   "sha256": "64bb44c6c3227f855d4ba47f38abc3c23323f83dcc0e323a5e18d23068fed882"
+  },
+  {
+   "name": "official_climate.mjs",
+   "bytes": 16612,
+   "sha256": "390f409b1d71279eaf29475afd2d6663a2d1e0f6c279de2b85c8c6d779a59fce"
+  },
+  {
+   "name": "opencitations-10936312-25211.mjs",
+   "bytes": 574466,
+   "sha256": "00205ba5428c7d1d2ddebed4948344493a93ece08728059c44324dbdd1935eb0"
+  },
+  {
+   "name": "primary_metadata.mjs",
+   "bytes": 1324,
+   "sha256": "008f98ba556857aa472241a161c1a30e81907a67ac8a4533a44745afcecb24fa"
+  },
+  {
+   "name": "primary_repository.mjs",
+   "bytes": 2113,
+   "sha256": "97f36787ad941e7aebecf56e85fee1c7e503406f7d9fc5b6e5020137e86c8d2e"
+  },
+  {
+   "name": "publication_dates.mjs",
+   "bytes": 3219,
+   "sha256": "073aa65de958217c00d6400e3db2b7f90f6edc1769e359f26f137c5cf0018a85"
+  },
+  {
+   "name": "publication_window.mjs",
+   "bytes": 2785,
+   "sha256": "a361862df2dcc37eff71b2e49e143324a306140a4ad11ae1c8fe2e02a9cfec4d"
+  },
+  {
+   "name": "reference_records.mjs",
+   "bytes": 14481,
+   "sha256": "36c0aedfcd4401fdf74590dc972169ef3bd27c14e7ffe5fb5f5102f29d46ef2b"
+  },
+  {
+   "name": "research.mjs",
+   "bytes": 86121,
+   "sha256": "4c549f1798e817281689604d5c3dd72388b365d68b97ea27468e853fed2be848"
+  },
+  {
+   "name": "research_dates.mjs",
+   "bytes": 5342,
+   "sha256": "9f517c0a55bfdcfd9dc0ea2f2751dd2d137e25d6732293049fd3b9605066619a"
+  },
+  {
+   "name": "research_findings.mjs",
+   "bytes": 15248,
+   "sha256": "6a94814706a9085bb05627bbe91310aec493fe85d124b8360c39c25d616b4a0c"
+  },
+  {
+   "name": "research_identifiers.mjs",
+   "bytes": 7877,
+   "sha256": "aaf61e8de601e7553dad2313ece8f772ec39f8f77617af2e6bedd3325476627f"
+  },
+  {
+   "name": "research_presentation.mjs",
+   "bytes": 7911,
+   "sha256": "62b41c483b35b50f35d171db51eb628e573c4b9a85af11633e2da37ff64cd0ae"
+  },
+  {
+   "name": "research_request.mjs",
+   "bytes": 6976,
+   "sha256": "fff3943228f8f91817569a3d2aaf5370c934c64aab21882733a14a65e4867972"
+  },
+  {
+   "name": "structured_relations.mjs",
+   "bytes": 12504,
+   "sha256": "2223a69e5719726a7ef3a7f0c4d32d82637d9a4d6e332db14facec5f8485594f"
+  },
+  {
+   "name": "synthesis.mjs",
+   "bytes": 19686,
+   "sha256": "012d37096ff3a1f2623b153f0b96b1064ee4c50843a4b7dad7568dff5b876b30"
+  },
+  {
+   "name": "synthesis_abstracts.mjs",
+   "bytes": 3660,
+   "sha256": "3f269b9dcde06afae28f89ea5fc68f7afb41959706b74c29946a313b1d25fe2d"
+  },
+  {
+   "name": "synthesis_brief.mjs",
+   "bytes": 3919,
+   "sha256": "e5f262835b4bdc7dd15fb582707c405c72bb2e769b1918e627ed600f8a4a8690"
+  },
+  {
+   "name": "synthesis_cache.mjs",
+   "bytes": 1944,
+   "sha256": "2a2db1db33bca80ad3329628814ed9ac7e65ea4de33e75126fd09028faac54ef"
+  },
+  {
+   "name": "synthesis_count.mjs",
+   "bytes": 1732,
+   "sha256": "0fc9dfbd0a44523fcfa93cb3800bde0f2fbd5f8a3182ec8ceb8aa959f502d0eb"
+  },
+  {
+   "name": "synthesis_explicit.mjs",
+   "bytes": 15066,
+   "sha256": "15f409304503c8a7e81b4270ad3864b19c4a779f1b6e147d89a998662ec375b7"
+  },
+  {
+   "name": "synthesis_finding.mjs",
+   "bytes": 7282,
+   "sha256": "6a4bc02125d00d49a6f2368c0e5e3aa64e119c60dc10951a1e63066d0728f74c"
+  },
+  {
+   "name": "synthesis_findings.mjs",
+   "bytes": 25589,
+   "sha256": "0dff2a69793ef72cfd2fd900b05808baf534b076ed36c5edce6153bed76e1394"
+  },
+  {
+   "name": "synthesis_format.mjs",
+   "bytes": 3274,
+   "sha256": "f897c0680688b317a350dbe93c6599452fe52705eab7edab30000eb81b7d996e"
+  },
+  {
+   "name": "synthesis_mixed.mjs",
+   "bytes": 3932,
+   "sha256": "1033df03ed3f394d652e929bc5627d305e63deaa59b2af61af15f5bcc75ae7d8"
+  },
+  {
+   "name": "synthesis_notes.mjs",
+   "bytes": 3963,
+   "sha256": "101fcb58e1cad110de97156f42b9dd66fe1a7a7ff8cad08919b7f99c106a07b1"
+  },
+  {
+   "name": "synthesis_operation.mjs",
+   "bytes": 5409,
+   "sha256": "a79a1c95e848a9c0c67bcf4b0102fa55d84cdc60f62cd43265519bc8446d1782"
+  },
+  {
+   "name": "synthesis_primary.mjs",
+   "bytes": 2133,
+   "sha256": "2ef34c0dff753d435a575f05d3adb6cb70bcd0b2fb1957622605daa465d674cb"
+  },
+  {
+   "name": "synthesis_recency.mjs",
+   "bytes": 1906,
+   "sha256": "dda4fd9a9eb3da453daf70fad83ff3fb4f0c77bda5b9d88717087dace1b709b1"
+  },
+  {
+   "name": "worker.mjs",
+   "bytes": 5142,
+   "sha256": "bce6a6007e908f1b0d294e7e33c12248de998fb10a8d86663fa2f198369b7dca"
+  }
+ ]
+}

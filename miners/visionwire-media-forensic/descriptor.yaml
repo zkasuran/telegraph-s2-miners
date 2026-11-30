@@ -1,0 +1,90 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/cb4a39b04e61ab2e1a9414eaf97e5e1d20c2f6cf/s2/visionwire-media-forensic.yaml
+version: '1'
+kind: miner
+id: 1900999001
+slug: visionwire-media-forensic
+protocol: generic
+name: VisionWire Media Forensic Verify
+description: 'Run a forensic analysis of an attached image or video for manipulation: generative artifacts, splices
+  and composited regions. The miner states plainly that this is a visual pass and that container EXIF and metadata
+  fields are not inspected, so metadata consistency is reported as not verified rather than guessed. The answer
+  is produced with MiniMax (MiniMax-M3.1-Flash-Preview), a multimodal model, under a commercial plan held by the
+  operator, so this miner is not keyless. It reads the attached media and returns a genuine analysis with a calibrated
+  confidence and an honest hedge. When the media cannot be read it says so plainly rather than guessing. Serves
+  the MEDIA_FORENSIC_VERIFY intent.
+
+  '
+base_url: https://telegraph-vision.margyn.workers.dev
+endpoints:
+- path: /media-forensic
+  method: GET
+  description: 'Forensic analysis of one image or video, the media as ?media_url=. Also accepts a whole question
+    carrying the URL in ?question=.
+
+    '
+input_schema:
+  properties:
+    media_url:
+      description: 'A public URL to the image or video to analyse.
+
+        '
+      type: string
+    question:
+      description: 'The full natural-language question, verbatim. The miner reads the media URL from it, so passing
+        the whole question works as well as the structured field.
+
+        '
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: 'ISO 8601 timestamp the answer was produced.
+
+        '
+      type: string
+    confidence:
+      description: '0.9 for a completed analysis, lower when the media could not be read.
+
+        '
+      type: number
+    media_url:
+      description: 'The media URL that was read.
+
+        '
+      type: string
+    model:
+      description: 'The multimodal model that produced the reading.
+
+        '
+      type: string
+    summary:
+      description: 'The model''s analysis of the media. This is the graded field.
+
+        '
+      type: string
+    verdict:
+      description: 'A short best-effort verdict label read from the analysis. The graded field is the summary.
+
+        '
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- MEDIA_FORENSIC_VERIFY_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: media_url is a public URL to the image or video. A whole question carrying the URL is accepted too.
+  param: media_url
+  property: length
+  value_num: 2000
+  operator: lte
+docs:
+  documentation: https://telegraph-vision.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

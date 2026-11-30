@@ -1,0 +1,102 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/master/visionwire-kyc-liveness.yaml
+version: '1'
+kind: miner
+id: 7447
+slug: visionwire-kyc-liveness
+protocol: generic
+name: VisionWire KYC Biometric Liveness
+description: 'Judge whether a selfie or liveness capture is a live human matching an identity document, rather than
+  a mask, print or screen replay. Send the selfie as ?selfie_url= and the document as ?document_url=. Both URLs
+  may instead be in the question. The miner returns a liveness and face-match verdict with the signs it can see.
+  It states plainly that a visual pass has no depth, infrared or challenge-response signal so it is not a certified
+  presentation-attack check. The answer is produced with MiniMax (MiniMax-M3.1-Flash-Preview), a multimodal model,
+  under a commercial plan held by the operator, so this miner is not keyless. It reads the attached media and returns
+  a genuine analysis with a calibrated confidence and an honest hedge. When the media cannot be read it says so
+  plainly rather than guessing. Serves the KYC_BIOMETRIC_LIVENESS intent.
+
+  '
+base_url: https://telegraph-vision.margyn.workers.dev
+endpoints:
+- path: /kyc-liveness
+  method: GET
+  description: 'Liveness and face-match verdict, the selfie as ?selfie_url= and the identity document as ?document_url=.
+    Also accepts both URLs in ?question=.
+
+    '
+input_schema:
+  properties:
+    document_url:
+      description: 'A public URL to the identity document image.
+
+        '
+      type: string
+    question:
+      description: 'The full natural-language question, verbatim. The miner reads the media URL from it, so passing
+        the whole question works as well as the structured field.
+
+        '
+      type: string
+    selfie_url:
+      description: 'A public URL to the selfie or liveness capture.
+
+        '
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: 'ISO 8601 timestamp the answer was produced.
+
+        '
+      type: string
+    confidence:
+      description: '0.9 for a completed analysis, lower when the media could not be read.
+
+        '
+      type: number
+    document_url:
+      description: 'The document URL that was read, where supplied.
+
+        '
+      type: string
+    model:
+      description: 'The multimodal model that produced the reading.
+
+        '
+      type: string
+    selfie_url:
+      description: 'The selfie URL that was read.
+
+        '
+      type: string
+    summary:
+      description: 'The liveness and face-match analysis. This is the graded field.
+
+        '
+      type: string
+    verdict:
+      description: 'A short best-effort verdict label read from the analysis. The graded field is the summary.
+
+        '
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- KYC_BIOMETRIC_LIVENESS_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: selfie_url is a public URL to the selfie or liveness capture. document_url is the identity document.
+    Both URLs may instead be carried in the question.
+  param: selfie_url
+  property: length
+  value_num: 2000
+  operator: lte
+docs:
+  documentation: https://telegraph-vision.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

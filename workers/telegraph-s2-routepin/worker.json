@@ -1,0 +1,15 @@
+{
+ "worker": "telegraph-s2-routepin",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2026-11-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "worker.js",
+   "bytes": 94991,
+   "sha256": "468058f9a7235d70a5582d185854a616e4ecea0205b68321f3df2b949fb64d20"
+  }
+ ]
+}

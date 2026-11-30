@@ -1,0 +1,63 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/ec39373b4532a8b80dc8df93a97c04575e8ec13f/s2/zk-caption-epic.yaml
+version: '1'
+kind: miner
+id: 72803
+slug: zk-caption-epic
+protocol: generic
+name: Verified Published Image Captions
+description: Retrieve a published description for an exact public image in Wikimedia Commons, the NASA Image and
+  Video Library, or NASA EPIC natural/enhanced archives. Returns publisher text and provenance; no generated captions
+  or inferred scene details. Unsupported images abstain. EPIC captions are brief camera-origin statements with the
+  source observation time, not detailed alt text.
+base_url: https://telegraph-vision.margyn.workers.dev
+endpoints:
+- path: /caption-source
+  method: GET
+  description: Supply image_url or a complete question containing one HTTPS image URL. Commons File pages and exact
+    Commons originals/thumbnails, NASA archive assets, and exact EPIC natural/enhanced JPG/PNG/thumbnail URLs are
+    supported. Captions are fetched publisher text; unsupported inputs return status unverified.
+input_schema:
+  properties:
+    image_url:
+      maxLength: 4000
+      type: string
+    question:
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      type: string
+    caption:
+      type:
+      - string
+      - 'null'
+    media_url:
+      type:
+      - string
+      - 'null'
+    observed_at_source:
+      description: EPIC observation time exactly as supplied by the publisher.
+      type: string
+    sources:
+      items:
+        type: object
+      type: array
+    status:
+      enum:
+      - published_caption
+      - unverified
+      type: string
+    summary:
+      description: Published source text or explicit abstention.
+      type: string
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- IMAGE_CAPTIONING_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

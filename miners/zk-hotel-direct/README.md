@@ -1,0 +1,20 @@
+# ZK Hotel Scoped Full-Stay Offers
+
+Registration `7311552`, slug `zk-hotel-direct`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+
+## What it does
+
+Source-backed dated room offers for exact catalog properties, one room for two adults and no children. Ordinary Xotelo stays must be shorter than one calendar month. Beyond that limit, completed full-stay offers are supported conditionally by the mapped Kampaeng Ngam Superior room in THB and Off Beat Guesthouse twin room with shared bathroom in EUR. Every requested night must be covered by the same completed direct room offer. Serves HOTEL_AVAILABILITY. Mission fit: Consumer Automation (closest fit, the intent is not in a mission list).
+
+## How to run it
+
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-s2-hotel-live.margyn.workers.dev/availability?hotel=Hilton+Garden+Inn+New+York+Times+Square&check_in=2027-03-10&nights=2" 2. Expect a JSON answer; the endpoint and parameters are in the descriptor. 3. Through Telegraph the node routes HOTEL_AVAILABILITY questions to this miner (registration 7311552, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: Sparse source use; at most one new node request every ten seconds.
+
+## Evidence
+
+Registration 7311552 (zk-hotel-direct) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: HOTEL_AVAILABILITY: rank 17, score 0, epoch 68. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-hotel-direct.
+
+## Where the code is
+
+The Worker that serves this miner is `telegraph-s2-hotel-live`. Its bundled modules are in `../../workers/telegraph-s2-hotel-live/`.
+`descriptor.yaml` in this folder is the node's record of the miner. The descriptor file the node registered is https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/54011798f5d7552c5bd23992563e5c97048f6998/s2/zk-hotel-direct.yaml.

@@ -1,0 +1,35 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/8f354a3c3b6276af530517786af045746e484580/s2/zk-shiptariff.yaml
+version: '1'
+kind: miner
+id: 7310288
+slug: zk-shiptariff
+protocol: generic
+name: ZK La Poste Prepaid Shipping Tariffs
+description: 'Source-grounded 2026 La Poste retail prepaid-package price and indicative ETA. Metropolitan France
+  origins to metropolitan France or EU countries, up to 5 kg. Quotes the fully priced Boite M or L package, assuming
+  contents fit; not ordinary weight-based postage, cheapest-carrier comparison, or an account-specific booking quote.
+
+  '
+base_url: https://telegraph-s2-shiptariff.margyn.workers.dev
+endpoints:
+- path: /quote
+  method: GET
+  description: 'Quote a published La Poste prepaid retail package from metropolitan France. Required origin and
+    destination must end in the full English country name, e.g. Paris, France and Berlin, Germany. Only metropolitan
+    France origins and metropolitan France or EU destinations are supported. Requires 0 < weight_kg <= 5, at most
+    three decimal places. Boite M covers up to 3 kg; Boite L up to 5 kg. Caller must be able to fit the goods into
+    the stated prepaid package. ETA is an indicative calculation assuming handover today before collection cutoff;
+    customs, foreign holidays and disruption can add time. Tariff expires December 2026.
+
+    '
+signal_mapping:
+  label_field: rate
+  reason_field: summary
+supported_intents:
+- SHIP_RATE_ETA_GENERAL
+docs:
+  documentation: https://data.laposte.fr/datasets/tarifs-postaux-particuliers-2026
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

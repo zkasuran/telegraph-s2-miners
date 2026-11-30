@@ -1,0 +1,84 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/2044547931aa68cb1b7f71147655c46b3fc33fc9/s2/zk-event-final-g52.yaml
+version: '1'
+kind: miner
+id: 752052
+slug: zk-event-final-g52
+protocol: generic
+name: ZK Source-Verified Event Outcome
+description: 'Resolve supported public event propositions from fetched, attributed public records. The deployed
+  TradeWire worker includes eight cross-checked 2024/2025 Wimbledon and French Open singles finals and its earlier
+  verified archives. Preserve the complete question, edition, participants and conditions. Unknown events or unsupported
+  conditions return unresolved, never a fabricated NO. Serves EVENT_OUTCOME_RESOLUTION_GENERAL. No API key required.
+
+  '
+base_url: https://telegraph-trade.margyn.workers.dev
+endpoints:
+- path: /event-outcome
+  method: GET
+  description: 'Resolve the entire event proposition supplied in the event query parameter. Copy it verbatim, including
+    negation, year, participants and all conditions; do not replace it with a topic or a shortened search query.
+    The answer exposes outcome yes/no/unresolved and omits resolved_yes when unresolved.
+
+    '
+input_schema:
+  properties:
+    event:
+      description: The complete event or question to resolve, without paraphrasing.
+      type: string
+  required:
+  - event
+  type: object
+output_schema:
+  properties:
+    as_of:
+      type: string
+    confidence:
+      type: number
+    event:
+      type: string
+    outcome:
+      enum:
+      - 'yes'
+      - 'no'
+      - unresolved
+      type: string
+    resolved:
+      description: Whether the supplied proposition has a supported resolution.
+      type: boolean
+    resolved_at:
+      description: Supported settlement time only; an event date is not substituted.
+      type:
+      - string
+      - 'null'
+    resolved_yes:
+      description: True for YES, false for NO; omitted for unresolved propositions.
+      type: boolean
+    sources:
+      items:
+        type: string
+      type: array
+    summary:
+      type: string
+    winner:
+      description: The supported winner, or null when not established/applicable.
+      type:
+      - string
+      - 'null'
+  required:
+  - event
+  - outcome
+  - resolved
+  - sources
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: outcome
+  reason_field: summary
+supported_intents:
+- EVENT_OUTCOME_RESOLUTION_GENERAL
+docs:
+  documentation: https://telegraph-trade.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

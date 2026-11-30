@@ -1,0 +1,85 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/548f87db9b886fdaf823d5db63cdbd1f7d01d054/s2/zk-agentref.yaml
+version: '1'
+kind: miner
+id: 7312087
+slug: zk-agentref
+protocol: generic
+name: AgentRef Sourced Agent Behavior
+description: 'Keyless, deterministic documentation retrieval for autonomous AI agent behavior, tool selection, ReAct
+  loops, planning, memory, failure handling, termination and multi-agent collaboration. Answers use excerpts from
+  commit-pinned Hugging Face smolagents and Microsoft AutoGen documentation, with attribution and capture time.
+
+  '
+base_url: https://telegraph-s2-agentref.margyn.workers.dev
+endpoints:
+- path: /agent-task
+  method: GET
+  description: 'Answer an informational question about autonomous agent behavior by retrieving cited documentation
+    excerpts. Send the complete canonical task string unchanged. Status reports documentation lookup completion;
+    external actions are unsupported.
+
+    '
+input_schema:
+  additionalProperties: false
+  properties:
+    task:
+      maxLength: 8000
+      minLength: 1
+      type: string
+  required:
+  - task
+  type: object
+output_schema:
+  properties:
+    as_of:
+      type:
+      - string
+      - 'null'
+    brief:
+      maxLength: 80
+      type: string
+    result:
+      type: string
+    source:
+      items:
+        type: string
+      type: array
+    sources:
+      items:
+        type: string
+      type: array
+    status:
+      enum:
+      - completed
+      - partially_completed
+      - failed
+      type: string
+    steps:
+      type: array
+  required:
+  - result
+  - status
+  - steps
+  - sources
+  - brief
+  - source
+  - as_of
+  type: object
+signal_mapping:
+  label_field: result
+  reason_field: brief
+supported_intents:
+- AGENT_TASK_GENERAL
+limitations:
+- code: MAX_PARAM_SIZE
+  message: The task parameter must contain at most 8000 UTF-8 bytes.
+  param: task
+  property: size_bytes
+  value_bytes: 8000
+  operator: lte
+docs:
+  documentation: https://telegraph-s2-agentref.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

@@ -1,0 +1,67 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/e4004ef33acc7e5324af40b0357c98cee1ffd0ac/s2/zk-wxrecord.yaml
+version: '1'
+kind: miner
+id: 79448
+slug: zk-wxrecord
+protocol: generic
+name: SkyWire Original Recorded Weather
+description: Recorded station weather for an exact past date. Original NOAA daily observations and licensed national
+  daily sources, including SILO Australian station data only where per-value source code is zero. Interpolation
+  and missing observations are withheld. A source-labelled station observing date is not guaranteed to use local
+  midnight boundaries. No current forecast substitutes for a historical observation.
+base_url: https://telegraph-sky.margyn.workers.dev
+endpoints:
+- path: /forecast-verify
+  method: GET
+  description: Copy the canonical location and exact past date into these query parameters. Return the named station's
+    source-backed daily high and low in Celsius and rainfall in millimetres. Unavailable or conflicting observations
+    stay null.
+input_schema:
+  properties:
+    date:
+      format: date
+      pattern: ^\d{4}-\d{2}-\d{2}$
+      type: string
+    location:
+      maxLength: 256
+      minLength: 1
+      type: string
+  required:
+  - location
+  - date
+  type: object
+output_schema:
+  properties:
+    condition:
+      type:
+      - string
+      - 'null'
+    date:
+      format: date
+      type: string
+    location:
+      type: string
+    precipitation_mm:
+      type:
+      - number
+      - 'null'
+    summary:
+      type: string
+    temp_max_c:
+      type:
+      - number
+      - 'null'
+    temp_min_c:
+      type:
+      - number
+      - 'null'
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- WEATHER_FORECAST_VERIFY_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

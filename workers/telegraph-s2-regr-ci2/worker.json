@@ -1,0 +1,15 @@
+{
+ "worker": "telegraph-s2-regr-ci2",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2026-11-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "worker.js",
+   "bytes": 21774,
+   "sha256": "cdd443c5981a086d5bc1f5c0c4f2aa4aca1d7e306aa9111c7a518ca27cee9f3d"
+  }
+ ]
+}

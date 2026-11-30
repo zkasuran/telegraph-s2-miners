@@ -1,0 +1,45 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "attribution": "Event identities and final scores derived from English Wikipedia, CC BY-SA 4.0; attribution and revision links accompany each record. FA and Sky reports were consulted for factual corroboration; their prose and databases are not redistributed by this archive. No endorsement.",
+  "modified": "Selected structured outcome fields and corroboration links, not full articles.",
+  "built_at": "2026-11-10T01:26:26.323831+00:00",
+  "records": [
+    {
+      "title": "2021 FA Cup final",
+      "date": "2021-05-15",
+      "teams": [
+        "Chelsea",
+        "Leicester City"
+      ],
+      "scores": [
+        0,
+        1
+      ],
+      "winner": "Leicester City",
+      "source_revision": 1376835683,
+      "wiki_url": "https://en.wikipedia.org/w/index.php?oldid=1376835683",
+      "checked_against": "https://www.thefa.com/news/2021/may/15/chelsea-leicester-fa-cup-final-20210515",
+      "checked_at": "2026-11-10T01:26:26.323475+00:00",
+      "corroborating_body_sha256": "d35700f2a8d723fef3cf0c5132b8b11c174efcdb025e97386be5dcde40440b8b"
+    },
+    {
+      "title": "2024 FA Cup final",
+      "date": "2024-05-25",
+      "teams": [
+        "Manchester City",
+        "Manchester United"
+      ],
+      "scores": [
+        1,
+        2
+      ],
+      "winner": "Manchester United",
+      "source_revision": 1356335185,
+      "wiki_url": "https://en.wikipedia.org/w/index.php?oldid=1356335185",
+      "checked_against": "https://www.skysports.com/football/man-city-vs-man-utd/report/504674",
+      "checked_at": "2026-11-10T01:26:26.323814+00:00",
+      "corroborating_body_sha256": "21552ff8607208324f4e4b058cfec74ddc4baa3819d68187eea58e266c3f82a2"
+    }
+  ]
+}

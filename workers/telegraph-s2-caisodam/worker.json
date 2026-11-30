@@ -1,0 +1,15 @@
+{
+ "worker": "telegraph-s2-caisodam",
+ "entrypoint": "index.js",
+ "compatibility_date": "2026-11-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "index.js",
+   "bytes": 22432,
+   "sha256": "114a19bfa4dbf1a7ae852d61f84a81793b297c2f31e87e646f829b496943cbf2"
+  }
+ ]
+}

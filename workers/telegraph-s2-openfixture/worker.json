@@ -1,0 +1,15 @@
+{
+ "worker": "telegraph-s2-openfixture",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2026-11-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "worker.js",
+   "bytes": 17539,
+   "sha256": "4bc19e79cf6836edd063f7e0071273912efa397417982887563727d7d92abb13"
+  }
+ ]
+}

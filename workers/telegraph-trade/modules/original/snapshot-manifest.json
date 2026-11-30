@@ -1,0 +1,25 @@
+{
+  "commit": "023a4f68ab1b5d7edd45f03acb132f88a49db96a",
+  "source_url": "https://raw.githubusercontent.com/venelinkochev/bin-list-data/023a4f68ab1b5d7edd45f03acb132f88a49db96a/bin-list-data.csv",
+  "license": "CC-BY-4.0",
+  "records": 374788,
+  "dictionary_records": 33248,
+  "uncompressed_bytes": 2998304,
+  "compressed_bytes": 948752,
+  "source_sha256": "0583860988c7b15d2921025ee8afe89eaf4947fe31acde8ffccfc82691d13e35",
+  "encoding": "gzip of sorted little-endian uint32 BIN,uint32 dictionary-index pairs",
+  "retained_fields": [
+    "Brand",
+    "Type",
+    "Issuer",
+    "CountryName",
+    "isoCode2"
+  ],
+  "omitted_fields": [
+    "Category",
+    "IssuerPhone",
+    "IssuerUrl",
+    "isoCode3"
+  ],
+  "source_verified_at": "2026-11-02T16:46:00.714326+00:00"
+}

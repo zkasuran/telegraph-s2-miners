@@ -1,0 +1,20 @@
+# MetricWire Observed Particulate AQI
+
+Registration `730005`, slug `zk-aqi-observed`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+
+## What it does
+
+Source-backed US particulate AQI estimates from published rolling 24-hour Sensor.Community mass concentrations and NEA's observed 24-hour Singapore regional concentrations. Singapore point queries identify the nearest regional report, not a point measurement. The city query reports the five-region median. This is not an official regulatory AQI or EPA NowCast; gases are excluded. Serves AIR_QUALITY_INDEX. Mission fit: Resources and Agriculture (listed intent).
+
+## How to run it
+
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-metric.margyn.workers.dev/" 2. Expect a JSON answer; the endpoint and parameters are in the descriptor. 3. Through Telegraph the node routes AIR_QUALITY_INDEX questions to this miner (registration 730005, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
+
+## Evidence
+
+Registration 730005 (zk-aqi-observed) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: AIR_QUALITY_INDEX: rank 6, score 0, epoch 76. Checked on 2026-11-30: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-aqi-observed.
+
+## Where the code is
+
+The Worker that serves this miner is `telegraph-metric`. Its bundled modules are in `../../workers/telegraph-metric/`.
+`descriptor.yaml` in this folder is the node's record of the miner. The descriptor file the node registered is https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/7a18a7c821b322d311c5120d989fd1cd878872a0/s2/zk-aqi-observed.yaml.

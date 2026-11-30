@@ -1,0 +1,116 @@
+{
+ "worker": "telegraph-vessel",
+ "entrypoint": "logistics-entry.mjs",
+ "compatibility_date": "2025-06-01",
+ "compatibility_flags": [],
+ "schedules": [
+  {
+   "cron": "*/10 * * * *",
+   "created_on": "2026-11-24T07:41:51.479026Z",
+   "modified_on": "2026-11-24T07:41:51.479026Z"
+  }
+ ],
+ "bindings": [
+  {
+   "name": "LOGISTICS_DB",
+   "type": "d1"
+  }
+ ],
+ "modules": [
+  {
+   "name": "area-request.mjs",
+   "bytes": 5524,
+   "sha256": "90a9ba78620f35d2bd80ccb524067c9f91ea9d9a78ec481055b7447801a69957"
+  },
+  {
+   "name": "boolean-report.mjs",
+   "bytes": 7539,
+   "sha256": "3e071acfa0f725640a8c27b2221eccc08cc4775e28677663417f21abcb57b080"
+  },
+  {
+   "name": "breadth-report.mjs",
+   "bytes": 7051,
+   "sha256": "123e48cc82175782ebe0ce753bb5934f22785627898a4a5656195b42730dc848"
+  },
+  {
+   "name": "compound-report.mjs",
+   "bytes": 15436,
+   "sha256": "20962f4cc9e829c6839bf0adfbd8134f5f557d1d4d4c18dbf0b68db42fab8853"
+  },
+  {
+   "name": "coordinate-units.mjs",
+   "bytes": 4094,
+   "sha256": "225fb9f8f0c6cb6216d61dc6982d1d1d16e15e32447746e8b9389a93074f2925"
+  },
+  {
+   "name": "focused-summary.mjs",
+   "bytes": 2075,
+   "sha256": "374479c36a920a7d4d75ee6e3f50ef0b1fb597dc1777320495459068867499fc"
+  },
+  {
+   "name": "hull-report.mjs",
+   "bytes": 7181,
+   "sha256": "77a34f493f148da855cd17986e56e61afa89f993dc02ab0af46bb3c23cb8d177"
+  },
+  {
+   "name": "logistics-entry.mjs",
+   "bytes": 568,
+   "sha256": "538a4b359c48438defd0a850f426c1690d3c18d910244b6bffc8cf4e34424663"
+  },
+  {
+   "name": "logistics.mjs",
+   "bytes": 47094,
+   "sha256": "3bcc7003077fa31fdf4d1992987184627792a2ad082db9c794cabb019e372a88"
+  },
+  {
+   "name": "metadata-report.mjs",
+   "bytes": 5517,
+   "sha256": "d3dcbef844f0f934014a683ccbfa6018f52e1acd98f63955f45c9b35ddb0f239"
+  },
+  {
+   "name": "production-entry.mjs",
+   "bytes": 1212,
+   "sha256": "6c52ddb6ebc5faeee7d0a48e2aa5b9d4ba730e86d3de59a898aaa1eea99e41cf"
+  },
+  {
+   "name": "range-report.mjs",
+   "bytes": 4153,
+   "sha256": "3f41aeebd455557a12023ca7baebbb1dd1256288b4d8d1ee25619d0f26537596"
+  },
+  {
+   "name": "single-report.mjs",
+   "bytes": 3245,
+   "sha256": "1ef1dbbe3888a059c1277a5fbb6d808f5ec12667acb97a77ebc3d314c9f06646"
+  },
+  {
+   "name": "telemetry-report.mjs",
+   "bytes": 4961,
+   "sha256": "5a4ca8fbd7406a2ff26269d7d444b358375573b74e80aefe428dbdfd89369915"
+  },
+  {
+   "name": "temporal-metadata.mjs",
+   "bytes": 4601,
+   "sha256": "cfaad30dc322feb1bcff756692ed73adb9f25e2828314ee59d37be04bdcb3db1"
+  },
+  {
+   "name": "turn-rate-claim.mjs",
+   "bytes": 7312,
+   "sha256": "a7be7e48866207944a7b2fe9fcbdb0812c03ed6a91e41fc8b9e6230fd123a2c5"
+  },
+  {
+   "name": "vessel-core.mjs",
+   "bytes": 155250,
+   "sha256": "daf336d926d4d9241c6a0f8f7c88267ffbb81be6ba28a4cb80d25889479bd558"
+  },
+  {
+   "name": "vessel-entry.mjs",
+   "bytes": 7251,
+   "sha256": "fdddb576641e1832d87a8ccae72d0d2d4dd07f90094e8368a0bf36db1a42bbd9"
+  },
+  {
+   "name": "worker.js",
+   "bytes": 2561,
+   "sha256": "d0cda15ff276162f353957cc722e2c4aaa90d6675e79b342fbdd2f21190cd3c2"
+  }
+ ]
+}

@@ -1,0 +1,248 @@
+{
+  "en.wikipedia.org": {
+    "prefixes": [
+      "Special"
+    ],
+    "aliases": [
+      "Contributions",
+      "Contribs"
+    ]
+  },
+  "commons.wikimedia.org": {
+    "prefixes": [
+      "Special"
+    ],
+    "aliases": [
+      "Contributions",
+      "Contribs"
+    ]
+  },
+  "de.wikipedia.org": {
+    "prefixes": [
+      "Special",
+      "Spezial"
+    ],
+    "aliases": [
+      "Beiträge",
+      "Contributions",
+      "Contribs"
+    ]
+  },
+  "fr.wikipedia.org": {
+    "prefixes": [
+      "Special",
+      "Spécial"
+    ],
+    "aliases": [
+      "Contributions",
+      "Contribs"
+    ]
+  },
+  "es.wikipedia.org": {
+    "prefixes": [
+      "Special",
+      "Especial"
+    ],
+    "aliases": [
+      "Contribuciones",
+      "Contributions",
+      "Contribs"
+    ]
+  },
+  "it.wikipedia.org": {
+    "prefixes": [
+      "Special",
+      "Speciale"
+    ],
+    "aliases": [
+      "Contributi",
+      "ContributiUtente",
+      "Edit",
+      "Contributions",
+      "Contribs"
+    ]
+  },
+  "pt.wikipedia.org": {
+    "prefixes": [
+      "Special",
+      "Especial"
+    ],
+    "aliases": [
+      "Contribuições",
+      "Contributions",
+      "Contribs"
+    ]
+  },
+  "nl.wikipedia.org": {
+    "prefixes": [
+      "Special",
+      "Speciaal"
+    ],
+    "aliases": [
+      "Bijdragen",
+      "Contributions",
+      "Contribs"
+    ]
+  },
+  "www.wikidata.org": {
+    "prefixes": [
+      "Special"
+    ],
+    "aliases": [
+      "Contributions",
+      "Contribs"
+    ]
+  },
+  "meta.wikimedia.org": {
+    "prefixes": [
+      "Special"
+    ],
+    "aliases": [
+      "Contributions",
+      "Contribs"
+    ]
+  },
+  "species.wikimedia.org": {
+    "prefixes": [
+      "Special"
+    ],
+    "aliases": [
+      "Contributions",
+      "Contribs"
+    ]
+  },
+  "ru.wikipedia.org": {
+    "prefixes": [
+      "Special",
+      "Служебная"
+    ],
+    "aliases": [
+      "Вклад",
+      "Contributions",
+      "Contribs"
+    ]
+  },
+  "ja.wikipedia.org": {
+    "prefixes": [
+      "Special",
+      "特別"
+    ],
+    "aliases": [
+      "投稿記録",
+      "Contributions",
+      "Contribs"
+    ]
+  },
+  "pl.wikipedia.org": {
+    "prefixes": [
+      "Special",
+      "Specjalna"
+    ],
+    "aliases": [
+      "Wkład",
+      "Contributions",
+      "Contribs"
+    ]
+  },
+  "zh.wikipedia.org": {
+    "prefixes": [
+      "Special",
+      "特殊"
+    ],
+    "aliases": [
+      "Contributions",
+      "用户贡献",
+      "贡献",
+      "使用者贡献",
+      "使用者貢獻",
+      "用戶貢獻",
+      "Contribs"
+    ]
+  },
+  "sv.wikipedia.org": {
+    "prefixes": [
+      "Special"
+    ],
+    "aliases": [
+      "Bidrag",
+      "Contributions",
+      "Contribs"
+    ]
+  },
+  "en.wiktionary.org": {
+    "prefixes": [
+      "Special"
+    ],
+    "aliases": [
+      "Contributions",
+      "Contribs"
+    ]
+  },
+  "en.wikibooks.org": {
+    "prefixes": [
+      "Special"
+    ],
+    "aliases": [
+      "Contributions",
+      "Contribs"
+    ]
+  },
+  "en.wikisource.org": {
+    "prefixes": [
+      "Special"
+    ],
+    "aliases": [
+      "Contributions",
+      "Contribs"
+    ]
+  },
+  "en.wikiversity.org": {
+    "prefixes": [
+      "Special"
+    ],
+    "aliases": [
+      "Contributions",
+      "Contribs"
+    ]
+  },
+  "en.wikivoyage.org": {
+    "prefixes": [
+      "Special"
+    ],
+    "aliases": [
+      "Contributions",
+      "Contribs"
+    ]
+  },
+  "fr.wiktionary.org": {
+    "prefixes": [
+      "Special",
+      "Spécial"
+    ],
+    "aliases": [
+      "Contributions",
+      "Contribs"
+    ]
+  },
+  "de.wikisource.org": {
+    "prefixes": [
+      "Special",
+      "Spezial"
+    ],
+    "aliases": [
+      "Beiträge",
+      "Contributions",
+      "Contribs"
+    ]
+  },
+  "fr.wikibooks.org": {
+    "prefixes": [
+      "Special",
+      "Spécial"
+    ],
+    "aliases": [
+      "Contributions",
+      "Contribs"
+    ]
+  }
+}

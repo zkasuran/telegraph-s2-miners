@@ -1,0 +1,103 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/master/verifywire-validator-performance.yaml
+version: '1'
+kind: miner
+id: 7377
+slug: verifywire-validator-performance
+protocol: generic
+name: VerifyWire Validator Performance Verify
+description: 'Reads block-production health from a bounded window of recent blocks over public RPC. The execution
+  layer does not expose a beacon validator''s attestation record, so the miner reads what a node does expose: block
+  timestamps for liveness, gas used against gas limit for utilization, the base fee, plus the per-block fee recipient
+  as a proxy for who is proposing. It reports the average block interval against the chain''s target, the average
+  utilization, the base fee and how many distinct proposers produced the window. It counts a named address''s share
+  when one is given. The answer states plainly that the fee recipient is a proposer proxy, not a beacon pubkey.
+  Reads on Ethereum, Base, Arbitrum, Optimism and Polygon. Answers the VALIDATOR_PERFORMANCE_VERIFY intent. No API
+  key, nothing cached that can go stale.
+
+  '
+base_url: https://telegraph-verify.margyn.workers.dev
+endpoints:
+- path: /validator
+  method: GET
+  description: 'Read block-production health as query parameters (?chain=ethereum&blocks=16). An optional validator
+    address counts its share of the window. Also accepts a whole question in ?question= or ?query=.
+
+    '
+input_schema:
+  properties:
+    blocks:
+      description: Window size in blocks, defaults to 16, capped at 32.
+      type: string
+    chain:
+      description: Chain to read on, one of ethereum, base, arbitrum, optimism, polygon.
+      type: string
+    question:
+      description: 'The full natural-language question, verbatim, for example "Is Ethereum producing blocks on schedule
+        right now?". The miner reads the chain and any address from it, so passing the whole question works as well
+        as the fields.
+
+        '
+      type: string
+    validator:
+      description: Optional fee-recipient address whose share of the window to count.
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: ISO 8601 timestamp of the read.
+      type: string
+    avg_block_interval_s:
+      description: The measured average interval between blocks in the window.
+      type: number
+    avg_gas_utilization_percent:
+      description: Average gas used over gas limit across the window.
+      type: number
+    chain:
+      description: Chain the answer is for.
+      type: string
+    chain_id:
+      description: EVM chain id.
+      type: integer
+    confidence:
+      description: 0.95 for a direct block-window read.
+      type: number
+    distinct_proposers:
+      description: How many distinct fee recipients produced the window.
+      type: integer
+    head_block:
+      description: The latest block height sampled.
+      type: integer
+    on_schedule:
+      description: Whether the measured interval is within tolerance of the target.
+      type: boolean
+    summary:
+      description: One sentence with the verdict and the measured figures.
+      type: string
+    target_interval_s:
+      description: The chain's published target interval, for comparison only.
+      type: number
+    verified:
+      description: True when block production is on schedule.
+      type: boolean
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- VALIDATOR_PERFORMANCE_VERIFY_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: chain defaults to ethereum. blocks is the window size and defaults to 16, capped at 32. validator is
+    an optional fee-recipient address whose share of the window is counted.
+  param: validator
+  property: length
+  value_num: 80
+  operator: lte
+docs:
+  documentation: https://telegraph-verify.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

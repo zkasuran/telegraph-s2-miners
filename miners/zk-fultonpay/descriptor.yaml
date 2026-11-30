@@ -1,0 +1,65 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/c25140ecd82350da510107fb3069b8d3b67fd180/s2/zk-fultonpay.yaml
+version: '1'
+kind: miner
+id: 914731
+slug: zk-fultonpay
+protocol: generic
+name: FultonPay Public Invoice Verification
+description: 'Checks a real public Fulton County vendor invoice against the county''s official CC BY 4.0 payment
+  ledger. Confirms an exact invoice/vendor match only with one positive payment record marked Paid and consistent
+  invoice, disbursement and clearance dates. Unsupported private orders, pending or cancelled payments and ambiguous
+  invoice IDs remain unknown. Uses no language model or API key.
+
+  '
+base_url: https://telegraph-s2-fultonpay.margyn.workers.dev
+endpoints:
+- path: /verify
+  method: GET
+  description: 'Check a PUBLIC FULTON COUNTY vendor invoice and cleared-payment record. order_id is the exact vendor_invoice_no,
+    preserving punctuation and leading zeroes; merchant is the complete vendor_legal_name, with case and whitespace
+    normalized only. No access to Amazon, Shopify or other private orders. Missing evidence means verified is absent,
+    never false or a fabricated true.
+
+    '
+input_schema:
+  properties:
+    merchant:
+      maxLength: 256
+      minLength: 1
+      type: string
+    order_id:
+      maxLength: 256
+      minLength: 1
+      type: string
+  required:
+  - order_id
+  - merchant
+  type: object
+output_schema:
+  properties:
+    amount:
+      type: number
+    as_of:
+      type: string
+    currency:
+      type: string
+    order_id:
+      type: string
+    source:
+      type: string
+    status:
+      type: string
+    summary:
+      type: string
+    verified:
+      type: boolean
+  type: object
+signal_mapping:
+  label_field: verified
+  reason_field: summary
+supported_intents:
+- COMMERCE_PURCHASE_VERIFY_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

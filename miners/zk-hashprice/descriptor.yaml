@@ -1,0 +1,120 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/91525904fb4095433a2f4b28f07a6fb50af5fc24/s2/zk-hashprice.yaml
+version: '1'
+kind: miner
+id: 71083
+slug: zk-hashprice
+protocol: generic
+name: Bitcoin Block Hashprice
+description: Computes Bitcoin gross expected hashprice at an exact block height in sats per PH/s per day. Reads
+  keyless public block facts from mempool.space and verifies the block header, proof-of-work target and difficulty
+  before answering. Shows the reward, subsidy, fees and formula for audit; no historical USD exchange rate is assumed.
+base_url: https://telegraph-s2-hashprice.margyn.workers.dev
+endpoints:
+- path: /hashprice
+  method: GET
+  description: Calculate Bitcoin hashprice at exactly block_height using that block's own subsidy plus fees and
+    difficulty. Supply block_height in the query string, never in a path template. Returns hashprice_sats_per_ph_day
+    in sats per PH/s per day, hashrate_eh_s, auditable inputs and source time. Missing, unverified or out-of-range
+    data returns status unavailable with null numerical results.
+input_schema:
+  properties:
+    block_height:
+      description: Exact Bitcoin mainnet block height; required for a numerical answer.
+      maximum: 100000000
+      minimum: 0
+      type: integer
+  type: object
+output_schema:
+  properties:
+    as_of:
+      type:
+      - string
+      - 'null'
+    attribution:
+      type: string
+    block_hash:
+      type: string
+    block_height:
+      type:
+      - integer
+      - 'null'
+    block_reward_sats:
+      type: integer
+    block_time:
+      type: string
+    confidence:
+      type: number
+    diagnostic:
+      type: string
+    difficulty:
+      type: number
+    difficulty_bits:
+      type: integer
+    error:
+      type: object
+    fees_sats:
+      type: integer
+    fetched_at:
+      type: string
+    formula:
+      type: string
+    hashprice_sats_per_ph_day:
+      description: Gross expected sats per PH/s per day rounded to six decimals.
+      type:
+      - number
+      - 'null'
+    hashprice_usd_per_ph_day:
+      description: Unavailable without an independently fetched historical BTC/USD rate.
+      type:
+      - number
+      - 'null'
+    hashrate_eh_s:
+      description: Difficulty-implied network hashrate in EH/s with a 600-second block interval.
+      type:
+      - number
+      - 'null'
+    hashrate_formula:
+      type: string
+    methodology:
+      type: string
+    source:
+      type:
+      - string
+      - 'null'
+    status:
+      enum:
+      - ok
+      - unavailable
+      type: string
+    subsidy_sats:
+      type: integer
+    summary:
+      type: string
+    target_hex:
+      type: string
+    usd_unavailable_reason:
+      type: string
+    verification:
+      type: object
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- MINING_HASHPRICE_VERIFY_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: Bitcoin block_height must be an integer from 0 to 100000000; the exact block must exist and its result
+    must fit the intent range.
+  param: block_height
+  property: value
+  value_num: 100000000
+  operator: lte
+docs:
+  website: https://telegraph-s2-hashprice.margyn.workers.dev/health
+  documentation: https://docs.telegraphprotocol.com/miners/yaml-config
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

@@ -1,0 +1,78 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/master/tradewire-commerce-purchase-verify.yaml
+version: '1'
+kind: miner
+id: 7453
+slug: tradewire-commerce-purchase-verify
+protocol: generic
+name: TradeWire Commerce Purchase Verify
+description: 'Verify whether a described purchase or receipt is internally consistent and plausible. Send the purchase,
+  its line items, totals, tax, currency, date, merchant and payment method. The miner first checks the arithmetic
+  it can (line items multiply out, subtotal plus tax equals the total), then returns a clear verdict (verified,
+  discrepancy found, cannot verify or insufficient information) naming the decisive check. The verdict is produced
+  with MiniMax under a commercial plan held by the operator and grounded in the deterministic checks, so this miner
+  is not keyless. Serves the COMMERCE_PURCHASE_VERIFY intent.
+
+  '
+base_url: https://telegraph-trade.margyn.workers.dev
+endpoints:
+- path: /purchase-verify
+  method: GET
+  description: 'Verify one described purchase or receipt, as a query parameter (?question=...). Also accepts ?query=
+    or ?text=.
+
+    '
+input_schema:
+  properties:
+    query:
+      description: The purchase or receipt to verify.
+      type: string
+    question:
+      description: 'The full purchase or receipt to verify, verbatim, with its line items, subtotal, tax and total.
+        Passing the whole question works as well as passing the document on its own.
+
+        '
+      type: string
+    text:
+      description: The purchase or receipt text to verify.
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: Timestamp the answer was produced.
+      type: string
+    checks_passed:
+      description: The arithmetic relationships that reconciled.
+      type: array
+    confidence:
+      description: 0.95 for a grounded model verdict, lower when degraded to arithmetic only.
+      type: number
+    discrepancies:
+      description: The arithmetic relationships that did not reconcile.
+      type: array
+    summary:
+      description: The verdict followed by one or two sentences naming the checks and any discrepancy with the figures.
+      type: string
+    verdict:
+      description: The verdict, one of Verified, Discrepancy found, Cannot verify or Insufficient information.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- COMMERCE_PURCHASE_VERIFY_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: question is the purchase or receipt to verify, with its figures. A single document, not a batch.
+  param: question
+  property: length
+  value_num: 8000
+  operator: lte
+docs:
+  documentation: https://telegraph-trade.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

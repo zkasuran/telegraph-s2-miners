@@ -1,0 +1,15 @@
+{
+ "worker": "telegraph-s2-execroute",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2025-06-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "worker.js",
+   "bytes": 21423,
+   "sha256": "f18a040076e3ddac423346f21a8eeb4e446200226b3f9c21ce32269bf6eca4e2"
+  }
+ ]
+}

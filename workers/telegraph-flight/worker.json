@@ -1,0 +1,15 @@
+{
+ "worker": "telegraph-flight",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2025-06-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "worker.js",
+   "bytes": 32064,
+   "sha256": "5e6963502190ddd455def02219b601cd844522837ad8b4c7f914b56375dc2b92"
+  }
+ ]
+}

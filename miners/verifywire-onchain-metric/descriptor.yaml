@@ -1,0 +1,107 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/master/verifywire-onchain-metric.yaml
+version: '1'
+kind: miner
+id: 7375
+slug: verifywire-onchain-metric
+protocol: generic
+name: VerifyWire Onchain Metric Verify
+description: 'A specific value read from a blockchain node at a stated block height or latest, which is what marks
+  this intent apart from a plain lookup. Serves a raw contract view call, a storage slot, a token balance held by
+  an address, plus a transaction''s gas used with its first Transfer log amount, each anchored to the block it was
+  read at. Read over public RPC on Ethereum, Base, Arbitrum, Optimism and Polygon. Answers the ONCHAIN_METRIC_VERIFY
+  intent. No API key, nothing cached that can go stale.
+
+  '
+base_url: https://telegraph-verify.margyn.workers.dev
+endpoints:
+- path: /metric
+  method: GET
+  description: 'Read one metric at a block as query parameters (?chain=ethereum&to=0x..&data=0x..&block=latest).
+    Also accepts a whole question in ?question= or ?query=.
+
+    '
+input_schema:
+  properties:
+    block:
+      description: Block height or the word latest. Defaults to latest.
+      type: string
+    chain:
+      description: Chain to read on, one of ethereum, base, arbitrum, optimism, polygon.
+      type: string
+    data:
+      description: Calldata (0x...) for a view call.
+      type: string
+    hash:
+      description: Transaction hash for a gas-used and Transfer-log read.
+      type: string
+    holder:
+      description: Address whose token balance to read.
+      type: string
+    question:
+      description: 'The full natural-language question, verbatim, for example "At block 21000000 on Ethereum, how
+        much gas did tx 0xabc... use?". The miner reads the metric and the block anchor from it, so passing the
+        whole question works as well as the fields.
+
+        '
+      type: string
+    slot:
+      description: Storage slot for a storage read, with the contract in address.
+      type: string
+    to:
+      description: Contract address for a view call.
+      type: string
+    token:
+      description: Token address or symbol for a balance read.
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: ISO 8601 timestamp of the read.
+      type: string
+    block:
+      description: The block anchor the value was read at.
+      type: string
+    chain:
+      description: Chain the answer is for.
+      type: string
+    chain_id:
+      description: EVM chain id.
+      type: integer
+    confidence:
+      description: 0.97 to 0.98 for a direct on-chain read.
+      type: number
+    metric:
+      description: Which metric was read, one of view_call, storage, token_balance, gas_used.
+      type: string
+    summary:
+      description: One sentence naming the value and the block it was read at.
+      type: string
+    value:
+      description: The raw value read, when the metric is a call or a storage slot.
+      type: string
+    value_uint:
+      description: The value decoded as an unsigned integer, when it is a 32-byte word.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- ONCHAIN_METRIC_VERIFY_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: name a metric by its parameters. A view call needs to and data, a storage read needs address and slot,
+    a token balance needs token and holder, a transaction metric needs hash. block is a height or latest and defaults
+    to latest. chain defaults to ethereum.
+  param: to
+  property: length
+  value_num: 80
+  operator: lte
+docs:
+  documentation: https://telegraph-verify.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

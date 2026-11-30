@@ -1,0 +1,70 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/9f1e435445064f0263d6068ec34caaf488e63420/s2/zk-reserve-por.yaml
+version: '1'
+kind: miner
+id: 770379
+slug: zk-reserve-por
+protocol: generic
+name: VerifyWire Pinned Reserve Attestation
+description: 'Reads the Chainlink WBTC Proof of Reserves feed in BTC, or native coin held by a known wrapped-native
+  contract. Answers attested_reserve in micro-units with an explicit pinned block, feed round and source. Cross-checks
+  available independent RPC providers. Unsupported assets fail explicitly; supply, TVL and circulation are never
+  substituted for reserves.
+
+  '
+base_url: https://telegraph-verify.margyn.workers.dev
+endpoints:
+- path: /reserve
+  method: GET
+  description: 'Attest reserves for the named asset. WBTC uses Chainlink BTC custody PoR; wrapped-native tokens
+    use their contract''s native balance. Returns the reserve in micro-units, block, source and round. Optional
+    chain defaults to Ethereum.
+
+    '
+input_schema:
+  properties:
+    asset:
+      description: WBTC, Wrapped Bitcoin, WETH or a token contract address. WBTC PoR is Ethereum only.
+      maxLength: 256
+      minLength: 1
+      type: string
+    block:
+      description: Optional block height; defaults to latest, then pins the read to a concrete height.
+      pattern: ^(latest|0x[0-9a-fA-F]+|[0-9]+)$
+      type: string
+    chain:
+      enum:
+      - ethereum
+      - base
+      - arbitrum
+      - optimism
+      - polygon
+      type: string
+  required:
+  - asset
+  type: object
+output_schema:
+  properties:
+    asset:
+      type: string
+    attested_reserve:
+      description: Reserve in micro-units of the underlying asset, truncated toward zero.
+      type: integer
+    block:
+      type: string
+    source:
+      type: string
+    summary:
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: source
+supported_intents:
+- ASSET_RESERVE_ATTESTATION_GENERAL
+docs:
+  documentation: https://docs.chain.link/data-feeds/smartdata/addresses
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

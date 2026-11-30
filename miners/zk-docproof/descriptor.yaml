@@ -1,0 +1,79 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/280556f6de25d63884c57bdad18dec1bccf1d43f/s2/zk-docproof.yaml
+version: '1'
+kind: miner
+id: 74351
+slug: zk-docproof
+protocol: generic
+name: FactWire Public Document Provenance
+description: 'Source-backed public document checks without generated facts or labels. For an official RFC plain-text
+  URL, fetches RFC Editor bytes and compares header identity and title to IETF Datatracker metadata; Likely authentic
+  describes only that referenced public version. DOI, PLOS, and Federal Register references produce corroborated
+  metadata context, not an invented file-authenticity claim. Private documents, unsupported links, source failures,
+  and reference hash mismatches remain Inconclusive. An unknown authentic boolean is omitted.
+
+  '
+base_url: https://telegraph-fact.margyn.workers.dev
+endpoints:
+- path: /document-authenticity
+  method: GET
+  description: 'Send canonical document verbatim. Accepts official HTTPS RFC txt links, DOI or PLOS links, supported
+    Federal Register references, source-linked metadata sentences, JSON metadata claims, or RFC JSON {url, sha256}.
+    Fetches public sources only. Inconclusive is not false; authentic is absent when document-byte authenticity
+    has not been established. No uploaded private file, physical seal, signature or authorship assessment.
+
+    '
+input_schema:
+  properties:
+    document:
+      maxLength: 8000
+      type: string
+  required:
+  - document
+  type: object
+output_schema:
+  properties:
+    as_of:
+      type: string
+    authentic:
+      description: Present only for a source-supported referenced public version. Missing means unknown, not false.
+      type: boolean
+    document:
+      type: string
+    evidence:
+      items:
+        type: object
+      type: array
+    summary:
+      type: string
+    verdict:
+      enum:
+      - Authentic
+      - Likely authentic
+      - Likely forged
+      - Forged
+      - Inconclusive
+      type: string
+  required:
+  - document
+  - verdict
+  - summary
+  - evidence
+  type: object
+signal_mapping:
+  label_field: verdict
+  reason_field: summary
+supported_intents:
+- DOCUMENT_AUTHENTICITY_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: One public document reference or supported metadata claim, at most 8000 characters.
+  param: document
+  property: length
+  value_num: 8000
+  operator: lte
+docs:
+  documentation: https://telegraph-fact.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

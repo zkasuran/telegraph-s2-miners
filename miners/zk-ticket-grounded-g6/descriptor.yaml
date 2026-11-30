@@ -1,0 +1,72 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/28afd55de362ebf2837071c8c0d8ccad9ff45686/s2/zk-ticket-grounded-g6.yaml
+version: '1'
+kind: miner
+id: 77946
+slug: zk-ticket-grounded-g6
+protocol: generic
+name: Source-only curl Ticket Resolution
+description: 'Finds verbatim published guidance for 24 reviewed curl/libcurl FAQ headings. Generic headings need
+  a curl: product prefix. Short option letter case is significant. Unmatched tickets return resolved=false with
+  an empty resolution, steps and sources: no verified fix was found in this documentation snapshot. Found guidance
+  does not verify that a customer applied it or recovered. Does not resolve arbitrary billing, account or non-curl
+  tickets. This new descriptor is for the reviewed sixth-pass candidate and requires coordinator deployment before
+  registration.
+
+  '
+base_url: https://telegraph-assist.margyn.workers.dev
+endpoints:
+- path: /ticket-resolution
+  method: GET
+  description: 'Find a documented fix for one exact published curl/libcurl FAQ heading. Send ticket verbatim. Generic
+    headings require curl: context. Preserve short option case. At most 8000 Unicode characters. Unmatched tickets
+    receive a canonical source-coverage abstention without model generation.
+
+    '
+input_schema:
+  properties:
+    ticket:
+      maxLength: 8000
+      minLength: 1
+      type: string
+  required:
+  - ticket
+  type: object
+output_schema:
+  properties:
+    brief:
+      maxLength: 80
+      type: string
+    customer_recovery_verified:
+      type: boolean
+    license_notice:
+      type: string
+    resolution:
+      type: string
+    resolved:
+      type: boolean
+    sources:
+      items:
+        type: string
+      type: array
+    steps:
+      items:
+        type: string
+      type: array
+  required:
+  - resolved
+  - resolution
+  - steps
+  - sources
+  - brief
+  type: object
+signal_mapping:
+  label_field: resolution
+  reason_field: resolution
+supported_intents:
+- CUSTOMER_TICKET_RESOLUTION_GENERAL
+docs:
+  documentation: https://curl.se/docs/faq.html
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

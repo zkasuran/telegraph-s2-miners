@@ -1,0 +1,68 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/a15a9add72a07388fcc2494d10f0b5898208fee7/s2/zk-wash-evidence.yaml
+version: '1'
+kind: miner
+id: 73181
+slug: zk-wash-evidence
+protocol: generic
+name: ZK Wash Trading Evidence
+description: 'Bounded ERC-20 Transfer-log evidence on public EVM RPCs. Accepts the canonical subject verbatim, discloses
+  actual block range and sampling, and reports reciprocal transfers, self-transfers and sender concentration. Transfer
+  evidence alone cannot establish trades or common beneficial ownership: verdict is inconclusive and wash_volume_pct
+  is null (not measured).
+
+  '
+base_url: https://telegraph-verify.margyn.workers.dev
+endpoints:
+- path: /washtrade
+  method: GET
+  description: 'Accept the whole canonical subject in subject. Supports an ERC-20 token address or known token symbol
+    on Ethereum, Base, Arbitrum, Optimism or Polygon. Generic addresses are scanned only as potential token contracts;
+    the endpoint does not establish wallet ownership or NFT wash trading. Returns 422 for an unresolved subject
+    and 502 for unavailable RPC evidence.
+
+    '
+input_schema:
+  properties:
+    blocks:
+      type: string
+    chain:
+      enum:
+      - ethereum
+      - base
+      - arbitrum
+      - optimism
+      - polygon
+      type: string
+    subject:
+      type: string
+  required:
+  - subject
+  type: object
+output_schema:
+  properties:
+    coverage:
+      type: object
+    signals:
+      type: array
+    subject:
+      type: string
+    summary:
+      type: string
+    verdict:
+      enum:
+      - inconclusive
+      type: string
+    wash_volume_pct:
+      type:
+      - number
+      - 'null'
+  type: object
+signal_mapping:
+  label_field: verdict
+  reason_field: summary
+supported_intents:
+- WASH_TRADING_DETECTION_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

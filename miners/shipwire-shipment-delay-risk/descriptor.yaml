@@ -1,0 +1,77 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/master/shipwire-shipment-delay-risk.yaml
+version: '1'
+kind: miner
+id: 7604
+slug: shipwire-shipment-delay-risk
+protocol: generic
+name: ShipWire Shipment Delay Risk
+description: 'Delay-risk assessment for a described shipment, answered by a language model at request time. Send
+  the lane, the carrier, the promised window and any conditions such as weather, port congestion or a customs hold
+  and the miner returns a clear verdict (low risk, elevated risk, high risk or insufficient information) with one
+  or two sentences naming the factors that drive it. This is judgement over the facts in the request, not a live
+  carrier feed, so no proprietary tracking or rate API is used. The answer is produced with MiniMax under a commercial
+  plan held by the operator, so this miner is not keyless. Serves the SHIPMENT_DELAY_RISK intent.
+
+  '
+base_url: https://telegraph-ship.margyn.workers.dev
+endpoints:
+- path: /shipment-delay-risk
+  method: GET
+  description: 'Delay risk for one described shipment, the shipment or question as a query parameter (?question=...).
+    Also accepts ?query=, ?text=, ?shipment= or ?scenario=.
+
+    '
+input_schema:
+  properties:
+    query:
+      description: The subject to assess, if sent on its own rather than inside a question.
+      type: string
+    question:
+      description: The full natural-language question, verbatim. The miner reads the subject from it, so passing
+        the whole question works as well as passing the subject on its own.
+      type: string
+    scenario:
+      description: A described logistics scenario to assess for delay risk.
+      type: string
+    shipment:
+      description: A described shipment to assess for delay risk.
+      type: string
+    text:
+      description: The subject text to assess.
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: Timestamp the answer was produced.
+      type: string
+    confidence:
+      description: 0.96 for a direct model answer, lower when the answer is degraded.
+      type: number
+    summary:
+      description: 'The answer the node grades: the verdict or figure followed by one or two sentences of reasoning.'
+      type: string
+    verdict:
+      description: The verdict, one of low risk, elevated risk, high risk or insufficient information.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- SHIPMENT_DELAY_RISK_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: question is the shipment and the conditions to assess. Passing the whole question verbatim works too.
+    A single passage, not a batch.
+  param: question
+  property: length
+  value_num: 8000
+  operator: lte
+docs:
+  documentation: https://telegraph-ship.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

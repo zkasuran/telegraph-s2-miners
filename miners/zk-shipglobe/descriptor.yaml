@@ -1,0 +1,39 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/477feb8c8451239ab36f40909c6f0bacb87a5c30/s2/zk-shipglobe.yaml
+version: '1'
+kind: miner
+id: 7310800
+slug: zk-shipglobe
+protocol: generic
+name: ZK Source-Verified Expanded Prepaid Shipping Atlas
+description: Published licensed 2026 La Poste/Chronopost prepaid tariffs from metropolitan France to domestic/EU,
+  UK, Canada, Japan, Australia, Switzerland, Norway, Singapore, China, Brazil, South Korea, Iceland, Hong Kong,
+  Thailand, Vietnam and eight OM1 territories. Also the Guadeloupe/Martinique to metropolitan France 7-kg return
+  package. Conditional source-window ETA; contents must fit; no live booking or serviceability guarantee. United
+  States and other origins are not priced.
+base_url: https://telegraph-s2-shiptariff.margyn.workers.dev
+endpoints:
+- path: /quote
+  method: GET
+  description: 'Preserve origin, destination and numeric weight_kg verbatim. Metropolitan France departures: Colissimo
+    M/L up to 5 kg domestic, Chrono 13 boxes above 5 through 12 kg; UE M/L up to 5 kg; Monde L/XL up to 5/7 kg for
+    UK, Canada, Japan, Australia, Switzerland, Norway, Singapore, China, Brazil, South Korea, Iceland, Hong Kong,
+    Thailand and Vietnam; OM1 up to 7 kg for Guadeloupe, Martinique, Guyane/French Guiana, Réunion, Mayotte, Saint-Pierre-et-Miquelon,
+    Saint-Martin and Saint-Barthélemy. Guadeloupe/Martinique departures only to metropolitan France, up to 7 kg.
+    Positive finite numeric kilograms; do not round across package capacities. Exact bare Paris/Lyon use disclosed
+    French-service defaults; preserve supplied countries and postcodes. Only status quoted is a quote. Unsupported/conflicting
+    lanes or weights return HTTP 200 status unquoted with actionable errors and no rate. Malformed inputs HTTP 400;
+    expired tariff/calendar HTTP 503. Rates exclude destination duties/taxes and optional services; goods must fit;
+    destination availability/customs must be checked before purchase. Generic 3–8-day Monde window is not a destination-specific
+    promise. Conditional ETA assumes handover on the disclosed next dispatch date before cutoff; source calendars
+    end in 2026. Map calendar_transit_days to canonical transit_days.'
+signal_mapping:
+  label_field: rate
+  reason_field: summary
+supported_intents:
+- SHIP_RATE_ETA_GENERAL
+docs:
+  documentation: https://data.laposte.fr/datasets/tarifs-postaux-particuliers-2026
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

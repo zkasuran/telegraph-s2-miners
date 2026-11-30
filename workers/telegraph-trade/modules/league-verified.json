@@ -1,0 +1,923 @@
+{
+  "license": "ODbL-1.0",
+  "score_source_license": "CC0-1.0",
+  "license_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+  "aliases": {
+    "Eintracht Frankfurt": [
+      "Eintracht Frankfurt",
+      "Frankfurt"
+    ],
+    "FC Bayern München": [
+      "Bayern",
+      "Bayern Munich",
+      "FC Bayern Munich",
+      "FC Bayern München"
+    ],
+    "FC Augsburg": [
+      "Augsburg",
+      "FC Augsburg"
+    ],
+    "SC Freiburg": [
+      "Freiburg",
+      "SC Freiburg"
+    ],
+    "VfL Bochum 1848": [
+      "Bochum",
+      "VfL Bochum",
+      "VfL Bochum 1848"
+    ],
+    "1. FSV Mainz 05": [
+      "1. FSV Mainz 05",
+      "Mainz"
+    ],
+    "VfL Wolfsburg": [
+      "VfL Wolfsburg",
+      "Wolfsburg"
+    ],
+    "SV Werder Bremen": [
+      "Bremen",
+      "SV Werder Bremen"
+    ],
+    "Borussia Mönchengladbach": [
+      "Borussia Mönchengladbach",
+      "Gladbach"
+    ],
+    "TSG 1899 Hoffenheim": [
+      "Hoffenheim",
+      "TSG 1899 Hoffenheim",
+      "TSG Hoffenheim"
+    ],
+    "1. FC Union Berlin": [
+      "1. FC Union Berlin",
+      "Union Berlin"
+    ],
+    "Hertha BSC": [
+      "Hertha",
+      "Hertha BSC"
+    ],
+    "Borussia Dortmund": [
+      "Borussia Dortmund",
+      "Dortmund"
+    ],
+    "Bayer 04 Leverkusen": [
+      "Bayer 04 Leverkusen",
+      "Leverkusen"
+    ],
+    "VfB Stuttgart": [
+      "Stuttgart",
+      "VfB Stuttgart"
+    ],
+    "RB Leipzig": [
+      "Leipzig",
+      "RB Leipzig"
+    ],
+    "1. FC Köln": [
+      "1. FC Köln",
+      "Köln"
+    ],
+    "FC Schalke 04": [
+      "FC Schalke 04",
+      "S04"
+    ],
+    "1. FC Kaiserslautern": [
+      "1. FC Kaiserslautern",
+      "Kaiserslautern"
+    ],
+    "Hannover 96": [
+      "Hannover",
+      "Hannover 96"
+    ],
+    "SpVgg Greuther Fürth": [
+      "Fürth",
+      "SpVgg Greuther Fürth"
+    ],
+    "Holstein Kiel": [
+      "Holstein Kiel",
+      "Kiel"
+    ],
+    "FC St. Pauli": [
+      "FC St. Pauli",
+      "St. Pauli"
+    ],
+    "1. FC Nürnberg": [
+      "1. FC Nürnberg",
+      "Nürnberg"
+    ],
+    "SV Sandhausen": [
+      "SV Sandhausen",
+      "Sandhausen"
+    ],
+    "Arminia Bielefeld": [
+      "Arminia Bielefeld",
+      "Bielefeld",
+      "DSC Arminia Bielefeld"
+    ],
+    "Jahn Regensburg": [
+      "Jahn Regensburg",
+      "Regensburg"
+    ],
+    "SV Darmstadt 98": [
+      "Darmstadt",
+      "SV Darmstadt 98"
+    ],
+    "1. FC Magdeburg": [
+      "1. FC Magdeburg",
+      "Magdeburg"
+    ],
+    "Fortuna Düsseldorf": [
+      "Düsseldorf",
+      "Fortuna Düsseldorf"
+    ],
+    "Hansa Rostock": [
+      "Hansa Rostock",
+      "Rostock"
+    ],
+    "1. FC Heidenheim 1846": [
+      "1. FC Heidenheim 1846",
+      "Heidenheim"
+    ],
+    "Eintracht Braunschweig": [
+      "Braunschweig",
+      "Eintracht Braunschweig"
+    ],
+    "Hamburger SV": [
+      "HSV",
+      "Hamburger SV"
+    ],
+    "SC Paderborn 07": [
+      "Paderborn",
+      "SC Paderborn 07"
+    ],
+    "Karlsruher SC": [
+      "Karlsruhe",
+      "Karlsruher SC"
+    ],
+    "SV 07 Elversberg": [
+      "Elversberg",
+      "SV 07 Elversberg"
+    ],
+    "VfL Osnabrück": [
+      "Osnabrück",
+      "VfL Osnabrück"
+    ],
+    "SV Wehen Wiesbaden": [
+      "SV Wehen Wiesbaden",
+      "Wiesbaden"
+    ],
+    "FC St. Pauli 1910": [
+      "FC St. Pauli",
+      "FC St. Pauli 1910",
+      "St. Pauli"
+    ],
+    "Preußen Münster": [
+      "Münster",
+      "Preußen Münster"
+    ],
+    "SSV Ulm 1846": [
+      "SSV Ulm 1846"
+    ],
+    "VfL Bochum": [
+      "Bochum",
+      "VfL Bochum"
+    ],
+    "Dynamo Dresden": [
+      "Dresden",
+      "Dynamo Dresden"
+    ]
+  },
+  "built_at": "2026-11-03T07:39:44.414121+00:00",
+  "records": [
+    {
+      "season": "2022-23",
+      "division": 1,
+      "winner": "FC Bayern München",
+      "winner_points": 71,
+      "participants": [
+        "FC Bayern München",
+        "Borussia Dortmund",
+        "RB Leipzig",
+        "1. FC Union Berlin",
+        "SC Freiburg",
+        "Bayer 04 Leverkusen",
+        "Eintracht Frankfurt",
+        "VfL Wolfsburg",
+        "1. FSV Mainz 05",
+        "Borussia Mönchengladbach",
+        "1. FC Köln",
+        "TSG 1899 Hoffenheim",
+        "SV Werder Bremen",
+        "VfL Bochum 1848",
+        "FC Augsburg",
+        "VfB Stuttgart",
+        "FC Schalke 04",
+        "Hertha BSC"
+      ],
+      "standings": {
+        "Eintracht Frankfurt": {
+          "points": 50,
+          "matches": 34,
+          "goals_for": 58,
+          "goals_against": 52
+        },
+        "FC Bayern München": {
+          "points": 71,
+          "matches": 34,
+          "goals_for": 92,
+          "goals_against": 38
+        },
+        "FC Augsburg": {
+          "points": 34,
+          "matches": 34,
+          "goals_for": 42,
+          "goals_against": 63
+        },
+        "SC Freiburg": {
+          "points": 59,
+          "matches": 34,
+          "goals_for": 51,
+          "goals_against": 44
+        },
+        "VfL Bochum 1848": {
+          "points": 35,
+          "matches": 34,
+          "goals_for": 40,
+          "goals_against": 72
+        },
+        "1. FSV Mainz 05": {
+          "points": 46,
+          "matches": 34,
+          "goals_for": 54,
+          "goals_against": 55
+        },
+        "VfL Wolfsburg": {
+          "points": 49,
+          "matches": 34,
+          "goals_for": 57,
+          "goals_against": 48
+        },
+        "SV Werder Bremen": {
+          "points": 36,
+          "matches": 34,
+          "goals_for": 51,
+          "goals_against": 64
+        },
+        "Borussia Mönchengladbach": {
+          "points": 43,
+          "matches": 34,
+          "goals_for": 52,
+          "goals_against": 55
+        },
+        "TSG 1899 Hoffenheim": {
+          "points": 36,
+          "matches": 34,
+          "goals_for": 48,
+          "goals_against": 57
+        },
+        "1. FC Union Berlin": {
+          "points": 62,
+          "matches": 34,
+          "goals_for": 51,
+          "goals_against": 38
+        },
+        "Hertha BSC": {
+          "points": 29,
+          "matches": 34,
+          "goals_for": 42,
+          "goals_against": 69
+        },
+        "Borussia Dortmund": {
+          "points": 71,
+          "matches": 34,
+          "goals_for": 83,
+          "goals_against": 44
+        },
+        "Bayer 04 Leverkusen": {
+          "points": 50,
+          "matches": 34,
+          "goals_for": 57,
+          "goals_against": 49
+        },
+        "VfB Stuttgart": {
+          "points": 33,
+          "matches": 34,
+          "goals_for": 45,
+          "goals_against": 57
+        },
+        "RB Leipzig": {
+          "points": 66,
+          "matches": 34,
+          "goals_for": 64,
+          "goals_against": 41
+        },
+        "1. FC Köln": {
+          "points": 42,
+          "matches": 34,
+          "goals_for": 49,
+          "goals_against": 54
+        },
+        "FC Schalke 04": {
+          "points": 31,
+          "matches": 34,
+          "goals_for": 35,
+          "goals_against": 71
+        }
+      },
+      "completed_matches": 306,
+      "last_match_date": "2023-05-27",
+      "sources": [
+        "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2022-23/de.1.json",
+        "https://api.openligadb.de/getbltable/bl1/2022"
+      ],
+      "checked_at": "2026-11-03T07:39:38.166331+00:00"
+    },
+    {
+      "season": "2022-23",
+      "division": 2,
+      "winner": "1. FC Heidenheim 1846",
+      "winner_points": 67,
+      "participants": [
+        "1. FC Heidenheim 1846",
+        "SV Darmstadt 98",
+        "Hamburger SV",
+        "Fortuna Düsseldorf",
+        "FC St. Pauli",
+        "SC Paderborn 07",
+        "Karlsruher SC",
+        "Holstein Kiel",
+        "1. FC Kaiserslautern",
+        "Hannover 96",
+        "1. FC Magdeburg",
+        "SpVgg Greuther Fürth",
+        "Hansa Rostock",
+        "1. FC Nürnberg",
+        "Eintracht Braunschweig",
+        "Arminia Bielefeld",
+        "Jahn Regensburg",
+        "SV Sandhausen"
+      ],
+      "standings": {
+        "1. FC Kaiserslautern": {
+          "points": 45,
+          "matches": 34,
+          "goals_for": 47,
+          "goals_against": 48
+        },
+        "Hannover 96": {
+          "points": 44,
+          "matches": 34,
+          "goals_for": 50,
+          "goals_against": 55
+        },
+        "SpVgg Greuther Fürth": {
+          "points": 41,
+          "matches": 34,
+          "goals_for": 47,
+          "goals_against": 50
+        },
+        "Holstein Kiel": {
+          "points": 46,
+          "matches": 34,
+          "goals_for": 58,
+          "goals_against": 61
+        },
+        "FC St. Pauli": {
+          "points": 58,
+          "matches": 34,
+          "goals_for": 55,
+          "goals_against": 39
+        },
+        "1. FC Nürnberg": {
+          "points": 39,
+          "matches": 34,
+          "goals_for": 32,
+          "goals_against": 49
+        },
+        "SV Sandhausen": {
+          "points": 28,
+          "matches": 34,
+          "goals_for": 35,
+          "goals_against": 63
+        },
+        "Arminia Bielefeld": {
+          "points": 34,
+          "matches": 34,
+          "goals_for": 50,
+          "goals_against": 62
+        },
+        "Jahn Regensburg": {
+          "points": 31,
+          "matches": 34,
+          "goals_for": 34,
+          "goals_against": 58
+        },
+        "SV Darmstadt 98": {
+          "points": 67,
+          "matches": 34,
+          "goals_for": 50,
+          "goals_against": 33
+        },
+        "1. FC Magdeburg": {
+          "points": 43,
+          "matches": 34,
+          "goals_for": 48,
+          "goals_against": 55
+        },
+        "Fortuna Düsseldorf": {
+          "points": 58,
+          "matches": 34,
+          "goals_for": 60,
+          "goals_against": 43
+        },
+        "Hansa Rostock": {
+          "points": 41,
+          "matches": 34,
+          "goals_for": 32,
+          "goals_against": 48
+        },
+        "1. FC Heidenheim 1846": {
+          "points": 67,
+          "matches": 34,
+          "goals_for": 67,
+          "goals_against": 36
+        },
+        "Eintracht Braunschweig": {
+          "points": 36,
+          "matches": 34,
+          "goals_for": 42,
+          "goals_against": 59
+        },
+        "Hamburger SV": {
+          "points": 66,
+          "matches": 34,
+          "goals_for": 70,
+          "goals_against": 45
+        },
+        "SC Paderborn 07": {
+          "points": 55,
+          "matches": 34,
+          "goals_for": 68,
+          "goals_against": 44
+        },
+        "Karlsruher SC": {
+          "points": 46,
+          "matches": 34,
+          "goals_for": 56,
+          "goals_against": 53
+        }
+      },
+      "completed_matches": 306,
+      "last_match_date": "2023-05-28",
+      "sources": [
+        "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2022-23/de.2.json",
+        "https://api.openligadb.de/getbltable/bl2/2022"
+      ],
+      "checked_at": "2026-11-03T07:39:39.459876+00:00"
+    },
+    {
+      "season": "2023-24",
+      "division": 1,
+      "winner": "Bayer 04 Leverkusen",
+      "winner_points": 90,
+      "participants": [
+        "Bayer 04 Leverkusen",
+        "VfB Stuttgart",
+        "FC Bayern München",
+        "RB Leipzig",
+        "Borussia Dortmund",
+        "Eintracht Frankfurt",
+        "TSG 1899 Hoffenheim",
+        "1. FC Heidenheim 1846",
+        "SV Werder Bremen",
+        "SC Freiburg",
+        "FC Augsburg",
+        "VfL Wolfsburg",
+        "1. FSV Mainz 05",
+        "Borussia Mönchengladbach",
+        "1. FC Union Berlin",
+        "VfL Bochum 1848",
+        "1. FC Köln",
+        "SV Darmstadt 98"
+      ],
+      "standings": {
+        "SV Werder Bremen": {
+          "points": 42,
+          "matches": 34,
+          "goals_for": 48,
+          "goals_against": 54
+        },
+        "FC Bayern München": {
+          "points": 72,
+          "matches": 34,
+          "goals_for": 94,
+          "goals_against": 45
+        },
+        "Bayer 04 Leverkusen": {
+          "points": 90,
+          "matches": 34,
+          "goals_for": 89,
+          "goals_against": 24
+        },
+        "RB Leipzig": {
+          "points": 65,
+          "matches": 34,
+          "goals_for": 77,
+          "goals_against": 39
+        },
+        "VfL Wolfsburg": {
+          "points": 37,
+          "matches": 34,
+          "goals_for": 41,
+          "goals_against": 56
+        },
+        "1. FC Heidenheim 1846": {
+          "points": 42,
+          "matches": 34,
+          "goals_for": 50,
+          "goals_against": 55
+        },
+        "TSG 1899 Hoffenheim": {
+          "points": 46,
+          "matches": 34,
+          "goals_for": 66,
+          "goals_against": 66
+        },
+        "SC Freiburg": {
+          "points": 42,
+          "matches": 34,
+          "goals_for": 45,
+          "goals_against": 58
+        },
+        "FC Augsburg": {
+          "points": 39,
+          "matches": 34,
+          "goals_for": 50,
+          "goals_against": 60
+        },
+        "Borussia Mönchengladbach": {
+          "points": 34,
+          "matches": 34,
+          "goals_for": 56,
+          "goals_against": 67
+        },
+        "VfB Stuttgart": {
+          "points": 73,
+          "matches": 34,
+          "goals_for": 78,
+          "goals_against": 39
+        },
+        "VfL Bochum 1848": {
+          "points": 33,
+          "matches": 34,
+          "goals_for": 42,
+          "goals_against": 74
+        },
+        "Borussia Dortmund": {
+          "points": 63,
+          "matches": 34,
+          "goals_for": 68,
+          "goals_against": 43
+        },
+        "1. FC Köln": {
+          "points": 27,
+          "matches": 34,
+          "goals_for": 28,
+          "goals_against": 60
+        },
+        "1. FC Union Berlin": {
+          "points": 33,
+          "matches": 34,
+          "goals_for": 33,
+          "goals_against": 58
+        },
+        "1. FSV Mainz 05": {
+          "points": 35,
+          "matches": 34,
+          "goals_for": 39,
+          "goals_against": 51
+        },
+        "Eintracht Frankfurt": {
+          "points": 47,
+          "matches": 34,
+          "goals_for": 51,
+          "goals_against": 50
+        },
+        "SV Darmstadt 98": {
+          "points": 17,
+          "matches": 34,
+          "goals_for": 30,
+          "goals_against": 86
+        }
+      },
+      "completed_matches": 306,
+      "last_match_date": "2024-05-18",
+      "sources": [
+        "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2023-24/de.1.json",
+        "https://api.openligadb.de/getbltable/bl1/2023"
+      ],
+      "checked_at": "2026-11-03T07:39:40.454182+00:00"
+    },
+    {
+      "season": "2023-24",
+      "division": 2,
+      "winner": "FC St. Pauli",
+      "winner_points": 69,
+      "participants": [
+        "FC St. Pauli",
+        "Holstein Kiel",
+        "Fortuna Düsseldorf",
+        "Hamburger SV",
+        "Karlsruher SC",
+        "Hannover 96",
+        "SC Paderborn 07",
+        "SpVgg Greuther Fürth",
+        "Hertha BSC",
+        "FC Schalke 04",
+        "SV 07 Elversberg",
+        "1. FC Nürnberg",
+        "1. FC Kaiserslautern",
+        "1. FC Magdeburg",
+        "Eintracht Braunschweig",
+        "SV Wehen Wiesbaden",
+        "Hansa Rostock",
+        "VfL Osnabrück"
+      ],
+      "standings": {
+        "Hamburger SV": {
+          "points": 58,
+          "matches": 34,
+          "goals_for": 64,
+          "goals_against": 44
+        },
+        "FC Schalke 04": {
+          "points": 43,
+          "matches": 34,
+          "goals_for": 53,
+          "goals_against": 60
+        },
+        "1. FC Kaiserslautern": {
+          "points": 39,
+          "matches": 34,
+          "goals_for": 59,
+          "goals_against": 64
+        },
+        "FC St. Pauli": {
+          "points": 69,
+          "matches": 34,
+          "goals_for": 62,
+          "goals_against": 36
+        },
+        "Hannover 96": {
+          "points": 52,
+          "matches": 34,
+          "goals_for": 59,
+          "goals_against": 44
+        },
+        "SV 07 Elversberg": {
+          "points": 43,
+          "matches": 34,
+          "goals_for": 49,
+          "goals_against": 63
+        },
+        "VfL Osnabrück": {
+          "points": 28,
+          "matches": 34,
+          "goals_for": 31,
+          "goals_against": 69
+        },
+        "Karlsruher SC": {
+          "points": 55,
+          "matches": 34,
+          "goals_for": 68,
+          "goals_against": 48
+        },
+        "SV Wehen Wiesbaden": {
+          "points": 32,
+          "matches": 34,
+          "goals_for": 36,
+          "goals_against": 50
+        },
+        "1. FC Magdeburg": {
+          "points": 38,
+          "matches": 34,
+          "goals_for": 46,
+          "goals_against": 54
+        },
+        "Fortuna Düsseldorf": {
+          "points": 63,
+          "matches": 34,
+          "goals_for": 72,
+          "goals_against": 40
+        },
+        "Hertha BSC": {
+          "points": 48,
+          "matches": 34,
+          "goals_for": 69,
+          "goals_against": 59
+        },
+        "Hansa Rostock": {
+          "points": 31,
+          "matches": 34,
+          "goals_for": 30,
+          "goals_against": 57
+        },
+        "1. FC Nürnberg": {
+          "points": 40,
+          "matches": 34,
+          "goals_for": 43,
+          "goals_against": 64
+        },
+        "Eintracht Braunschweig": {
+          "points": 38,
+          "matches": 34,
+          "goals_for": 37,
+          "goals_against": 53
+        },
+        "Holstein Kiel": {
+          "points": 68,
+          "matches": 34,
+          "goals_for": 65,
+          "goals_against": 39
+        },
+        "SpVgg Greuther Fürth": {
+          "points": 50,
+          "matches": 34,
+          "goals_for": 50,
+          "goals_against": 49
+        },
+        "SC Paderborn 07": {
+          "points": 52,
+          "matches": 34,
+          "goals_for": 54,
+          "goals_against": 54
+        }
+      },
+      "completed_matches": 306,
+      "last_match_date": "2024-05-19",
+      "sources": [
+        "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2023-24/de.2.json",
+        "https://api.openligadb.de/getbltable/bl2/2023"
+      ],
+      "checked_at": "2026-11-03T07:39:41.427351+00:00"
+    },
+    {
+      "season": "2024-25",
+      "division": 1,
+      "winner": "FC Bayern München",
+      "winner_points": 82,
+      "participants": [
+        "FC Bayern München",
+        "Bayer 04 Leverkusen",
+        "Eintracht Frankfurt",
+        "Borussia Dortmund",
+        "SC Freiburg",
+        "1. FSV Mainz 05",
+        "RB Leipzig",
+        "SV Werder Bremen",
+        "VfB Stuttgart",
+        "Borussia Mönchengladbach",
+        "VfL Wolfsburg",
+        "FC Augsburg",
+        "1. FC Union Berlin",
+        "FC St. Pauli 1910",
+        "TSG 1899 Hoffenheim",
+        "1. FC Heidenheim 1846",
+        "Holstein Kiel",
+        "VfL Bochum 1848"
+      ],
+      "standings": {
+        "Borussia Mönchengladbach": {
+          "points": 45,
+          "matches": 34,
+          "goals_for": 55,
+          "goals_against": 57
+        },
+        "Bayer 04 Leverkusen": {
+          "points": 69,
+          "matches": 34,
+          "goals_for": 72,
+          "goals_against": 43
+        },
+        "RB Leipzig": {
+          "points": 51,
+          "matches": 34,
+          "goals_for": 53,
+          "goals_against": 48
+        },
+        "VfL Bochum 1848": {
+          "points": 25,
+          "matches": 34,
+          "goals_for": 33,
+          "goals_against": 67
+        },
+        "TSG 1899 Hoffenheim": {
+          "points": 32,
+          "matches": 34,
+          "goals_for": 46,
+          "goals_against": 68
+        },
+        "Holstein Kiel": {
+          "points": 25,
+          "matches": 34,
+          "goals_for": 49,
+          "goals_against": 80
+        },
+        "SC Freiburg": {
+          "points": 55,
+          "matches": 34,
+          "goals_for": 49,
+          "goals_against": 53
+        },
+        "VfB Stuttgart": {
+          "points": 50,
+          "matches": 34,
+          "goals_for": 64,
+          "goals_against": 53
+        },
+        "FC Augsburg": {
+          "points": 43,
+          "matches": 34,
+          "goals_for": 35,
+          "goals_against": 51
+        },
+        "SV Werder Bremen": {
+          "points": 51,
+          "matches": 34,
+          "goals_for": 54,
+          "goals_against": 57
+        },
+        "1. FSV Mainz 05": {
+          "points": 52,
+          "matches": 34,
+          "goals_for": 55,
+          "goals_against": 43
+        },
+        "1. FC Union Berlin": {
+          "points": 40,
+          "matches": 34,
+          "goals_for": 35,
+          "goals_against": 51
+        },
+        "Borussia Dortmund": {
+          "points": 57,
+          "matches": 34,
+          "goals_for": 71,
+          "goals_against": 51
+        },
+        "Eintracht Frankfurt": {
+          "points": 60,
+          "matches": 34,
+          "goals_for": 68,
+          "goals_against": 46
+        },
+        "VfL Wolfsburg": {
+          "points": 43,
+          "matches": 34,
+          "goals_for": 56,
+          "goals_against": 54
+        },
+        "FC Bayern München": {
+          "points": 82,
+          "matches": 34,
+          "goals_for": 99,
+          "goals_against": 32
+        },
+        "FC St. Pauli 1910": {
+          "points": 32,
+          "matches": 34,
+          "goals_for": 28,
+          "goals_against": 41
+        },
+        "1. FC Heidenheim 1846": {
+          "points": 29,
+          "matches": 34,
+          "goals_for": 37,
+          "goals_against": 64
+        }
+      },
+      "completed_matches": 306,
+      "last_match_date": "2025-05-17",
+      "sources": [
+        "https://raw.githubusercontent.com/openfootball/football.json/e6744429ee395bc86f247348c6184bb08d4eb361/2024-25/de.1.json",
+        "https://api.openligadb.de/getbltable/bl1/2024"
+      ],
+      "checked_at": "2026-11-03T07:39:42.424456+00:00"
+    }
+  ],
+  "excluded": [
+    {
+      "season": "2024-25",
+      "division": 2,
+      "reason": "Independent standing/name/points/goals disagreement."
+    },
+    {
+      "season": "2025-26",
+      "division": 1,
+      "reason": "Primary snapshot lacks a complete settled 306-match season."
+    },
+    {
+      "season": "2025-26",
+      "division": 2,
+      "reason": "Primary snapshot lacks a complete settled 306-match season."
+    }
+  ]
+}

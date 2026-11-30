@@ -1,0 +1,96 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/30e3fc3444c6de45c7aaa100ccb67af86efbb0ab/s2/zk-execroute.yaml
+version: '1'
+kind: miner
+id: 70282
+slug: zk-execroute
+protocol: generic
+name: ZK Ethereum Execution Route
+description: Keyless Ethereum mainnet quotes for exactly 1 ETH into USDC using MEV Blocker public RPC. Compares
+  eight fixed Uniswap V2/V3 direct and multi-hop routes at one block. Reports the highest output after pool fees
+  and price impact but before gas. Refuses incomplete or stale comparisons; this is a bounded search, not a global
+  optimum.
+base_url: https://telegraph-s2-execroute.margyn.workers.dev
+endpoints:
+- path: /route
+  method: GET
+  description: Quote exactly 1 ETH into USDC on Ethereum mainnet. Set pair to ETH/USDC. Compares eight fixed Uniswap
+    V2/V3 routes at one block and returns amount_out as an integer in USDC base units, where 1000000 means 1 USDC.
+    Output includes pool fees and price impact; gas and untested routes are excluded. Omit pair only for a literal
+    route health probe, which uses the same fixed trade. An unavailable body contains no scored amount and must
+    not be treated as success.
+input_schema:
+  properties:
+    pair:
+      enum:
+      - ETH/USDC
+      type: string
+    question:
+      maxLength: 2048
+      type: string
+  type: object
+output_schema:
+  properties:
+    amount_in_wei:
+      type: string
+    amount_out:
+      maximum: 100000000000
+      minimum: 100000000
+      type: integer
+    as_of:
+      format: date-time
+      type: string
+    block_number:
+      type: integer
+    candidates:
+      type: array
+    chain_id:
+      enum:
+      - 1
+      type: integer
+    confidence:
+      maximum: 1
+      minimum: 0
+      type: number
+    error:
+      type: object
+    fetched_at:
+      format: date-time
+      type: string
+    pair:
+      type: string
+    route:
+      type: object
+    scope:
+      type: string
+    source:
+      type: object
+    status:
+      enum:
+      - ok
+      - unavailable
+      type: string
+    summary:
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- OPTIMAL_EXECUTION_ROUTE_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: Only ETH/USDC with exactly 1 ETH on Ethereum mainnet is supported.
+  param: pair
+- code: ACCOUNT_QUOTA
+  message: Conservative miner read budget of 150 calls per five minutes.
+  property: rate
+  value_num: 150
+  window_seconds: 300
+docs:
+  website: https://telegraph-s2-execroute.margyn.workers.dev/health
+  documentation: https://docs.uniswap.org/contracts/v3/reference/periphery/lens/QuoterV2
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

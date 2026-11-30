@@ -1,0 +1,74 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/4a3d82b293d69ea281a28d0404e021c78887bab6/s2/zk-chainview.yaml
+version: '1'
+kind: miner
+id: 7317307
+slug: zk-chainview
+protocol: generic
+name: ChainWire Canonical Transaction Lookup
+description: 'Source-attributed EVM transaction lookup with exact inclusion height, canonical status, sender, recipient
+  and exact native value. Uses independent public RPC agreement where available and discloses single-source observations.
+  Receipt execution, canonical membership and finality are separate facts. Pre-Byzantium execution outcomes are
+  unknown, reverted requested values are not transfers, and not-found answers require two independent chain-scoped
+  null observations. Finalized cached facts retain original observation times; current confirmations are not invented.
+  Supports Ethereum, Base, Arbitrum One, Optimism, Polygon, Ethereum Sepolia and Base Sepolia.
+
+  '
+base_url: https://telegraph-chain.margyn.workers.dev
+endpoints:
+- path: /tx
+  method: GET
+  description: 'Read one transaction on its specified EVM chain. Send canonical tx_hash and chain query parameters.
+    Missing RPC capacity returns an explicit HTTP error; it is never interpreted as not found.
+
+    '
+input_schema:
+  properties:
+    chain:
+      type: string
+    tx_hash:
+      pattern: ^0x[0-9a-fA-F]{64}$
+      type: string
+  required:
+  - tx_hash
+  - chain
+  type: object
+output_schema:
+  properties:
+    block_number:
+      type:
+      - integer
+      - 'null'
+    from:
+      type:
+      - string
+      - 'null'
+    status:
+      enum:
+      - confirmed
+      - reverted
+      - pending
+      - not_found
+      type: string
+    summary:
+      type: string
+    to:
+      type:
+      - string
+      - 'null'
+    tx_hash:
+      type: string
+    value_eth:
+      type:
+      - number
+      - 'null'
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- ONCHAIN_TX_LOOKUP_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

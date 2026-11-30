@@ -1,0 +1,20 @@
+# ZK PEGELONLINE Sensor Observations
+
+Registration `7317639`, slug `zk-pegelsensor`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+
+## What it does
+
+Live numeric WSV PEGELONLINE gauge observations from Germany, using station UUIDs and exact publisher series. Water level, discharge, water and air temperature, wind, conductivity, pH, dissolved oxygen and other available instrument readings. Preserves native units, vertical datum, original observation time and raw-data status. Serves SENSOR_TELEMETRY_VERIFY. Mission fit: Autonomous Systems, Consumer Platform, Mining and Power (listed intent).
+
+## How to run it
+
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-s2-pegelsensor.margyn.workers.dev/" 2. Expect a JSON answer; the endpoint and parameters are in the descriptor. 3. Through Telegraph the node routes SENSOR_TELEMETRY_VERIFY questions to this miner (registration 7317639, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
+
+## Evidence
+
+Registration 7317639 (zk-pegelsensor) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: SENSOR_TELEMETRY_VERIFY: rank 21, score 0, epoch 66. Checked on 2026-11-30: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-pegelsensor.
+
+## Where the code is
+
+The Worker that serves this miner is `telegraph-s2-pegelsensor`. Its bundled modules are in `../../workers/telegraph-s2-pegelsensor/`.
+`descriptor.yaml` in this folder is the node's record of the miner. The descriptor file the node registered is https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/1d901e25dc6e855bce32bff5f33fe98e829b68ef/s2/zk-pegelsensor.yaml.

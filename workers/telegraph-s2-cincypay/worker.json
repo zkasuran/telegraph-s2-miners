@@ -1,0 +1,15 @@
+{
+ "worker": "telegraph-s2-cincypay",
+ "entrypoint": "index.js",
+ "compatibility_date": "2026-11-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "index.js",
+   "bytes": 13906,
+   "sha256": "f58a0a24018c0bca5587106f3ecd0bdf03884b2ba4cd674098494cbc014d6de6"
+  }
+ ]
+}

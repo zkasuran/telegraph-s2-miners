@@ -1,0 +1,1522 @@
+{
+  "version": 1,
+  "built_at": "2026-11-06T15:36:07.997037+00:00",
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "attribution": "Scores from Openfootball/worldcup, CC0 1.0. Wikipedia revisions, CC BY-SA 4.0, identify and corroborate each match. FIFA match reports were fetched solely for independent fact checking; no FIFA prose or artwork is included. Source records parsed, cross-checked and reformatted; no endorsement.",
+  "source_independence": "Openfootball/Wikipedia upstream derivation is not established as independent. FIFA official reports independently corroborate the fields named in fifa_checked_fields. 2022 PDF covers omit shoot-outs and regulation scores for extra-time matches; these limits are retained. The added Netherlands/Argentina record has independently fetched FIFA cover checks for date/teams/score and BBC checks for winner/shoot-out. Its unconfirmed halftime and regulation score are not exposed.",
+  "records": [
+    {
+      "year": 2018,
+      "date": "2018-06-30",
+      "stage": "Round of 16",
+      "teams": [
+        "France",
+        "Argentina"
+      ],
+      "score": [
+        4,
+        3
+      ],
+      "extra_time": false,
+      "regulation_score": [
+        4,
+        3
+      ],
+      "halftime_score": null,
+      "penalties": null,
+      "primary_line": "17:00 UTC+3       France      4-3 (1-1)   Argentina      @ Kazan Arena, Kazan",
+      "winner": "France",
+      "regulation_confirmed": true,
+      "aliases": [
+        [
+          "France"
+        ],
+        [
+          "Argentina"
+        ]
+      ],
+      "wiki_title": "2018 FIFA World Cup knockout stage",
+      "wiki_revision": 1383809521,
+      "sources": [
+        "https://raw.githubusercontent.com/openfootball/worldcup/25260b1d629c74ade80b5724b0b7e21cd1104458/2018--russia/cup_finals.txt",
+        "https://en.wikipedia.org/w/index.php?oldid=1383809521",
+        "https://digitalhub.fifa.com/m/65f2f46f0e31393f/original/l8h65vfw78efsgdhw6rh-pdf.pdf"
+      ],
+      "fifa_checked_fields": [
+        "date",
+        "teams",
+        "score",
+        "extra_time",
+        "penalties",
+        "regulation_score"
+      ],
+      "fifa_report_sha256": "277d6a9efde6df81f9fce4c138c7ad222ec1e067dea84fc0f33b11622762a902",
+      "checked_at": "2026-11-06T03:57:28.626093+00:00"
+    },
+    {
+      "year": 2018,
+      "date": "2018-06-30",
+      "stage": "Round of 16",
+      "teams": [
+        "Uruguay",
+        "Portugal"
+      ],
+      "score": [
+        2,
+        1
+      ],
+      "extra_time": false,
+      "regulation_score": [
+        2,
+        1
+      ],
+      "halftime_score": null,
+      "penalties": null,
+      "primary_line": "21:00 UTC+3       Uruguay     2-1 (1-0)   Portugal       @ Fisht Stadium, Sochi",
+      "winner": "Uruguay",
+      "regulation_confirmed": true,
+      "aliases": [
+        [
+          "Uruguay"
+        ],
+        [
+          "Portugal"
+        ]
+      ],
+      "wiki_title": "2018 FIFA World Cup knockout stage",
+      "wiki_revision": 1383809521,
+      "sources": [
+        "https://raw.githubusercontent.com/openfootball/worldcup/25260b1d629c74ade80b5724b0b7e21cd1104458/2018--russia/cup_finals.txt",
+        "https://en.wikipedia.org/w/index.php?oldid=1383809521",
+        "https://digitalhub.fifa.com/m/7407a64c04797b24/original/a7jclf27zzuzjo520mpz-pdf.pdf"
+      ],
+      "fifa_checked_fields": [
+        "date",
+        "teams",
+        "score",
+        "extra_time",
+        "penalties",
+        "regulation_score"
+      ],
+      "fifa_report_sha256": "544be08301e87111dd9116e25a715d96696fe6893998c0c66de7110f1b266423",
+      "checked_at": "2026-11-06T03:57:31.696052+00:00"
+    },
+    {
+      "year": 2018,
+      "date": "2018-07-01",
+      "stage": "Round of 16",
+      "teams": [
+        "Spain",
+        "Russia"
+      ],
+      "score": [
+        1,
+        1
+      ],
+      "extra_time": true,
+      "regulation_score": [
+        1,
+        1
+      ],
+      "halftime_score": null,
+      "penalties": [
+        3,
+        4
+      ],
+      "primary_line": "17:00 UTC+3        Spain       1-1 a.e.t. (1-1, 1-1), 3-4 pen.    Russia         @ Luzhniki Stadium, Moscow",
+      "winner": "Russia",
+      "regulation_confirmed": true,
+      "aliases": [
+        [
+          "Spain"
+        ],
+        [
+          "Russia"
+        ]
+      ],
+      "wiki_title": "2018 FIFA World Cup knockout stage",
+      "wiki_revision": 1383809521,
+      "sources": [
+        "https://raw.githubusercontent.com/openfootball/worldcup/25260b1d629c74ade80b5724b0b7e21cd1104458/2018--russia/cup_finals.txt",
+        "https://en.wikipedia.org/w/index.php?oldid=1383809521",
+        "https://digitalhub.fifa.com/m/15da28168fdb2153/original/rix0h2ufiablhohc1hsj-pdf.pdf"
+      ],
+      "fifa_checked_fields": [
+        "date",
+        "teams",
+        "score",
+        "extra_time",
+        "penalties",
+        "regulation_score"
+      ],
+      "fifa_report_sha256": "c85893b779bd4667fbec3d75fcfeffda758c4a116a9b9225c24c9dd0cb128787",
+      "checked_at": "2026-11-06T03:57:34.218383+00:00"
+    },
+    {
+      "year": 2018,
+      "date": "2018-07-01",
+      "stage": "Round of 16",
+      "teams": [
+        "Croatia",
+        "Denmark"
+      ],
+      "score": [
+        1,
+        1
+      ],
+      "extra_time": true,
+      "regulation_score": [
+        1,
+        1
+      ],
+      "halftime_score": null,
+      "penalties": [
+        3,
+        2
+      ],
+      "primary_line": "21:00 UTC+3        Croatia     1-1 a.e.t. (1-1, 1-1), 3-2 pen.    Denmark        @ Nizhny Novgorod Stadium, Nizhny Novgorod",
+      "winner": "Croatia",
+      "regulation_confirmed": true,
+      "aliases": [
+        [
+          "Croatia"
+        ],
+        [
+          "Denmark"
+        ]
+      ],
+      "wiki_title": "2018 FIFA World Cup knockout stage",
+      "wiki_revision": 1383809521,
+      "sources": [
+        "https://raw.githubusercontent.com/openfootball/worldcup/25260b1d629c74ade80b5724b0b7e21cd1104458/2018--russia/cup_finals.txt",
+        "https://en.wikipedia.org/w/index.php?oldid=1383809521",
+        "https://digitalhub.fifa.com/m/193f5af501c6b2a5/original/jq9prvpwlrv6snvywypi-pdf.pdf"
+      ],
+      "fifa_checked_fields": [
+        "date",
+        "teams",
+        "score",
+        "extra_time",
+        "penalties",
+        "regulation_score"
+      ],
+      "fifa_report_sha256": "3286ba7bf6829b0172154c8ea663e4ddbeda6a029118e5a9df08ec9ee5d6ac35",
+      "checked_at": "2026-11-06T03:57:35.089275+00:00"
+    },
+    {
+      "year": 2018,
+      "date": "2018-07-02",
+      "stage": "Round of 16",
+      "teams": [
+        "Brazil",
+        "Mexico"
+      ],
+      "score": [
+        2,
+        0
+      ],
+      "extra_time": false,
+      "regulation_score": [
+        2,
+        0
+      ],
+      "halftime_score": null,
+      "penalties": null,
+      "primary_line": "18:00 UTC+4       Brazil      2-0 (0-0)   Mexico         @ Samara Arena, Samara",
+      "winner": "Brazil",
+      "regulation_confirmed": true,
+      "aliases": [
+        [
+          "Brazil"
+        ],
+        [
+          "Mexico"
+        ]
+      ],
+      "wiki_title": "2018 FIFA World Cup knockout stage",
+      "wiki_revision": 1383809521,
+      "sources": [
+        "https://raw.githubusercontent.com/openfootball/worldcup/25260b1d629c74ade80b5724b0b7e21cd1104458/2018--russia/cup_finals.txt",
+        "https://en.wikipedia.org/w/index.php?oldid=1383809521",
+        "https://digitalhub.fifa.com/m/50064e55e2d82bdb/original/vnzih2otqmj4utrtypmc-pdf.pdf"
+      ],
+      "fifa_checked_fields": [
+        "date",
+        "teams",
+        "score",
+        "extra_time",
+        "penalties",
+        "regulation_score"
+      ],
+      "fifa_report_sha256": "b4c82f15272697235f3443d845b7a16e8a54f8febe6c9be65b0d3bd299b6bad6",
+      "checked_at": "2026-11-06T03:57:37.646366+00:00"
+    },
+    {
+      "year": 2018,
+      "date": "2018-07-02",
+      "stage": "Round of 16",
+      "teams": [
+        "Belgium",
+        "Japan"
+      ],
+      "score": [
+        3,
+        2
+      ],
+      "extra_time": false,
+      "regulation_score": [
+        3,
+        2
+      ],
+      "halftime_score": null,
+      "penalties": null,
+      "primary_line": "21:00 UTC+3       Belgium     3-2 (0-0)   Japan          @ Rostov Arena, Rostov-on-Don",
+      "winner": "Belgium",
+      "regulation_confirmed": true,
+      "aliases": [
+        [
+          "Belgium"
+        ],
+        [
+          "Japan"
+        ]
+      ],
+      "wiki_title": "2018 FIFA World Cup knockout stage",
+      "wiki_revision": 1383809521,
+      "sources": [
+        "https://raw.githubusercontent.com/openfootball/worldcup/25260b1d629c74ade80b5724b0b7e21cd1104458/2018--russia/cup_finals.txt",
+        "https://en.wikipedia.org/w/index.php?oldid=1383809521",
+        "https://digitalhub.fifa.com/m/365ecc81a6bf6a33/original/ugv6xpyriwiy95zo8izr-pdf.pdf"
+      ],
+      "fifa_checked_fields": [
+        "date",
+        "teams",
+        "score",
+        "extra_time",
+        "penalties",
+        "regulation_score"
+      ],
+      "fifa_report_sha256": "08ba1f6dfe1c20b7f338da69f7a3b59f3ce549db4263a8f0283dba2f9efc0c0c",
+      "checked_at": "2026-11-06T03:57:40.047438+00:00"
+    },
+    {
+      "year": 2018,
+      "date": "2018-07-03",
+      "stage": "Round of 16",
+      "teams": [
+        "Sweden",
+        "Switzerland"
+      ],
+      "score": [
+        1,
+        0
+      ],
+      "extra_time": false,
+      "regulation_score": [
+        1,
+        0
+      ],
+      "halftime_score": null,
+      "penalties": null,
+      "primary_line": "17:00 UTC+3       Sweden      1-0 (0-0)   Switzerland    @ Saint Petersburg Stadium, Saint Petersburg",
+      "winner": "Sweden",
+      "regulation_confirmed": true,
+      "aliases": [
+        [
+          "Sweden"
+        ],
+        [
+          "Switzerland"
+        ]
+      ],
+      "wiki_title": "2018 FIFA World Cup knockout stage",
+      "wiki_revision": 1383809521,
+      "sources": [
+        "https://raw.githubusercontent.com/openfootball/worldcup/25260b1d629c74ade80b5724b0b7e21cd1104458/2018--russia/cup_finals.txt",
+        "https://en.wikipedia.org/w/index.php?oldid=1383809521",
+        "https://digitalhub.fifa.com/m/7be1fca01ff0832e/original/x8euhzw50bbr0wy1voyg-pdf.pdf"
+      ],
+      "fifa_checked_fields": [
+        "date",
+        "teams",
+        "score",
+        "extra_time",
+        "penalties",
+        "regulation_score"
+      ],
+      "fifa_report_sha256": "761283401256af17372a02c00e14950e853d45cefa33277acf04b8d8ef56205f",
+      "checked_at": "2026-11-06T03:57:42.721183+00:00"
+    },
+    {
+      "year": 2018,
+      "date": "2018-07-03",
+      "stage": "Round of 16",
+      "teams": [
+        "Colombia",
+        "England"
+      ],
+      "score": [
+        1,
+        1
+      ],
+      "extra_time": true,
+      "regulation_score": [
+        1,
+        1
+      ],
+      "halftime_score": null,
+      "penalties": [
+        3,
+        4
+      ],
+      "primary_line": "21:00 UTC+3       Colombia    1-1 a.e.t. (1-1, 0-0), 3-4 pen.   England        @ Spartak Stadium, Moscow",
+      "winner": "England",
+      "regulation_confirmed": true,
+      "aliases": [
+        [
+          "Colombia"
+        ],
+        [
+          "England"
+        ]
+      ],
+      "wiki_title": "2018 FIFA World Cup knockout stage",
+      "wiki_revision": 1383809521,
+      "sources": [
+        "https://raw.githubusercontent.com/openfootball/worldcup/25260b1d629c74ade80b5724b0b7e21cd1104458/2018--russia/cup_finals.txt",
+        "https://en.wikipedia.org/w/index.php?oldid=1383809521",
+        "https://digitalhub.fifa.com/m/41953861f3672259/original/clvyozknxzlgjbbaqrui-pdf.pdf"
+      ],
+      "fifa_checked_fields": [
+        "date",
+        "teams",
+        "score",
+        "extra_time",
+        "penalties",
+        "regulation_score"
+      ],
+      "fifa_report_sha256": "f43ea51fb59df5369993d73f48be369be4da6a65316fa09b847455a4e23e64ce",
+      "checked_at": "2026-11-06T03:57:45.918446+00:00"
+    },
+    {
+      "year": 2018,
+      "date": "2018-07-06",
+      "stage": "Quarter-finals",
+      "teams": [
+        "Uruguay",
+        "France"
+      ],
+      "score": [
+        0,
+        2
+      ],
+      "extra_time": false,
+      "regulation_score": [
+        0,
+        2
+      ],
+      "halftime_score": null,
+      "penalties": null,
+      "primary_line": "17:00 UTC+3       Uruguay     0-2 (0-1)   France         @ Nizhny Novgorod Stadium, Nizhny Novgorod",
+      "winner": "France",
+      "regulation_confirmed": true,
+      "aliases": [
+        [
+          "Uruguay"
+        ],
+        [
+          "France"
+        ]
+      ],
+      "wiki_title": "2018 FIFA World Cup knockout stage",
+      "wiki_revision": 1383809521,
+      "sources": [
+        "https://raw.githubusercontent.com/openfootball/worldcup/25260b1d629c74ade80b5724b0b7e21cd1104458/2018--russia/cup_finals.txt",
+        "https://en.wikipedia.org/w/index.php?oldid=1383809521",
+        "https://digitalhub.fifa.com/m/68edfa0b8c2c5b50/original/zu6peytpxtyyzlqkmxcu-pdf.pdf"
+      ],
+      "fifa_checked_fields": [
+        "date",
+        "teams",
+        "score",
+        "extra_time",
+        "penalties",
+        "regulation_score"
+      ],
+      "fifa_report_sha256": "5cd7c9cf80d23bd0c79da804e17fc1a3558ff37e2fe272ba888bd1c5a8dc1aa7",
+      "checked_at": "2026-11-06T03:57:48.154625+00:00"
+    },
+    {
+      "year": 2018,
+      "date": "2018-07-06",
+      "stage": "Quarter-finals",
+      "teams": [
+        "Brazil",
+        "Belgium"
+      ],
+      "score": [
+        1,
+        2
+      ],
+      "extra_time": false,
+      "regulation_score": [
+        1,
+        2
+      ],
+      "halftime_score": null,
+      "penalties": null,
+      "primary_line": "21:00 UTC+3       Brazil      1-2 (0-2)   Belgium        @ Kazan Arena, Kazan",
+      "winner": "Belgium",
+      "regulation_confirmed": true,
+      "aliases": [
+        [
+          "Brazil"
+        ],
+        [
+          "Belgium"
+        ]
+      ],
+      "wiki_title": "2018 FIFA World Cup knockout stage",
+      "wiki_revision": 1383809521,
+      "sources": [
+        "https://raw.githubusercontent.com/openfootball/worldcup/25260b1d629c74ade80b5724b0b7e21cd1104458/2018--russia/cup_finals.txt",
+        "https://en.wikipedia.org/w/index.php?oldid=1383809521",
+        "https://digitalhub.fifa.com/m/7767b42ae969b7bb/original/lmitcdvz2nsoapxx5bxq-pdf.pdf"
+      ],
+      "fifa_checked_fields": [
+        "date",
+        "teams",
+        "score",
+        "extra_time",
+        "penalties",
+        "regulation_score"
+      ],
+      "fifa_report_sha256": "852b417f387b229e329deeb10f97cf785d363c543fd1b098a8d90e050297550d",
+      "checked_at": "2026-11-06T03:57:51.194899+00:00"
+    },
+    {
+      "year": 2018,
+      "date": "2018-07-07",
+      "stage": "Quarter-finals",
+      "teams": [
+        "Sweden",
+        "England"
+      ],
+      "score": [
+        0,
+        2
+      ],
+      "extra_time": false,
+      "regulation_score": [
+        0,
+        2
+      ],
+      "halftime_score": null,
+      "penalties": null,
+      "primary_line": "18:00 UTC+4       Sweden      0-2 (0-1)   England        @ Samara Arena, Samara",
+      "winner": "England",
+      "regulation_confirmed": true,
+      "aliases": [
+        [
+          "Sweden"
+        ],
+        [
+          "England"
+        ]
+      ],
+      "wiki_title": "2018 FIFA World Cup knockout stage",
+      "wiki_revision": 1383809521,
+      "sources": [
+        "https://raw.githubusercontent.com/openfootball/worldcup/25260b1d629c74ade80b5724b0b7e21cd1104458/2018--russia/cup_finals.txt",
+        "https://en.wikipedia.org/w/index.php?oldid=1383809521",
+        "https://digitalhub.fifa.com/m/61b9e836e1a7831a/original/o3awaoyalf7gwxwfu0z9-pdf.pdf"
+      ],
+      "fifa_checked_fields": [
+        "date",
+        "teams",
+        "score",
+        "extra_time",
+        "penalties",
+        "regulation_score"
+      ],
+      "fifa_report_sha256": "c49b7854709d6d3704074ae58c114c2424ab2f1805aef0fe55a0583186e51e6f",
+      "checked_at": "2026-11-06T03:57:53.744218+00:00"
+    },
+    {
+      "year": 2018,
+      "date": "2018-07-07",
+      "stage": "Quarter-finals",
+      "teams": [
+        "Russia",
+        "Croatia"
+      ],
+      "score": [
+        2,
+        2
+      ],
+      "extra_time": true,
+      "regulation_score": [
+        1,
+        1
+      ],
+      "halftime_score": null,
+      "penalties": [
+        3,
+        4
+      ],
+      "primary_line": "21:00 UTC+3       Russia      2-2 a.e.t. (1-1, 1-1), 3-4 pen.   Croatia        @ Fisht Stadium, Sochi",
+      "winner": "Croatia",
+      "regulation_confirmed": true,
+      "aliases": [
+        [
+          "Russia"
+        ],
+        [
+          "Croatia"
+        ]
+      ],
+      "wiki_title": "2018 FIFA World Cup knockout stage",
+      "wiki_revision": 1383809521,
+      "sources": [
+        "https://raw.githubusercontent.com/openfootball/worldcup/25260b1d629c74ade80b5724b0b7e21cd1104458/2018--russia/cup_finals.txt",
+        "https://en.wikipedia.org/w/index.php?oldid=1383809521",
+        "https://digitalhub.fifa.com/m/10b5e4abbc47a93/original/uno0nrkctywxiuups07n-pdf.pdf"
+      ],
+      "fifa_checked_fields": [
+        "date",
+        "teams",
+        "score",
+        "extra_time",
+        "penalties",
+        "regulation_score"
+      ],
+      "fifa_report_sha256": "0ccd5ec4f3cfec44f68206702edb42f6af697c70219abccf9cd4dd1ff3f6b837",
+      "checked_at": "2026-11-06T03:57:57.440897+00:00"
+    },
+    {
+      "year": 2018,
+      "date": "2018-07-10",
+      "stage": "Semi-finals",
+      "teams": [
+        "France",
+        "Belgium"
+      ],
+      "score": [
+        1,
+        0
+      ],
+      "extra_time": false,
+      "regulation_score": [
+        1,
+        0
+      ],
+      "halftime_score": null,
+      "penalties": null,
+      "primary_line": "21:00 UTC+3       France      1-0 (0-0)   Belgium        @ Saint Petersburg Stadium, St. Petersburg",
+      "winner": "France",
+      "regulation_confirmed": true,
+      "aliases": [
+        [
+          "France"
+        ],
+        [
+          "Belgium"
+        ]
+      ],
+      "wiki_title": "2018 FIFA World Cup knockout stage",
+      "wiki_revision": 1383809521,
+      "sources": [
+        "https://raw.githubusercontent.com/openfootball/worldcup/25260b1d629c74ade80b5724b0b7e21cd1104458/2018--russia/cup_finals.txt",
+        "https://en.wikipedia.org/w/index.php?oldid=1383809521",
+        "https://digitalhub.fifa.com/m/46e0d92d776c903f/original/yq1a4jngeam17nxshqhl-pdf.pdf"
+      ],
+      "fifa_checked_fields": [
+        "date",
+        "teams",
+        "score",
+        "extra_time",
+        "penalties",
+        "regulation_score"
+      ],
+      "fifa_report_sha256": "2e9dd0abf3869ca9133d84e49f6d143ffb365c048f7d96e9a9b410e85513619d",
+      "checked_at": "2026-11-06T03:58:00.336192+00:00"
+    },
+    {
+      "year": 2018,
+      "date": "2018-07-11",
+      "stage": "Semi-finals",
+      "teams": [
+        "Croatia",
+        "England"
+      ],
+      "score": [
+        2,
+        1
+      ],
+      "extra_time": true,
+      "regulation_score": [
+        1,
+        1
+      ],
+      "halftime_score": null,
+      "penalties": null,
+      "primary_line": "21:00 UTC+3       Croatia    2-1 a.e.t. (1-1, 0-1)   England        @ Luzhniki Stadium, Moscow",
+      "winner": "Croatia",
+      "regulation_confirmed": true,
+      "aliases": [
+        [
+          "Croatia"
+        ],
+        [
+          "England"
+        ]
+      ],
+      "wiki_title": "2018 FIFA World Cup knockout stage",
+      "wiki_revision": 1383809521,
+      "sources": [
+        "https://raw.githubusercontent.com/openfootball/worldcup/25260b1d629c74ade80b5724b0b7e21cd1104458/2018--russia/cup_finals.txt",
+        "https://en.wikipedia.org/w/index.php?oldid=1383809521",
+        "https://digitalhub.fifa.com/m/43aa874d64d3c3e2/original/wokewexwh4sfkhzk8qwz-pdf.pdf"
+      ],
+      "fifa_checked_fields": [
+        "date",
+        "teams",
+        "score",
+        "extra_time",
+        "penalties",
+        "regulation_score"
+      ],
+      "fifa_report_sha256": "e1db7ec86795bacce0f336fc647b2f1b53a3be384b029c9bec977ff8dbbd84a1",
+      "checked_at": "2026-11-06T03:58:03.009764+00:00"
+    },
+    {
+      "year": 2018,
+      "date": "2018-07-14",
+      "stage": "Match for third place",
+      "teams": [
+        "Belgium",
+        "England"
+      ],
+      "score": [
+        2,
+        0
+      ],
+      "extra_time": false,
+      "regulation_score": [
+        2,
+        0
+      ],
+      "halftime_score": null,
+      "penalties": null,
+      "primary_line": "17:00 UTC+3       Belgium    2-0 (1-0)  England         @ Saint Petersburg Stadium, St. Petersburg",
+      "winner": "Belgium",
+      "regulation_confirmed": true,
+      "aliases": [
+        [
+          "Belgium"
+        ],
+        [
+          "England"
+        ]
+      ],
+      "wiki_title": "2018 FIFA World Cup knockout stage",
+      "wiki_revision": 1383809521,
+      "sources": [
+        "https://raw.githubusercontent.com/openfootball/worldcup/25260b1d629c74ade80b5724b0b7e21cd1104458/2018--russia/cup_finals.txt",
+        "https://en.wikipedia.org/w/index.php?oldid=1383809521",
+        "https://digitalhub.fifa.com/m/7104f9df6dcb1a3f/original/thmhafcmqb56v9scd67t-pdf.pdf"
+      ],
+      "fifa_checked_fields": [
+        "date",
+        "teams",
+        "score",
+        "extra_time",
+        "penalties",
+        "regulation_score"
+      ],
+      "fifa_report_sha256": "a9a82f1335744542d03aef0d19c610a687bc3764635017b481d3a0e065faebc1",
+      "checked_at": "2026-11-06T03:58:05.904755+00:00"
+    },
+    {
+      "year": 2018,
+      "date": "2018-07-15",
+      "stage": "Final",
+      "teams": [
+        "France",
+        "Croatia"
+      ],
+      "score": [
+        4,
+        2
+      ],
+      "extra_time": false,
+      "regulation_score": [
+        4,
+        2
+      ],
+      "halftime_score": null,
+      "penalties": null,
+      "primary_line": "18:00 UTC+3      France     4-2 (2-1)   Croatia         @ Luzhniki Stadium, Moscow",
+      "winner": "France",
+      "regulation_confirmed": true,
+      "aliases": [
+        [
+          "France"
+        ],
+        [
+          "Croatia"
+        ]
+      ],
+      "wiki_title": "2018 FIFA World Cup final",
+      "wiki_revision": 1375926597,
+      "sources": [
+        "https://raw.githubusercontent.com/openfootball/worldcup/25260b1d629c74ade80b5724b0b7e21cd1104458/2018--russia/cup_finals.txt",
+        "https://en.wikipedia.org/w/index.php?oldid=1375926597",
+        "https://digitalhub.fifa.com/m/7fd5d6b7c5477832/original/ahrvofztw0aucrsywr2c-pdf.pdf"
+      ],
+      "fifa_checked_fields": [
+        "date",
+        "teams",
+        "score",
+        "extra_time",
+        "penalties",
+        "regulation_score"
+      ],
+      "fifa_report_sha256": "69e7fac9d60cfffb4cddfc36a1abc8e9e5d1eecfda14b9049dbbb9fb5275dc95",
+      "checked_at": "2026-11-06T04:00:28.897395+00:00"
+    },
+    {
+      "year": 2022,
+      "date": "2022-12-03",
+      "stage": "Round of 16",
+      "teams": [
+        "Netherlands",
+        "USA"
+      ],
+      "score": [
+        3,
+        1
+      ],
+      "extra_time": false,
+      "regulation_score": [
+        3,
+        1
+      ],
+      "halftime_score": null,
+      "penalties": null,
+      "primary_line": "18:00     Netherlands      3-1 (2-0)   USA  @ Khalifa International Stadium, Al Rayyan",
+      "winner": "Netherlands",
+      "regulation_confirmed": true,
+      "aliases": [
+        [
+          "Netherlands"
+        ],
+        [
+          "USA",
+          "United States"
+        ]
+      ],
+      "wiki_title": "2022 FIFA World Cup knockout stage",
+      "wiki_revision": 1381834010,
+      "sources": [
+        "https://raw.githubusercontent.com/openfootball/worldcup/25260b1d629c74ade80b5724b0b7e21cd1104458/2022--qatar/cup_finals.txt",
+        "https://en.wikipedia.org/w/index.php?oldid=1381834010",
+        "https://www.fifatrainingcentre.com/media/native/world-cup-2022/report_128068.pdf"
+      ],
+      "fifa_checked_fields": [
+        "date",
+        "teams",
+        "score"
+      ],
+      "fifa_report_sha256": "f517e5eeca6c8f5de6cee64b7cea0d1e7613c6122fe44b559ab3a3b5ecfa9555",
+      "checked_at": "2026-11-06T03:58:08.002269+00:00"
+    },
+    {
+      "year": 2022,
+      "date": "2022-12-03",
+      "stage": "Round of 16",
+      "teams": [
+        "Argentina",
+        "Australia"
+      ],
+      "score": [
+        2,
+        1
+      ],
+      "extra_time": false,
+      "regulation_score": [
+        2,
+        1
+      ],
+      "halftime_score": null,
+      "penalties": null,
+      "primary_line": "22:00     Argentina          2-1 (1-0)  Australia  @ Ahmad bin Ali Stadium, Al Rayyan",
+      "winner": "Argentina",
+      "regulation_confirmed": true,
+      "aliases": [
+        [
+          "Argentina"
+        ],
+        [
+          "Australia"
+        ]
+      ],
+      "wiki_title": "2022 FIFA World Cup knockout stage",
+      "wiki_revision": 1381834010,
+      "sources": [
+        "https://raw.githubusercontent.com/openfootball/worldcup/25260b1d629c74ade80b5724b0b7e21cd1104458/2022--qatar/cup_finals.txt",
+        "https://en.wikipedia.org/w/index.php?oldid=1381834010",
+        "https://www.fifatrainingcentre.com/media/native/world-cup-2022/report_128069.pdf"
+      ],
+      "fifa_checked_fields": [
+        "date",
+        "teams",
+        "score"
+      ],
+      "fifa_report_sha256": "b940cd99729a2bd45cf60e3103477ac199df4948c913a9db9e6e2a788081fb29",
+      "checked_at": "2026-11-06T03:58:14.943350+00:00"
+    },
+    {
+      "year": 2022,
+      "date": "2022-12-04",
+      "stage": "Round of 16",
+      "teams": [
+        "France",
+        "Poland"
+      ],
+      "score": [
+        3,
+        1
+      ],
+      "extra_time": false,
+      "regulation_score": [
+        3,
+        1
+      ],
+      "halftime_score": null,
+      "penalties": null,
+      "primary_line": "18:00     France          3-1 (1-0)  Poland  @ Al Thumama Stadium, Doha",
+      "winner": "France",
+      "regulation_confirmed": true,
+      "aliases": [
+        [
+          "France"
+        ],
+        [
+          "Poland"
+        ]
+      ],
+      "wiki_title": "2022 FIFA World Cup knockout stage",
+      "wiki_revision": 1381834010,
+      "sources": [
+        "https://raw.githubusercontent.com/openfootball/worldcup/25260b1d629c74ade80b5724b0b7e21cd1104458/2022--qatar/cup_finals.txt",
+        "https://en.wikipedia.org/w/index.php?oldid=1381834010",
+        "https://www.fifatrainingcentre.com/media/native/world-cup-2022/report_128071.pdf"
+      ],
+      "fifa_checked_fields": [
+        "date",
+        "teams",
+        "score"
+      ],
+      "fifa_report_sha256": "9b814cca00d2647666daf58434105a1fdac914abfb337eabef18fa9f1a3262c3",
+      "checked_at": "2026-11-06T03:58:16.104454+00:00"
+    },
+    {
+      "year": 2022,
+      "date": "2022-12-04",
+      "stage": "Round of 16",
+      "teams": [
+        "England",
+        "Senegal"
+      ],
+      "score": [
+        3,
+        0
+      ],
+      "extra_time": false,
+      "regulation_score": [
+        3,
+        0
+      ],
+      "halftime_score": null,
+      "penalties": null,
+      "primary_line": "22:00     England          3-0 (2-0)    Senegal  @ Al Bayt Stadium, Al Khor",
+      "winner": "England",
+      "regulation_confirmed": true,
+      "aliases": [
+        [
+          "England"
+        ],
+        [
+          "Senegal"
+        ]
+      ],
+      "wiki_title": "2022 FIFA World Cup knockout stage",
+      "wiki_revision": 1381834010,
+      "sources": [
+        "https://raw.githubusercontent.com/openfootball/worldcup/25260b1d629c74ade80b5724b0b7e21cd1104458/2022--qatar/cup_finals.txt",
+        "https://en.wikipedia.org/w/index.php?oldid=1381834010",
+        "https://www.fifatrainingcentre.com/media/native/world-cup-2022/report_128070.pdf"
+      ],
+      "fifa_checked_fields": [
+        "date",
+        "teams",
+        "score"
+      ],
+      "fifa_report_sha256": "67c842b76007b97a81b3b86ef8bef9d4172b0c1f85e1249c56b4ae77a9ef0b1c",
+      "checked_at": "2026-11-06T03:58:22.853615+00:00"
+    },
+    {
+      "year": 2022,
+      "date": "2022-12-05",
+      "stage": "Round of 16",
+      "teams": [
+        "Japan",
+        "Croatia"
+      ],
+      "score": [
+        1,
+        1
+      ],
+      "extra_time": true,
+      "regulation_score": null,
+      "halftime_score": null,
+      "penalties": [
+        1,
+        3
+      ],
+      "primary_line": "18:00     Japan             1-1 a.e.t (1-1, 1-0), 1-3 pen.  Croatia  @ Al Janoub Stadium, Al Wakrah",
+      "winner": "Croatia",
+      "regulation_confirmed": false,
+      "aliases": [
+        [
+          "Japan"
+        ],
+        [
+          "Croatia"
+        ]
+      ],
+      "wiki_title": "2022 FIFA World Cup knockout stage",
+      "wiki_revision": 1381834010,
+      "sources": [
+        "https://raw.githubusercontent.com/openfootball/worldcup/25260b1d629c74ade80b5724b0b7e21cd1104458/2022--qatar/cup_finals.txt",
+        "https://en.wikipedia.org/w/index.php?oldid=1381834010",
+        "https://www.fifatrainingcentre.com/media/native/world-cup-2022/report_128072b.pdf"
+      ],
+      "fifa_checked_fields": [
+        "date",
+        "teams",
+        "score"
+      ],
+      "fifa_report_sha256": "48aa216c6e1dba0f8f5a0703cc76c647c51c32184ca99762812f46840a8cb4af",
+      "checked_at": "2026-11-06T03:58:23.898112+00:00"
+    },
+    {
+      "year": 2022,
+      "date": "2022-12-05",
+      "stage": "Round of 16",
+      "teams": [
+        "Brazil",
+        "South Korea"
+      ],
+      "score": [
+        4,
+        1
+      ],
+      "extra_time": false,
+      "regulation_score": [
+        4,
+        1
+      ],
+      "halftime_score": null,
+      "penalties": null,
+      "primary_line": "22:00     Brazil            4-1 (4-0)   South Korea  @ Stadium 974, Doha",
+      "winner": "Brazil",
+      "regulation_confirmed": true,
+      "aliases": [
+        [
+          "Brazil"
+        ],
+        [
+          "South Korea"
+        ]
+      ],
+      "wiki_title": "2022 FIFA World Cup knockout stage",
+      "wiki_revision": 1381834010,
+      "sources": [
+        "https://raw.githubusercontent.com/openfootball/worldcup/25260b1d629c74ade80b5724b0b7e21cd1104458/2022--qatar/cup_finals.txt",
+        "https://en.wikipedia.org/w/index.php?oldid=1381834010",
+        "https://www.fifatrainingcentre.com/media/native/world-cup-2022/report_128073.pdf"
+      ],
+      "fifa_checked_fields": [
+        "date",
+        "teams",
+        "score"
+      ],
+      "fifa_report_sha256": "ea2b6c8d3ab4c406150514df41dc78c61f80f90b658be832a553dc192a6e4cca",
+      "checked_at": "2026-11-06T03:58:25.750498+00:00"
+    },
+    {
+      "year": 2022,
+      "date": "2022-12-06",
+      "stage": "Round of 16",
+      "teams": [
+        "Morocco",
+        "Spain"
+      ],
+      "score": [
+        0,
+        0
+      ],
+      "extra_time": true,
+      "regulation_score": null,
+      "halftime_score": null,
+      "penalties": [
+        3,
+        0
+      ],
+      "primary_line": "18:00     Morocco          0-0 a.e.t. (0-0, 0-0), 3-0 pen.    Spain  @ Education City Stadium, Al Rayyan",
+      "winner": "Morocco",
+      "regulation_confirmed": false,
+      "aliases": [
+        [
+          "Morocco"
+        ],
+        [
+          "Spain"
+        ]
+      ],
+      "wiki_title": "2022 FIFA World Cup knockout stage",
+      "wiki_revision": 1381834010,
+      "sources": [
+        "https://raw.githubusercontent.com/openfootball/worldcup/25260b1d629c74ade80b5724b0b7e21cd1104458/2022--qatar/cup_finals.txt",
+        "https://en.wikipedia.org/w/index.php?oldid=1381834010",
+        "https://www.fifatrainingcentre.com/media/native/world-cup-2022/report_128074.pdf"
+      ],
+      "fifa_checked_fields": [
+        "date",
+        "teams",
+        "score"
+      ],
+      "fifa_report_sha256": "ebe9a423ba97412cff61bd6d5393cf4869311a57c85ab95bc397f7c0d2338446",
+      "checked_at": "2026-11-06T03:58:32.421948+00:00"
+    },
+    {
+      "year": 2022,
+      "date": "2022-12-06",
+      "stage": "Round of 16",
+      "teams": [
+        "Portugal",
+        "Switzerland"
+      ],
+      "score": [
+        6,
+        1
+      ],
+      "extra_time": false,
+      "regulation_score": [
+        6,
+        1
+      ],
+      "halftime_score": null,
+      "penalties": null,
+      "primary_line": "22:00     Portugal          6-1 (2-0)   Switzerland  @ Lusail Iconic Stadium, Lusail",
+      "winner": "Portugal",
+      "regulation_confirmed": true,
+      "aliases": [
+        [
+          "Portugal"
+        ],
+        [
+          "Switzerland"
+        ]
+      ],
+      "wiki_title": "2022 FIFA World Cup knockout stage",
+      "wiki_revision": 1381834010,
+      "sources": [
+        "https://raw.githubusercontent.com/openfootball/worldcup/25260b1d629c74ade80b5724b0b7e21cd1104458/2022--qatar/cup_finals.txt",
+        "https://en.wikipedia.org/w/index.php?oldid=1381834010",
+        "https://www.fifatrainingcentre.com/media/native/world-cup-2022/report_128075.pdf"
+      ],
+      "fifa_checked_fields": [
+        "date",
+        "teams",
+        "score"
+      ],
+      "fifa_report_sha256": "c1b94b791414c8705a72facc58342c1d3efbd1c5bf937ba9ea7ea4030e7e3489",
+      "checked_at": "2026-11-06T03:58:35.325831+00:00"
+    },
+    {
+      "year": 2022,
+      "date": "2022-12-09",
+      "stage": "Quarter-finals",
+      "teams": [
+        "Croatia",
+        "Brazil"
+      ],
+      "score": [
+        1,
+        1
+      ],
+      "extra_time": true,
+      "regulation_score": null,
+      "halftime_score": null,
+      "penalties": [
+        4,
+        2
+      ],
+      "primary_line": "18:00     Croatia           1-1 a.e.t. (0-0, 0-0), 4-2 pen.   Brazil  @ Education City Stadium, Al Rayyan",
+      "winner": "Croatia",
+      "regulation_confirmed": false,
+      "aliases": [
+        [
+          "Croatia"
+        ],
+        [
+          "Brazil"
+        ]
+      ],
+      "wiki_title": "2022 FIFA World Cup knockout stage",
+      "wiki_revision": 1381834010,
+      "sources": [
+        "https://raw.githubusercontent.com/openfootball/worldcup/25260b1d629c74ade80b5724b0b7e21cd1104458/2022--qatar/cup_finals.txt",
+        "https://en.wikipedia.org/w/index.php?oldid=1381834010",
+        "https://www.fifatrainingcentre.com/media/native/world-cup-2022/report_128077b.pdf"
+      ],
+      "fifa_checked_fields": [
+        "date",
+        "teams",
+        "score"
+      ],
+      "fifa_report_sha256": "e9b5a3d9d9024b5db7a05d6f644b90ebec1bb25e91d78d93a318df7810f9253e",
+      "checked_at": "2026-11-06T03:58:36.454589+00:00"
+    },
+    {
+      "year": 2022,
+      "date": "2022-12-10",
+      "stage": "Quarter-finals",
+      "teams": [
+        "Morocco",
+        "Portugal"
+      ],
+      "score": [
+        1,
+        0
+      ],
+      "extra_time": false,
+      "regulation_score": [
+        1,
+        0
+      ],
+      "halftime_score": null,
+      "penalties": null,
+      "primary_line": "18:00    Morocco          1-0 (1-0)  Portugal  @ Al Thumama Stadium, Doha",
+      "winner": "Morocco",
+      "regulation_confirmed": true,
+      "aliases": [
+        [
+          "Morocco"
+        ],
+        [
+          "Portugal"
+        ]
+      ],
+      "wiki_title": "2022 FIFA World Cup knockout stage",
+      "wiki_revision": 1381834010,
+      "sources": [
+        "https://raw.githubusercontent.com/openfootball/worldcup/25260b1d629c74ade80b5724b0b7e21cd1104458/2022--qatar/cup_finals.txt",
+        "https://en.wikipedia.org/w/index.php?oldid=1381834010",
+        "https://www.fifatrainingcentre.com/media/native/world-cup-2022/report_128079.pdf"
+      ],
+      "fifa_checked_fields": [
+        "date",
+        "teams",
+        "score"
+      ],
+      "fifa_report_sha256": "2b2bf3cde4524a6238d5089a048cc96e659973f44211e8b50d488db6167884fb",
+      "checked_at": "2026-11-06T03:58:37.351745+00:00"
+    },
+    {
+      "year": 2022,
+      "date": "2022-12-10",
+      "stage": "Quarter-finals",
+      "teams": [
+        "England",
+        "France"
+      ],
+      "score": [
+        1,
+        2
+      ],
+      "extra_time": false,
+      "regulation_score": [
+        1,
+        2
+      ],
+      "halftime_score": null,
+      "penalties": null,
+      "primary_line": "22:00    England          1-2 (0-1)   France  @ Al Bayt Stadium, Al Khor",
+      "winner": "France",
+      "regulation_confirmed": true,
+      "aliases": [
+        [
+          "England"
+        ],
+        [
+          "France"
+        ]
+      ],
+      "wiki_title": "2022 FIFA World Cup knockout stage",
+      "wiki_revision": 1381834010,
+      "sources": [
+        "https://raw.githubusercontent.com/openfootball/worldcup/25260b1d629c74ade80b5724b0b7e21cd1104458/2022--qatar/cup_finals.txt",
+        "https://en.wikipedia.org/w/index.php?oldid=1381834010",
+        "https://www.fifatrainingcentre.com/media/native/world-cup-2022/report_128078.pdf"
+      ],
+      "fifa_checked_fields": [
+        "date",
+        "teams",
+        "score"
+      ],
+      "fifa_report_sha256": "27fafa8d5b9ceb4eea3d1174f3721df0ef6d55c361e48a60269c7cbc0e439532",
+      "checked_at": "2026-11-06T03:58:38.384744+00:00"
+    },
+    {
+      "year": 2022,
+      "date": "2022-12-13",
+      "stage": "Semi-finals",
+      "teams": [
+        "Argentina",
+        "Croatia"
+      ],
+      "score": [
+        3,
+        0
+      ],
+      "extra_time": false,
+      "regulation_score": [
+        3,
+        0
+      ],
+      "halftime_score": null,
+      "penalties": null,
+      "primary_line": "22:00   Argentina         3-0 (2-0)   Croatia  @ Lusail Iconic Stadium, Lusail",
+      "winner": "Argentina",
+      "regulation_confirmed": true,
+      "aliases": [
+        [
+          "Argentina"
+        ],
+        [
+          "Croatia"
+        ]
+      ],
+      "wiki_title": "2022 FIFA World Cup knockout stage",
+      "wiki_revision": 1381834010,
+      "sources": [
+        "https://raw.githubusercontent.com/openfootball/worldcup/25260b1d629c74ade80b5724b0b7e21cd1104458/2022--qatar/cup_finals.txt",
+        "https://en.wikipedia.org/w/index.php?oldid=1381834010",
+        "https://www.fifatrainingcentre.com/media/native/world-cup-2022/report_128080.pdf"
+      ],
+      "fifa_checked_fields": [
+        "date",
+        "teams",
+        "score"
+      ],
+      "fifa_report_sha256": "e969975daf640a77a8ce554f9c7549d88f0405243b2cf374185d76018feb31e7",
+      "checked_at": "2026-11-06T03:58:39.481836+00:00"
+    },
+    {
+      "year": 2022,
+      "date": "2022-12-14",
+      "stage": "Semi-finals",
+      "teams": [
+        "France",
+        "Morocco"
+      ],
+      "score": [
+        2,
+        0
+      ],
+      "extra_time": false,
+      "regulation_score": [
+        2,
+        0
+      ],
+      "halftime_score": null,
+      "penalties": null,
+      "primary_line": "22:00   France          2-0 (1-0)   Morocco  @ Al Bayt Stadium, Al Khor",
+      "winner": "France",
+      "regulation_confirmed": true,
+      "aliases": [
+        [
+          "France"
+        ],
+        [
+          "Morocco"
+        ]
+      ],
+      "wiki_title": "2022 FIFA World Cup knockout stage",
+      "wiki_revision": 1381834010,
+      "sources": [
+        "https://raw.githubusercontent.com/openfootball/worldcup/25260b1d629c74ade80b5724b0b7e21cd1104458/2022--qatar/cup_finals.txt",
+        "https://en.wikipedia.org/w/index.php?oldid=1381834010",
+        "https://www.fifatrainingcentre.com/media/native/world-cup-2022/report_128081.pdf"
+      ],
+      "fifa_checked_fields": [
+        "date",
+        "teams",
+        "score"
+      ],
+      "fifa_report_sha256": "31396aef3e98e998ee9e3bf28d6301ce1af4af9ce223ead26ad6f30a5a1e3ecc",
+      "checked_at": "2026-11-06T03:58:46.968888+00:00"
+    },
+    {
+      "year": 2022,
+      "date": "2022-12-17",
+      "stage": "Match for third place",
+      "teams": [
+        "Croatia",
+        "Morocco"
+      ],
+      "score": [
+        2,
+        1
+      ],
+      "extra_time": false,
+      "regulation_score": [
+        2,
+        1
+      ],
+      "halftime_score": null,
+      "penalties": null,
+      "primary_line": "18:00     Croatia           2-1 (2-1)   Morocco  @ Khalifa International Stadium, Al Rayyan",
+      "winner": "Croatia",
+      "regulation_confirmed": true,
+      "aliases": [
+        [
+          "Croatia"
+        ],
+        [
+          "Morocco"
+        ]
+      ],
+      "wiki_title": "2022 FIFA World Cup knockout stage",
+      "wiki_revision": 1381834010,
+      "sources": [
+        "https://raw.githubusercontent.com/openfootball/worldcup/25260b1d629c74ade80b5724b0b7e21cd1104458/2022--qatar/cup_finals.txt",
+        "https://en.wikipedia.org/w/index.php?oldid=1381834010",
+        "https://www.fifatrainingcentre.com/media/native/world-cup-2022/report_128082.pdf"
+      ],
+      "fifa_checked_fields": [
+        "date",
+        "teams",
+        "score"
+      ],
+      "fifa_report_sha256": "4ed7ef234828de62d6f8d5ac0257f119d1dc37935ce62a983fcc125dc3440d90",
+      "checked_at": "2026-11-06T03:58:47.874676+00:00"
+    },
+    {
+      "year": 2022,
+      "date": "2022-12-18",
+      "stage": "Final",
+      "teams": [
+        "Argentina",
+        "France"
+      ],
+      "score": [
+        3,
+        3
+      ],
+      "extra_time": true,
+      "regulation_score": null,
+      "halftime_score": null,
+      "penalties": [
+        4,
+        2
+      ],
+      "primary_line": "18:00     Argentina          3-3 a.e.t. (2-2, 2-0), 4-2 pen.   France @ Lusail Iconic Stadium, Lusail",
+      "winner": "Argentina",
+      "regulation_confirmed": false,
+      "aliases": [
+        [
+          "Argentina"
+        ],
+        [
+          "France"
+        ]
+      ],
+      "wiki_title": "2022 FIFA World Cup final",
+      "wiki_revision": 1383811088,
+      "sources": [
+        "https://raw.githubusercontent.com/openfootball/worldcup/25260b1d629c74ade80b5724b0b7e21cd1104458/2022--qatar/cup_finals.txt",
+        "https://en.wikipedia.org/w/index.php?oldid=1383811088",
+        "https://www.fifatrainingcentre.com/media/native/world-cup-2022/report_128083.pdf"
+      ],
+      "fifa_checked_fields": [
+        "date",
+        "teams",
+        "score"
+      ],
+      "fifa_report_sha256": "9cb017d22821d8c318fbd44b4302a2022963f7e2951645b92892b83dac1c3718",
+      "checked_at": "2026-11-06T04:00:31.618349+00:00"
+    },
+    {
+      "year": 2022,
+      "date": "2022-12-09",
+      "stage": "Quarter-finals",
+      "teams": [
+        "Netherlands",
+        "Argentina"
+      ],
+      "score": [
+        2,
+        2
+      ],
+      "extra_time": true,
+      "regulation_score": null,
+      "halftime_score": null,
+      "penalties": [
+        3,
+        4
+      ],
+      "winner": "Argentina",
+      "regulation_confirmed": false,
+      "aliases": [
+        [
+          "Netherlands"
+        ],
+        [
+          "Argentina"
+        ]
+      ],
+      "wiki_title": "Battle of Lusail",
+      "wiki_revision": 1379360846,
+      "sources": [
+        "https://raw.githubusercontent.com/openfootball/worldcup/25260b1d629c74ade80b5724b0b7e21cd1104458/2022--qatar/cup_finals.txt",
+        "https://en.wikipedia.org/w/index.php?oldid=1379360846",
+        "https://www.fifatrainingcentre.com/media/native/world-cup-2022/M57%20Ned%20v%20Arg%20Post-Match%20Report%201.1.pdf",
+        "https://www.bbc.com/sport/football/63925260"
+      ],
+      "fifa_checked_fields": [
+        "date",
+        "teams",
+        "score"
+      ],
+      "fifa_report_sha256": "0801ad096c9066f202aed8267ddd47354938bf614369a354d71ba2ffc1fe5e47",
+      "independent_checks": {
+        "FIFA": [
+          "date",
+          "teams",
+          "score"
+        ],
+        "BBC": [
+          "winner",
+          "penalties"
+        ]
+      },
+      "checked_at": "2026-11-06T15:35:01.574117+00:00"
+    }
+  ]
+}

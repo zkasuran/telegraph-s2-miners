@@ -1,0 +1,27 @@
+// Exact scopes copied from the fetched levonk/status monitoring configuration.
+// Codes describe a single HTTP observer's acceptance, never authenticated uptime.
+export const EXTRA_MONITORS = Object.freeze({
+  'devin-api': { name: 'Devin API', service: 'Devin unauthenticated health endpoint', url: 'https://api.devin.ai/v1/health', category: 'AI APIs', codes: [200, 401, 404] },
+  'open-router-api': { name: 'OpenRouter API', service: 'OpenRouter unauthenticated models endpoint', url: 'https://openrouter.ai/api/v1/models', category: 'AI APIs', codes: [200, 401] },
+  'open-ai-api': { name: 'OpenAI API', service: 'OpenAI unauthenticated models endpoint', url: 'https://api.openai.com/v1/models', category: 'AI APIs', codes: [200, 401] },
+  'moonshot-api': { name: 'Moonshot API', service: 'Moonshot unauthenticated models endpoint', url: 'https://api.moonshot.cn/v1/models', category: 'AI APIs', codes: [200, 401] },
+  'z-ai-api': { name: 'Z.ai API', service: 'Z.ai unauthenticated models endpoint', url: 'https://api.z.ai/api/v1/models', category: 'AI APIs', codes: [200, 401] },
+  'deep-seek-api': { name: 'DeepSeek API', service: 'DeepSeek unauthenticated models endpoint', url: 'https://api.deepseek.com/v1/models', category: 'AI APIs', codes: [200, 401] },
+  'meta-ai-api-llama': { name: 'Meta AI API (Llama)', service: 'Meta Llama unauthenticated models endpoint', url: 'https://api.llama.com/v1/models', category: 'AI APIs', codes: [200, 401, 404] },
+  'oracle-cloud': { name: 'Oracle Cloud', service: 'Oracle Cloud homepage', url: 'https://cloud.oracle.com', category: 'Cloud Providers', codes: [200, 302, 301] },
+  'google-cloud': { name: 'Google Cloud', service: 'Google Cloud homepage', url: 'https://cloud.google.com', category: 'Cloud Providers', codes: [200, 301, 302] },
+  'microsoft-azure': { name: 'Microsoft Azure', service: 'Microsoft Azure homepage', url: 'https://azure.microsoft.com', category: 'Cloud Providers', codes: [200, 301, 302] },
+  'cloudflare-dns-1-1-1-1': { name: 'Cloudflare DNS (1.1.1.1)', service: 'Cloudflare DNS levonk.com A query', url: 'https://cloudflare-dns.com/dns-query?name=levonk.com&type=A', category: 'DNS', codes: [200], headers: ['Accept: application/dns-json'] },
+  'cloudflare-api': { name: 'Cloudflare API', service: 'Cloudflare unauthenticated token verification endpoint', url: 'https://api.cloudflare.com/client/v4/user/tokens/verify', category: 'DNS', codes: [200, 400, 401] },
+  'x-twitter': { name: 'X (Twitter)', service: 'X homepage', url: 'https://x.com', category: 'Social Networks', codes: [200, 301, 302] },
+  'telegram-bot-api': { name: 'Telegram Bot API', service: 'Telegram unauthenticated API root', url: 'https://api.telegram.org', category: 'Social Networks', codes: [200, 401, 404] },
+  'google-drive': { name: 'Google Drive', service: 'Google Drive homepage', url: 'https://drive.google.com', category: 'Google Services', codes: [200, 301, 302] },
+  gmail: { name: 'Gmail', service: 'Gmail about page', url: 'https://www.google.com/gmail/about/', category: 'Google Services', codes: [200, 301, 302] },
+  'google-voice': { name: 'Google Voice', service: 'Google Voice homepage', url: 'https://voice.google.com', category: 'Google Services', codes: [200, 301, 302] },
+  'google-sheets': { name: 'Google Sheets', service: 'Google Sheets about page', url: 'https://www.google.com/sheets/about/', category: 'Google Services', codes: [200, 301, 302] },
+  'google-docs': { name: 'Google Docs', service: 'Google Docs homepage', url: 'https://docs.google.com', category: 'Google Services', codes: [200, 301, 302] },
+  'google-workspace': { name: 'Google Workspace', service: 'Google Workspace homepage', url: 'https://workspace.google.com', category: 'Google Services', codes: [200, 301, 302] },
+  'live-kit-cloud': { name: 'LiveKit Cloud', service: 'LiveKit Cloud homepage', url: 'https://cloud.livekit.io', category: 'Automation & Comms', codes: [200, 301, 302] },
+  'n8n-cloud': { name: 'n8n Cloud', service: 'n8n Cloud homepage', url: 'https://n8n.cloud', category: 'Automation & Comms', codes: [200, 301, 302] },
+  'go-high-level': { name: 'GoHighLevel', service: 'GoHighLevel app homepage', url: 'https://app.gohighlevel.com', category: 'Automation & Comms', codes: [200, 301, 302] },
+});

@@ -1,0 +1,95 @@
+{
+ "worker": "telegraph-fact",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2025-06-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [
+  {
+   "name": "MINIMAX_API_KEY",
+   "type": "secret_text"
+  }
+ ],
+ "modules": [
+  {
+   "name": "additional-far-snapshots.mjs",
+   "bytes": 8261,
+   "sha256": "22e9864dd3e66d6b025ad2fd342ecf70220a9f17533811b13328e835bd0fdc78"
+  },
+  {
+   "name": "authenticity-abstention.mjs",
+   "bytes": 2105,
+   "sha256": "a58b5be5d9d2b2f37cb418616dc2b12e53fc5739f0878e419d0b8f9871df72de"
+  },
+  {
+   "name": "biography-evidence.mjs",
+   "bytes": 12299,
+   "sha256": "7b3223b7a340c67e0d8147c7d7737adc7a3a5cc98f2a4350eb6d6c19d8425764"
+  },
+  {
+   "name": "chemical-evidence.mjs",
+   "bytes": 12856,
+   "sha256": "898fad251f9dfd6edf8417b5bf531d910952f6c6f4261dd6bf14fe98d96d368e"
+  },
+  {
+   "name": "contract-qualifiers.mjs",
+   "bytes": 1054,
+   "sha256": "08205f7f03ce728b21c6b53dd649dd1cb1c516183e558027ee1a6dd3182cf975"
+  },
+  {
+   "name": "contract-table-snapshot.mjs",
+   "bytes": 57600,
+   "sha256": "5c659f43eca146729c424ea6b8ba316d9be783cbd146eb929b95212bca7fd80c"
+  },
+  {
+   "name": "dfars-snapshots.mjs",
+   "bytes": 95653,
+   "sha256": "9f5c23ce73a4a2f0ec2cae6a185f46e6261d7e2adda191de91886365f6e80f94"
+  },
+  {
+   "name": "document-evidence.mjs",
+   "bytes": 72058,
+   "sha256": "87a3d0e453d97ef471e5d72ab24833695ecb873e548c5503db24967be77a8762"
+  },
+  {
+   "name": "fact-evidence-v3.mjs",
+   "bytes": 35007,
+   "sha256": "e143fbb0a176cb12eb80d1ccb64a1583b28e7c6d6bca65b5ac29cf20b5a90c60"
+  },
+  {
+   "name": "nobel-evidence.mjs",
+   "bytes": 12382,
+   "sha256": "8bf66ed58712da2333d845b11f07cc6fb525f111980be13524c27360f1e7ef61"
+  },
+  {
+   "name": "openpgp.mjs",
+   "bytes": 395664,
+   "sha256": "05fc93ab2c58a5187b94f990cf5a496c6a6a0459bc7207364ed8c97800c9cace"
+  },
+  {
+   "name": "signed-evidence.mjs",
+   "bytes": 10300,
+   "sha256": "3d8717d951e6e9077fe3ac9bc524b934f9af71b991fc51b3c4c31b951cc2d3db"
+  },
+  {
+   "name": "temporal-biography.mjs",
+   "bytes": 8724,
+   "sha256": "be9d18cc4ce441a8f839703e436f864a0f22d236e9b2500f127ec8f1950f1b8e"
+  },
+  {
+   "name": "transcript-corpus.mjs",
+   "bytes": 92973,
+   "sha256": "50e485a885c988b44e757739469f5cc60f07b4efb1ee3d7a9b88846b05d99770"
+  },
+  {
+   "name": "transcript-evidence.mjs",
+   "bytes": 3629,
+   "sha256": "96e9ddd41e25a6c51c81566ddf7179dc86c39fe4475af3cf922af6cfbb020ca5"
+  },
+  {
+   "name": "worker.js",
+   "bytes": 313004,
+   "sha256": "806493fb12fc9fb0f43c1c4337e7bbad20640f2a15f92da814aeec8f8d556496"
+  }
+ ]
+}

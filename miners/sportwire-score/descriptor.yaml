@@ -1,0 +1,106 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://gateway.pinata.cloud/ipfs/QmaAkZ3b1m9gAJtLSEWDStpKqHKvq6DjmF6Rv1Z7FMyKrd
+version: '1'
+kind: miner
+id: 7330
+slug: sportwire-score
+protocol: generic
+name: SportWire Live Score
+description: 'Current or latest score for a team or a league, read live from ESPN''s public scoreboard API at request
+  time and returned as one natural sentence with the matchup, the score and the state. Answers the SPORTS_SCORE
+  intent for the NBA, NFL, MLB, NHL, the Premier League, LaLiga and MLS. Name a team or a league or pass a whole
+  question. No API key, nothing cached that can go stale.
+
+  '
+base_url: https://telegraph-sport.margyn.workers.dev
+endpoints:
+- path: /score
+  method: GET
+  description: 'Score for one team or league, team and league as query parameters (?team=lakers&league=nba). Also
+    accepts a whole question in ?question=.
+
+    '
+- path: /score/{team}
+  method: GET
+  description: 'Same answer with the team in the path. An unsubstituted template resolves to the default NBA scoreboard
+    rather than erroring.
+
+    '
+input_schema:
+  properties:
+    league:
+      description: League to look in, one of nba, nfl, mlb, nhl, epl, laliga, mls. Optional; inferred from the team
+        when left out.
+      type: string
+    question:
+      description: 'The full natural-language question, verbatim, for example "What is the score of the Lakers game?".
+        The miner reads the team and the league from it, so passing the whole question works as well as naming the
+        team.
+
+        '
+      type: string
+    team:
+      description: Club or franchise name to report the score for, for example Lakers, Yankees or Liverpool.
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: ISO 8601 timestamp of the read.
+      type: string
+    away_score:
+      description: Away team score as an exact integer.
+      type: integer
+    away_team:
+      description: Away team display name.
+      type: string
+    confidence:
+      description: 0.96 for a direct ESPN read.
+      type: number
+    home_score:
+      description: Home team score as an exact integer.
+      type: integer
+    home_team:
+      description: Home team display name.
+      type: string
+    league:
+      description: Canonical league key the answer refers to.
+      type: string
+    league_name:
+      description: Human league name, for example NBA or Premier League.
+      type: string
+    start_time:
+      description: ISO 8601 kickoff or tip-off time from ESPN.
+      type: string
+    state:
+      description: Coarse state, one of pre, in, post.
+      type: string
+    status:
+      description: Game status in words, for example Scheduled, In Progress or Final.
+      type: string
+    summary:
+      description: One sentence with the matchup, the score and the state, then a Readings block.
+      type: string
+    winner:
+      description: Winning team when the game is final, empty otherwise.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- SPORTS_SCORE_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: team is a club or franchise name such as Lakers, Yankees or Liverpool. A whole question is accepted too.
+    League is one of nba, nfl, mlb, nhl, epl, laliga, mls.
+  param: team
+  property: length
+  value_num: 80
+  operator: lte
+docs:
+  documentation: https://telegraph-sport.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

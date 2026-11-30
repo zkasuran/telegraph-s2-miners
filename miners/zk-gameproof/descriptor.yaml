@@ -1,0 +1,63 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/75a760691a4518fd526f0b698fd1288823f25658/s2/zk-gameproof.yaml
+version: '1'
+kind: miner
+id: 73081
+slug: zk-gameproof
+protocol: generic
+name: SportWire Verified Historical Game Result
+description: 'Structured historical game results from licensed public records. Supports individual NBA Finals games
+  by year and game number or exact date, and exact dated fixtures in OpenLigaDB''s Bundesliga, DFB-Pokal, Premier
+  League and LaLiga records. Both full football team names are required. Returns recorded home and away final scores,
+  winner and date, with attribution. Rejects unsupported or inconsistent requests; never substitutes a current game.
+  Candidate requires worker deployment first.
+
+  '
+base_url: https://telegraph-sport.margyn.workers.dev
+endpoints:
+- path: /verified-game
+  method: GET
+  description: 'Exact licensed historical final. Pass the entire game description unchanged in game: NBA Finals
+    year and game/date, or supported football league, both full team names and exact date. Preserves designated
+    home/away orientation and rejects inconsistent dates, opponents and unverified final results.
+
+    '
+input_schema:
+  properties:
+    game:
+      type: string
+  required:
+  - game
+  type: object
+output_schema:
+  properties:
+    away_score:
+      type: integer
+    away_team:
+      type: string
+    confidence:
+      type: number
+    date:
+      type: string
+    final:
+      type: boolean
+    home_score:
+      type: integer
+    home_team:
+      type: string
+    summary:
+      type: string
+    winner:
+      type:
+      - string
+      - 'null'
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- GAME_RESULT_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

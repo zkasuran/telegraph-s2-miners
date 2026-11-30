@@ -1,0 +1,81 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/0cdd93280cd187a5aeb54f669df448f9b6ef8be7/s2/metricwire-mining-hashprice-verify.yaml
+version: '1'
+kind: miner
+id: 1900999013
+slug: metricwire-mining-hashprice-verify
+protocol: generic
+name: MetricWire Mining Hashprice Verify
+description: 'Bitcoin hashprice, the daily USD revenue per unit of hashrate. It is derived from live public Bitcoin
+  network stats (mempool.space, with blockstream.info as a fallback) and the Kraken BTC price: daily network revenue,
+  the block subsidy plus fees over the last 144 blocks, times the BTC price, divided by the network hashrate. The
+  hashprice is reported per TH/s and per PH/s per day, with the hashrate, difficulty and BTC price. Answers the
+  MINING_HASHPRICE_VERIFY intent. No API key.
+
+  '
+base_url: https://telegraph-metric.margyn.workers.dev
+endpoints:
+- path: /hashprice
+  method: GET
+  description: 'The current Bitcoin hashprice, a single network-wide figure. Takes no parameter. A whole question
+    in ?question= or ?query= is accepted.
+
+    '
+input_schema:
+  properties:
+    question:
+      description: 'The full natural-language question, verbatim, for example "What is the current Bitcoin hashprice?".
+        No parameter is needed; the figure is network-wide.
+
+        '
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: ISO 8601 timestamp of the read.
+      type: string
+    btc_price_usd:
+      description: BTC price in USD used in the calculation.
+      type: number
+    confidence:
+      description: 0.95 with live fees, 0.85 on the subsidy-only fallback.
+      type: number
+    daily_revenue_btc:
+      description: Daily network revenue in BTC, subsidy plus fees over the last 144 blocks.
+      type: number
+    difficulty:
+      description: Current mining difficulty.
+      type: number
+    hashprice_usd_ph_day:
+      description: Hashprice in USD per PH/s per day.
+      type: number
+    hashprice_usd_th_day:
+      description: Hashprice in USD per TH/s per day.
+      type: number
+    network_hashrate_ehs:
+      description: Network hashrate in EH/s.
+      type: number
+    summary:
+      description: One sentence with the hashprice per TH/s and per PH/s at several grains.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- MINING_HASHPRICE_VERIFY_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: No parameter is required. The hashprice is a single network-wide figure for Bitcoin, derived live. A
+    whole question is accepted and ignored beyond confirming it asks about Bitcoin hashprice.
+  param: question
+  property: length
+  value_num: 256
+  operator: lte
+docs:
+  documentation: https://telegraph-metric.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

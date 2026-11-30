@@ -1,0 +1,102 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/f3c02e7d5d5cc94286cf2adb352b6ee5eb95b021/s2/zk-routeplus.yaml
+version: '1'
+kind: miner
+id: 78464
+slug: zk-routeplus
+protocol: generic
+name: RoutePlus Block-Pinned Ethereum Routing
+description: 'Keyless exact-input quotes for selling exactly 1 ETH into Ethereum USDC. Compares Uniswap V2 and V3
+  direct and DAI/USDT two-hop routes and quarter-ETH split allocations across independent direct pools in one read-only
+  RPC call. Returns the highest gross USDC output in this bounded search with block, pool addresses, fee tiers,
+  full candidate comparisons and reproducible evidence.
+
+  '
+base_url: https://telegraph-s2-routeplus.margyn.workers.dev
+endpoints:
+- path: /route
+  method: GET
+  description: 'Sell exactly 1000000000000000000 wei of ETH for Ethereum mainnet USDC; send pair=ETH/USDC. Returns
+    amount_out as integer USDC base units (six token decimals), including pool fees and price impact, excluding
+    network gas. Compare four V3 direct pools, eight V3 two-hop paths through DAI/USDT, three V2 paths and quarter-ETH
+    splits across five independent direct pools. ETH wraps into WETH 1:1. A bare path or literal {pair} probe uses
+    this fixed trade.
+
+    '
+input_schema:
+  additionalProperties: false
+  properties:
+    pair:
+      enum:
+      - ETH/USDC
+      maxLength: 32
+      type: string
+  required:
+  - pair
+  type: object
+output_schema:
+  allOf:
+  - if:
+      properties:
+        status:
+          const: ok
+    then:
+      required:
+      - amount_out
+      - readings
+      - observed_at
+  properties:
+    amount_out:
+      description: USDC base units; 1000000 base units equal 1 USDC.
+      maximum: 100000000000
+      minimum: 100000000
+      type: integer
+    as_of:
+      type:
+      - string
+      - 'null'
+    attribution:
+      type: string
+    error:
+      type: object
+    observed_at:
+      type: string
+    readings:
+      type: object
+    source:
+      type:
+      - string
+      - 'null'
+    status:
+      enum:
+      - ok
+      - unavailable
+      type: string
+    summary:
+      type: string
+  required:
+  - status
+  - summary
+  - source
+  - as_of
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- OPTIMAL_EXECUTION_ROUTE_GENERAL
+limitations:
+- code: ACCOUNT_QUOTA
+  message: This miner conservatively caps node traffic at 200 calls per day.
+  property: rate
+  value_num: 200
+  window_seconds: 86400
+- code: MAX_PARAM_SIZE
+  message: The fixed ETH/USDC enum is at most 32 bytes.
+  param: pair
+  property: size_bytes
+  value_bytes: 32
+  operator: lte
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

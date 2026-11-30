@@ -1,0 +1,101 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://gateway.pinata.cloud/ipfs/QmeRGkSbHMmrBfbUtHdgGF8aBvGhps1CSTiUFEQGLa4cbo
+version: '1'
+kind: miner
+id: 7323
+slug: finwire-stock-price
+protocol: generic
+name: FinWire Stock Price
+description: 'Latest quote for a listed stock, read live at request time. Answers the STOCK_PRICE intent in one
+  natural sentence with the price and the day change. Stooq''s CSV quote is the primary source, with the Yahoo chart
+  endpoint as a fallback that adds the previous close, the day range and the company name. Give it a ticker such
+  as AAPL. Defaults to AAPL when unfilled. No API key, nothing cached that can go stale.
+
+  '
+base_url: https://telegraph-fin.margyn.workers.dev
+endpoints:
+- path: /stock
+  method: GET
+  description: 'Latest quote for one stock, symbol as a query parameter (?symbol=AAPL). Also accepts a whole question
+    in ?question= or ?query=.
+
+    '
+input_schema:
+  properties:
+    question:
+      description: 'The full natural-language question, verbatim, for example "What is Tesla stock worth?". The
+        miner reads the ticker from it, so passing the whole question works as well as naming the symbol.
+
+        '
+      type: string
+    symbol:
+      description: Stock ticker, for example AAPL, MSFT, TSLA.
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: ISO 8601 timestamp of the read.
+      type: string
+    change:
+      description: Change from the previous close, in the quote currency.
+      type: number
+    change_percent:
+      description: Change from the previous close, in percent.
+      type: number
+    confidence:
+      description: 0.96 for a direct read.
+      type: number
+    currency:
+      description: Quote currency, USD for a .us listing.
+      type: string
+    day_high:
+      description: Session high.
+      type: number
+    day_low:
+      description: Session low.
+      type: number
+    exchange:
+      description: Listing exchange, when reported.
+      type: string
+    name:
+      description: Company name, when the source reports it.
+      type: string
+    previous_close:
+      description: Previous session close.
+      type: number
+    price:
+      description: Latest traded price.
+      type: number
+    source:
+      description: Stooq or Yahoo Finance, whichever answered.
+      type: string
+    summary:
+      description: One sentence with the price and day change, then a full readings block.
+      type: string
+    symbol:
+      description: Ticker the quote is for.
+      type: string
+    volume:
+      description: Session volume.
+      type: integer
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- STOCK_PRICE_US_EQUITY
+limitations:
+- code: MAX_PARAM_VALUE
+  message: symbol is a ticker such as AAPL, MSFT, TSLA. A whole question or a company name is accepted too. Defaults
+    to AAPL when unfilled.
+  param: symbol
+  property: length
+  value_num: 40
+  operator: lte
+docs:
+  documentation: https://telegraph-fin.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

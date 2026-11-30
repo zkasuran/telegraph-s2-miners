@@ -1,0 +1,15 @@
+{
+ "worker": "telegraph-s2-agentgraph",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2026-11-12",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "worker.js",
+   "bytes": 1123048,
+   "sha256": "faa4ca26a307a9d747d80275d39eac4e0056fd7dd2513b05eb1267458f86b85a"
+  }
+ ]
+}

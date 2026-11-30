@@ -1,0 +1,76 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/32b6da122d24193f290a49b7564f4a17a7258d7e/s2/zk-supply-guard.yaml
+version: '1'
+kind: miner
+id: 77834
+slug: zk-supply-guard
+protocol: generic
+name: VerifyWire Pinned Token Supply
+description: 'ERC-20 current total supply in exact whole-token units, read from public RPC and independently corroborated.
+  Reports token identity, canonical block hash, observation time and source URLs. Rejects conflicting subjects and
+  blocks. Does not substitute circulating, global cross-chain, lifetime-minted or native ETH supply. A current Blockscout
+  fallback requires exact raw value and decimals equality and explicitly discloses that the indexer has no observation
+  block. BSC USDC means the disclosed Binance-Peg USD Coin contract, not Circle-native USDC. Explicit historical
+  heights may be bounded by safe/finalized head tags.
+
+  '
+base_url: https://telegraph-verify.margyn.workers.dev
+endpoints:
+- path: /supply
+  method: GET
+  description: 'Query one ERC-20 token using its symbol/name or complete contract address and chain in token, for
+    example USDC on Ethereum. Current supply is a numeric JSON field in whole tokens; exact decimal and base-unit
+    strings are separate. Ethereum, BNB Smart Chain, Base, Arbitrum, Optimism, Polygon and supported EVM testnets.
+    BSC USDC is explicitly identified as Binance-Peg USD Coin. Missing independent source agreement returns an explicit
+    HTTP failure.
+
+    '
+input_schema:
+  properties:
+    block:
+      type: string
+    chain:
+      type: string
+    height:
+      type: string
+    token:
+      maxLength: 256
+      minLength: 1
+      type: string
+  required:
+  - token
+  type: object
+output_schema:
+  properties:
+    block_hash:
+      type: string
+    decimals:
+      type: integer
+    sources:
+      items:
+        type: object
+      type: array
+    total_supply:
+      description: Observed ERC-20 totalSupply divided by ten to the observed decimals.
+      type: number
+    total_supply_exact:
+      type: string
+    total_supply_raw:
+      type: string
+    verification_mode:
+      type: string
+  required:
+  - total_supply
+  - total_supply_exact
+  - total_supply_raw
+  - decimals
+  - sources
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

@@ -1,0 +1,68 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/5c9c48e300a53d4f8a6971816533ad2505179a47/s2/zk-sanctionsplus.yaml
+version: '1'
+kind: miner
+id: 731148
+slug: zk-sanctionsplus
+protocol: generic
+name: ZK Official Sanctions Match
+description: Deterministic screening against complete official OFAC SDN, OFAC Non-SDN, UK FCDO and EU financial-sanctions
+  names and aliases, with exact published wallet and IMO lookup, bounded typo review and autonomous list refresh.
+base_url: https://telegraph-s2-sanctionsplus.margyn.workers.dev
+endpoints:
+- path: /screen
+  method: GET
+  description: Screen a complete person/company name, published alias, wallet address or IMO number against official
+    sanctions lists. Supply the name only, preserving non-Latin script; separate optional list scope as lists. Returns
+    matched boolean, matching official entries and 0-to-1 similarity; a candidate name match is not a confirmed
+    identity or universal clearance.
+input_schema:
+  properties:
+    lists:
+      type: string
+    name:
+      maxLength: 256
+      minLength: 1
+      type: string
+  required:
+  - name
+  type: object
+output_schema:
+  properties:
+    as_of:
+      type: string
+    lists:
+      type: array
+    match_score:
+      maximum: 1
+      minimum: 0
+      type: number
+    matched:
+      type: boolean
+    matches:
+      type: array
+    name:
+      type: string
+    source:
+      type: array
+    summary:
+      type: string
+  required:
+  - name
+  - matched
+  - matches
+  - lists
+  - match_score
+  - summary
+  - source
+  - as_of
+  type: object
+signal_mapping:
+  confidence_field: match_score
+  label_field: matched
+  reason_field: summary
+supported_intents:
+- SANCTIONS_SCREENING_MATCH_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

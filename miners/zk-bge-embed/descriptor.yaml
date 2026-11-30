@@ -1,0 +1,92 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/ab16d2eee59d92155ddd6be2b992d297883d11ed/s2/zk-bge-embed.yaml
+version: '1'
+kind: miner
+id: 702861
+slug: zk-bge-embed
+protocol: generic
+name: ZK BGE Short-Passage Embeddings
+description: Generates a real 768-dimensional vector for supplied short text using BAAI bge-base-en-v1.5 on Cloudflare
+  Workers AI with explicit CLS pooling. Returns the complete unchanged provider vector, measured L2 norm, exact
+  input and model provenance. Single passages up to 500 UTF-8 bytes only; no truncation, generated substitute vectors
+  or calibrated-confidence claim. This operator-backed service requires no caller API key. Embeddings use a different
+  vector space from MiniMax embo-01 and must not be mixed with it or with mean-pooled BGE vectors.
+base_url: https://telegraph-text.margyn.workers.dev
+endpoints:
+- path: /embed-bge
+  method: GET
+  description: Generate a 768-dimensional CLS-pooled BGE embedding for exactly one short passage. Pass literal source
+    text as text; or preserve the full original task as question with source after an unambiguous embedding-task
+    header and colon. One of text or question is required. Explicit text takes precedence. Only the source passage
+    is embedded, capped at 500 UTF-8 bytes; longer passages return HTTP 413 and provider failures return real HTTP
+    errors.
+input_schema:
+  anyOf:
+  - required:
+    - text
+  - required:
+    - question
+  properties:
+    question:
+      description: Original embedding request with the passage after a clearly delimited embedding instruction header,
+        or a literal short passage.
+      type: string
+    text:
+      description: Exact literal source passage. Preserve its whitespace and punctuation.
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      type: string
+    dimensions:
+      const: 768
+      type: integer
+    embedding:
+      items:
+        type: number
+      maxItems: 768
+      minItems: 768
+      type: array
+    embedding_model:
+      type: string
+    input_text:
+      type: string
+    l2_norm:
+      type: number
+    pooling:
+      const: cls
+      type: string
+    summary:
+      type: string
+    truncated:
+      const: false
+      type: boolean
+  required:
+  - embedding
+  - dimensions
+  - l2_norm
+  - embedding_model
+  - pooling
+  - input_text
+  - truncated
+  - summary
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- EMBEDDING_GENERATION_GENERAL
+limitations:
+- code: MAX_PARAM_SIZE
+  message: The extracted source passage must be at most 500 UTF-8 bytes. Longer inputs fail without truncation.
+  param: text
+  property: size_bytes
+  value_bytes: 500
+  operator: lte
+docs:
+  website: https://huggingface.co/BAAI/bge-base-en-v1.5
+  documentation: https://developers.cloudflare.com/workers-ai/models/bge-base-en-v1.5/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

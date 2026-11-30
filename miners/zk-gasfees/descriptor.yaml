@@ -1,0 +1,33 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/188ba91de1d2fca0633d8e064b87fcba06ceb9e2/s2/zk-gasfees.yaml
+version: '1'
+kind: miner
+id: 730101
+slug: zk-gasfees
+protocol: generic
+name: ZK GasWire Canonical Fee Snapshot
+description: 'Current recommended gas price on a named EVM chain, with exact wei and gwei, current and next-block
+  base fees, and median recent priority-fee percentiles. Values are read from keyless public RPCs. Independent history
+  agreement is disclosed. Native-token transfer estimates describe the execution component; USD quotes and all-in
+  rollup fees are unavailable.
+
+  '
+base_url: https://telegraph-gas.margyn.workers.dev
+endpoints:
+- path: /gas
+  method: GET
+  description: 'Current recommended gas price for network. Ethereum, Base, Arbitrum, Optimism, Polygon, Base Sepolia,
+    and Sepolia are supported. Use the chain explicitly requested by the caller; do not substitute the legacy default.
+
+    '
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- GAS_PRICE_GENERAL
+docs:
+  documentation: https://telegraph-gas.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

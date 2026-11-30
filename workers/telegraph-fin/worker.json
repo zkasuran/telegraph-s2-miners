@@ -1,0 +1,105 @@
+{
+ "worker": "telegraph-fin",
+ "entrypoint": "_zkcmp_s2_20261118_entry_1362e8f9d4baadbc5a4565c6bd9200f44b9231321bf056583bf2ae686da21449.mjs",
+ "compatibility_date": "2025-06-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "CRYPTO_PRICE.wasm",
+   "bytes": 9629,
+   "sha256": "a215c960c107f4803cd338d9fcca3b75fe10f99ff99c29e2b3c7c6add65e24fd"
+  },
+  {
+   "name": "CURRENCY_EXCHANGE.wasm",
+   "bytes": 9634,
+   "sha256": "843376c42d7aa728082b586a4fd833be6e55bd58508328f39b1092b7d84a16ec"
+  },
+  {
+   "name": "FX_NOW.wasm",
+   "bytes": 9623,
+   "sha256": "e51d150dc5f1401682767116220b8112b3ead113680199c420b9d7f27f3ff297"
+  },
+  {
+   "name": "SSL_VERIFICATION.wasm",
+   "bytes": 9633,
+   "sha256": "febdef4e9696d25dc67a690d2c8efcbef655720585965b47e89b9aa3d6e61b4d"
+  },
+  {
+   "name": "STOCK_PRICE.wasm",
+   "bytes": 9628,
+   "sha256": "c5420dec012d49442441d0b63c3f66ab95db6b1243e83d1e825daa5ab603fd53"
+  },
+  {
+   "name": "WEATHER_CHECK.wasm",
+   "bytes": 9630,
+   "sha256": "8ef9d50af7a48da8675de57a9d161f164eb57a393dc8c52938104c0ea35e7565"
+  },
+  {
+   "name": "_zkcmp_s2_20261118_CRYPTO_PRICE_873f33e8e38a2d2c5998b5d350e0c3a4c79407b3c6b743f779dc8bc54476aa44.wasm",
+   "bytes": 46805,
+   "sha256": "873f33e8e38a2d2c5998b5d350e0c3a4c79407b3c6b743f779dc8bc54476aa44"
+  },
+  {
+   "name": "_zkcmp_s2_20261118_CURRENCY_EXCHANGE_dcbbbbda0c9057bb7985ddf959dfdf599a5be4297e51698a8e31f3a25a4601a0.wasm",
+   "bytes": 46810,
+   "sha256": "dcbbbbda0c9057bb7985ddf959dfdf599a5be4297e51698a8e31f3a25a4601a0"
+  },
+  {
+   "name": "_zkcmp_s2_20261118_FX_NOW_f0bec87caf605aeb27590dd4d49474a2dbb191653fdace9273e51e30a33e5b3f.wasm",
+   "bytes": 46799,
+   "sha256": "f0bec87caf605aeb27590dd4d49474a2dbb191653fdace9273e51e30a33e5b3f"
+  },
+  {
+   "name": "_zkcmp_s2_20261118_SSL_VERIFICATION_48fd7a35a9fcff9adea77e0fdae9c36136e6c7ec7dfb79431e87396a2535a3fd.wasm",
+   "bytes": 46809,
+   "sha256": "48fd7a35a9fcff9adea77e0fdae9c36136e6c7ec7dfb79431e87396a2535a3fd"
+  },
+  {
+   "name": "_zkcmp_s2_20261118_STOCK_PRICE_045f6d2e188170ff055dc4282b8d377791f7c8a2e5332724c382a6b545d58332.wasm",
+   "bytes": 46804,
+   "sha256": "045f6d2e188170ff055dc4282b8d377791f7c8a2e5332724c382a6b545d58332"
+  },
+  {
+   "name": "_zkcmp_s2_20261118_WEATHER_CHECK_dfcdc6f3302d0708859b66ce33e59c0b3c8fd2a89112e6016a234351435cacaf.wasm",
+   "bytes": 46806,
+   "sha256": "dfcdc6f3302d0708859b66ce33e59c0b3c8fd2a89112e6016a234351435cacaf"
+  },
+  {
+   "name": "_zkcmp_s2_20261118_entry_1362e8f9d4baadbc5a4565c6bd9200f44b9231321bf056583bf2ae686da21449.mjs",
+   "bytes": 388829,
+   "sha256": "1362e8f9d4baadbc5a4565c6bd9200f44b9231321bf056583bf2ae686da21449"
+  },
+  {
+   "name": "_zkcmp_s2_20261118_handler_b1a5e7b8792fdce3507b5529627949a307c62a48a14b041ef3706907376118f3.mjs",
+   "bytes": 4515,
+   "sha256": "b1a5e7b8792fdce3507b5529627949a307c62a48a14b041ef3706907376118f3"
+  },
+  {
+   "name": "_zkcmp_s2_20261118_repair_95a675d1c5fdd0e171f44beaf3e105fac8200bf78f61eda6a1ab68408f0d923a.mjs",
+   "bytes": 388952,
+   "sha256": "95a675d1c5fdd0e171f44beaf3e105fac8200bf78f61eda6a1ab68408f0d923a"
+  },
+  {
+   "name": "_zkcmp_s2_20261118_runtime_e041cccf63be51cf26d0fe51832c0cf1196c7bed3db07c36275e5b74062180d7.mjs",
+   "bytes": 1621,
+   "sha256": "e041cccf63be51cf26d0fe51832c0cf1196c7bed3db07c36275e5b74062180d7"
+  },
+  {
+   "name": "handler.mjs",
+   "bytes": 4515,
+   "sha256": "b1a5e7b8792fdce3507b5529627949a307c62a48a14b041ef3706907376118f3"
+  },
+  {
+   "name": "index.mjs",
+   "bytes": 81661,
+   "sha256": "2f954e5c2ff84a441d286d7a134d575aeef4bc7940ab08519b8d2d5dbef710d0"
+  },
+  {
+   "name": "worker.js",
+   "bytes": 205833,
+   "sha256": "cecd9ea448728f24e28f64474c74c8bb6e9e6dff2d47fb9bed20d6c60f939249"
+  }
+ ]
+}

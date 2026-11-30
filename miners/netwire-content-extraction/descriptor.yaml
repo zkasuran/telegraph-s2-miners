@@ -1,0 +1,85 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://gateway.pinata.cloud/ipfs/QmfCfzqFePgCg7BX9ERXKZDSdT5u5gXa8jPn5KrkoZ1oqP
+version: '1'
+kind: miner
+id: 7335
+slug: netwire-content-extraction
+protocol: generic
+name: NetWire Content Extraction
+description: 'The title and main text of a web page, read live at request time from the keyless r.jina.ai reader,
+  which fetches the page and returns it as markdown. Answers the CONTENT_EXTRACTION intent with the page title,
+  a character count of the body and a trimmed excerpt of the text. No API key, one request to the reader for the
+  URL named, nothing cached that can go stale.
+
+  '
+base_url: https://telegraph-net.margyn.workers.dev
+endpoints:
+- path: /extract
+  method: GET
+  description: 'Extract one page, the URL as a query parameter (?url=https://example.com). Also accepts a whole
+    question in ?query=.
+
+    '
+- path: /extract/{url}
+  method: GET
+  description: 'Same answer with the URL in the path. An unsubstituted template resolves to https://example.com
+    rather than erroring.
+
+    '
+input_schema:
+  properties:
+    question:
+      description: 'The full natural-language question, verbatim, for example "What does https://example.com say?".
+        The miner reads the URL from it, so passing the whole question works as well as naming the URL.
+
+        '
+      type: string
+    url:
+      description: Absolute URL of the page to read, for example https://example.com. A bare host works too.
+      type: string
+  required:
+  - url
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: ISO 8601 timestamp of the read.
+      type: string
+    char_count:
+      description: Number of characters in the extracted body text.
+      type: integer
+    confidence:
+      description: 0.95 for a direct read of the page.
+      type: number
+    excerpt:
+      description: The first part of the body text, trimmed to about 500 characters.
+      type: string
+    summary:
+      description: The title and opening sentences, then a Readings block with the title, count and excerpt.
+      type: string
+    title:
+      description: The page title.
+      type: string
+    url:
+      description: The URL the answer refers to.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- CONTENT_EXTRACTION_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: url is an absolute http or https URL such as https://example.com. A bare host works too and https is
+    assumed. A whole question is accepted, the URL is read from it.
+  param: url
+  property: length
+  value_num: 2048
+  operator: lte
+docs:
+  documentation: https://telegraph-net.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

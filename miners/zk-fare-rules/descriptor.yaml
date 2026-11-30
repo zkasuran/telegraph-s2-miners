@@ -1,0 +1,56 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/0517e751c4d9418fe3d099b458babf8a568e5935/s2/zk-fare-rules.yaml
+version: '1'
+kind: miner
+id: 78071
+slug: zk-fare-rules
+protocol: generic
+name: ZK Source-backed Fare Rules
+description: 'Extracts explicit unconditional refund rules from supplied fare text without a generative model. Resolves
+  the exact GSA City Pair categories YCA, _CA, _CN, _CP, and _CB using a freshly verified public government table.
+  The _CN category has no FY2027 awards. Does not establish carrier policies from arbitrary fare names, seat availability,
+  or refund eligibility under unstated conditional exceptions.
+
+  '
+base_url: https://telegraph-trip.margyn.workers.dev
+endpoints:
+- path: /fare-rule-verify
+  method: GET
+  description: 'Check the refundable characteristic of the fare. Send the full canonical fare value verbatim. Unknown
+    names and ambiguous refund conditions return insufficient_information with no refundable value, never a default
+    false.
+
+    '
+input_schema:
+  properties:
+    fare:
+      description: Exact GSA fare category or actual explicit ticket/fare rule text.
+      type: string
+  required:
+  - fare
+  type: object
+output_schema:
+  properties:
+    change_fee:
+      type: number
+    fare:
+      type: string
+    refundable:
+      type: boolean
+    rules:
+      items:
+        type: string
+      type: array
+    status:
+      type: string
+    summary:
+      type: string
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- FARE_RULE_VERIFY_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

@@ -1,0 +1,90 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/989417bf67aed067b307010025414ebe5bce6465/s2/zk-xfer-verified.yaml
+version: '1'
+kind: miner
+id: 70174
+slug: zk-xfer-verified
+protocol: generic
+name: VerifyWire Corroborated Transfer Verification
+description: 'Verify one real transaction from its hash on Ethereum, Base, Arbitrum, Optimism, Polygon, Ethereum
+  Sepolia, Base Sepolia or Bitcoin mainnet. Reads two independent public providers, reconciles inclusion and contents,
+  and returns parties, native value, confirmations and correctly scoped execution/blob/L1 fees. Transfer-event amounts
+  use token metadata at the containing block only when independently corroborated. Bitcoin reports UTXO input/output
+  amounts and fees without guessing which output is change or who owns an address. Pending, absence and unavailable
+  evidence are distinct. No language model generates facts.
+
+  '
+base_url: https://telegraph-verify.margyn.workers.dev
+endpoints:
+- path: /transfer
+  method: GET
+  description: 'Pass the full question verbatim in question. It must contain exactly one transaction hash and at
+    most one network. Bitcoin txids are 64 hexadecimal characters; EVM hashes are 0x-prefixed. Optional hash and
+    chain parameters must agree with the question. Never replace the requested network or hash. Missing evidence
+    produces an HTTP failure, not an invented transaction.
+
+    '
+input_schema:
+  properties:
+    chain:
+      type: string
+    hash:
+      pattern: ^(0x)?[0-9a-fA-F]{64}$
+      type: string
+    question:
+      type: string
+  required:
+  - question
+  type: object
+output_schema:
+  properties:
+    as_of:
+      type: string
+    chain:
+      type: string
+    confirmations:
+      type: integer
+    fee_sats:
+      type:
+      - string
+      - 'null'
+    fee_wei:
+      type:
+      - string
+      - 'null'
+    found:
+      type: boolean
+    gas_burned_wei:
+      type:
+      - string
+      - 'null'
+    hash:
+      type: string
+    independently_verified:
+      type: boolean
+    inputs:
+      type: array
+    outputs:
+      type: array
+    sources:
+      type: array
+    status:
+      type: string
+    summary:
+      type: string
+    transfer_events:
+      type: array
+    value_native:
+      type: string
+    value_wei:
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- CRYPTO_TRANSFER_VERIFY_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

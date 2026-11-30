@@ -1,0 +1,15 @@
+{
+ "worker": "telegraph-s2-websources",
+ "entrypoint": "worker.mjs",
+ "compatibility_date": "2026-11-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "worker.mjs",
+   "bytes": 170285,
+   "sha256": "e9a8fd98ef89554e27402313884ecfad2c53c7f77dc69b6461976ea8925840a5"
+  }
+ ]
+}

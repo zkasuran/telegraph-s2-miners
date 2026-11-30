@@ -1,0 +1,76 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/8943f921688caddb529db270653f1dcdf87df3d1/s2/zk-extract-g4.yaml
+version: '1'
+kind: miner
+id: 731403
+slug: zk-extract-g4
+protocol: generic
+name: ZK Literal Document Extraction
+description: 'Extract literal requested fields from text, HTML, JSON, XML/Atom, CSV/TSV, Markdown or an explicit
+  public HTTP(S) document URL. HTML heading, table and preformatted-code collections preserve source order; code
+  preserves whitespace. JSON dot paths, wildcard paths and RFC6901 pointers are supported. Every value has source
+  evidence. Missing and ambiguous scalar fields remain null. No model-generated facts, semantic entity guessing,
+  OCR or binary PDF parsing.
+
+  '
+base_url: https://telegraph-net.margyn.workers.dev
+endpoints:
+- path: /extract
+  method: POST
+  description: 'Send the complete document verbatim in content and requested field names verbatim in fields in a
+    JSON body. content may instead be a public HTTP(S) document URL. fields is comma-separated. Supports literal
+    label names, JSON paths such as author.0.family or [].name, RFC6901 pointers such as /message/DOI, XML paths
+    with @attributes, CSV column names, literal email, URL, date and quantity collections, and HTML h1 through h6,
+    headings, paragraphs, tables, pre and main text. Explicit unique main/role=main regions exclude surrounding
+    navigation from readable text. No generated values. Documents are bounded to 1 MiB; POST avoids GET URI size
+    limits. Complete values exceeding the 80-character brief are in extracted_fields.
+
+    '
+input_schema:
+  properties:
+    content:
+      minLength: 1
+      type: string
+    fields:
+      minLength: 1
+      type: string
+  required:
+  - content
+  - fields
+  type: object
+output_schema:
+  properties:
+    brief:
+      maxLength: 80
+      type: string
+    content:
+      type: string
+    entities:
+      type: array
+    evidence:
+      type: array
+    extracted_fields:
+      type: object
+    title:
+      type: string
+    url:
+      type: string
+  required:
+  - title
+  - content
+  - url
+  - entities
+  - brief
+  - extracted_fields
+  - evidence
+  type: object
+signal_mapping:
+  label_field: brief
+  reason_field: summary
+supported_intents:
+- CONTENT_EXTRACTION_GENERAL
+docs:
+  documentation: https://telegraph-net.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

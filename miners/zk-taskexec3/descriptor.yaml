@@ -1,0 +1,68 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/6aa981311a177b98f163385554318d0c881bcf87/s2/zk-taskexec3.yaml
+version: '1'
+kind: miner
+id: 174428
+slug: zk-taskexec3
+protocol: generic
+name: ZK Source Task Executor
+description: 'Bounded public-source task execution, without model answers. Fetch or Compare the audited Lodash 4.17.21
+  repository and npm manifest URLs; then extract a JSON pointer, count, keys, sort strings or SHA-256 the repository
+  response. Unsupported tasks fail explicitly. This candidate is not deployed or registered.
+
+  '
+base_url: https://telegraph-task.margyn.workers.dev
+endpoints:
+- path: /task-execute
+  method: GET
+  description: 'Fetch https://raw.githubusercontent.com/lodash/lodash/4.17.21/package.json or https://registry.npmjs.org/lodash/4.17.21;
+    operations follow semicolons. Example: Fetch https://raw.githubusercontent.com/lodash/lodash/4.17.21/package.json;
+    extract /name. Compare URL and URL; extract /version. Registry tasks first extract a publisher field.
+
+    '
+input_schema:
+  properties:
+    task:
+      maxLength: 256
+      type: string
+  required:
+  - task
+  type: object
+output_schema:
+  properties:
+    brief:
+      maxLength: 80
+      type: string
+    result:
+      type: string
+    status:
+      enum:
+      - completed
+      - partially_completed
+      - failed
+      type: string
+    steps:
+      items:
+        type: string
+      type: array
+  required:
+  - result
+  - status
+  - steps
+  - brief
+  type: object
+signal_mapping:
+  label_field: result
+  reason_field: brief
+supported_intents:
+- TASK_COMPLETION_GENERAL
+limitations:
+- code: MAX_PARAM_SIZE
+  message: One explicit task, at most 256 UTF-8 bytes for bounded on-chain compatibility.
+  param: task
+  property: size_bytes
+  value_bytes: 256
+  operator: lte
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

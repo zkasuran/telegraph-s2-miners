@@ -1,0 +1,110 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/d812c2cfa8f67363ea43d5dc52fe3b1618991ae6/s2/zk-reuse-align.yaml
+version: '1'
+kind: miner
+id: 780139
+slug: zk-reuse-align
+protocol: generic
+name: ZK Source-Grounded Text Reuse Alignment
+description: Deterministic comparison of supplied source and suspect passages with exact equality, verbatim containment,
+  normalized lexical containment, longest contiguous normalized matching spans, trigram Jaccard and directional
+  coverage. Original offsets and quoted evidence are retained. Measurements establish text reuse, not plagiarism,
+  permission, attribution or chronology. No external corpus or model is used; a lone passage without a source yields
+  inconclusive.
+base_url: https://telegraph-text.margyn.workers.dev
+endpoints:
+- path: /plagiarism
+  method: GET
+  description: 'Send source and suspect to compare two literal passages, each at most 8000 UTF-16 code units. Send
+    a single text for an inconclusive no-reference response. Alternatively send question with separate Source: and
+    Suspect: line headers. Explicit passage parameters take precedence. Repeated params, empty passages and incomplete
+    pairs return 400; oversized inputs return 413 without truncation. Evidence offsets index the original supplied
+    or parsed passages in UTF-16 code units. Normalization is NFC and lowercase lexical units, ignoring punctuation
+    and whitespace; verbatim fields use raw text.'
+input_schema:
+  properties:
+    question:
+      type: string
+    source:
+      maxLength: 8000
+      type: string
+    suspect:
+      maxLength: 8000
+      type: string
+    text:
+      maxLength: 8000
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      type: string
+    confidence:
+      type: 'null'
+    evidence:
+      type: array
+    evidence_truncated:
+      type: boolean
+    exact_match:
+      type: boolean
+    external_corpus_searched:
+      type: boolean
+    longest_normalized_match:
+      type:
+      - object
+      - 'null'
+    longest_normalized_match_lexical_units:
+      type: integer
+    normalized_lexical_exact_match:
+      type: boolean
+    offset_unit:
+      type: string
+    overlap_trigram_jaccard:
+      type:
+      - number
+      - 'null'
+    semantic_cosine:
+      type: 'null'
+    summary:
+      type: string
+    suspect_is_normalized_lexical_excerpt:
+      type: boolean
+    suspect_is_verbatim_excerpt:
+      type: boolean
+    suspect_token_coverage_from_matching_trigrams:
+      type:
+      - number
+      - 'null'
+    suspect_trigram_containment:
+      type:
+      - number
+      - 'null'
+    verdict:
+      type: string
+  required:
+  - summary
+  - verdict
+  - confidence
+  - external_corpus_searched
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- PLAGIARISM_DETECTION_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: Source is limited to 8000 UTF-16 code units; never truncated.
+  param: source
+  property: length
+  value_num: 8000
+  operator: lte
+- code: MAX_PARAM_VALUE
+  message: Suspect is limited to 8000 UTF-16 code units; never truncated.
+  param: suspect
+  property: length
+  value_num: 8000
+  operator: lte
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

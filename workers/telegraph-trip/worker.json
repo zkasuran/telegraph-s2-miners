@@ -1,0 +1,105 @@
+{
+ "worker": "telegraph-trip",
+ "entrypoint": "worker.candidate.mjs",
+ "compatibility_date": "2025-06-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [
+  {
+   "name": "MINIMAX_API_KEY",
+   "type": "secret_text"
+  }
+ ],
+ "modules": [
+  {
+   "name": "airport_index.mjs",
+   "bytes": 798904,
+   "sha256": "13dde444861963e1cbca10c1a3feb16cc60a2d876ad2cd7f8e2aceabb298658b"
+  },
+  {
+   "name": "cancel24_rules.mjs",
+   "bytes": 13886,
+   "sha256": "901268c9e4795876fa0c148b8bc42435d1b267b81fd60a0d7ec793286f12a79f"
+  },
+  {
+   "name": "cancel24_snapshot.mjs",
+   "bytes": 2647,
+   "sha256": "d6b4939a197fbfdb51c3689732fa58da10b20f31d0375df2ab679c509e988da4"
+  },
+  {
+   "name": "fare_verify.mjs",
+   "bytes": 31461,
+   "sha256": "b4ad157020309279fad71290fa1355d20a2fe485233e0c9c7ea237f34847a6ad"
+  },
+  {
+   "name": "gfdl_license.mjs",
+   "bytes": 23602,
+   "sha256": "4ad2bcd8b392dc81dbfda40e6f64d6df345a48d8273a725b0c19dfc58d1255cc"
+  },
+  {
+   "name": "gsa_aliases.mjs",
+   "bytes": 433,
+   "sha256": "ae29395a473c1e5575ac6dc5018f06e0982b8bd363228c336f8b78b7de3c3a50"
+  },
+  {
+   "name": "gsa_change_rules.mjs",
+   "bytes": 5535,
+   "sha256": "882faa237c9e761f335f145879af67aaea636fad386d143679d9c990db380117"
+  },
+  {
+   "name": "gsa_change_snapshot.mjs",
+   "bytes": 2384,
+   "sha256": "3d72e0bd7ef496fa5a2f998aa052f0f0e553cb530511d004d78433a1d886eef9"
+  },
+  {
+   "name": "gsa_comparison.mjs",
+   "bytes": 1353,
+   "sha256": "ae7763e3b88ff42bf592da7b8564b4825066a93c50adf41e17b4f69bc50dbcb8"
+  },
+  {
+   "name": "gsa_snapshot.mjs",
+   "bytes": 1066,
+   "sha256": "4b7d27229cbf586f117766caee9d1e5845b3802268bdf43c0eb8a02b79bb0c8a"
+  },
+  {
+   "name": "mbta_reference.mjs",
+   "bytes": 320,
+   "sha256": "f01e8b1c6a7cbac6211ceb2ffe84edf344b9a1aa43ebadd17a510418eb4bebc0"
+  },
+  {
+   "name": "policy_lookup.mjs",
+   "bytes": 119618,
+   "sha256": "2e9b08097a18beca10be7b396d99a09e25a6aef8e3c9a3fa6b920af375405b4e"
+  },
+  {
+   "name": "refund_rules.mjs",
+   "bytes": 27201,
+   "sha256": "872d16598141c5b3e97aba2038c70900fac46d5697df9153fbd444ee5cbaa41e"
+  },
+  {
+   "name": "refund_snapshot.mjs",
+   "bytes": 14997,
+   "sha256": "09a206cb3ac50f39a6ff4e560eb6500c2eac38aa4d25dc71be54a7abe164725d"
+  },
+  {
+   "name": "timetable_lookup.mjs",
+   "bytes": 10136,
+   "sha256": "88fbe183abc9ea507744b3a83621c5d1595c43a4261a7b4aee3a08b8e48e6cd9"
+  },
+  {
+   "name": "transit_lookup.mjs",
+   "bytes": 18211,
+   "sha256": "c7f288e051af033c7450e6a2d8d9d7fc333bc1a5478863481047199ebf116024"
+  },
+  {
+   "name": "worker.candidate.mjs",
+   "bytes": 1668,
+   "sha256": "8a0e823bbe4121032c0a93da6c79d7a05b68d46a94001269220cb1fd75cee296"
+  },
+  {
+   "name": "worker.legacy.mjs",
+   "bytes": 9699,
+   "sha256": "515a4b855e73611803968d46504f38c69287097bea6687f8b48919f19293fbca"
+  }
+ ]
+}

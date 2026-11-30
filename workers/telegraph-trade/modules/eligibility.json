@@ -1,0 +1,955 @@
+[
+  {
+    "provider": "adyen",
+    "code": "ideal",
+    "name": "iDEAL | Wero",
+    "aliases": [
+      "ideal"
+    ],
+    "currencies": [
+      "EUR"
+    ],
+    "customer_countries": [
+      "NL"
+    ],
+    "merchant_countries": null,
+    "merchant_disputed_countries": [],
+    "preview_merchant_countries": [],
+    "country_scope": "Customer location, not nationality or BIN issuing country",
+    "source": {
+      "url": "https://docs.adyen.com/payment-methods/ideal/",
+      "fetched_at": "2026-11-04T22:57:36.968860+00:00",
+      "sha256": "6d8b330b6b47a17a0a0e8ed7e1bd2e07894258cbc3a10ce85b3fe6414d73083d",
+      "locator": "Payment method properties table; ACH registered business entity requirement where applicable"
+    },
+    "source_disagreements": [],
+    "independent_comparison": {
+      "method": "ideal",
+      "stripe_currencies": [
+        "EUR"
+      ],
+      "adyen_currencies": [
+        "EUR"
+      ],
+      "stripe_customer_scope": "NL",
+      "adyen_customer_scope": "NL",
+      "stripe_source": {
+        "url": "https://docs.stripe.com/payments/ideal.md",
+        "fetched_at": "2026-11-04T22:57:26.024921+00:00",
+        "sha256": "a225908211e7eccfdaddea4a1c422615b3b39f5b79cc7a0dc6e3955b9f0d05af",
+        "locator": "Payment method properties / Payment support and Business locations / Account eligibility"
+      },
+      "source": {
+        "url": "https://docs.adyen.com/payment-methods/ideal/",
+        "fetched_at": "2026-11-04T22:57:36.968860+00:00",
+        "sha256": "6d8b330b6b47a17a0a0e8ed7e1bd2e07894258cbc3a10ce85b3fe6414d73083d",
+        "locator": "Payment method properties table; Countries and Currencies"
+      }
+    }
+  },
+  {
+    "provider": "stripe",
+    "code": "ideal",
+    "name": "iDEAL | Wero",
+    "currencies": [
+      "EUR"
+    ],
+    "customer_countries": [
+      "NL"
+    ],
+    "customer_region_description": "NL",
+    "merchant_countries": [
+      "AT",
+      "AU",
+      "BE",
+      "BG",
+      "CA",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GI",
+      "GR",
+      "HK",
+      "HR",
+      "HU",
+      "IE",
+      "IT",
+      "JP",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "MX",
+      "NL",
+      "NO",
+      "NZ",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SG",
+      "SI",
+      "SK",
+      "US"
+    ],
+    "preview_merchant_countries": [],
+    "merchant_table_region_description": "European Union, AU, CA, HK, JP, MX, NZ, SG, US",
+    "country_scope": "Customer location, not nationality or BIN issuing country",
+    "source": {
+      "url": "https://docs.stripe.com/payments/ideal.md",
+      "fetched_at": "2026-11-04T22:57:26.024921+00:00",
+      "sha256": "a225908211e7eccfdaddea4a1c422615b3b39f5b79cc7a0dc6e3955b9f0d05af",
+      "locator": "Payment method properties / Payment support and Business locations / Account eligibility"
+    },
+    "support_table": {
+      "url": "https://docs.stripe.com/payments/payment-methods/payment-method-support.md",
+      "fetched_at": "2026-11-04T22:59:34.395189+00:00",
+      "sha256": "9f9fee881da41d31746433275300a3824c846e563a0e159a9fcb87e950dd9b53",
+      "locator": "Country and currency support, iDEAL row"
+    },
+    "source_disagreements": [],
+    "independent_comparison": {
+      "method": "ideal",
+      "stripe_currencies": [
+        "EUR"
+      ],
+      "adyen_currencies": [
+        "EUR"
+      ],
+      "stripe_customer_scope": "NL",
+      "adyen_customer_scope": "NL",
+      "stripe_source": {
+        "url": "https://docs.stripe.com/payments/ideal.md",
+        "fetched_at": "2026-11-04T22:57:26.024921+00:00",
+        "sha256": "a225908211e7eccfdaddea4a1c422615b3b39f5b79cc7a0dc6e3955b9f0d05af",
+        "locator": "Payment method properties / Payment support and Business locations / Account eligibility"
+      },
+      "source": {
+        "url": "https://docs.adyen.com/payment-methods/ideal/",
+        "fetched_at": "2026-11-04T22:57:36.968860+00:00",
+        "sha256": "6d8b330b6b47a17a0a0e8ed7e1bd2e07894258cbc3a10ce85b3fe6414d73083d",
+        "locator": "Payment method properties table; Countries and Currencies"
+      }
+    },
+    "merchant_disputed_countries": [],
+    "merchant_overview_exhaustive": false,
+    "aliases": [
+      "ideal"
+    ]
+  },
+  {
+    "provider": "adyen",
+    "code": "sepa_debit",
+    "name": "SEPA Direct Debit",
+    "aliases": [
+      "sepadirectdebit"
+    ],
+    "currencies": [
+      "EUR"
+    ],
+    "customer_countries": null,
+    "merchant_countries": null,
+    "merchant_disputed_countries": [],
+    "preview_merchant_countries": [],
+    "country_scope": "Customer location, not nationality or BIN issuing country",
+    "source": {
+      "url": "https://docs.adyen.com/payment-methods/sepa-direct-debit/",
+      "fetched_at": "2026-11-04T22:57:38.287793+00:00",
+      "sha256": "69c90735ddef81fdec4a68c48b0462f9d6186700250375d5148147a34995fe60",
+      "locator": "Payment method properties table; ACH registered business entity requirement where applicable"
+    },
+    "source_disagreements": [],
+    "independent_comparison": {
+      "method": "sepa_debit",
+      "stripe_currencies": [
+        "EUR"
+      ],
+      "adyen_currencies": [
+        "EUR"
+      ],
+      "stripe_customer_scope": "Europe",
+      "adyen_customer_scope": "International",
+      "stripe_source": {
+        "url": "https://docs.stripe.com/payments/sepa-debit.md",
+        "fetched_at": "2026-11-04T22:57:27.268005+00:00",
+        "sha256": "9e33f3607bf9457f7e7f68d5d0eaefe85781b5a58a3ab1f152d6d58cc16cc800",
+        "locator": "Payment method properties / Payment support and Business locations / Account eligibility"
+      },
+      "source": {
+        "url": "https://docs.adyen.com/payment-methods/sepa-direct-debit/",
+        "fetched_at": "2026-11-04T22:57:38.287793+00:00",
+        "sha256": "69c90735ddef81fdec4a68c48b0462f9d6186700250375d5148147a34995fe60",
+        "locator": "Payment method properties table; Countries and Currencies"
+      }
+    }
+  },
+  {
+    "provider": "stripe",
+    "code": "sepa_debit",
+    "name": "SEPA Direct Debit",
+    "currencies": [
+      "EUR"
+    ],
+    "customer_countries": null,
+    "customer_region_description": "Europe",
+    "merchant_countries": [
+      "AT",
+      "AU",
+      "BE",
+      "BG",
+      "CA",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GI",
+      "GR",
+      "HK",
+      "HR",
+      "HU",
+      "IE",
+      "IT",
+      "JP",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "MX",
+      "NL",
+      "NO",
+      "NZ",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SG",
+      "SI",
+      "SK",
+      "US"
+    ],
+    "preview_merchant_countries": [],
+    "merchant_table_region_description": "European Union, AU, CA, HK, JP, MX, NZ, SG, US",
+    "country_scope": "Customer location, not nationality or BIN issuing country",
+    "source": {
+      "url": "https://docs.stripe.com/payments/sepa-debit.md",
+      "fetched_at": "2026-11-04T22:57:27.268005+00:00",
+      "sha256": "9e33f3607bf9457f7e7f68d5d0eaefe85781b5a58a3ab1f152d6d58cc16cc800",
+      "locator": "Payment method properties / Payment support and Business locations / Account eligibility"
+    },
+    "support_table": {
+      "url": "https://docs.stripe.com/payments/payment-methods/payment-method-support.md",
+      "fetched_at": "2026-11-04T22:59:34.395189+00:00",
+      "sha256": "9f9fee881da41d31746433275300a3824c846e563a0e159a9fcb87e950dd9b53",
+      "locator": "Country and currency support, SEPA debit row"
+    },
+    "source_disagreements": [
+      "Customer scope says Europe in the overview and EU in the detail page; neither is a full bank-country eligibility list"
+    ],
+    "independent_comparison": {
+      "method": "sepa_debit",
+      "stripe_currencies": [
+        "EUR"
+      ],
+      "adyen_currencies": [
+        "EUR"
+      ],
+      "stripe_customer_scope": "Europe",
+      "adyen_customer_scope": "International",
+      "stripe_source": {
+        "url": "https://docs.stripe.com/payments/sepa-debit.md",
+        "fetched_at": "2026-11-04T22:57:27.268005+00:00",
+        "sha256": "9e33f3607bf9457f7e7f68d5d0eaefe85781b5a58a3ab1f152d6d58cc16cc800",
+        "locator": "Payment method properties / Payment support and Business locations / Account eligibility"
+      },
+      "source": {
+        "url": "https://docs.adyen.com/payment-methods/sepa-direct-debit/",
+        "fetched_at": "2026-11-04T22:57:38.287793+00:00",
+        "sha256": "69c90735ddef81fdec4a68c48b0462f9d6186700250375d5148147a34995fe60",
+        "locator": "Payment method properties table; Countries and Currencies"
+      }
+    },
+    "merchant_disputed_countries": [],
+    "merchant_overview_exhaustive": false,
+    "aliases": [
+      "sepa_debit"
+    ]
+  },
+  {
+    "provider": "adyen",
+    "code": "us_bank_account",
+    "name": "ACH Direct Debit",
+    "aliases": [
+      "ach"
+    ],
+    "currencies": [
+      "USD"
+    ],
+    "customer_countries": [
+      "PR",
+      "US"
+    ],
+    "merchant_countries": [
+      "US"
+    ],
+    "merchant_disputed_countries": [],
+    "preview_merchant_countries": [],
+    "country_scope": "Customer location, not nationality or BIN issuing country",
+    "source": {
+      "url": "https://docs.adyen.com/payment-methods/ach-direct-debit/",
+      "fetched_at": "2026-11-04T22:57:39.749832+00:00",
+      "sha256": "f8cf4dd3355fbae93a00e47a45d778c99494573388dde1b75f7a1da4ab8652ab",
+      "locator": "Payment method properties table; ACH registered business entity requirement where applicable"
+    },
+    "source_disagreements": [],
+    "independent_comparison": {
+      "method": "us_bank_account",
+      "stripe_currencies": [
+        "USD"
+      ],
+      "adyen_currencies": [
+        "USD"
+      ],
+      "stripe_customer_scope": "US",
+      "adyen_customer_scope": "PR, US",
+      "stripe_source": {
+        "url": "https://docs.stripe.com/payments/ach-direct-debit.md",
+        "fetched_at": "2026-11-04T22:57:28.470436+00:00",
+        "sha256": "64ac5cb72699ad40616f38bff9cdf7419e17c8b906207f1248d8af86345d402e",
+        "locator": "Payment method properties / Payment support and Business locations / Account eligibility"
+      },
+      "source": {
+        "url": "https://docs.adyen.com/payment-methods/ach-direct-debit/",
+        "fetched_at": "2026-11-04T22:57:39.749832+00:00",
+        "sha256": "f8cf4dd3355fbae93a00e47a45d778c99494573388dde1b75f7a1da4ab8652ab",
+        "locator": "Payment method properties table; Countries and Currencies"
+      }
+    }
+  },
+  {
+    "provider": "stripe",
+    "code": "us_bank_account",
+    "name": "ACH Direct Debit",
+    "currencies": [
+      "USD"
+    ],
+    "customer_countries": [
+      "US"
+    ],
+    "customer_region_description": "US",
+    "merchant_countries": [
+      "AT",
+      "BE",
+      "BG",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GI",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IT",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SI",
+      "SK",
+      "US"
+    ],
+    "preview_merchant_countries": [
+      "CA"
+    ],
+    "merchant_table_region_description": "AT, BE, BG, HR, CY, CZ, DK, EE, FI, FR, DE, GI, GR, HU, IE, IT, LV, LI, LT, LU, MT, NL, NO, PL, PT, RO, SK, SI, ES, SE, CH, GB, US",
+    "country_scope": "Customer location, not nationality or BIN issuing country",
+    "source": {
+      "url": "https://docs.stripe.com/payments/ach-direct-debit.md",
+      "fetched_at": "2026-11-04T22:57:28.470436+00:00",
+      "sha256": "64ac5cb72699ad40616f38bff9cdf7419e17c8b906207f1248d8af86345d402e",
+      "locator": "Payment method properties / Payment support and Business locations / Account eligibility"
+    },
+    "support_table": {
+      "url": "https://docs.stripe.com/payments/payment-methods/payment-method-support.md",
+      "fetched_at": "2026-11-04T22:59:34.395189+00:00",
+      "sha256": "9f9fee881da41d31746433275300a3824c846e563a0e159a9fcb87e950dd9b53",
+      "locator": "Country and currency support, ACH Direct Debit row"
+    },
+    "source_disagreements": [
+      "Merchant support differs between Stripe overview and detail page; disputed countries are unknown"
+    ],
+    "independent_comparison": {
+      "method": "us_bank_account",
+      "stripe_currencies": [
+        "USD"
+      ],
+      "adyen_currencies": [
+        "USD"
+      ],
+      "stripe_customer_scope": "US",
+      "adyen_customer_scope": "PR, US",
+      "stripe_source": {
+        "url": "https://docs.stripe.com/payments/ach-direct-debit.md",
+        "fetched_at": "2026-11-04T22:57:28.470436+00:00",
+        "sha256": "64ac5cb72699ad40616f38bff9cdf7419e17c8b906207f1248d8af86345d402e",
+        "locator": "Payment method properties / Payment support and Business locations / Account eligibility"
+      },
+      "source": {
+        "url": "https://docs.adyen.com/payment-methods/ach-direct-debit/",
+        "fetched_at": "2026-11-04T22:57:39.749832+00:00",
+        "sha256": "f8cf4dd3355fbae93a00e47a45d778c99494573388dde1b75f7a1da4ab8652ab",
+        "locator": "Payment method properties table; Countries and Currencies"
+      }
+    },
+    "merchant_disputed_countries": [
+      "CA"
+    ],
+    "aliases": [
+      "us_bank_account"
+    ]
+  },
+  {
+    "provider": "adyen",
+    "code": "bacs_debit",
+    "name": "BACS Direct Debit",
+    "aliases": [
+      "directdebit_GB"
+    ],
+    "currencies": [
+      "GBP"
+    ],
+    "customer_countries": [
+      "GB"
+    ],
+    "merchant_countries": null,
+    "merchant_disputed_countries": [],
+    "preview_merchant_countries": [],
+    "country_scope": "Customer location, not nationality or BIN issuing country",
+    "source": {
+      "url": "https://docs.adyen.com/payment-methods/bacs/",
+      "fetched_at": "2026-11-04T22:59:41.581519+00:00",
+      "sha256": "a3bdf990180ff2530d75c4e794500d394d18158032d725c34d1aee08911bafdc",
+      "locator": "Payment method properties table; ACH registered business entity requirement where applicable"
+    },
+    "source_disagreements": [],
+    "independent_comparison": {
+      "method": "bacs_debit",
+      "stripe_currencies": [
+        "GBP"
+      ],
+      "adyen_currencies": [
+        "GBP"
+      ],
+      "stripe_customer_scope": "GB",
+      "adyen_customer_scope": "GB",
+      "stripe_source": {
+        "url": "https://docs.stripe.com/payments/bacs-debit.md",
+        "fetched_at": "2026-11-04T22:57:29.742083+00:00",
+        "sha256": "7094d27a156d21ae4f6f1a473f7714ee5e7a840fd2ce1886b8058ef883be9d99",
+        "locator": "Payment method properties / Payment support and Business locations / Account eligibility"
+      },
+      "source": {
+        "url": "https://docs.adyen.com/payment-methods/bacs/",
+        "fetched_at": "2026-11-04T22:59:41.581519+00:00",
+        "sha256": "a3bdf990180ff2530d75c4e794500d394d18158032d725c34d1aee08911bafdc",
+        "locator": "Payment method properties table; Countries and Currencies"
+      }
+    }
+  },
+  {
+    "provider": "stripe",
+    "code": "bacs_debit",
+    "name": "Bacs Direct Debit",
+    "currencies": [
+      "GBP"
+    ],
+    "customer_countries": [
+      "GB"
+    ],
+    "customer_region_description": "GB",
+    "merchant_countries": [
+      "AT",
+      "AU",
+      "BE",
+      "BG",
+      "CA",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IT",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SG",
+      "SI",
+      "SK",
+      "US"
+    ],
+    "preview_merchant_countries": [],
+    "merchant_table_region_description": "GB",
+    "country_scope": "Customer location, not nationality or BIN issuing country",
+    "source": {
+      "url": "https://docs.stripe.com/payments/bacs-debit.md",
+      "fetched_at": "2026-11-04T22:57:29.742083+00:00",
+      "sha256": "7094d27a156d21ae4f6f1a473f7714ee5e7a840fd2ce1886b8058ef883be9d99",
+      "locator": "Payment method properties / Payment support and Business locations / Account eligibility"
+    },
+    "support_table": {
+      "url": "https://docs.stripe.com/payments/payment-methods/payment-method-support.md",
+      "fetched_at": "2026-11-04T22:59:34.395189+00:00",
+      "sha256": "9f9fee881da41d31746433275300a3824c846e563a0e159a9fcb87e950dd9b53",
+      "locator": "Country and currency support, Bacs Direct Debit row"
+    },
+    "source_disagreements": [
+      "Merchant support differs between Stripe overview and detail page; disputed countries are unknown"
+    ],
+    "independent_comparison": {
+      "method": "bacs_debit",
+      "stripe_currencies": [
+        "GBP"
+      ],
+      "adyen_currencies": [
+        "GBP"
+      ],
+      "stripe_customer_scope": "GB",
+      "adyen_customer_scope": "GB",
+      "stripe_source": {
+        "url": "https://docs.stripe.com/payments/bacs-debit.md",
+        "fetched_at": "2026-11-04T22:57:29.742083+00:00",
+        "sha256": "7094d27a156d21ae4f6f1a473f7714ee5e7a840fd2ce1886b8058ef883be9d99",
+        "locator": "Payment method properties / Payment support and Business locations / Account eligibility"
+      },
+      "source": {
+        "url": "https://docs.adyen.com/payment-methods/bacs/",
+        "fetched_at": "2026-11-04T22:59:41.581519+00:00",
+        "sha256": "a3bdf990180ff2530d75c4e794500d394d18158032d725c34d1aee08911bafdc",
+        "locator": "Payment method properties table; Countries and Currencies"
+      }
+    },
+    "merchant_disputed_countries": [
+      "AT",
+      "AU",
+      "BE",
+      "BG",
+      "CA",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IT",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "NO",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SG",
+      "SI",
+      "SK",
+      "US"
+    ],
+    "aliases": [
+      "bacs_debit"
+    ]
+  },
+  {
+    "provider": "stripe",
+    "code": "au_becs_debit",
+    "name": "Australia BECS Direct Debit",
+    "currencies": [
+      "AUD"
+    ],
+    "customer_countries": [
+      "AU"
+    ],
+    "customer_region_description": "AU",
+    "merchant_countries": [
+      "AU"
+    ],
+    "preview_merchant_countries": [],
+    "merchant_table_region_description": "AU",
+    "country_scope": "Customer location, not nationality or BIN issuing country",
+    "source": {
+      "url": "https://docs.stripe.com/payments/au-becs-debit.md",
+      "fetched_at": "2026-11-04T22:57:30.975347+00:00",
+      "sha256": "fea4e70ad898a088b673e9c15e42fde7af8074257372f810a940979b1f6aaad7",
+      "locator": "Payment method properties / Payment support and Business locations / Account eligibility"
+    },
+    "support_table": {
+      "url": "https://docs.stripe.com/payments/payment-methods/payment-method-support.md",
+      "fetched_at": "2026-11-04T22:59:34.395189+00:00",
+      "sha256": "9f9fee881da41d31746433275300a3824c846e563a0e159a9fcb87e950dd9b53",
+      "locator": "Country and currency support, BECS direct debit row"
+    },
+    "source_disagreements": [],
+    "independent_comparison": null,
+    "merchant_disputed_countries": [],
+    "independent_region_check": {
+      "source": {
+        "url": "https://docs.gocardless.com/docs/api-reference/schemes",
+        "fetched_at": "2026-11-04T23:10:48.151912+00:00",
+        "sha256": "a962d3391314788326e2c7576b041d7721364b9b10392c21bbb168784ae4efaa",
+        "locator": "Direct Debit Schemes, BECS row"
+      },
+      "region": "Australia",
+      "scope": "Corroborates BECS Australia geography; not Stripe merchant availability or currency coverage"
+    },
+    "aliases": [
+      "au_becs_debit"
+    ]
+  },
+  {
+    "provider": "adyen",
+    "code": "bancontact",
+    "name": "Bancontact",
+    "aliases": [
+      "bcmc"
+    ],
+    "currencies": [
+      "EUR"
+    ],
+    "customer_countries": [
+      "BE"
+    ],
+    "merchant_countries": null,
+    "merchant_disputed_countries": [],
+    "preview_merchant_countries": [],
+    "country_scope": "Customer location, not nationality or BIN issuing country",
+    "source": {
+      "url": "https://docs.adyen.com/payment-methods/bancontact/",
+      "fetched_at": "2026-11-04T22:57:43.862311+00:00",
+      "sha256": "282f5c81e2e9ebeca30d753e0364a70e842820ba7d5124571d22b81e5899a7c9",
+      "locator": "Payment method properties table; ACH registered business entity requirement where applicable"
+    },
+    "source_disagreements": [],
+    "independent_comparison": {
+      "method": "bancontact",
+      "stripe_currencies": [
+        "EUR"
+      ],
+      "adyen_currencies": [
+        "EUR"
+      ],
+      "stripe_customer_scope": "BE",
+      "adyen_customer_scope": "BE",
+      "stripe_source": {
+        "url": "https://docs.stripe.com/payments/bancontact.md",
+        "fetched_at": "2026-11-04T22:57:32.109174+00:00",
+        "sha256": "de4ea8d22ca28030ecdbb83a41496ff7b4a90a3dfda791e8f53ea9be4ae5aea9",
+        "locator": "Payment method properties / Payment support and Business locations / Account eligibility"
+      },
+      "source": {
+        "url": "https://docs.adyen.com/payment-methods/bancontact/",
+        "fetched_at": "2026-11-04T22:57:43.862311+00:00",
+        "sha256": "282f5c81e2e9ebeca30d753e0364a70e842820ba7d5124571d22b81e5899a7c9",
+        "locator": "Payment method properties table; Countries and Currencies"
+      }
+    }
+  },
+  {
+    "provider": "stripe",
+    "code": "bancontact",
+    "name": "Bancontact",
+    "currencies": [
+      "EUR"
+    ],
+    "customer_countries": [
+      "BE"
+    ],
+    "customer_region_description": "BE",
+    "merchant_countries": [
+      "AT",
+      "AU",
+      "BE",
+      "BG",
+      "CA",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GI",
+      "GR",
+      "HK",
+      "HR",
+      "HU",
+      "IE",
+      "IT",
+      "JP",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "MX",
+      "NL",
+      "NO",
+      "NZ",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SG",
+      "SI",
+      "SK",
+      "US"
+    ],
+    "preview_merchant_countries": [],
+    "merchant_table_region_description": "European Union, AU, HK, JP, MX, NZ, SG, US",
+    "country_scope": "Customer location, not nationality or BIN issuing country",
+    "source": {
+      "url": "https://docs.stripe.com/payments/bancontact.md",
+      "fetched_at": "2026-11-04T22:57:32.109174+00:00",
+      "sha256": "de4ea8d22ca28030ecdbb83a41496ff7b4a90a3dfda791e8f53ea9be4ae5aea9",
+      "locator": "Payment method properties / Payment support and Business locations / Account eligibility"
+    },
+    "support_table": {
+      "url": "https://docs.stripe.com/payments/payment-methods/payment-method-support.md",
+      "fetched_at": "2026-11-04T22:59:34.395189+00:00",
+      "sha256": "9f9fee881da41d31746433275300a3824c846e563a0e159a9fcb87e950dd9b53",
+      "locator": "Country and currency support, Bancontact row"
+    },
+    "source_disagreements": [],
+    "independent_comparison": {
+      "method": "bancontact",
+      "stripe_currencies": [
+        "EUR"
+      ],
+      "adyen_currencies": [
+        "EUR"
+      ],
+      "stripe_customer_scope": "BE",
+      "adyen_customer_scope": "BE",
+      "stripe_source": {
+        "url": "https://docs.stripe.com/payments/bancontact.md",
+        "fetched_at": "2026-11-04T22:57:32.109174+00:00",
+        "sha256": "de4ea8d22ca28030ecdbb83a41496ff7b4a90a3dfda791e8f53ea9be4ae5aea9",
+        "locator": "Payment method properties / Payment support and Business locations / Account eligibility"
+      },
+      "source": {
+        "url": "https://docs.adyen.com/payment-methods/bancontact/",
+        "fetched_at": "2026-11-04T22:57:43.862311+00:00",
+        "sha256": "282f5c81e2e9ebeca30d753e0364a70e842820ba7d5124571d22b81e5899a7c9",
+        "locator": "Payment method properties table; Countries and Currencies"
+      }
+    },
+    "merchant_disputed_countries": [],
+    "merchant_overview_exhaustive": false,
+    "aliases": [
+      "bancontact"
+    ]
+  },
+  {
+    "provider": "adyen",
+    "code": "p24",
+    "name": "Online banking Poland",
+    "aliases": [
+      "onlineBanking_PL"
+    ],
+    "currencies": [
+      "PLN"
+    ],
+    "customer_countries": [
+      "PL"
+    ],
+    "merchant_countries": null,
+    "merchant_disputed_countries": [],
+    "preview_merchant_countries": [],
+    "country_scope": "Customer location, not nationality or BIN issuing country",
+    "source": {
+      "url": "https://docs.adyen.com/payment-methods/online-banking-poland/",
+      "fetched_at": "2026-11-04T22:59:44.406232+00:00",
+      "sha256": "d75e9228282e076f717627f141bdfc305fe2f2853fdb15c0680d1ced4e8a15cd",
+      "locator": "Payment method properties table; ACH registered business entity requirement where applicable"
+    },
+    "source_disagreements": [],
+    "independent_comparison": {
+      "method": "p24",
+      "stripe_currencies": [
+        "EUR",
+        "PLN"
+      ],
+      "adyen_currencies": [
+        "PLN"
+      ],
+      "stripe_customer_scope": "PL",
+      "adyen_customer_scope": "PL",
+      "stripe_source": {
+        "url": "https://docs.stripe.com/payments/p24.md",
+        "fetched_at": "2026-11-04T22:57:33.236372+00:00",
+        "sha256": "ee31d6a8ec8b697747e7ea0188516ae62e72599f9b0d7319f5ed52dc2b2af20b",
+        "locator": "Payment method properties / Payment support and Business locations / Account eligibility"
+      },
+      "source": {
+        "url": "https://docs.adyen.com/payment-methods/online-banking-poland/",
+        "fetched_at": "2026-11-04T22:59:44.406232+00:00",
+        "sha256": "d75e9228282e076f717627f141bdfc305fe2f2853fdb15c0680d1ced4e8a15cd",
+        "locator": "Payment method properties table; Countries and Currencies"
+      }
+    }
+  },
+  {
+    "provider": "stripe",
+    "code": "p24",
+    "name": "Przelewy24",
+    "currencies": [
+      "EUR",
+      "PLN"
+    ],
+    "customer_countries": [
+      "PL"
+    ],
+    "customer_region_description": "PL",
+    "merchant_countries": [
+      "AT",
+      "AU",
+      "BE",
+      "BG",
+      "CA",
+      "CH",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GI",
+      "GR",
+      "HK",
+      "HR",
+      "HU",
+      "IE",
+      "IT",
+      "JP",
+      "LI",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "MX",
+      "NL",
+      "NO",
+      "NZ",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SG",
+      "SI",
+      "SK",
+      "US"
+    ],
+    "preview_merchant_countries": [],
+    "merchant_table_region_description": "European Union, AU, CA, HK, JP, MX, NZ, SG, US",
+    "country_scope": "Customer location, not nationality or BIN issuing country",
+    "source": {
+      "url": "https://docs.stripe.com/payments/p24.md",
+      "fetched_at": "2026-11-04T22:57:33.236372+00:00",
+      "sha256": "ee31d6a8ec8b697747e7ea0188516ae62e72599f9b0d7319f5ed52dc2b2af20b",
+      "locator": "Payment method properties / Payment support and Business locations / Account eligibility"
+    },
+    "support_table": {
+      "url": "https://docs.stripe.com/payments/payment-methods/payment-method-support.md",
+      "fetched_at": "2026-11-04T22:59:34.395189+00:00",
+      "sha256": "9f9fee881da41d31746433275300a3824c846e563a0e159a9fcb87e950dd9b53",
+      "locator": "Country and currency support, P24 row"
+    },
+    "source_disagreements": [],
+    "independent_comparison": {
+      "method": "p24",
+      "stripe_currencies": [
+        "EUR",
+        "PLN"
+      ],
+      "adyen_currencies": [
+        "PLN"
+      ],
+      "stripe_customer_scope": "PL",
+      "adyen_customer_scope": "PL",
+      "stripe_source": {
+        "url": "https://docs.stripe.com/payments/p24.md",
+        "fetched_at": "2026-11-04T22:57:33.236372+00:00",
+        "sha256": "ee31d6a8ec8b697747e7ea0188516ae62e72599f9b0d7319f5ed52dc2b2af20b",
+        "locator": "Payment method properties / Payment support and Business locations / Account eligibility"
+      },
+      "source": {
+        "url": "https://docs.adyen.com/payment-methods/online-banking-poland/",
+        "fetched_at": "2026-11-04T22:59:44.406232+00:00",
+        "sha256": "d75e9228282e076f717627f141bdfc305fe2f2853fdb15c0680d1ced4e8a15cd",
+        "locator": "Payment method properties table; Countries and Currencies"
+      }
+    },
+    "merchant_disputed_countries": [],
+    "merchant_overview_exhaustive": false,
+    "aliases": [
+      "p24"
+    ]
+  }
+]

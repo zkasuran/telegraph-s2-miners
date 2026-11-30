@@ -1,0 +1,194 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/44a88cf3a992b19d9f9455e861e6e031988201d0/s2/zk-routecheck.yaml
+version: '1'
+kind: miner
+id: 78471
+slug: zk-routecheck
+protocol: generic
+name: RouteCheck Independently Confirmed Ethereum Routing
+description: 'Real block-pinned quotes for exactly 1 ETH into Ethereum USDC, comparing Uniswap V2/V3/V4, Pancake
+  V3 and Sushi V2 routes and disjoint splits. Requires two distinct public RPC operators to agree on all 416 contract
+  results and economic block identity before publishing amount_out. Gives selected pool/token flows, simpler alternatives,
+  fee-adjusted price impact, conditional gas budgets and content-addressed source proof. Highest gross output in
+  a finite search; actual gas and proceeds unmeasured.
+
+  '
+base_url: https://telegraph-s2-routecheck.margyn.workers.dev
+endpoints:
+- path: /route
+  method: GET
+  description: 'Sell exactly 1000000000000000000 wei ETH on Ethereum mainnet for USDC; send pair=ETH/USDC. amount_out
+    is integer USDC base units, 1000000 per USDC, including pool fees and market impact and excluding network gas.
+    The finite search retains fifteen direct pools, DAI/USDT paths and sparse 0.05-ETH disjoint splits, including
+    native ETH V4 USDT paths. Shared pools are never counted twice; WETH input shares wrap ETH 1:1. First RPC gets
+    two bounded simulations and a block header in one batch; a distinct RPC reproduces the entire packet at that
+    exact block height. Return a scored amount only after all 416 contract results and block number/hash/parent/time/base
+    fee agree. Transport failures may use a distinct approved provider; disagreements never fall back. Includes
+    per-hop price impact, a pool-count output frontier, conditional incremental-gas ceilings and a SHA-256-addressed
+    public raw proof. Success memo lasts at most 30 seconds and source age at most 60 seconds. Bare /route and literal
+    {pair} probes use the fixed canonical trade. Neither global/net optimality nor realized execution is asserted.
+
+    '
+input_schema:
+  additionalProperties: false
+  properties:
+    pair:
+      enum:
+      - ETH/USDC
+      maxLength: 32
+      type: string
+  required:
+  - pair
+  type: object
+output_schema:
+  allOf:
+  - else:
+      not:
+        required:
+        - amount_out
+    if:
+      properties:
+        status:
+          const: ok
+    then:
+      required:
+      - amount_out
+      - readings
+      - observed_at
+      - evidence_path
+      - verification
+  properties:
+    amount_out:
+      maximum: 100000000000
+      minimum: 100000000
+      type: integer
+    as_of:
+      type:
+      - string
+      - 'null'
+    error:
+      type: object
+    evidence_path:
+      type: string
+    observed_at:
+      type: string
+    readings:
+      properties:
+        amount_in_wei:
+          const: '1000000000000000000'
+        block_number:
+          minimum: 1
+          type: integer
+        chain_id:
+          const: 1
+        execution_frontier:
+          items:
+            type: object
+          minItems: 1
+          type: array
+        network_cost:
+          type: object
+        pair:
+          const: ETH/USDC
+        selected_leg_economics:
+          items:
+            type: object
+          minItems: 1
+          type: array
+        selected_route:
+          properties:
+            amount_out:
+              type: integer
+            legs:
+              items:
+                type: object
+              minItems: 1
+              type: array
+            route_id:
+              type: string
+          required:
+          - route_id
+          - amount_out
+          - legs
+          type: object
+      required:
+      - pair
+      - chain_id
+      - amount_in_wei
+      - block_number
+      - selected_route
+      - execution_frontier
+      - selected_leg_economics
+      - network_cost
+      type: object
+    source:
+      type:
+      - string
+      - 'null'
+    source_failures:
+      type: array
+    status:
+      enum:
+      - ok
+      - unavailable
+      type: string
+    summary:
+      type: string
+    verification:
+      properties:
+        block_hash:
+          pattern: ^0x[0-9a-fA-F]{64}$
+          type: string
+        contract_results_compared:
+          const: 416
+        evidence_sha256:
+          pattern: ^[0-9a-f]{64}$
+          type: string
+        sources:
+          items:
+            enum:
+            - https://rpc.mevblocker.io
+            - https://eth.drpc.org
+            - https://ethereum-rpc.publicnode.com
+          maxItems: 2
+          minItems: 2
+          type: array
+          uniqueItems: true
+        status:
+          const: matched
+        verified_at:
+          type: string
+      required:
+      - status
+      - sources
+      - block_hash
+      - contract_results_compared
+      - evidence_sha256
+      - verified_at
+      type: object
+  required:
+  - status
+  - summary
+  - source
+  - as_of
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- OPTIMAL_EXECUTION_ROUTE_GENERAL
+limitations:
+- code: ACCOUNT_QUOTA
+  message: Conservative miner operating cap of 200 node calls per day.
+  property: rate
+  value_num: 200
+  window_seconds: 86400
+- code: MAX_PARAM_SIZE
+  message: Fixed ETH/USDC enum only, at most 32 bytes.
+  param: pair
+  property: size_bytes
+  value_bytes: 32
+  operator: lte
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

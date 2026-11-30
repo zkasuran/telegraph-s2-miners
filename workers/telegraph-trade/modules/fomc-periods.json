@@ -1,0 +1,120 @@
+{
+  "built_at": "2026-11-09T15:55:20.751806+00:00",
+  "scope": "Complete published FOMC target-range statement chronology for the specified closed calendar years. Observed announcements, not effective daily rates or platform settlement.",
+  "years": [
+    {
+      "year": 2021,
+      "start": "2021-01-01",
+      "end": "2021-12-31",
+      "statement_dates": [
+        "2021-01-27",
+        "2021-03-17",
+        "2021-04-28",
+        "2021-06-16",
+        "2021-07-28",
+        "2021-09-22",
+        "2021-11-03",
+        "2021-12-15"
+      ],
+      "catalogue_url": "https://www.federalreserve.gov/newsevents/pressreleases/2021-press-fomc.htm",
+      "catalogue_sha256": "80ef3920d65d4f26139958378a92b7fa22bd5b4cc25de903f604fbdc5eed5555",
+      "checked_at": "2026-11-09T15:54:46.908390+00:00",
+      "verification": "Every published FOMC statement in this official annual FOMC release index is present in the frozen archive and agrees with separately published Wikipedia rate-history values; calendar dates agree."
+    },
+    {
+      "year": 2022,
+      "start": "2022-01-01",
+      "end": "2022-12-31",
+      "statement_dates": [
+        "2022-01-26",
+        "2022-03-16",
+        "2022-05-04",
+        "2022-06-15",
+        "2022-07-27",
+        "2022-09-21",
+        "2022-11-02",
+        "2022-12-14"
+      ],
+      "catalogue_url": "https://www.federalreserve.gov/newsevents/pressreleases/2022-press-fomc.htm",
+      "catalogue_sha256": "90c64db48b829cbc7a57d826a54140338873ec14b4f5b45ed8c40b3523889fb6",
+      "checked_at": "2026-11-09T20:35:51.333920+00:00",
+      "verification": "Every target-range statement in the complete official annual index is checked. Seven ranges agree with Wikipedia; January 26 agrees with explicitly named NY Fed operational target-range fields. Official calendar dates agree.",
+      "source_notices": [
+        {
+          "source": "https://markets.newyorkfed.org/api/rates/unsecured/effr/search.json?startDate=2022-01-26&endDate=2022-01-27",
+          "terms_url": "https://www.newyorkfed.org/privacy/termsofuse",
+          "license": "FRBNY-Terms-of-Use",
+          "attribution": "© 2022 Federal Reserve Bank of New York. Content from the New York Fed subject to the Terms of Use at newyorkfed.org.",
+          "notice": "The federal-funds target-range fields published with EFFR reference-rate data are subject to the Terms of Use posted at newyorkfed.org. The New York Fed is not responsible for publication of these fields by zkasuran, does not sanction or endorse any particular republication, and has no liability for your use.",
+          "modification": "Only the named target-range endpoints are used for corroboration; the realized effective federal funds rate is not used. No NY Fed editorial text or unrelated reference-rate values are included.",
+          "affiliation": "zkasuran is not affiliated with the New York Fed. The New York Fed does not sanction, endorse, or recommend any products or services offered by zkasuran."
+        }
+      ]
+    },
+    {
+      "year": 2023,
+      "start": "2023-01-01",
+      "end": "2023-12-31",
+      "statement_dates": [
+        "2023-02-01",
+        "2023-03-22",
+        "2023-05-03",
+        "2023-06-14",
+        "2023-07-26",
+        "2023-09-20",
+        "2023-11-01",
+        "2023-12-13"
+      ],
+      "catalogue_url": "https://www.federalreserve.gov/newsevents/pressreleases/2023-press-fomc.htm",
+      "catalogue_sha256": "6c6d97706ebac8860029b95cecde245371f5e679cfb9f9c84ac73cedf2c00b86",
+      "checked_at": "2026-11-09T15:54:57.615767+00:00",
+      "verification": "Every published FOMC statement in this official annual FOMC release index is present in the frozen archive and agrees with separately published Wikipedia rate-history values; calendar dates agree."
+    },
+    {
+      "year": 2024,
+      "start": "2024-01-01",
+      "end": "2024-12-31",
+      "statement_dates": [
+        "2024-01-31",
+        "2024-03-20",
+        "2024-05-01",
+        "2024-06-12",
+        "2024-07-31",
+        "2024-09-18",
+        "2024-11-07",
+        "2024-12-18"
+      ],
+      "catalogue_url": "https://www.federalreserve.gov/newsevents/pressreleases/2024-press-fomc.htm",
+      "catalogue_sha256": "920acb77759185e1a870779442d6e92d5aa97639bb9337c1ff581e784a2fb4e1",
+      "checked_at": "2026-11-09T15:55:06.590225+00:00",
+      "verification": "Every published FOMC statement in this official annual FOMC release index is present in the frozen archive and agrees with separately published Wikipedia rate-history values; calendar dates agree."
+    },
+    {
+      "year": 2025,
+      "start": "2025-01-01",
+      "end": "2025-12-31",
+      "statement_dates": [
+        "2025-01-29",
+        "2025-03-19",
+        "2025-05-07",
+        "2025-06-18",
+        "2025-07-30",
+        "2025-09-17",
+        "2025-10-29",
+        "2025-12-10"
+      ],
+      "catalogue_url": "https://www.federalreserve.gov/newsevents/pressreleases/2025-press-fomc.htm",
+      "catalogue_sha256": "a396b8be910eece5e670c5bbacfc8eeac5adcda109d2d1a9fdd682169ed4e230",
+      "checked_at": "2026-11-09T15:55:15.610293+00:00",
+      "verification": "Every published FOMC statement in this official annual FOMC release index is present in the frozen archive and agrees with separately published Wikipedia rate-history values; calendar dates agree."
+    }
+  ],
+  "excluded_years": [],
+  "archive_sha256": "17cc1c475a7b4113f224fce267080b1adcf365e27b855ca6b07b9753276aa46c",
+  "secondary_source": "https://en.wikipedia.org/w/index.php?oldid=1375252111",
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "attribution": "Board of Governors of the Federal Reserve System, U.S. government statements; English Wikipedia contributors, CC BY-SA 4.0. Ranges and changes extracted, cross-checked and reformatted. No endorsement. Annual completeness ledger derived from official Federal Reserve FOMC release indexes; records are unchanged.",
+  "amended_at": "2026-11-09T20:36:41.987396+00:00",
+  "amendment_scope": "2022 completed after January official statement and NY Fed target-range corroboration; earlier completeness records preserved."
+}

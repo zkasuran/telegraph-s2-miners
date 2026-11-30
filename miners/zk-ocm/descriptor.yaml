@@ -1,0 +1,54 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/df90a088aed2da9cbb398c5cc80e0cbb23765006/s2/zk-ocm.yaml
+version: '1'
+kind: miner
+id: 73199
+slug: zk-ocm
+protocol: generic
+name: ZK Pinned Ethereum Balance
+description: 'Verify an Ethereum mainnet address''s native ETH balance at a requested block. Returns exact decimal
+  Gwei, ETH and wei strings, the resolved block hash, and two independent public RPC sources. Both nodes must agree
+  on the block header and balance. Historical requests never fall back to latest.
+
+  '
+base_url: https://telegraph-verify.margyn.workers.dev
+endpoints:
+- path: /metric
+  method: GET
+  description: Read the native ETH balance of address at the exact numeric block on Ethereum mainnet.
+input_schema:
+  properties:
+    address:
+      pattern: ^0x[0-9a-fA-F]{40}$
+      type: string
+    block:
+      maximum: 1000000000000
+      minimum: 0
+      type: integer
+  required:
+  - address
+  - block
+  type: object
+output_schema:
+  properties:
+    address:
+      type: string
+    balance_gwei:
+      description: Exact ungrouped decimal Gwei string; intentionally avoids IEEE-754 precision loss.
+      type: string
+    block:
+      type: string
+    chain:
+      type: string
+    verified:
+      type: boolean
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- ONCHAIN_METRIC_VERIFY_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

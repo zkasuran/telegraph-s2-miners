@@ -1,0 +1,15 @@
+{
+ "worker": "telegraph-s2-france-eta",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2026-11-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "worker.js",
+   "bytes": 27669,
+   "sha256": "ed3c582aa42eebe3ddc1a632611a1375cb883ee8d8df6cafccddd776ba4bee23"
+  }
+ ]
+}

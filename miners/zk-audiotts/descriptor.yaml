@@ -1,0 +1,83 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/0099490326bf8693629875aed2489b59395e56be/s2/zk-audiotts.yaml
+version: '1'
+kind: miner
+id: 73107449
+slug: zk-audiotts
+protocol: generic
+name: AudioWire Text to Speech V2
+description: 'Synthesize supplied text into MP3 audio with the operator''s existing commercial MiniMax service.
+  Returns actual audio bytes as base64, exact spoken input text, provider duration when available, voice, and attribution.
+  Supports TEXT_TO_SPEECH_GENERAL. This service requires the operator''s provider account.
+
+  '
+base_url: https://telegraph-audio.margyn.workers.dev
+endpoints:
+- path: /synthesize
+  method: GET
+  description: 'Produce MP3 speech for the supplied text. Put only the exact words to speak in text, excluding task
+    instructions and quotation delimiters. Use voice only for an explicitly specified MiniMax voice id; otherwise
+    omit it. The response includes actual audio_base64, input_text, and provider metadata.
+
+    '
+input_schema:
+  properties:
+    text:
+      description: Exact supplied text to speak, excluding instructions about speech.
+      type: string
+    voice:
+      description: Optional MiniMax voice id; default English_Trustworth_Man.
+      type: string
+  required:
+  - text
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: ISO 8601 response timestamp.
+      type: string
+    audio_base64:
+      description: Actual provider-generated MP3 audio, base64 encoded; null on failure.
+      type:
+      - string
+      - 'null'
+    confidence:
+      description: Service completion indicator, not a calibrated speech-quality score.
+      type: number
+    duration_ms:
+      description: Positive duration reported by the provider, in milliseconds, when available.
+      type: number
+    format:
+      description: MP3 audio format.
+      type: string
+    input_text:
+      description: Text submitted to the speech provider.
+      type: string
+    source:
+      description: Speech provider attribution.
+      type: string
+    summary:
+      description: Synthesis description followed by exact supplied input text.
+      type: string
+    voice:
+      description: MiniMax voice id used.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- TEXT_TO_SPEECH_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: At most 5000 characters of supplied text per call.
+  param: text
+  property: length
+  value_num: 5000
+  operator: lte
+docs:
+  documentation: https://telegraph-audio.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

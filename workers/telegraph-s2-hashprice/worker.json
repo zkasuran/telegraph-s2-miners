@@ -1,0 +1,229 @@
+{
+ "worker": "telegraph-s2-hashprice",
+ "entrypoint": "native-entry.mjs",
+ "compatibility_date": "2025-06-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [
+  {
+   "name": "COMMERCE_DB",
+   "type": "d1"
+  },
+  {
+   "name": "SPORTS_DB",
+   "type": "d1"
+  }
+ ],
+ "modules": [
+  {
+   "name": "LICENSE",
+   "bytes": 6450,
+   "sha256": "e6cf0cc83fbc51616590209d71ef1fa5fe46c130bef44e0d97d439ee91663447"
+  },
+  {
+   "name": "NOTICE",
+   "bytes": 687,
+   "sha256": "f025e0d36ca0affeb202e24a394c43ad521838693f44ba360211df37613861a5"
+  },
+  {
+   "name": "baseline/EVALUATION-PERMISSION.txt",
+   "bytes": 1377,
+   "sha256": "48ddd4d6ca445b1d64801beebf68668cfa8ba9588a097a6e01173cb82488e483"
+  },
+  {
+   "name": "baseline/LICENSE",
+   "bytes": 6450,
+   "sha256": "e6cf0cc83fbc51616590209d71ef1fa5fe46c130bef44e0d97d439ee91663447"
+  },
+  {
+   "name": "baseline/NOTICE",
+   "bytes": 1727,
+   "sha256": "907fa87e4acae316bab61cdef2ed1070f448eec43a2ee831b498656f32696edc"
+  },
+  {
+   "name": "baseline/dispatcher.mjs",
+   "bytes": 1646,
+   "sha256": "dd0d6e0e8338000aa30414f6d80ab3a38ca347a73e381f10efe32b9ee8cd7c81"
+  },
+  {
+   "name": "baseline/sources/corporate/LICENSE",
+   "bytes": 6922,
+   "sha256": "d2927ca338e70788998b469661a559a7bd27cc79be3c3c3d70d23e96448f0017"
+  },
+  {
+   "name": "baseline/sources/corporate/NOTICE",
+   "bytes": 932,
+   "sha256": "fcbb9fa906fe3778a9214f14a4fab6854d7e4e7a36a160300922d0be57c176bd"
+  },
+  {
+   "name": "baseline/sources/corporate/worker.mjs",
+   "bytes": 11571,
+   "sha256": "20a9f48f236210623b6ce5041d639a5fbf3e83b62e7380966b836fedbca98b0b"
+  },
+  {
+   "name": "baseline/sources/hashprice/EVALUATION-PERMISSION.txt",
+   "bytes": 1696,
+   "sha256": "ded44da01effe4f07c7a607b816ea4fdd55eb3de5c1b3e42a8f5f725c8f782b4"
+  },
+  {
+   "name": "baseline/sources/hashprice/LICENSE",
+   "bytes": 6450,
+   "sha256": "e6cf0cc83fbc51616590209d71ef1fa5fe46c130bef44e0d97d439ee91663447"
+  },
+  {
+   "name": "baseline/sources/hashprice/NOTICE",
+   "bytes": 1552,
+   "sha256": "c7b93ef9e4de55d349a6c40cbfbb791a7f5301fc8d08c36780553fb7fb19928a"
+  },
+  {
+   "name": "baseline/sources/hashprice/core.mjs",
+   "bytes": 5429,
+   "sha256": "cb1ff4d0d8e3a3ac3015b9396c1a6cb340015bed9511d6c37723d71ed0ca127f"
+  },
+  {
+   "name": "baseline/sources/hashprice/entry.mjs",
+   "bytes": 390,
+   "sha256": "20a83b5adaaa26bf124c2d2a0d6cb8a82827c4c8c4988220b13416c4081889ac"
+  },
+  {
+   "name": "baseline/sources/hashprice/proof.mjs",
+   "bytes": 5882,
+   "sha256": "3e06b8fe77c2e9f0c6ba0ae503f2fa0325995ad510a6b284bba446cd2a6be11a"
+  },
+  {
+   "name": "baseline/sources/hashprice/worker.mjs",
+   "bytes": 16158,
+   "sha256": "1efa601379c8c121ac80c924b1a49dc27480c3e914cec73589604e000505fb10"
+  },
+  {
+   "name": "baseline/sources/onchain/EVALUATION-PERMISSION.txt",
+   "bytes": 970,
+   "sha256": "2357cc92eb519481eadd8a828374ba4b89c3b5477baddf08cae76815cd1553c5"
+  },
+  {
+   "name": "baseline/sources/onchain/LICENSE",
+   "bytes": 6450,
+   "sha256": "e6cf0cc83fbc51616590209d71ef1fa5fe46c130bef44e0d97d439ee91663447"
+  },
+  {
+   "name": "baseline/sources/onchain/NOTICE",
+   "bytes": 1084,
+   "sha256": "6ceb6514dd5079ecbadccfbcc21a632cb15722e313aec21b665076db26f35417"
+  },
+  {
+   "name": "baseline/sources/onchain/worker.mjs",
+   "bytes": 12231,
+   "sha256": "8d853d319dc6dd6d6940c33ab5702f20477d846df0c07fe94ab0cfe1026def6e"
+  },
+  {
+   "name": "baseline/sources/original/NOTICE",
+   "bytes": 855,
+   "sha256": "26d1732cd4bfe3a1794af05c6c985697b44c3f62cddda99755c6d75d487b7302"
+  },
+  {
+   "name": "baseline/sources/original/coinbase.mjs",
+   "bytes": 5975,
+   "sha256": "c4773fe8011b94ad2df6c0f37af4a1b66c90c87a4179068101abd4683ac677a3"
+  },
+  {
+   "name": "baseline/sources/original/worker.mjs",
+   "bytes": 18439,
+   "sha256": "45e4eaee5684accbfb4f355bb4774673d05359c149021c0034c494e84bfb923e"
+  },
+  {
+   "name": "baseline/worker.mjs",
+   "bytes": 264,
+   "sha256": "c8ada6df72da954f59960c1830219561847468cb7b3528317108fe6d04edc44e"
+  },
+  {
+   "name": "baseline/workers-fetch.mjs",
+   "bytes": 678,
+   "sha256": "9b5538906aa2de4ace7d2bdbdd38d973768cc58588d4961cb43972f0e4249d16"
+  },
+  {
+   "name": "native-entry.mjs",
+   "bytes": 1172,
+   "sha256": "199dcff87dbc49b1f17eb3366b98740cb2ad4f32bb4cec678393c64ca91e8d53"
+  },
+  {
+   "name": "native/commerce/163/cloudflare-connector.mjs",
+   "bytes": 1069,
+   "sha256": "f709f5a3408d742455cab7c7e481ca50ac0af78cd44f7b459628cb0010ec0316"
+  },
+  {
+   "name": "native/commerce/163/worker.mjs",
+   "bytes": 2067,
+   "sha256": "725119d4ca2dbe0913d34249d59cb5d1761420277ef452f4c1b38bc6f926ad74"
+  },
+  {
+   "name": "native/commerce/88/worker.mjs",
+   "bytes": 4329,
+   "sha256": "33e1f4e1b407dbe489389b6c610040bf251e177aff10810532ef46003565a74e"
+  },
+  {
+   "name": "native/commerce/common.mjs",
+   "bytes": 3166,
+   "sha256": "eac9e2862f3464070774d5ae57911b7b1cf216e23a3319f22223503f278dfb73"
+  },
+  {
+   "name": "native/sports-lease.mjs",
+   "bytes": 3060,
+   "sha256": "471a4e7c22b174af1198052a944a98238ffef81ea96aedbd951e45ff36b6ea29"
+  },
+  {
+   "name": "native/transport/participants.mjs",
+   "bytes": 2143,
+   "sha256": "cc5e40739af83ea099060288b9e25ca3441402e708834bf2d107644c92ad6561"
+  },
+  {
+   "name": "native/transport/worker.mjs",
+   "bytes": 18032,
+   "sha256": "db2df399960cb6f668f522e6bccb1e018b59a681dea87bde07fc922bdf172957"
+  },
+  {
+   "name": "sources/finance/LICENSE",
+   "bytes": 6450,
+   "sha256": "e6cf0cc83fbc51616590209d71ef1fa5fe46c130bef44e0d97d439ee91663447"
+  },
+  {
+   "name": "sources/finance/NOTICE",
+   "bytes": 1796,
+   "sha256": "df3b1dcd201ded52adbb67f19d13e5d69dea208e37f90de18581ed6e72e1ff51"
+  },
+  {
+   "name": "sources/finance/aave-math-MIT.txt",
+   "bytes": 1061,
+   "sha256": "e92e3bd72bfa3ac55cf64fd1a59b54c9f14147e23ca2a2f5fece1f15d4b85338"
+  },
+  {
+   "name": "sources/finance/aave-registry-MIT.txt",
+   "bytes": 1048,
+   "sha256": "89a56f27966d48afc7139903ba6a4bd9854d8413b3ff0ef9092f2402c596a12e"
+  },
+  {
+   "name": "sources/finance/finance.mjs",
+   "bytes": 25637,
+   "sha256": "d1f89a62a76e1bc5e978c03ef27de5ec4f1d50c1ae88286f1caddd8714669597"
+  },
+  {
+   "name": "sources/operations/LICENSE",
+   "bytes": 6450,
+   "sha256": "e6cf0cc83fbc51616590209d71ef1fa5fe46c130bef44e0d97d439ee91663447"
+  },
+  {
+   "name": "sources/operations/NOTICE",
+   "bytes": 485,
+   "sha256": "fa3f86834cf6c15ed0b5f4f792ac25f03fa36ad7a007dc0a2e960ddf56c48b72"
+  },
+  {
+   "name": "sources/operations/operations.mjs",
+   "bytes": 16152,
+   "sha256": "7f734de1bf12e7c85ae820813c7274ebee72cfdec206e733daf066dc2f2c9cdb"
+  },
+  {
+   "name": "worker.mjs",
+   "bytes": 994,
+   "sha256": "48594b4dce6a9eaa219a021719a64518e2a6683b06ea446301b12c7b159e4b33"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/4d6074195d6adafec1a44b3e7229b7aa96c7ebdc/s2/zk-airtemp.yaml
+version: '1'
+kind: miner
+id: 78214
+slug: zk-airtemp
+protocol: generic
+name: SkyWire Observed Air Temperature
+description: 'Current observed air temperature from the nearest fresh NOAA METAR station within 30 km, with actual
+  observation time, station identity, distance, requested and measurement coordinates and raw report disclosed.
+  Explicit ICAO station requests query only that station and abstain if unavailable. City or coordinate requests
+  fall back to a labeled MET Norway point-model estimate when no eligible observation is available. No interpolation
+  or mixing of station and model temperatures.
+
+  '
+base_url: https://telegraph-sky.margyn.workers.dev
+endpoints:
+- path: /weather-observed
+  method: GET
+  description: 'Current air temperature in Celsius for a city/place, signed latitude,longitude or ICAO station code.
+    A fresh nearest station observation is preferred, with its actual site and time disclosed. Missing city observations
+    use a clearly labeled point-model fallback. Explicit ICAO/METAR station requests never substitute another station
+    or a forecast for an unavailable observation.
+
+    '
+input_schema:
+  properties:
+    location:
+      type: string
+  required:
+  - location
+  type: object
+output_schema:
+  properties:
+    measurement_kind:
+      description: requested_station_observation, nearby_station_observation or labeled point_model_estimate fallback.
+      type: string
+    source_url:
+      type: string
+    station:
+      description: Measured station identity, site coordinates, distance, timestamp and raw METAR.
+      type: object
+    temperature_c:
+      description: Single primary air temperature in degrees Celsius.
+      type: number
+    valid_at:
+      description: Actual UTC observation time or model validity time; never receipt time.
+      type: string
+  required:
+  - temperature_c
+  - measurement_kind
+  - valid_at
+  - source_url
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- WEATHER_CHECK_TEMPERATURE
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

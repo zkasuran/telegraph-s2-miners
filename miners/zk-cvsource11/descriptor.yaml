@@ -1,0 +1,72 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/3e9e2127e234633284453c1f9e65f343fb32a738/s2/zk-cvsource11.yaml
+version: '1'
+kind: miner
+id: 74011
+slug: zk-cvsource11
+protocol: generic
+name: TrustWire Public Source Verification
+description: Model-free verification of explicit Crossref/PLOS publication metadata, OFR/GPO Federal Register metadata
+  or transcription, and supported planetary order and size assertions corroborated with NASA Science and Wikipedia.
+  Every settled field is parsed from retrieved public sources. Other claims receive Inconclusive with attributed
+  context where available; this is not general scientific or legal truth verification. No numerical confidence is
+  invented. Evidence includes source URLs, retrieval times, hashes, licences and attribution. Wikipedia excerpts
+  retain CC BY-SA 4.0.
+base_url: https://telegraph-trust.margyn.workers.dev
+endpoints:
+- path: /verify
+  method: GET
+  description: Source-backed verification of one complete content claim; source failures and unsupported scope abstain.
+input_schema:
+  properties:
+    content:
+      description: The complete content, source link or explicit metadata claim to verify, verbatim.
+      type: string
+  required:
+  - content
+  type: object
+output_schema:
+  properties:
+    answer:
+      description: Verdict, compared facts, scope and attributed source links.
+      type: string
+    as_of:
+      description: Response-production time, not a claim's observation time.
+      type: string
+    evidence:
+      items:
+        type: object
+      type: array
+    summary:
+      description: Legacy alias identical to answer.
+      type: string
+    verdict:
+      enum:
+      - Verified
+      - 'False'
+      - Inconclusive
+      type: string
+  required:
+  - verdict
+  - answer
+  - summary
+  - evidence
+  - as_of
+  type: object
+signal_mapping:
+  label_field: verdict
+  reason_field: answer
+supported_intents:
+- CONTENT_VERIFICATION_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: One content claim, at most 8000 characters. Unsupported assertions are Inconclusive.
+  param: content
+  property: length
+  value_num: 8000
+  operator: lte
+docs:
+  documentation: https://telegraph-trust.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

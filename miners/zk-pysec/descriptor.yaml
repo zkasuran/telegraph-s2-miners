@@ -1,0 +1,63 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/d62215813b57c49de23a2286e559b6623235e947/s2/zk-pysec.yaml
+version: '1'
+kind: miner
+id: 719190
+slug: zk-pysec
+protocol: generic
+name: CodeWire Published Python API Warnings
+description: 'Source-backed partial observations of module-level Python API call syntax, using eleven attributed
+  Bandit 1.8.6 warning rules. Supports imported weak hash/cipher APIs, ECB mode and non-cryptographic random generators
+  alongside existing deserialization, shell, eval/exec, tempfile and TLS warnings. Count means potential observed
+  call-site weaknesses, never verified exploitable vulnerabilities. No installed-version, runtime-validity, nested-scope
+  or taint analysis. Unsupported inputs retain the worker''s explicitly unverified legacy runtime review; standalone
+  CVE/GHSA identifiers use publication lookup.
+
+  '
+base_url: https://telegraph-code.margyn.workers.dev
+endpoints:
+- path: /security-review
+  method: GET
+  description: 'Review complete target text verbatim. For source-backed observations send Python source or one explicitly
+    tagged Python fence. A partial result exposes exact source spans and published warning scope. No issues found
+    by the bounded scanner is not a safety verdict; legacy fallback remains unverified. Standalone CVE/GHSA IDs
+    retrieve attributed publications.
+
+    '
+input_schema:
+  properties:
+    target:
+      description: Complete target input verbatim; do not summarize or alter code.
+      type: string
+  required:
+  - target
+  type: object
+output_schema:
+  properties:
+    finding_validation:
+      type: string
+    issues:
+      type: array
+    summary:
+      type: string
+    verdict:
+      type: string
+    vulnerability_count:
+      description: Observed potential call-site weaknesses or one retrieved advisory identity; not proven exploitability.
+      type: number
+  type: object
+signal_mapping:
+  label_field: verdict
+  reason_field: summary
+supported_intents:
+- SECURITY_REVIEW_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: Complete target text; one review input, at most 20000 Unicode characters.
+  param: target
+  property: length
+  value_num: 20000
+  operator: lte
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

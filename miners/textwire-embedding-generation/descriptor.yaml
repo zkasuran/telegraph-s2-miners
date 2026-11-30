@@ -1,0 +1,72 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/18473112df04eaa1589f50cec0d725989a646551/s2/textwire-embedding-generation.yaml
+version: '1'
+kind: miner
+id: 1900999014
+slug: textwire-embedding-generation
+protocol: generic
+name: TextWire Embedding Generation
+description: 'Float vector embedding for a text, produced with the MiniMax embeddings model at request time. Send
+  the text and the miner returns the embedding vector, its dimension and L2 norm, with a plain description as the
+  summary. The answer is produced with MiniMax under a commercial plan held by the operator, so this miner is not
+  keyless. Serves the EMBEDDING_GENERATION intent.
+
+  '
+base_url: https://telegraph-text.margyn.workers.dev
+endpoints:
+- path: /embed
+  method: GET
+  description: 'The embedding for one text, passed as ?text= (or the whole question as ?question=).
+
+    '
+input_schema:
+  properties:
+    question:
+      description: 'The full natural-language question, verbatim. The miner reads the input from it, so passing
+        the whole question works as well as passing the fields on their own.
+
+        '
+      type: string
+    text:
+      description: The text to embed.
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: Timestamp the answer was produced.
+      type: string
+    confidence:
+      description: 0.9 to 0.96 for a direct answer, lower when the answer is degraded.
+      type: number
+    dimensions:
+      description: The dimension of the vector.
+      type: number
+    embedding:
+      description: The float vector.
+      type: array
+    l2_norm:
+      description: The L2 norm of the vector.
+      type: number
+    summary:
+      description: A plain description of the embedding that was generated.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- EMBEDDING_GENERATION_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: text is capped at 8000 characters. A single passage, not a batch.
+  param: text
+  property: length
+  value_num: 8000
+  operator: lte
+docs:
+  documentation: https://telegraph-text.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

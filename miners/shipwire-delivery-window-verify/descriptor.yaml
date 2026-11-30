@@ -1,0 +1,77 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/master/shipwire-delivery-window-verify.yaml
+version: '1'
+kind: miner
+id: 7605
+slug: shipwire-delivery-window-verify
+protocol: generic
+name: ShipWire Delivery Window Verify
+description: 'Delivery-window check for a described order, answered by a language model at request time. Send the
+  promised or claimed window and the facts around it such as the dispatch time, the service level, the destination
+  and any disruption and the miner returns a clear verdict (consistent, inconsistent, at risk or insufficient information)
+  with the reason and the window the facts actually support. This is judgement over the facts in the request, not
+  a live carrier feed. The answer is produced with MiniMax under a commercial plan held by the operator, so this
+  miner is not keyless. Serves the DELIVERY_WINDOW_VERIFY intent.
+
+  '
+base_url: https://telegraph-ship.margyn.workers.dev
+endpoints:
+- path: /delivery-window-verify
+  method: GET
+  description: 'Delivery-window check for one described order, the window and facts as a query parameter (?question=...).
+    Also accepts ?query=, ?text=, ?window= or ?scenario=.
+
+    '
+input_schema:
+  properties:
+    query:
+      description: The subject to assess, if sent on its own rather than inside a question.
+      type: string
+    question:
+      description: The full natural-language question, verbatim. The miner reads the subject from it, so passing
+        the whole question works as well as passing the subject on its own.
+      type: string
+    scenario:
+      description: The order and the facts around the delivery window.
+      type: string
+    text:
+      description: The subject text to assess.
+      type: string
+    window:
+      description: The promised or claimed delivery window to check.
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: Timestamp the answer was produced.
+      type: string
+    confidence:
+      description: 0.96 for a direct model answer, lower when the answer is degraded.
+      type: number
+    summary:
+      description: 'The answer the node grades: the verdict or figure followed by one or two sentences of reasoning.'
+      type: string
+    verdict:
+      description: The verdict, one of consistent, inconsistent, at risk or insufficient information.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- DELIVERY_WINDOW_VERIFY_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: question is the promised window and the facts around it. Passing the whole question verbatim works too.
+    A single passage, not a batch.
+  param: question
+  property: length
+  value_num: 8000
+  operator: lte
+docs:
+  documentation: https://telegraph-ship.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

@@ -1,0 +1,58 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/bf7ecf8960788345531110df77dfb5d82f6c6923/s2/logistics/package-status.yaml
+version: '1'
+kind: miner
+id: 202611206
+slug: zkasuran-s2-parcel-status
+protocol: generic
+name: Carrier Parcel Status
+description: Live parcel status read from each carrier's own tracking service, for the carriers listed at /package-status/carriers
+  (InPost and Poczta Polska at launch). Returns the carrier's status text, a delivered flag, the last scan time
+  and the city or facility of the last scan. No names, street addresses or contact details. Other carriers return
+  carrier_not_supported.
+base_url: https://telegraph-vessel.margyn.workers.dev
+endpoints:
+- path: /package-status
+  method: GET
+  description: PACKAGE_STATUS for InPost and Poczta Polska parcels; the current carrier list is at /package-status/carriers.
+    Returns tracking_number, carrier, status (the carrier's own wording), delivered (true or false), last_location
+    (city or facility of the last scan), last_update (ISO time) and recent events. Unknown numbers return HTTP 404
+    tracking_number_not_found; other carriers return HTTP 404 carrier_not_supported.
+input_schema:
+  additionalProperties: false
+  properties:
+    carrier:
+      maxLength: 256
+      minLength: 1
+      type: string
+    tracking_number:
+      maxLength: 256
+      minLength: 1
+      type: string
+  required:
+  - tracking_number
+  - carrier
+  type: object
+signal_mapping:
+  label_field: delivered
+supported_intents:
+- PACKAGE_STATUS_GENERAL
+limitations:
+- code: MAX_PARAM_SIZE
+  message: The request value is at most 256 UTF-8 bytes.
+  param: tracking_number
+  property: size_bytes
+  value_bytes: 256
+  operator: lte
+- code: MAX_PARAM_SIZE
+  message: The request value is at most 256 UTF-8 bytes.
+  param: carrier
+  property: size_bytes
+  value_bytes: 256
+  operator: lte
+docs:
+  documentation: https://telegraph-vessel.margyn.workers.dev/package-status/carriers
+  repository: https://github.com/zkasuran/telegraph-catalog-miners
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

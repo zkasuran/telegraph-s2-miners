@@ -1,0 +1,173 @@
+{
+ "worker": "telegraph-vision",
+ "entrypoint": "remaining-entry.mjs",
+ "compatibility_date": "2025-06-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [
+  {
+   "name": "MEDIA_MINIMAX_API_KEY",
+   "type": "secret_text"
+  },
+  {
+   "name": "MINER_DB",
+   "type": "d1"
+  },
+  {
+   "name": "MINIMAX_API_KEY",
+   "type": "secret_text"
+  }
+ ],
+ "modules": [
+  {
+   "name": "c2pa-module.js",
+   "bytes": 140,
+   "sha256": "97d346888fa324e8d358b9af788834542c33cc783e3e6e16cd8cd0472e1fb271"
+  },
+  {
+   "name": "c2pa-sdk.js",
+   "bytes": 59854,
+   "sha256": "1b591e83fa0470394174736c9eeba2ec9e2624bfc5dde5ade56838154b412c7c"
+  },
+  {
+   "name": "c2pa-trust.js",
+   "bytes": 73980,
+   "sha256": "8cdc95d6780aa1620753ee00a5e9e8f6798510573dae4c4869a58cb940c564a5"
+  },
+  {
+   "name": "c2pa_bg.wasm",
+   "bytes": 9059925,
+   "sha256": "ae2485152c262352f9835b07dc9ad81117a08ee05e29fcd23499479384f1e008"
+  },
+  {
+   "name": "caption-evidence.js",
+   "bytes": 4206,
+   "sha256": "79e6f3e67aa80431ade3d30bdc46dd980833192db012f4e7903829e1e16d4e9e"
+  },
+  {
+   "name": "coco-count-evidence.js",
+   "bytes": 3263,
+   "sha256": "ea31065d81c4ff52285cd7da36a48ee53e5b8012fd1f5cb84794be0229190eea"
+  },
+  {
+   "name": "coco-count-index.js",
+   "bytes": 5320,
+   "sha256": "8c4540c91431a0373b3576b6419838ab504719917b0f98c7288bb15c209a46da"
+  },
+  {
+   "name": "coco-evidence.js",
+   "bytes": 5660,
+   "sha256": "e27e876125e0139e35af488a6f61a9f251d752a2bc0618c47752214e78a05fd4"
+  },
+  {
+   "name": "coco-index.js",
+   "bytes": 605475,
+   "sha256": "5b4a78f0018c7ad90f739de1f6b774195d3c01b79048af6217e53afabd928342"
+  },
+  {
+   "name": "deployed-caption-evidence.js",
+   "bytes": 12376,
+   "sha256": "748c85931af85fb903b83642f936af5dc56ee503a38b267f6e872e98e2819cbc"
+  },
+  {
+   "name": "deployed-worker.js",
+   "bytes": 19217,
+   "sha256": "aca67370e62011f716307cb2fdd8eb408d64e72aeb5e102ca87c2d097183f0a2"
+  },
+  {
+   "name": "docci-evidence.js",
+   "bytes": 7138,
+   "sha256": "3fdd77140af46f3cc6ac5684b4065c36cc82855a335ae59fa2a97be415baedfe"
+  },
+  {
+   "name": "docci-index.js",
+   "bytes": 1408104,
+   "sha256": "73ced8e6f86f7f6f9506b5d376720f35a3085516f3a48c16bea8ce12eacf6028"
+  },
+  {
+   "name": "docci-json-host-evidence.js",
+   "bytes": 1136,
+   "sha256": "c4e146d84a8be8decc4bd45c95310a0ac5f05fa9b47e6f27081b655b69d8c0f5"
+  },
+  {
+   "name": "docci-virtual-evidence.js",
+   "bytes": 1192,
+   "sha256": "1eea1c4df1128641d5fac944245eb06de288e59595be4ba37eac894fef0d7383"
+  },
+  {
+   "name": "forensic-evidence.js",
+   "bytes": 22087,
+   "sha256": "cee8e5ff8ae83c020566b470a2ff5cb1c954695960b2338ac78c40c21e8b1b03"
+  },
+  {
+   "name": "format-evidence.js",
+   "bytes": 11877,
+   "sha256": "d25331f32866e1f82cc22a10ce6cdf4f61170d3e2b4fbb8c12f333e59bf05db8"
+  },
+  {
+   "name": "indexed-x.mjs",
+   "bytes": 7694,
+   "sha256": "276e80f69f8fd6d2bb4377c86d1a0b183081dea9bb4efcee0cf0f11bc81efccf"
+  },
+  {
+   "name": "media.mjs",
+   "bytes": 7129,
+   "sha256": "9c7ec1a3046c4319970fab8ad295d2e1885a8584b63759ed520cf94149efc1b3"
+  },
+  {
+   "name": "nasa-library-evidence.js",
+   "bytes": 10676,
+   "sha256": "0621bee17a3111d7eed0f97b70841c5dfe7fd267a7bde74f34e1bd2d94796897"
+  },
+  {
+   "name": "nasa-website-evidence.js",
+   "bytes": 8737,
+   "sha256": "24e330dae1c99730a635fb40bc6c2a41cada0cb534f330c3c75c9edd60d5f920"
+  },
+  {
+   "name": "network.mjs",
+   "bytes": 4078,
+   "sha256": "52240c78ae1059a5b80ab0230d394cfd99bc241784c62b3db028e4d4bca7f0c6"
+  },
+  {
+   "name": "provenance.js",
+   "bytes": 15063,
+   "sha256": "7308d91cacb8f3bb2358570b80561c1eb6d869170da9737e0d31187f4c30c756"
+  },
+  {
+   "name": "raster-reader.js",
+   "bytes": 302464,
+   "sha256": "55bbad293737d39ceb67c0cbacd681aa1b05341f677b18e91b6bd9f153ef194a"
+  },
+  {
+   "name": "remaining-entry.mjs",
+   "bytes": 213,
+   "sha256": "d82e3958e4c0036c50d2d3879be3b493430f82ead2c99185278eefc970ed8e53"
+  },
+  {
+   "name": "remaining-router.mjs",
+   "bytes": 1060,
+   "sha256": "9d8c305865a4ef193bb78a91c2869f40e6e9542586283543a9199451353ae934"
+  },
+  {
+   "name": "satellite-evidence.js",
+   "bytes": 158847,
+   "sha256": "2b6e0ce5f4e105ae36dfc0a911a23900487f69832405d057a444519cc08fa7ca"
+  },
+  {
+   "name": "satellite-publisher.js",
+   "bytes": 5185,
+   "sha256": "091cdefaf922f5db6dbc95216698cacb5a79728b1ff5f5066776e06c5a5ff02a"
+  },
+  {
+   "name": "sources.mjs",
+   "bytes": 8620,
+   "sha256": "df96288e3d876e170e60aa6a4a2f92c58078b591f65ffb9cd048e87c3601392e"
+  },
+  {
+   "name": "worker.js",
+   "bytes": 1516,
+   "sha256": "7c5238b64d47c09722d3f07ab2c21fc135e422bd1e2934385012bce0bd0f286f"
+  }
+ ]
+}

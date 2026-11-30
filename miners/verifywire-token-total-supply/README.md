@@ -1,0 +1,20 @@
+# VerifyWire Token Total Supply
+
+Registration `7371`, slug `verifywire-token-total-supply`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+
+## What it does
+
+Total, burnt and circulating supply of an ERC-20 token, every figure read on-chain over public RPC. totalSupply() is the minted total, the balance held at the burn sinks is the burnt amount; circulating is the total less what is burnt. Answers the TOKEN_TOTAL_SUPPLY_VERIFY intent for Ethereum, Base, Arbitrum, Optimism and Polygon. No API key, nothing cached that can go stale. Serves TOKEN_TOTAL_SUPPLY_VERIFY. Mission fit: Asset Management, Exchange (listed intent).
+
+## How to run it
+
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-verify.margyn.workers.dev/supply?chain=ethereum&token=USDC" 2. Expect HTTP 200 and JSON with fields answer, as_of, attribution, block_constraint, block_hash, block_number. 3. Through Telegraph the node routes TOKEN_TOTAL_SUPPLY_VERIFY questions to this miner (registration 7371, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: token is a contract address (0x and 40 hex) or a known symbol such as USDC, USDT, DAI or WETH. chain is one of ethereum, base, arbitrum, optimism, polygon and defaults to ethereum.
+
+## Evidence
+
+Registration 7371 (verifywire-token-total-supply) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: TOKEN_TOTAL_SUPPLY_VERIFY: rank 6, score 0, epoch 68. The node counts 12 requests served by this miner. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields answer, as_of, attribution, block_constraint, block_hash, block_number. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/verifywire-token-total-supply.
+
+## Where the code is
+
+The Worker that serves this miner is `telegraph-verify`. Its bundled modules are in `../../workers/telegraph-verify/`.
+`descriptor.yaml` in this folder is the node's record of the miner. The descriptor file the node registered is https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/master/verifywire-token-total-supply.yaml.

@@ -1,0 +1,82 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/df32250892b014a370cdb077fe8085c6cdbe2e7b/s2/zk-source-occurrence.yaml
+version: '1'
+kind: miner
+id: 780151
+slug: zk-source-occurrence
+protocol: generic
+name: ZK Published Source Occurrence
+description: Deterministic passage comparison and bounded source discovery. A lone literal passage is searched against
+  eight frozen public-domain book bodies with case-sensitive whitespace-normalized character matching. Returned
+  source occurrences have published-original links, original UTF-16 offsets, fetched source SHA-256 hashes and rights
+  metadata. Full-passage matching requires at least 40 characters and 8 lexical units. No match is inconclusive,
+  not proof of originality. Quotation context, literal multi-reference comparison and exact ordered-token alignment
+  remain available. No plagiarism label, semantic paraphrase judgment or calibrated probability is asserted.
+base_url: https://telegraph-text.margyn.workers.dev
+endpoints:
+- path: /plagiarism
+  method: GET
+  description: Supply a literal passage in text to look for its full wording in a frozen corpus of Pride and Prejudice,
+    Frankenstein, The Adventures of Sherlock Holmes, Alice's Adventures in Wonderland, Moby Dick, A Tale of Two
+    Cities, Die Verwandlung and Seitsemän veljestä. Corpus search ignores whitespace runs only and preserves punctuation,
+    spelling and case. Supply source and suspect for lexical pair comparison, or text and comparison_documents (JSON
+    array of literal texts or objects with text) for supplied-corpus comparison. The question parameter also accepts
+    an explicit structured comparison object or Source/Suspect line headers. Each passage is limited to 8000 UTF-16
+    units; at most five supplied references and 32000 total UTF-16 units. No web-wide source search, runtime URL
+    fetch or plagiarism probability. Plagiarism status remains undetermined in every mode.
+input_schema:
+  properties:
+    comparison_documents:
+      type: string
+    question:
+      type: string
+    source:
+      maxLength: 8000
+      type: string
+    suspect:
+      maxLength: 8000
+      type: string
+    text:
+      maxLength: 8000
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      type: string
+    confidence:
+      type: 'null'
+    evidence:
+      type: array
+    external_corpus_searched:
+      type: boolean
+    offset_unit:
+      type: string
+    plagiarism_status:
+      enum:
+      - undetermined
+      type: string
+    public_source_search:
+      type: object
+    source_match_found:
+      type:
+      - boolean
+      - 'null'
+    summary:
+      type: string
+    verdict:
+      type: string
+  required:
+  - summary
+  - verdict
+  - confidence
+  - external_corpus_searched
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- PLAGIARISM_DETECTION_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

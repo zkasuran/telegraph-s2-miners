@@ -1,0 +1,355 @@
+{
+ "worker": "telegraph-sky",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2025-06-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [
+  {
+   "name": "NWS_STORM_SNAPSHOTS",
+   "type": "durable_object_namespace"
+  }
+ ],
+ "modules": [
+  {
+   "name": "dwd-historical-stations.mjs",
+   "bytes": 90346,
+   "sha256": "37c97a9877e80a747f0e8bcc6a9c73ed53d1dd8a8b4e2dfb6a5d882640e686e6"
+  },
+  {
+   "name": "dwd-stations.mjs",
+   "bytes": 39610,
+   "sha256": "87d9064c877823b3d49db320efd3fc5173f0c54b8e13e080ba0a998f2578e983"
+  },
+  {
+   "name": "dwd.mjs",
+   "bytes": 14771,
+   "sha256": "6bc3529f688a9268d1d5761f981b66eb37951c0feb9406daaec8e29285f6e4ae"
+  },
+  {
+   "name": "eccc-conditions.mjs",
+   "bytes": 7937,
+   "sha256": "2699bad6639f95d410708e951b64da0ff6c18688eb1deff07e7af4f40384c54b"
+  },
+  {
+   "name": "eccc.mjs",
+   "bytes": 9353,
+   "sha256": "9adc2fafa07abd689940a8978fcb56061b64b9f3086d96630d0c2b6123f87f06"
+  },
+  {
+   "name": "fmi-daily.mjs",
+   "bytes": 9150,
+   "sha256": "b2e9827b08d05ff61a2dce208726d1610a2b666ec40941bf5832e4f5cdaa7c80"
+  },
+  {
+   "name": "forecast-gfs-gust.mjs",
+   "bytes": 3634,
+   "sha256": "8bdba099ceeff2770dff4837cdba1d3e95eec01c92502c7bb067516cd0c8a174"
+  },
+  {
+   "name": "forecast-gfs-wind.mjs",
+   "bytes": 3941,
+   "sha256": "788f3b80121ba419713f8f240c96ab3d9fbd944c195ce949f43242f9b4096c30"
+  },
+  {
+   "name": "forecast-jma.mjs",
+   "bytes": 3035,
+   "sha256": "e708754fa530defa8d05fa335c5b21d679bb5ccd5d0f58d4568c28b1b11ce06b"
+  },
+  {
+   "name": "forecast-met.mjs",
+   "bytes": 8199,
+   "sha256": "a53e06f8992b0b484ef7be2419acedc5b76dc1aa8d9780fce38a372177e5ab3a"
+  },
+  {
+   "name": "forecast-mosmix-stations.mjs",
+   "bytes": 269252,
+   "sha256": "8b8f89ba7686c4a6c5cb5adc531914112a2bea6b2a74be0db79e77c097e657aa"
+  },
+  {
+   "name": "forecast-mosmix.mjs",
+   "bytes": 11366,
+   "sha256": "5bbbdcd449117a9dc6f96b1212a6a9ee47d733a6bdc8f3478fa7e6a8c201008e"
+  },
+  {
+   "name": "forecast-ndfd.mjs",
+   "bytes": 8079,
+   "sha256": "113f8167a80ea475fe6264378060c57b185858a20d592339793719dd0e70123d"
+  },
+  {
+   "name": "forecast-overview.mjs",
+   "bytes": 3052,
+   "sha256": "2f3c36129b9070da3d19e0c26c7a287216d0c065b1fdda20c9cdb7c815930768"
+  },
+  {
+   "name": "forecast-places.mjs",
+   "bytes": 2224,
+   "sha256": "dc7cb8331e08a5aee8b2396337490a32f9ca70b932ff8ce0f731a3470929c8c4"
+  },
+  {
+   "name": "forecast-probability.mjs",
+   "bytes": 4039,
+   "sha256": "0ad94265e7efb9358df954184da1eb0f13af4d005d438b843eb367bf6dd0a181"
+  },
+  {
+   "name": "forecast-us-place.mjs",
+   "bytes": 1014,
+   "sha256": "b05053537197c1d61d4b2bceed9d6b6a02308df7cf4e01fe88cc47e84ef683ec"
+  },
+  {
+   "name": "forecast.mjs",
+   "bytes": 38937,
+   "sha256": "fafc5b5b78e966dbbf6d197699ce99a0acaa6544ba27f1858ea7e181e04d3c63"
+  },
+  {
+   "name": "france-daily-stations.mjs",
+   "bytes": 2712,
+   "sha256": "5fa4ef6377a31a0e5e59e270460fb6df6802440b9d4b1c2c6e4c2c6b615e68bc"
+  },
+  {
+   "name": "france-daily.mjs",
+   "bytes": 11000,
+   "sha256": "03bd3ef73d6d46737801d3a8d828eb2f257247bb9d1c900b0332771fb8131616"
+  },
+  {
+   "name": "geonames-gazetteer.mjs",
+   "bytes": 1445847,
+   "sha256": "fd3839647fd2b74bbc902cff359f4d9cb41da617547f29ec549dd55d2e499ae3"
+  },
+  {
+   "name": "historical-gazetteer.mjs",
+   "bytes": 2629,
+   "sha256": "b5657e8f5498d1ca774da806af9819a8a2ff22d375e7b4c62211a727822750ba"
+  },
+  {
+   "name": "historical-geocode.mjs",
+   "bytes": 4778,
+   "sha256": "239cf323d149c6dfbe6483a0255c768529b2be1ec5a55111fa0a98b600727748"
+  },
+  {
+   "name": "historical-input.mjs",
+   "bytes": 7599,
+   "sha256": "5a2964593e471623625deee2d210c211b3d5a3368773d6939b59eec3c15b38c6"
+  },
+  {
+   "name": "historical-station-data.json",
+   "bytes": 156975,
+   "sha256": "00576757bf63946a5b9346b086b94ea4a4ebc218c0d4b3962cc7f954f605a3db"
+  },
+  {
+   "name": "historical-station.mjs",
+   "bytes": 2125,
+   "sha256": "ddedc86c3f12f85c2ef8a84cbf2d88f9d1edc8a0cf2aaa627c01eb7bdda067af"
+  },
+  {
+   "name": "history.mjs",
+   "bytes": 45506,
+   "sha256": "1a28a6ccd4f732be6a88d31a4772dcf4520498eb24d9bbbd0d64e7293184e65d"
+  },
+  {
+   "name": "hko-daily.mjs",
+   "bytes": 13574,
+   "sha256": "827bf76ec018c5f8e006e37b0e98e63128713616a194f05525ef751dc3aba5d3"
+  },
+  {
+   "name": "imgw-daily.mjs",
+   "bytes": 12177,
+   "sha256": "34d43910ca0a12143ad05fe7d069c30436981f7d5c002330dbda4ac163b9ccbb"
+  },
+  {
+   "name": "imgw-stations.mjs",
+   "bytes": 12747,
+   "sha256": "0c19b7550c9f56455e6f0a160ec7fcaf77237eec487a12b4d2acd45d57ea3901"
+  },
+  {
+   "name": "irish-daily.mjs",
+   "bytes": 12395,
+   "sha256": "789b034a41ffedf8a79be03d20dbac331880c7288f1e3ef18feb34cc555737c9"
+  },
+  {
+   "name": "irish-stations.mjs",
+   "bytes": 5683,
+   "sha256": "832e634c29ff9277abe1c192cbc1194b907cd08536cf733b50a3293ffc9cff1d"
+  },
+  {
+   "name": "jma-stations.mjs",
+   "bytes": 458468,
+   "sha256": "1660681b74f7b8a5b0a30e22f30ce0f6dab10f2aade512228335f8dffb7228e4"
+  },
+  {
+   "name": "jma.mjs",
+   "bytes": 15459,
+   "sha256": "8bbebb6ec4117c7fbf6ee625153f97e3cfe01327bf5ed5d776da6b24af50ca44"
+  },
+  {
+   "name": "knmi-stations.mjs",
+   "bytes": 4065,
+   "sha256": "d063c07783bda97b830995c177e58f406f6444dab55f462733cc992a4db8fd75"
+  },
+  {
+   "name": "knmi.mjs",
+   "bytes": 13264,
+   "sha256": "fece4e74cec7f08262d1887408cf74d37f09a5440c69b55c807be751ff0d10d7"
+  },
+  {
+   "name": "metadata-conflicts.mjs",
+   "bytes": 3180,
+   "sha256": "0330415a8af1a816cf762c184e276c544f42d72f7106bdaacba87b5fccccc0bb"
+  },
+  {
+   "name": "metar-cache.mjs",
+   "bytes": 5169,
+   "sha256": "af99324d69ebf6d6e398254965a306ca1704947d5a8257f690e76627f1295083"
+  },
+  {
+   "name": "nws-daily.mjs",
+   "bytes": 10987,
+   "sha256": "177faa675c834e2cf20bdaa4a1b800411a78a71e32fc645f8213bbb8808684a1"
+  },
+  {
+   "name": "recorded-presentation.mjs",
+   "bytes": 1411,
+   "sha256": "d1e8d2c367510eeeb5d694dc9e94e62bbddf98df01bc6591f70efb564d0c32c3"
+  },
+  {
+   "name": "ria-daily.mjs",
+   "bytes": 9141,
+   "sha256": "47aecb7f2fe86904d7645d1f70ce8bb43176090ab922c29f5f3e6338b961659c"
+  },
+  {
+   "name": "silo-daily.mjs",
+   "bytes": 8877,
+   "sha256": "5837130f4125859131196eee902c616743f9bafc674aec53f0a5e107ebf4fe0e"
+  },
+  {
+   "name": "smhi-daily.mjs",
+   "bytes": 9140,
+   "sha256": "b081b6289afbb3a65e14ca0676f0e16df959812080f0e902c6b660954fd47cc0"
+  },
+  {
+   "name": "smhi-stations.mjs",
+   "bytes": 122276,
+   "sha256": "8c9e1e3fe3fd3fda699305058c0c3a4133a9582141a11bf00979eebac74c248d"
+  },
+  {
+   "name": "stations.mjs",
+   "bytes": 2758316,
+   "sha256": "2f540875171c718e6785af8db07a2bc46a87cd9d9d35af71d552d9069f6703fb"
+  },
+  {
+   "name": "storm-dms-coordinates.mjs",
+   "bytes": 2599,
+   "sha256": "4df7575e86cd2afdd371d87005f46a047444c8d63093b47fc29894dbf5d9cce0"
+  },
+  {
+   "name": "storm-dwd.mjs",
+   "bytes": 5087,
+   "sha256": "fea38ada3f74484a4de3d628fe2c0ff5dbf750baec38dfdfbf57a9c9fbe5032e"
+  },
+  {
+   "name": "storm-eccc.mjs",
+   "bytes": 6856,
+   "sha256": "e9aa935a82fe0374b179bf76efef0541f47d8c52b50d3476c113fdbd1fd186b9"
+  },
+  {
+   "name": "storm-france.mjs",
+   "bytes": 11759,
+   "sha256": "d7106ec52c7d223e2f987a876ce35df159eb1d5361da4fcd6668ac8817cd59ba"
+  },
+  {
+   "name": "storm-gfs.mjs",
+   "bytes": 9519,
+   "sha256": "f01d56207c3ba0e111b1c14986c1be8d9ba7ab7c2d660a34a09fc83ebdf450e8"
+  },
+  {
+   "name": "storm-hko.mjs",
+   "bytes": 5954,
+   "sha256": "494582ed8b439de747d19562743c378cbe546cb9f8374b6eb8a4b5f78093b1ca"
+  },
+  {
+   "name": "storm-iceland.mjs",
+   "bytes": 8934,
+   "sha256": "b170aa9e556b627725f0abedf0cc63dd06c10f464711b3ee5784389d817c6683"
+  },
+  {
+   "name": "storm-labelled-coordinates.mjs",
+   "bytes": 1301,
+   "sha256": "355b233ad10e5696fdb1cc10fec3ba5028ef2044cdc116929853c700d7dda19c"
+  },
+  {
+   "name": "storm-met-gust.mjs",
+   "bytes": 1704,
+   "sha256": "cc592960efab6f2e708092a1b2779f025329f0a80549100478e28ff422c69fbc"
+  },
+  {
+   "name": "storm-ndfd.mjs",
+   "bytes": 5227,
+   "sha256": "b0e86d69afc30e78ecba00905fb267b82896a7a70847e9d09b7f452c44525111"
+  },
+  {
+   "name": "storm-nws-snapshot.mjs",
+   "bytes": 10086,
+   "sha256": "d5d14ab09710a32219bde7217767f3a509826cdb69a67cfa9906429670cdbe91"
+  },
+  {
+   "name": "storm-rain-timing.mjs",
+   "bytes": 2365,
+   "sha256": "61ddecfbfbe786db2f1a1fb81b28d46fe6f2bedbb9fd34f1f90ecd81c8f33cba"
+  },
+  {
+   "name": "storm-response.mjs",
+   "bytes": 348,
+   "sha256": "1a85fbdbe15ff37247e759b9463816c971e4cfb9d965349622df30a6f009d4bb"
+  },
+  {
+   "name": "storm-summary.mjs",
+   "bytes": 8870,
+   "sha256": "e0bcb84f82407a48350801b9ab28092da9c2bb2e8708c2f1615993ce4a588605"
+  },
+  {
+   "name": "storm-sweden.mjs",
+   "bytes": 8323,
+   "sha256": "f02804521842e519fa3d31afe4e70f7341ed404eb65c4cdfd8bc8263864148af"
+  },
+  {
+   "name": "storm-thresholds.mjs",
+   "bytes": 4917,
+   "sha256": "76f5432cbaf912307e6830b23bd7d6b48ccd21576ff47d565abdd8efe2c6dceb"
+  },
+  {
+   "name": "storm-uk.mjs",
+   "bytes": 8592,
+   "sha256": "5acb0bd0c4f0b6ee8c5f254486eb1e8b068185cd2d71159d14a2d2ec2a64aa57"
+  },
+  {
+   "name": "swiss-daily.mjs",
+   "bytes": 11287,
+   "sha256": "8741a6b17c330e7de7d0ca90a1969d3079c0a768abb81d2e07b08a810fd6cca8"
+  },
+  {
+   "name": "swiss-stations.mjs",
+   "bytes": 19672,
+   "sha256": "fcda4403f7bf315edb808a81fc65b81a352e08f8c2b80a7a5419f73e58286f0c"
+  },
+  {
+   "name": "tawes-daily.mjs",
+   "bytes": 13047,
+   "sha256": "da4bc05e5138773ce3efa43c6c474f943d32aa1368d273eb2bf67d82fddac8db"
+  },
+  {
+   "name": "temperature-stations.mjs",
+   "bytes": 192643,
+   "sha256": "42d587f513742aca6d12e28be447c6560f8af930cf200140ad94e3b011bd49c2"
+  },
+  {
+   "name": "verified-station.mjs",
+   "bytes": 1881,
+   "sha256": "5a2b268a8b3374ed90201a6a09dc76adee3f71ec7b869e2371950637a3bbc881"
+  },
+  {
+   "name": "worker.js",
+   "bytes": 185463,
+   "sha256": "b3a17ac4f72c9965151e6a77b0b15649899b360ea30470a3f809280ebc2a3d23"
+  }
+ ]
+}

@@ -1,0 +1,240 @@
+// Constants extracted from fetched official public deployment records.
+export const CHAINS = {
+  "ethereum": {
+    "id": 1,
+    "name": "Ethereum",
+    "aave": "0x87870Bca3F3fD6335C3F4ce8392D69350B4fA4E2",
+    "comet": "0xc3d688B66703497DAA19211EEdff47f25384cdc3",
+    "tokens": {
+      "WETH": "0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2",
+      "WSTETH": "0x7f39C581F595B53c5cb19bD0b3f8dA6c935E2Ca0",
+      "WBTC": "0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599",
+      "USDC": "0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48",
+      "DAI": "0x6B175474E89094C44Da98b954EedeAC495271d0F",
+      "LINK": "0x514910771AF9Ca656af840dff83E8264EcF986CA",
+      "AAVE": "0x7Fc66500c84A76Ad7e9c93437bFc5Ac33E2DDaE9",
+      "CBETH": "0xBe9895146f7AF43049ca1c1AE358B0541Ea49704",
+      "USDT": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+      "RETH": "0xae78736Cd615f374D3085123A210448E74Fc6393",
+      "LUSD": "0x5f98805A4E8be255a32880FDeC7F6728C6568bA0",
+      "CRV": "0xD533a949740bb3306d119CC777fa900bA034cd52",
+      "MKR": "0x9f8F72aA9304c8B593d555F12eF6589cC3A579A2",
+      "SNX": "0xC011a73ee8576Fb46F5E1c5751cA3B9Fe0af2a6F",
+      "BAL": "0xba100000625a3754423978a60c9317c58a424e3D",
+      "UNI": "0x1f9840a85d5aF5bf1D1762F925BDADdC4201F984",
+      "LDO": "0x5A98FcBEA516Cf06857215779Fd812CA3beF1B32",
+      "ENS": "0xC18360217D8F7Ab5e7c516566761Ea12Ce7F9D72",
+      "ONE_INCH": "0x111111111117dC0aa78b770fA6A738034120C302",
+      "FRAX": "0x853d955aCEf822Db058eb8505911ED77F175b99e",
+      "GHO": "0x40D16FC0246aD3160Ccc09B8D0D3A2cD28aE6C2f",
+      "RPL": "0xD33526068D116cE69F19A9ee46F0bd304F21A51f",
+      "SDAI": "0x83F20F44975D03b1b09e64809B757c47f942BEeA",
+      "STG": "0xAf5191B0De278C7286d6C7CC6ab6BB8A73bA2Cd6",
+      "KNC": "0xdeFA4e8a7bcBA345F687a2f1456F5Edd9CE97202",
+      "FXS": "0x3432B6A60D23Ca0dFCa7761B7ab56459D9C964D0",
+      "CRVUSD": "0xf939E0A03FB07F59A73314E73794Be0E57ac1b4E",
+      "PYUSD": "0x6c3ea9036406852006290770BEdFcAbA0e23A0e8",
+      "WEETH": "0xCd5fE23C85820F7B72D0926FC9b05b43E359b7ee",
+      "OSETH": "0xf1C9acDc66974dFB6dEcB12aA385b9cD01190E38",
+      "USDE": "0x4c9EDD5852cd905f086C759E8383e09bff1E68B3",
+      "ETHX": "0xA35b1B31Ce002FBF2058D22F30f95D405200A15b",
+      "SUSDE": "0x9D39A5DE30e57443BfF2A8307A4256c8797A3497",
+      "TBTC": "0x18084fbA666a33d37592fA2633fD49a74DD93a88",
+      "CBBTC": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf",
+      "USDS": "0xdC035D45d973E3EC169d2276DDab16f1e407384F",
+      "RSETH": "0xA1290d69c65A6Fe4DF752f95823fae25cB99e5A7",
+      "LBTC": "0x8236a87084f8B84306f72007F36F2618A5634494",
+      "EBTC": "0x657e8C867D8B37dCC18fA4Caead9C45EB088C642",
+      "RLUSD": "0x8292Bb45bf1Ee4d140127049757C2E0fF06317eD",
+      "PT_EUSDE_29MAY2025": "0x50D2C7992b802Eef16c04FeADAB310f31866a545",
+      "PT_SUSDE_31JUL2025": "0x3b3fB9C57858EF816833dC91565EFcd85D96f634",
+      "USDTB": "0xC139190F447e929f090Edeb554D95AbB8b18aC1C",
+      "PT_USDE_31JUL2025": "0x917459337CaAC939D41d7493B3999f571D20D667",
+      "PT_EUSDE_14AUG2025": "0x14Bdc3A3AE09f5518b923b69489CBcAfB238e617",
+      "EUSDE": "0x90D2af7d622ca3141efA4d8f1F24d86E5974Cc8F",
+      "FBTC": "0xC96dE26018A54D51c097160568752c4E3BD6C364",
+      "EURC": "0x1aBaEA1f7C830bD89Acc67eC4af516284b1bC33c",
+      "PT_SUSDE_25SEP2025": "0x9F56094C450763769BA0EA9Fe2876070c0fD5F77",
+      "PT_USDE_25SEP2025": "0xBC6736d346a5eBC0dEbc997397912CD9b8FAe10a",
+      "TETH": "0xD11c452fc99cF405034ee446803b6F6c1F6d5ED8",
+      "EZETH": "0xbf5495Efe5DB9ce00f80364C8B423567e58d2110",
+      "XAUT": "0x68749665FF8D2d112Fa859AA293F07A622782F38",
+      "PT_SUSDE_27NOV2025": "0xe6A934089BBEe34F832060CE98848359883749B3",
+      "PT_USDE_27NOV2025": "0x62C6E813b9589C3631Ba0Cdb013acdB8544038B7",
+      "PT_USDE_5FEB2026": "0x1F84a51296691320478c98b8d77f2Bbd17D34350",
+      "PT_SUSDE_5FEB2026": "0xE8483517077afa11A9B07f849cee2552f040d7b2",
+      "MUSD": "0xacA92E438df0B2401fF60dA7E4337B687a2435DA",
+      "SYRUPUSDT": "0x356B8d89c1e1239Cbbb9dE4815c39A1474d5BA7D",
+      "USDG": "0xe343167631d89B6Ffc58B88d6b7fB0228795491D",
+      "PT_USDE_7MAY2026": "0xAeBf0Bb9f57E89260d57f31AF34eB58657d96Ce0",
+      "PT_SUSDE_7MAY2026": "0x3de0ff76E8b528C092d47b9DaC775931cef80F49",
+      "PT_SRUSDE_2APR2026": "0x9Bf45ab47747F4B4dD09B3C2c73953484b4eB375",
+      "BTCB": "0xB0F70C0bD6FD87dbEb7C10dC692a2a6106817072",
+      "PT_SRUSDE_25JUN2026": "0x619D75E3b790eBC21c289f2805Bb7177A7D732E2",
+      "PT_USDG_28MAY2026": "0x9db38D74a0D29380899aD354121DfB521aDb0548",
+      "PT_SRUSDE_22OCT2026": "0x59bC9FaE5D62B19d4f8d07D758047aCb9EE19d34"
+    },
+    "rpcs": [
+      "https://rpc.mevblocker.io",
+      "https://eth-mainnet.public.blastapi.io",
+      "https://ethereum-rpc.publicnode.com",
+      "https://gateway.tenderly.co/public/mainnet"
+    ],
+    "address_sources": [
+      "https://raw.githubusercontent.com/bgd-labs/aave-address-book/main/src/AaveV3Ethereum.sol",
+      "https://raw.githubusercontent.com/compound-finance/comet/main/deployments/mainnet/usdc/roots.json"
+    ]
+  },
+  "base": {
+    "id": 8453,
+    "name": "Base",
+    "aave": "0xA238Dd80C259a72e81d7e4664a9801593F98d1c5",
+    "comet": "0xb125E6687d4313864e53df431d5425969c15Eb2F",
+    "tokens": {
+      "WETH": "0x4200000000000000000000000000000000000006",
+      "CBETH": "0x2Ae3F1Ec7F1F5012CFEab0185bfc7aa3cf0DEc22",
+      "USDBC": "0xd9aAEc86B65D86f6A7B5B1b0c42FFA531710b6CA",
+      "WSTETH": "0xc1CBa3fCea344f92D9239c08C0568f6F2F0ee452",
+      "USDC": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "WEETH": "0x04C0599Ae5A44757c0af6F9eC3b93da8976c150A",
+      "CBBTC": "0xcbB7C0000aB88B473b1f5aFd9ef808440eed33Bf",
+      "EZETH": "0x2416092f143378750bb29b79eD961ab195CcEea5",
+      "GHO": "0x6Bb7a212910682DCFdbd5BCBb3e28FB4E8da10Ee",
+      "WRSETH": "0xEDfa23602D0EC14714057867A78d01e94176BEA0",
+      "LBTC": "0xecAc9C5F704e954931349Da37F60E39f515c11c1",
+      "EURC": "0x60a3E35Cc302bFA44Cb288Bc5a4F316Fdb1adb42",
+      "AAVE": "0x63706e401c06ac8513145b7687A14804d17f814b",
+      "TBTC": "0x236aa50979D5f3De3Bd1Eeb40E81137F22ab794b",
+      "SYRUPUSDC": "0x660975730059246A68521a3e2FBD4740173100f5"
+    },
+    "rpcs": [
+      "https://mainnet.base.org",
+      "https://base-mainnet.public.blastapi.io",
+      "https://base-rpc.publicnode.com",
+      "https://base-public.nodies.app",
+      "https://gateway.tenderly.co/public/base",
+      "https://public.1rpc.io/base"
+    ],
+    "address_sources": [
+      "https://raw.githubusercontent.com/bgd-labs/aave-address-book/main/src/AaveV3Base.sol",
+      "https://raw.githubusercontent.com/compound-finance/comet/main/deployments/base/usdc/roots.json"
+    ]
+  },
+  "arbitrum": {
+    "id": 42161,
+    "name": "Arbitrum",
+    "aave": "0x794a61358D6845594F94dc1DB02A252b5b4814aD",
+    "comet": "0x9c4ec768c28520B50860ea7a15bd7213a9fF58bf",
+    "tokens": {
+      "DAI": "0xDA10009cBd5D07dd0CeCc66161FC93D7c9000da1",
+      "LINK": "0xf97f4df75117a78c1A5a0DBb814Af92458539FB4",
+      "USDCE": "0xFF970A61A04b1cA14834A43f5dE4533eBDDB5CC8",
+      "WBTC": "0x2f2a2543B76A4166549F7aaB2e75Bef0aefC5B0f",
+      "WETH": "0x82aF49447D8a07e3bd95BD0d56f35241523fBab1",
+      "USDT": "0xFd086bC7CD5C481DCC9C85ebE478A1C0b69FCbb9",
+      "AAVE": "0xba5DdD1f9d7F570dc94a51479a000E3BCE967196",
+      "EURS": "0xD22a58f79e9481D1a88e00c343885A588b34b68B",
+      "WSTETH": "0x5979D7b546E38E414F7E9822514be443A4800529",
+      "MAI": "0x3F56e0c36d275367b8C502090EDF38289b3dEa0d",
+      "RETH": "0xEC70Dcb4A1EFa46b8F2D97C310C9c4790ba5ffA8",
+      "LUSD": "0x93b346b6BC2548dA6A1E7d98E9a421B42541425b",
+      "USDCN": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+      "FRAX": "0x17FC002b466eEc40DaE837Fc4bE5c67993ddBd6F",
+      "ARB": "0x912CE59144191C1204E64559FE8253a0e49E6548",
+      "WEETH": "0x35751007a407ca6FEFfE80b3cB397736D2cf4dbe",
+      "GHO": "0x7dfF72693f6A4149b17e7C6314655f6A9F7c8B33",
+      "EZETH": "0x2416092f143378750bb29b79eD961ab195CcEea5",
+      "RSETH": "0x4186BFC76E2E237523CBC30FD220FE055156b41F",
+      "TBTC": "0x6c84a8f1c29108F47a79964b5Fe888D4f4D0dE40",
+      "USDC": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831"
+    },
+    "rpcs": [
+      "https://arbitrum-one-public.nodies.app",
+      "https://arbitrum-one-rpc.publicnode.com",
+      "https://arbitrum-one.public.blastapi.io",
+      "https://gateway.tenderly.co/public/arbitrum"
+    ],
+    "address_sources": [
+      "https://raw.githubusercontent.com/bgd-labs/aave-address-book/main/src/AaveV3Arbitrum.sol",
+      "https://raw.githubusercontent.com/compound-finance/comet/main/deployments/arbitrum/usdc/roots.json"
+    ]
+  },
+  "optimism": {
+    "id": 10,
+    "name": "Optimism",
+    "aave": "0x794a61358D6845594F94dc1DB02A252b5b4814aD",
+    "comet": "0x2e44e174f7D53F0212823acC11C01A11d58c5bCB",
+    "tokens": {
+      "DAI": "0xDA10009cBd5D07dd0CeCc66161FC93D7c9000da1",
+      "LINK": "0x350a791Bfc2C21F9Ed5d10980Dad2e2638ffa7f6",
+      "USDCE": "0x7F5c764cBc14f9669B88837ca1490cCa17c31607",
+      "WBTC": "0x68f180fcCe6836688e9084f035309E29Bf0A2095",
+      "WETH": "0x4200000000000000000000000000000000000006",
+      "USDT": "0x94b008aA00579c1307B0EF2c499aD98a8ce58e58",
+      "AAVE": "0x76FB31fb4af56892A25e32cFC43De717950c9278",
+      "SUSD": "0x8c6f28f2F1A3C87F0f938b96d27520d9751ec8d9",
+      "OP": "0x4200000000000000000000000000000000000042",
+      "WSTETH": "0x1F32b1c2345538c0c6f582fCB022739c4A194Ebb",
+      "LUSD": "0xc40F949F8a4e094D1b49a23ea9241D289B7b2819",
+      "MAI": "0xdFA46478F9e5EA86d57387849598dbFB2e964b02",
+      "RETH": "0x9Bcef72be871e61ED4fBbc7630889beE758eb81D",
+      "USDCN": "0x0b2C639c533813f4Aa9D7837CAf62653d097Ff85",
+      "USDC": "0x0b2C639c533813f4Aa9D7837CAf62653d097Ff85"
+    },
+    "rpcs": [
+      "https://optimism-rpc.publicnode.com",
+      "https://optimism-public.nodies.app",
+      "https://gateway.tenderly.co/public/optimism"
+    ],
+    "address_sources": [
+      "https://raw.githubusercontent.com/bgd-labs/aave-address-book/main/src/AaveV3Optimism.sol",
+      "https://raw.githubusercontent.com/compound-finance/comet/main/deployments/optimism/usdc/roots.json"
+    ]
+  },
+  "polygon": {
+    "id": 137,
+    "name": "Polygon",
+    "aave": "0x794a61358D6845594F94dc1DB02A252b5b4814aD",
+    "comet": "0xF25212E676D1F7F89Cd72fFEe66158f541246445",
+    "tokens": {
+      "DAI": "0x8f3Cf7ad23Cd3CaDbD9735AFf958023239c6A063",
+      "LINK": "0x53E0bca35eC356BD5ddDFebbD1Fc0fD03FaBad39",
+      "USDCE": "0x2791Bca1f2de4661ED88A30C99A7a9449Aa84174",
+      "WBTC": "0x1BFD67037B42Cf73acF2047067bd4F2C47D9BfD6",
+      "WETH": "0x7ceB23fD6bC0adD59E62ac25578270cFf1b9f619",
+      "USDT0": "0xc2132D05D31c914a87C6611C10748AEb04B58e8F",
+      "AAVE": "0xD6DF932A45C0f255f85145f286eA0b292B21C90B",
+      "WPOL": "0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270",
+      "CRV": "0x172370d5Cd63279eFa6d502DAB29171933a610AF",
+      "SUSHI": "0x0b3F868E0BE5597D5DB7fEB59E1CADBb0fdDa50a",
+      "GHST": "0x385Eeac5cB85A38A9a07A70c73e0a3271CfB54A7",
+      "BAL": "0x9a71012B13CA4d3D0Cdc72A177DF3ef03b0E76A3",
+      "DPI": "0x85955046DF4668e1DD369D2DE9f3AEB98DD2A369",
+      "EURS": "0xE111178A87A3BFf0c8d18DECBa5798827539Ae99",
+      "JEUR": "0x4e3Decbb3645551B8A19f0eA1678079FCB33fB4c",
+      "EURA": "0xE0B52e49357Fd4DAf2c15e02058DCE6BC0057db4",
+      "MIMATIC": "0xa3Fa99A148fA48D14Ed51d610c367C61876997F1",
+      "STMATIC": "0x3A58a54C066FdC0f2D55FC9C89F0415C92eBf3C4",
+      "MATICX": "0xfa68FB4628DFF1028CFEc22b4162FCcd0d45efb6",
+      "WSTETH": "0x03b54A6e9a984069379fae1a4fC4dBAE93B3bCCD",
+      "USDCN": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359",
+      "USDC": "0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359"
+    },
+    "rpcs": [
+      "https://polygon.drpc.org",
+      "https://polygon-bor-rpc.publicnode.com",
+      "https://gateway.tenderly.co/public/polygon"
+    ],
+    "address_sources": [
+      "https://raw.githubusercontent.com/bgd-labs/aave-address-book/main/src/AaveV3Polygon.sol",
+      "https://raw.githubusercontent.com/compound-finance/comet/main/deployments/polygon/usdc/roots.json"
+    ]
+  }
+};
+export const SELECTORS = {
+  "getReserveData(address)": "0x35ea6a75",
+  "getUtilization()": "0x7eb71131",
+  "getSupplyRate(uint256)": "0xd955759d",
+  "getBorrowRate(uint256)": "0x9fa83b5a",
+  "baseToken()": "0xc55dae63"
+};

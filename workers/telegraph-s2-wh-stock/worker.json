@@ -1,0 +1,15 @@
+{
+ "worker": "telegraph-s2-wh-stock",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2026-11-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "worker.js",
+   "bytes": 45270,
+   "sha256": "dad46fc6b963d81560b07d706517ce3699dc542498e558a627eaa31449dc8e20"
+  }
+ ]
+}

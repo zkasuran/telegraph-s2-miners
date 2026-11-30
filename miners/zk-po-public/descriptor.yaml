@@ -1,0 +1,76 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/dca3bf044c8807271fc21932f81e086ab9eb78df/s2/zk-po-public.yaml
+version: '1'
+kind: miner
+id: 731454
+slug: zk-po-public
+protocol: generic
+name: ZK Public Purchase Order Identity
+description: 'Verify an exact PO/contract number and full vendor name against the City of Chicago Procurement Services
+  public FMPS registry. A match verifies only the published PO/vendor identity. Nonmatches are scoped vendor discrepancies.
+  Missing, ambiguous, private, unsupported or unavailable records are unknown and omit verified. No generated verification
+  labels or model probabilities. Award amount is returned only for a single original release requisition; lifecycle
+  status is not inferred.
+
+  '
+base_url: https://telegraph-trade.margyn.workers.dev
+endpoints:
+- path: /po-verify
+  method: GET
+  description: 'Check a PO/contract number and exact full vendor name against the Chicago public registry. Returned
+    verified is present only for a source-backed match or vendor mismatch. No record means unknown, not nonexistence.
+
+    '
+input_schema:
+  properties:
+    po_number:
+      maxLength: 128
+      pattern: ^[A-Za-z0-9][A-Za-z0-9._/-]{0,127}$
+      type: string
+    vendor:
+      maxLength: 256
+      minLength: 1
+      type: string
+  required:
+  - po_number
+  - vendor
+  type: object
+output_schema:
+  properties:
+    amount:
+      type:
+      - number
+      - 'null'
+    po_number:
+      type:
+      - string
+      - 'null'
+    source_observed_at:
+      type: string
+    source_url:
+      type: string
+    status:
+      description: Verification status
+      not an asserted operational lifecycle status.: null
+      type: string
+    summary:
+      type: string
+    vendor:
+      type:
+      - string
+      - 'null'
+    verified:
+      description: Omitted on unknown or unsupported records.
+      type: boolean
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- PURCHASE_ORDER_VERIFY_GENERAL
+docs:
+  website: https://data.cityofchicago.org/Administration-Finance/Contracts/rsxa-ify5
+  documentation: https://telegraph-trade.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

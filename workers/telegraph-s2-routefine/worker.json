@@ -1,0 +1,15 @@
+{
+ "worker": "telegraph-s2-routefine",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2026-11-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "worker.js",
+   "bytes": 34734,
+   "sha256": "18a52c3f2ab8fa60c9012c30761b617162032d94665422168e0b6e257d3ca3c2"
+  }
+ ]
+}

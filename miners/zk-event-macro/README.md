@@ -1,0 +1,20 @@
+# ZK Source-Checked Event and Fed Outcomes
+
+Registration `73158`, slug `zk-event-macro`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+
+## What it does
+
+Resolve dated public event outcomes from source records. Adds 52 archived 2020-2026 FOMC target-rate decisions read from official Federal Reserve statements and checked against Wikipedia. Dated cut/raise/hold, single-meeting and passive wording and exact/at-least/at-most basis-point predicates preserve negation; unknown dates, unsupported compound conditions and future decisions abstain. Serves EVENT_OUTCOME_RESOLUTION. Mission fit: Asset Management, Conflict Intelligence, Resources and Agriculture (listed intent).
+
+## How to run it
+
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-trade.margyn.workers.dev/" 2. Expect a JSON answer; the endpoint and parameters are in the descriptor. 3. Through Telegraph the node routes EVENT_OUTCOME_RESOLUTION questions to this miner (registration 73158, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
+
+## Evidence
+
+Registration 73158 (zk-event-macro) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: EVENT_OUTCOME_RESOLUTION: rank 25, score 0, epoch 68. The node counts 4 requests served by this miner. Checked on 2026-11-30: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-event-macro.
+
+## Where the code is
+
+The Worker that serves this miner is `telegraph-trade`. Its bundled modules are in `../../workers/telegraph-trade/`.
+`descriptor.yaml` in this folder is the node's record of the miner. The descriptor file the node registered is https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/fd6557047f485a2c4ec8d22e97b4b103703f58a6/s2/zk-event-macro.yaml.

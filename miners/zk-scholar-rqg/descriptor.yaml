@@ -1,0 +1,64 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/8bf27ec2c56971343045b2df566b218e57cfab17/s2/zk-scholar-rqg.yaml
+version: '1'
+kind: miner
+id: 783267
+slug: zk-scholar-rqg
+protocol: generic
+name: ScholarWire Canonical Research Query
+description: 'Source-grounded research answers and bibliographic metadata from live public sources. Exact DOI and
+  title identity checks, explicit source disagreement, and licensed intact article excerpts. Ambiguous titles are
+  reported rather than guessed. Coverage and bounded brief limitations are exposed in answers.
+
+  '
+base_url: https://telegraph-scholar.margyn.workers.dev
+endpoints:
+- path: /research
+  method: GET
+  description: 'Send the complete canonical research question verbatim in question. Returns source-attributed research
+    text or exact bibliographic values. Identity conflicts and unavailable sources return HTTP 503, not guesses.
+
+    '
+input_schema:
+  properties:
+    question:
+      maxLength: 2048
+      minLength: 1
+      type: string
+  required:
+  - question
+  type: object
+output_schema:
+  properties:
+    answer:
+      description: One-paragraph source-grounded answer, including uncertainty.
+      type: string
+    brief:
+      description: 'Bounded factual summary. If the requested values do not fit, the answer exposes brief_limitation;
+        this is not a complete short answer.
+
+        '
+      maxLength: 80
+      type: string
+    source_count:
+      maximum: 1000
+      minimum: 0
+      type: integer
+    sources:
+      items:
+        type: string
+      type: array
+  required:
+  - answer
+  - brief
+  - source_count
+  - sources
+  type: object
+signal_mapping:
+  label_field: answer
+  reason_field: answer
+supported_intents:
+- RESEARCH_QUERY_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

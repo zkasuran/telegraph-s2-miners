@@ -1,0 +1,73 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/af6d71fd577dc5da566697d7db38ed1e9c28d28d/s2/zk-infobox.yaml
+version: '1'
+kind: miner
+id: 7310271
+slug: zk-infobox
+protocol: generic
+name: Wikipedia Infobox Business Identity
+description: 'Independent, deterministic business profile extraction from rendered English Wikipedia company infoboxes,
+  with revision links, CC BY-SA attribution and source reporting periods. No model-generated firmographics or headcount
+  estimates.
+
+  '
+base_url: https://telegraph-s2-infobox.margyn.workers.dev
+endpoints:
+- path: /enrich
+  method: GET
+  description: 'Enrich one company name or web domain with company, official domain, employee_count in employees,
+    industry and headquarters. Send the company identifier only, for example Microsoft or nvidia.com, in company;
+    not a whole question. Uses exact Wikipedia page/redirect names or an exact infobox website match. Reporting
+    dates are returned unchanged; the infobox may lag newer issuer disclosures. Missing or ambiguous profiles return
+    an HTTP error, never a guessed number.
+
+    '
+input_schema:
+  properties:
+    company:
+      maxLength: 256
+      minLength: 1
+      type: string
+  required:
+  - company
+  type: object
+output_schema:
+  properties:
+    as_of:
+      type: string
+    company:
+      type: string
+    domain:
+      type: string
+    employee_count:
+      maximum: 100000000
+      minimum: 0
+      type: number
+    headquarters:
+      type: string
+    industry:
+      type: string
+    source:
+      type: string
+    summary:
+      type: string
+  required:
+  - company
+  - domain
+  - employee_count
+  - industry
+  - headquarters
+  - source
+  - as_of
+  - summary
+  type: object
+signal_mapping:
+  label_field: company
+  reason_field: summary
+supported_intents:
+- B2B_IDENTITY_ENRICHMENT_GENERAL
+docs:
+  website: https://telegraph-s2-infobox.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

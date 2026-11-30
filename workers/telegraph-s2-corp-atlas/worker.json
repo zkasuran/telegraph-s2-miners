@@ -1,0 +1,15 @@
+{
+ "worker": "telegraph-s2-corp-atlas",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2026-11-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "worker.js",
+   "bytes": 25858,
+   "sha256": "d8be73222f61a88be576e189456c1dd17ddd359974755f20d073277ff73be5f6"
+  }
+ ]
+}

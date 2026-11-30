@@ -1,0 +1,1469 @@
+{
+  "built_at": "2026-11-09T12:12:01.573766+00:00",
+  "scope": "2000–2020 national popular-vote plurality, independently agreeing exact counts for the two major nominees, and official FEC reported candidate-vote totals; FEC denominator exclusions are recorded per edition. No future elections, state/district results, exact certification time or platform settlements.",
+  "license": "CC-BY-SA-4.0",
+  "primary_license": "US-government-work-17-USC-105",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "attribution": "Federal Election Commission, Federal Elections 2000 (December 2001 update), 2004, 2008, 2012, 2016 and 2020 official candidate vote counts, US government work under 17 USC 105; English Wikipedia contributors, independently checked and reformatted under CC BY-SA 4.0. No endorsement.",
+  "records": [
+    {
+      "year": 2000,
+      "winner": "Al Gore",
+      "votes": {
+        "George W. Bush": 50456002,
+        "Al Gore": 50999897
+      },
+      "total_votes": 105405100,
+      "sources": [
+        "https://www.fec.gov/resources/cms-content/documents/federalelections00.pdf",
+        "https://en.wikipedia.org/w/index.php?oldid=1384578803"
+      ],
+      "source_revision": 1384578803,
+      "checked_at": "2026-11-09T12:11:40.416787+00:00",
+      "denominator_scope": "FEC reported national sum of candidate-vote categories, including separately reported miscellaneous write-ins; not the two-nominee sum, turnout, blank/void ballots or Electoral College votes. The official source excludes the 138,216 New York miscellaneous/scattered write-in, blank and void aggregate because it was reported as a combined total.",
+      "evidence": {
+        "primary": {
+          "pdf_page": 220,
+          "updated": "12/2001",
+          "text": "2000 PRESIDENTIAL POPULAR VOTE SUMMARY \nFOR ALL CANDIDATES LISTED ON AT LEAST ONE STATE BALLOT \n(Updated 12/2001) \nCandidate (Party Label) \nAl Gore (Democrat) \nGeorge W. Bush (Republican) \nRalph Nader (Green) \nPatrick J. Buchanan (Reform/Independent) \nHarry Browne (Libertarian) \nHoward Phillips (Constitution) \nJohn S. Hagelin (Natural Law/Reform/Independent) \nWrite-In (Miscellaneous) \nJames E. Harris, Jr. (Socialist Workers) \nL. Neil Smith (Libertarian) \nDavid McReynolds (Socialist) \nMonica Moorehead (Workers World) \nNone of These Candidates (Nevada) \nCathy Gordon Brown (Independent) \nDenny Lane (Vermont Grassroots) \nRandall Venson (Independent) \nEarl F. Dodge (Prohibition) \nLouie G. Youngkeit (Independent) \nTotal: \nPopular Vote Total \n50,999,897 \n50,456,002 \n2,882,955 \n448,895 \n384,431 \n98,020 \n83,714 \n20,767* \n7,378 \n5,775 \n5,602 \n4,795 \n3,315 \n1,606 \n1,044 \n535 \n208 \n161 \n105,405,100* \nPercent of P(!J)_ular Vote \n48.38 \n47.87 \n2.74 \n.42 \n.36 \n.09 \n.08 \n.02 \n.01 \n.01 \n.01 \n.00 \n.00 \n.00 \n.00 \n.00 \n.00 \n.00 \nVoting Age Population (Census Bureau Population Survey for November 2000): 205,815,000 \nPercentage of Voting Age Population casting a vote for President: 51.21 % \nNotes: \nParty designations vary from one state to another. Vote totals for the candidates listed above include any write-in votes \nthey received. \n* Totals do not include the 138,216 miscellaneous write-in, blank and void votes that were compiled as one total in New \nYork. \n-11-",
+          "categories": {
+            "Al Gore (Democrat)": 50999897,
+            "George W. Bush (Republican)": 50456002,
+            "Ralph Nader (Green)": 2882955,
+            "Patrick J. Buchanan (Reform/Independent)": 448895,
+            "Harry Browne (Libertarian)": 384431,
+            "Howard Phillips (Constitution)": 98020,
+            "John S. Hagelin (Natural Law/Reform/Independent)": 83714,
+            "Write-In (Miscellaneous)": 20767,
+            "James E. Harris, Jr. (Socialist Workers)": 7378,
+            "L. Neil Smith (Libertarian)": 5775,
+            "David McReynolds (Socialist)": 5602,
+            "Monica Moorehead (Workers World)": 4795,
+            "None of These Candidates (Nevada)": 3315,
+            "Cathy Gordon Brown (Independent)": 1606,
+            "Denny Lane (Vermont Grassroots)": 1044,
+            "Randall Venson (Independent)": 535,
+            "Earl F. Dodge (Prohibition)": 208,
+            "Louie G. Youngkeit (Independent)": 161
+          },
+          "total_votes": 105405100
+        },
+        "secondary_votes": {
+          "George W. Bush": 50456002,
+          "Al Gore": 50999897
+        }
+      },
+      "raw_primary": {
+        "url": "https://www.fec.gov/resources/cms-content/documents/federalelections00.pdf",
+        "method": "GET",
+        "started_at": "2026-11-09T12:01:13.698297+00:00",
+        "status": 200,
+        "latency_seconds": 2.518995554972207,
+        "headers": {
+          "Content-Type": "application/pdf",
+          "Content-Length": "46813173",
+          "Connection": "keep-alive",
+          "Date": "Mon, 09 Nov 2026 12:00:24 GMT",
+          "X-Frame-Options": "DENY",
+          "Accept-Ranges": "bytes",
+          "Last-Modified": "Wed, 17 Jul 2019 18:04:17 GMT",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Amz-Version-Id": "null",
+          "X-Content-Type-Options": "nosniff",
+          "X-Vcap-Request-Id": "d43b7ec3-83a2-4202-6bdf-4c83e8b0e66d",
+          "ETag": "\"3cd8e3169dff45924814823357a9d4fb-6\"",
+          "X-Cache": "Hit from cloudfront",
+          "Via": "1.1 ce56f9cb3598ee420df155ae7a73ed18.cloudfront.net (CloudFront)",
+          "X-Amz-Cf-Pop": "TLV55-P1",
+          "X-Amz-Cf-Id": "Ou47BlanssVXIyL6JgB16maCoulJZQcyXxxHvGDgk0cxSG298l55DQ==",
+          "Age": "50"
+        },
+        "body": "out/raw/fec-doc-2000-1-0.body",
+        "sha256": "bf6c7dc8ace6f09dccf2feeb9fd132e4489a587cca44fda2c22db90c5c8ed40c"
+      },
+      "raw_secondary": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvsection=0&titles=2000+United+States+presidential+election&format=json&formatversion=2",
+        "method": "GET",
+        "started_at": "2026-11-09T12:11:39.173625+00:00",
+        "status": 200,
+        "latency_seconds": 0.4386724730138667,
+        "headers": {
+          "date": "Mon, 09 Nov 2026 12:11:39 GMT",
+          "server": "mw-api-ext.eqiad.main-5cbfbb6c78-q4z6z",
+          "x-content-type-options": "nosniff",
+          "content-security-policy": "default-src 'self'; script-src 'none'; object-src 'none'",
+          "x-frame-options": "DENY",
+          "content-disposition": "inline; filename=api-result.json",
+          "cache-control": "private, must-revalidate, max-age=0",
+          "content-type": "application/json; charset=utf-8",
+          "content-encoding": "gzip",
+          "age": "0",
+          "x-cache": "cp5023 miss, cp5023 pass",
+          "x-cache-status": "pass",
+          "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+          "report-to": "{ \"group\": \"wm_nel\", \"max_age\": 604800, \"endpoints\": [{ \"url\": \"https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0\" }] }",
+          "nel": "{ \"report_to\": \"wm_nel\", \"max_age\": 604800, \"failure_fraction\": 0.05, \"success_fraction\": 0.0}",
+          "set-cookie": "WMF-Last-Access=09-Nov-2026;Path=/;HttpOnly;secure;Expires=Fri, 11 Dec 2026 12:00:00 GMT, WMF-Last-Access-Global=09-Nov-2026;Path=/;Domain=.wikipedia.org;HttpOnly;secure;Expires=Fri, 11 Dec 2026 12:00:00 GMT, GeoIP=IN:TS:Hyderabad:17.38:78.46:v4; Path=/; secure; Domain=.wikipedia.org, NetworkProbeLimit=0.001;Path=/;Secure;SameSite=None;Max-Age=3600, WMF-Uniq=wJozqdGpD2UbaT0zkILYrgQTAAAAAFvda97VvmeyqWx07khltNOdqDyVMLoCOROO;Domain=.wikipedia.org;Path=/;HttpOnly;secure;SameSite=None;Expires=Tue, 09 Nov 2027 00:00:00 GMT",
+          "x-client-ip": "16.112.101.31",
+          "vary": "Accept-Encoding,X-Subdomain,Treat-as-Untrusted,X-Forwarded-Proto,Cookie,Authorization,User-Agent",
+          "transfer-encoding": "chunked",
+          "x-request-id": "93eb8689-ce7d-4fa5-b5a6-7cc9314e02f0",
+          "x-analytics": "",
+          "server-timing": "cache;desc=\"pass\", host;desc=\"cp5023\",co_id;desc=\"4006158535\""
+        },
+        "body": "out/raw/wiki-popular-2000-121139173593-0.body",
+        "sha256": "ca2b39fbb61f6864d054a4cf6cffd94ce5754def182be2c58d8dad0954f39ec9"
+      }
+    },
+    {
+      "year": 2004,
+      "winner": "George W. Bush",
+      "votes": {
+        "George W. Bush": 62040610,
+        "John Kerry": 59028444
+      },
+      "total_votes": 122295345,
+      "sources": [
+        "https://www.fec.gov/resources/cms-content/documents/federalelections2004.xls",
+        "https://en.wikipedia.org/w/index.php?oldid=1384157664"
+      ],
+      "source_revision": 1384157664,
+      "checked_at": "2026-11-09T12:11:42.520183+00:00",
+      "denominator_scope": "FEC reported national sum of candidate-vote categories, including separately reported miscellaneous write-ins; not the two-nominee sum, turnout, blank/void ballots or Electoral College votes. The official source excludes the 57,230 New York miscellaneous/scattered write-in, blank and void aggregate because it was reported as a combined total.",
+      "evidence": {
+        "primary": {
+          "sheet": "Table 1. Pres Popular Vote",
+          "header": [
+            "Candidate",
+            "(Party Label)",
+            "Popular Vote Total",
+            "Percent of Popular Vote"
+          ],
+          "candidate_rows": [
+            [
+              "George W. Bush",
+              "Republican",
+              62040610.0,
+              0.5073016752542009
+            ],
+            [
+              "John F. Kerry",
+              "Democrat",
+              59028444.0,
+              0.4826713810264371
+            ],
+            [
+              "Ralph Nader",
+              "Reform/Populist/Independent",
+              465650.0,
+              0.003807585644408624
+            ],
+            [
+              "Michael Badnarik",
+              "Libertarian",
+              397265.0,
+              0.003248406552187248
+            ],
+            [
+              "Michael Anthony Peroutka",
+              "Constitution",
+              143630.0,
+              0.0011743788237929783
+            ],
+            [
+              "David Cobb",
+              "Green",
+              119859.0,
+              0.0009800786197074424
+            ],
+            [
+              "Write-In (Miscellaneous)",
+              "",
+              37240.0,
+              0.00030450872843933673
+            ],
+            [
+              "Leonard Peltier",
+              "Peace and Freedom",
+              27607.0,
+              0.00022574049887170227
+            ],
+            [
+              "Walter F. Brown",
+              "Socialist/Natural Law",
+              10837.0,
+              8.861334828402503e-05
+            ],
+            [
+              "James Harris",
+              "Socialist Workers",
+              7102.0,
+              5.8072554895020445e-05
+            ],
+            [
+              "Róger Calero",
+              "Socialist Workers",
+              3689.0,
+              3.016469374932842e-05
+            ],
+            [
+              "None of These Candidates (Nevada)",
+              "",
+              3688.0,
+              3.0156516819605098e-05
+            ],
+            [
+              "Thomas J. Harens",
+              "Christian Freedom",
+              2387.0,
+              1.9518331249565448e-05
+            ],
+            [
+              "Gene Amondson",
+              "Concerns of People/Prohibition",
+              1944.0,
+              1.5895951382134575e-05
+            ],
+            [
+              "Bill Van Auken",
+              "Socialist Equality",
+              1857.0,
+              1.5184558496205713e-05
+            ],
+            [
+              "John Parker",
+              "Workers World/Liberty Union",
+              1646.0,
+              1.3459226324585139e-05
+            ],
+            [
+              "Charles Jay",
+              "Personal Choice",
+              946.0,
+              7.73537551826096e-06
+            ],
+            [
+              "Stanford E. (Andy) Andress",
+              "Unaffiliated",
+              804.0,
+              6.574251497549484e-06
+            ],
+            [
+              "Earl F. Dodge",
+              "Prohibition",
+              140.0,
+              1.1447701612648355e-06
+            ]
+          ],
+          "total_row": [
+            "Total:",
+            "",
+            122295345.0,
+            ""
+          ],
+          "notes": [
+            [
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "U.S. Census Bureau Voting Age Population (Current Population Survey for November 2004):",
+              "",
+              "",
+              215694000.0
+            ],
+            [
+              "Percentage of Voting Age Population casting a vote for President:",
+              "",
+              0.5669853820690423,
+              ""
+            ],
+            [
+              "",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Notes:",
+              "",
+              "",
+              ""
+            ],
+            [
+              "Party designations vary from one state to another.  Vote totals for the candidates listed above include any write-in votes they received.",
+              "",
+              "",
+              ""
+            ],
+            [
+              "* Totals do not include the 57,230 scattered write-in, blank and void votes that were reported as one total in New York.",
+              "",
+              "",
+              ""
+            ]
+          ]
+        },
+        "secondary_votes": {
+          "George W. Bush": 62040610,
+          "John Kerry": 59028444
+        }
+      },
+      "raw_primary": {
+        "url": "https://www.fec.gov/resources/cms-content/documents/federalelections2004.xls",
+        "method": "GET",
+        "started_at": "2026-11-09T12:01:08.915990+00:00",
+        "status": 200,
+        "latency_seconds": 2.07039492300828,
+        "headers": {
+          "Content-Type": "application/vnd.ms-excel",
+          "Content-Length": "1377792",
+          "Connection": "keep-alive",
+          "Date": "Mon, 09 Nov 2026 12:01:09 GMT",
+          "X-Frame-Options": "DENY",
+          "Accept-Ranges": "bytes",
+          "ETag": "\"623d489905f7918d719f2f2f2328361e\"",
+          "Last-Modified": "Tue, 20 Aug 2019 14:41:04 GMT",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Amz-Version-Id": "null",
+          "X-Content-Type-Options": "nosniff",
+          "X-Vcap-Request-Id": "83c845b0-8477-4eb1-56ba-0015d447517c",
+          "X-Cache": "Miss from cloudfront",
+          "Via": "1.1 9a48c7e8f6e42e08d734e8bc3b875dbc.cloudfront.net (CloudFront)",
+          "X-Amz-Cf-Pop": "TLV55-P1",
+          "X-Amz-Cf-Id": "-b-xsvVQkklLRweLcizAPmmdstdnecUHu4b0ivSax7ryo4QEgIswsQ=="
+        },
+        "body": "out/raw/fec-doc-2004-1-0.body",
+        "sha256": "7960d845dac3ed67b61ee82e16c300ec3eb38ad4fd355532be0fe0848781f146"
+      },
+      "raw_secondary": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvsection=0&titles=2004+United+States+presidential+election&format=json&formatversion=2",
+        "method": "GET",
+        "started_at": "2026-11-09T12:11:41.261309+00:00",
+        "status": 200,
+        "latency_seconds": 0.4554256949923001,
+        "headers": {
+          "date": "Mon, 09 Nov 2026 12:11:41 GMT",
+          "server": "mw-api-ext.eqiad.main-5cbfbb6c78-w26jd",
+          "x-content-type-options": "nosniff",
+          "content-security-policy": "default-src 'self'; script-src 'none'; object-src 'none'",
+          "x-frame-options": "DENY",
+          "content-disposition": "inline; filename=api-result.json",
+          "cache-control": "private, must-revalidate, max-age=0",
+          "content-type": "application/json; charset=utf-8",
+          "content-encoding": "gzip",
+          "age": "0",
+          "x-cache": "cp5023 miss, cp5023 pass",
+          "x-cache-status": "pass",
+          "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+          "report-to": "{ \"group\": \"wm_nel\", \"max_age\": 604800, \"endpoints\": [{ \"url\": \"https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0\" }] }",
+          "nel": "{ \"report_to\": \"wm_nel\", \"max_age\": 604800, \"failure_fraction\": 0.05, \"success_fraction\": 0.0}",
+          "set-cookie": "WMF-Last-Access=09-Nov-2026;Path=/;HttpOnly;secure;Expires=Fri, 11 Dec 2026 12:00:00 GMT, WMF-Last-Access-Global=09-Nov-2026;Path=/;Domain=.wikipedia.org;HttpOnly;secure;Expires=Fri, 11 Dec 2026 12:00:00 GMT, GeoIP=IN:TS:Hyderabad:17.38:78.46:v4; Path=/; secure; Domain=.wikipedia.org, NetworkProbeLimit=0.001;Path=/;Secure;SameSite=None;Max-Age=3600, WMF-Uniq=U0RSz1i1bc680zWMenxXTgQTAAAAAFvdcopjbUqA5wwna2x-ql_xYsMj4LpHb_rB;Domain=.wikipedia.org;Path=/;HttpOnly;secure;SameSite=None;Expires=Tue, 09 Nov 2027 00:00:00 GMT",
+          "x-client-ip": "16.112.101.31",
+          "vary": "Accept-Encoding,X-Subdomain,Treat-as-Untrusted,X-Forwarded-Proto,Cookie,Authorization,User-Agent",
+          "transfer-encoding": "chunked",
+          "x-request-id": "f5ac7c68-24fa-4297-8d05-b89161710286",
+          "x-analytics": "",
+          "server-timing": "cache;desc=\"pass\", host;desc=\"cp5023\",co_id;desc=\"2091879191\""
+        },
+        "body": "out/raw/wiki-popular-2004-121141261283-0.body",
+        "sha256": "adab671ab5f088de97a843db84f85957a8d43a4a8abb6bbe47405d3b514e33b4"
+      }
+    },
+    {
+      "year": 2008,
+      "winner": "Barack Obama",
+      "votes": {
+        "Barack Obama": 69498516,
+        "John McCain": 59948323
+      },
+      "total_votes": 131313820,
+      "sources": [
+        "https://www.fec.gov/resources/cms-content/documents/federalelections2008.xls",
+        "https://en.wikipedia.org/w/index.php?oldid=1384246630"
+      ],
+      "source_revision": 1384246630,
+      "checked_at": "2026-11-09T12:11:44.616814+00:00",
+      "denominator_scope": "FEC reported national sum of candidate-vote categories, including separately reported miscellaneous write-ins; not the two-nominee sum, turnout, blank/void ballots or Electoral College votes.",
+      "evidence": {
+        "primary": {
+          "sheet": "Table 1. 2008 Pres Popular Vote",
+          "header": [
+            "Candidate (Party Label)",
+            "Popular Vote Total",
+            "Percent of Popular Vote"
+          ],
+          "candidate_rows": [
+            [
+              "Barack Obama (Democrat)",
+              69498516.0,
+              0.5292551537987396
+            ],
+            [
+              "John McCain (Republican)",
+              59948323.0,
+              0.45652714238303327
+            ],
+            [
+              "Ralph Nader (Independent, Peace and Freedom)",
+              739034.0,
+              0.005627998637157917
+            ],
+            [
+              "Bob Barr (Libertarian)",
+              523715.0,
+              0.003988270236902711
+            ],
+            [
+              "Chuck Baldwin (Constitution/Reform/U.S. Taxpayers)",
+              199750.0,
+              0.0015211650989971962
+            ],
+            [
+              "Cynthia McKinney (Green, Independent, Mountain)",
+              161797.0,
+              0.001232139922515391
+            ],
+            [
+              "Write-In (Miscellaneous)",
+              112597.0,
+              0.0008574649644645171
+            ],
+            [
+              "Alan Keyes (America's Independent)",
+              47746.0,
+              0.0003636022468922159
+            ],
+            [
+              "Ron Paul (Constitution, Louisiana Taxpayers)",
+              42426.0,
+              0.0003230886132167962
+            ],
+            [
+              "Gloria La Riva (Socialism and Liberation)",
+              6818.0,
+              5.192141999981418e-05
+            ],
+            [
+              "Brian Moore (Liberty Union, Socialist)",
+              6538.0,
+              4.978912349058157e-05
+            ],
+            [
+              "None of These Candidates (Nevada)",
+              6267.0,
+              4.772536508343143e-05
+            ],
+            [
+              "Róger Calero (Socialist Workers)",
+              5151.0,
+              3.9226640425204296e-05
+            ],
+            [
+              "Richard Duncan (Independent)",
+              3905.0,
+              2.9737920959119154e-05
+            ],
+            [
+              "James Harris (Socialist Workers)",
+              2424.0,
+              1.8459595494213785e-05
+            ],
+            [
+              "Charles Jay (Boston Tea Party/Independent)",
+              2422.0,
+              1.8444364804862122e-05
+            ],
+            [
+              "John Joseph Polachek (New)",
+              1149.0,
+              8.750031032529554e-06
+            ],
+            [
+              "Frank Edward McEnulty (Unaffiliated)",
+              829.0,
+              6.313120736263708e-06
+            ],
+            [
+              "Jeffrey J. Wamboldt (Independent)",
+              764.0,
+              5.818123332334708e-06
+            ],
+            [
+              "Thomas Robert Stevens (Objectivist)",
+              755.0,
+              5.749585230252231e-06
+            ],
+            [
+              "Gene C. Amondson (Prohibition)",
+              653.0,
+              4.972820073317492e-06
+            ],
+            [
+              "Jeffrey \"Jeff\" Boss (Vote Here)",
+              639.0,
+              4.866205247855862e-06
+            ],
+            [
+              "George Phillies (Libertarian)",
+              531.0,
+              4.0437480228661385e-06
+            ],
+            [
+              "Ted Weill (Reform)",
+              481.0,
+              3.6629807890746e-06
+            ],
+            [
+              "Jonathan E. Allen (Heartquake '08)",
+              480.0,
+              3.6553654443987693e-06
+            ],
+            [
+              "Bradford Lyttle (U.S. Pacifist)",
+              110.0,
+              8.376879143413846e-07
+            ]
+          ],
+          "total_row": [
+            "Total:",
+            131313820.0,
+            ""
+          ],
+          "notes": [
+            [
+              "",
+              "",
+              ""
+            ],
+            [
+              "",
+              "",
+              ""
+            ],
+            [
+              "U.S. Census Bureau Voting Age Population (Current Population Survey for November 2008):",
+              225499000.0,
+              ""
+            ],
+            [
+              "Percentage of Voting Age Population casting a vote for President:",
+              0.5823255092040319,
+              ""
+            ],
+            [
+              "",
+              "",
+              ""
+            ],
+            [
+              "Note:  Party designations vary from one state to another.  Vote totals for the candidates listed above include any write-in votes they received.",
+              "",
+              ""
+            ]
+          ]
+        },
+        "secondary_votes": {
+          "Barack Obama": 69498516,
+          "John McCain": 59948323
+        }
+      },
+      "raw_primary": {
+        "url": "https://www.fec.gov/resources/cms-content/documents/federalelections2008.xls",
+        "method": "GET",
+        "started_at": "2026-11-09T12:01:04.475877+00:00",
+        "status": 200,
+        "latency_seconds": 1.7351135469798464,
+        "headers": {
+          "Content-Type": "application/vnd.ms-excel",
+          "Content-Length": "1581568",
+          "Connection": "keep-alive",
+          "Date": "Mon, 09 Nov 2026 12:01:05 GMT",
+          "X-Frame-Options": "DENY",
+          "Accept-Ranges": "bytes",
+          "Last-Modified": "Wed, 21 Aug 2019 13:32:42 GMT",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Amz-Version-Id": "null",
+          "X-Content-Type-Options": "nosniff",
+          "X-Vcap-Request-Id": "be410ef3-7cdb-442f-6df8-01fc84173e8e",
+          "ETag": "\"171089ec347731cfd5c28714bf72d9ec\"",
+          "X-Cache": "Miss from cloudfront",
+          "Via": "1.1 62133de210e7126dcf7c7e55389bfa22.cloudfront.net (CloudFront)",
+          "X-Amz-Cf-Pop": "TLV55-P1",
+          "X-Amz-Cf-Id": "rxhI-n7YY_un09QitzXN-XwOPYeg93I3KWYYzIHvJ81DtPp2JTcL7w=="
+        },
+        "body": "out/raw/fec-doc-2008-1-0.body",
+        "sha256": "7ac35ceeaa27acca5e91f4048c025663bb4c8c770d3956e5093ecd54de524db5"
+      },
+      "raw_secondary": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvsection=0&titles=2008+United+States+presidential+election&format=json&formatversion=2",
+        "method": "GET",
+        "started_at": "2026-11-09T12:11:43.361390+00:00",
+        "status": 200,
+        "latency_seconds": 0.45140177401481196,
+        "headers": {
+          "date": "Mon, 09 Nov 2026 12:11:43 GMT",
+          "server": "mw-api-ext.eqiad.main-5cbfbb6c78-89vt5",
+          "x-content-type-options": "nosniff",
+          "content-security-policy": "default-src 'self'; script-src 'none'; object-src 'none'",
+          "x-frame-options": "DENY",
+          "content-disposition": "inline; filename=api-result.json",
+          "cache-control": "private, must-revalidate, max-age=0",
+          "content-type": "application/json; charset=utf-8",
+          "content-encoding": "gzip",
+          "age": "0",
+          "x-cache": "cp5023 miss, cp5023 pass",
+          "x-cache-status": "pass",
+          "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+          "report-to": "{ \"group\": \"wm_nel\", \"max_age\": 604800, \"endpoints\": [{ \"url\": \"https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0\" }] }",
+          "nel": "{ \"report_to\": \"wm_nel\", \"max_age\": 604800, \"failure_fraction\": 0.05, \"success_fraction\": 0.0}",
+          "set-cookie": "WMF-Last-Access=09-Nov-2026;Path=/;HttpOnly;secure;Expires=Fri, 11 Dec 2026 12:00:00 GMT, WMF-Last-Access-Global=09-Nov-2026;Path=/;Domain=.wikipedia.org;HttpOnly;secure;Expires=Fri, 11 Dec 2026 12:00:00 GMT, GeoIP=IN:TS:Hyderabad:17.38:78.46:v4; Path=/; secure; Domain=.wikipedia.org, NetworkProbeLimit=0.001;Path=/;Secure;SameSite=None;Max-Age=3600, WMF-Uniq=ODW0uHN4MPrS0dh4QFjYwgQTAAAAAFvdAb5gwMKyosw04tPx5dC72kxrJMQpS9zb;Domain=.wikipedia.org;Path=/;HttpOnly;secure;SameSite=None;Expires=Tue, 09 Nov 2027 00:00:00 GMT",
+          "x-client-ip": "16.112.101.31",
+          "vary": "Accept-Encoding,X-Subdomain,Treat-as-Untrusted,X-Forwarded-Proto,Cookie,Authorization,User-Agent",
+          "transfer-encoding": "chunked",
+          "x-request-id": "dda359ac-93ab-4ec5-a5eb-12e28d1f2781",
+          "x-analytics": "",
+          "server-timing": "cache;desc=\"pass\", host;desc=\"cp5023\",co_id;desc=\"3376328755\""
+        },
+        "body": "out/raw/wiki-popular-2008-121143361359-0.body",
+        "sha256": "46d3cc337aa98d025ab88d47ef796b397217192fbead08e4d42444625bf73445"
+      }
+    },
+    {
+      "year": 2012,
+      "winner": "Barack Obama",
+      "votes": {
+        "Barack Obama": 65915795,
+        "Mitt Romney": 60933504
+      },
+      "total_votes": 129085410,
+      "sources": [
+        "https://www.fec.gov/resources/cms-content/documents/federalelections2012.xls",
+        "https://en.wikipedia.org/w/index.php?oldid=1384157860"
+      ],
+      "source_revision": 1384157860,
+      "checked_at": "2026-11-09T12:11:46.690564+00:00",
+      "denominator_scope": "FEC reported national sum of candidate-vote categories, including separately reported miscellaneous write-ins; not the two-nominee sum, turnout, blank/void ballots or Electoral College votes.",
+      "evidence": {
+        "primary": {
+          "sheet": "Table 1. 2012 Pres Popular Vote",
+          "header": [
+            "Candidate (Party Label)",
+            "Popular Vote Total",
+            "Percent of Popular Vote"
+          ],
+          "candidate_rows": [
+            [
+              "Barack Obama (Democrat)",
+              65915795.0,
+              0.5106370658000776
+            ],
+            [
+              "Mitt Romney (Republican)",
+              60933504.0,
+              0.4720402096565367
+            ],
+            [
+              "Gary Johnson (Libertarian, Independent)",
+              1275971.0,
+              0.00988470346881185
+            ],
+            [
+              "Jill Stein (Green, Pacific Green, Mountain, Independent)",
+              469627.0,
+              0.0036381106121907967
+            ],
+            [
+              "Write-In (Miscellaneous)",
+              136040.0,
+              0.0010538758795436292
+            ],
+            [
+              "Virgil Goode (Constitution, Independent American, U.S. Taxpayers)",
+              122389.0,
+              0.0009481241915720762
+            ],
+            [
+              "Roseann Barr (Peace and Freedom)",
+              67326.0,
+              0.0005215616544116024
+            ],
+            [
+              "Ross C. \"Rocky\" Anderson (Justice, Progressive, Independent)",
+              43018.0,
+              0.00033325222424439755
+            ],
+            [
+              "Tom Hoefling (American Independent, America's Party)",
+              40628.0,
+              0.00031473735102983366
+            ],
+            [
+              "Randall Terry (Independent)",
+              13107.0,
+              0.00010153742394279881
+            ],
+            [
+              "Richard Duncan (Independent)",
+              12557.0,
+              9.72766790607862e-05
+            ],
+            [
+              "Peta Lindsay (Socialism and Liberation)",
+              7791.0,
+              6.035538795592779e-05
+            ],
+            [
+              "None of These Candidates",
+              5770.0,
+              4.4699087216750525e-05
+            ],
+            [
+              "Chuck Baldwin (Reform)",
+              5017.0,
+              3.8865740132831435e-05
+            ],
+            [
+              "Will Christensen (Constitution)",
+              4453.0,
+              3.449653992654941e-05
+            ],
+            [
+              "Stewart Alexander (Socialist)",
+              4405.0,
+              3.412469310048285e-05
+            ],
+            [
+              "James Harris (Socialist Workers)",
+              4117.0,
+              3.189361214408352e-05
+            ],
+            [
+              "Thomas Robert Stevens (Objectivist)",
+              4091.0,
+              3.169219511329747e-05
+            ],
+            [
+              "Jim Carlson (Grassroots)",
+              3149.0,
+              2.4394701151741316e-05
+            ],
+            [
+              "Jill Reed (Unaffiliated)",
+              2877.0,
+              -2.2287569137364168e-05
+            ],
+            [
+              "Merlin Miller (American Third Position, Independent)",
+              2701.0,
+              2.0924130775120132e-05
+            ],
+            [
+              "Sheila \"Samm\" Tittle (We the People) ",
+              2572.0,
+              1.9924792430066265e-05
+            ],
+            [
+              "Gloria La Riva (Socialism and Liberation, Independent)",
+              1608.0,
+              1.2456868673229608e-05
+            ],
+            [
+              "Jerry White (Socialist Equality, Independent)",
+              1279.0,
+              9.908168552898426e-06
+            ],
+            [
+              "Dean Morstad (Constitutional Government)",
+              1094.0,
+              8.47500891076691e-06
+            ],
+            [
+              "Jerry Litzel (Independent)",
+              1027.0,
+              7.95597271604901e-06
+            ],
+            [
+              "Barbara Dale Washer (Reform)",
+              1016.0,
+              7.870757818408758e-06
+            ],
+            [
+              "Jeff Boss (NSA Did 911)",
+              1007.0,
+              7.801036538521278e-06
+            ],
+            [
+              "Andre Barnett (Reform)",
+              956.0,
+              7.405949285825563e-06
+            ],
+            [
+              "Jack Fellure (Prohibition)",
+              518.0,
+              4.012846997968244e-06
+            ]
+          ],
+          "total_row": [
+            "Total:",
+            129085410.0,
+            ""
+          ],
+          "notes": [
+            [
+              "",
+              "",
+              ""
+            ],
+            [
+              "",
+              "",
+              ""
+            ],
+            [
+              "U.S. Census Bureau Voting Age Population (Current Population Survey for November 2012):",
+              235248000.0,
+              ""
+            ],
+            [
+              "Percentage of Voting Age Population casting a vote for President:",
+              0.5487205417261783,
+              ""
+            ],
+            [
+              "",
+              "",
+              ""
+            ],
+            [
+              "Note:  Party designations vary from one state to another.  Vote totals for the candidates listed above include any write-in votes they received.",
+              "",
+              ""
+            ]
+          ]
+        },
+        "secondary_votes": {
+          "Barack Obama": 65915795,
+          "Mitt Romney": 60933504
+        }
+      },
+      "raw_primary": {
+        "url": "https://www.fec.gov/resources/cms-content/documents/federalelections2012.xls",
+        "method": "GET",
+        "started_at": "2026-11-09T12:00:59.984958+00:00",
+        "status": 200,
+        "latency_seconds": 2.022294051013887,
+        "headers": {
+          "Content-Type": "application/vnd.ms-excel",
+          "Content-Length": "1827840",
+          "Connection": "keep-alive",
+          "Date": "Mon, 09 Nov 2026 12:01:00 GMT",
+          "X-Frame-Options": "DENY",
+          "Accept-Ranges": "bytes",
+          "ETag": "\"d06e40f0298ba54986e9e616c5c67253\"",
+          "Last-Modified": "Wed, 21 Aug 2019 13:56:37 GMT",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Amz-Version-Id": "null",
+          "X-Content-Type-Options": "nosniff",
+          "X-Vcap-Request-Id": "1240219c-0896-4a1a-47cc-38bfa9ba6453",
+          "X-Cache": "Miss from cloudfront",
+          "Via": "1.1 5b0eace94b8220bbb91f62de16481416.cloudfront.net (CloudFront)",
+          "X-Amz-Cf-Pop": "TLV55-P1",
+          "X-Amz-Cf-Id": "NKMoIdq48XA2PQwEFGUWZC2TYPy-lbAgXqPKOrv7KpApGz_9PxM_LA=="
+        },
+        "body": "out/raw/fec-doc-2012-1-0.body",
+        "sha256": "b92a2bd70e8b44d6c5eadc9cb8dc48c3a8d45bdbb029667b3bd874a66530b9e2"
+      },
+      "raw_secondary": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvsection=0&titles=2012+United+States+presidential+election&format=json&formatversion=2",
+        "method": "GET",
+        "started_at": "2026-11-09T12:11:45.466598+00:00",
+        "status": 200,
+        "latency_seconds": 0.4204015860159416,
+        "headers": {
+          "date": "Mon, 09 Nov 2026 12:11:45 GMT",
+          "server": "mw-api-ext.eqiad.main-5cbfbb6c78-t6qxj",
+          "x-content-type-options": "nosniff",
+          "content-security-policy": "default-src 'self'; script-src 'none'; object-src 'none'",
+          "x-frame-options": "DENY",
+          "content-disposition": "inline; filename=api-result.json",
+          "cache-control": "private, must-revalidate, max-age=0",
+          "content-type": "application/json; charset=utf-8",
+          "content-encoding": "gzip",
+          "age": "0",
+          "x-cache": "cp5023 miss, cp5023 pass",
+          "x-cache-status": "pass",
+          "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+          "report-to": "{ \"group\": \"wm_nel\", \"max_age\": 604800, \"endpoints\": [{ \"url\": \"https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0\" }] }",
+          "nel": "{ \"report_to\": \"wm_nel\", \"max_age\": 604800, \"failure_fraction\": 0.05, \"success_fraction\": 0.0}",
+          "set-cookie": "WMF-Last-Access=09-Nov-2026;Path=/;HttpOnly;secure;Expires=Fri, 11 Dec 2026 12:00:00 GMT, WMF-Last-Access-Global=09-Nov-2026;Path=/;Domain=.wikipedia.org;HttpOnly;secure;Expires=Fri, 11 Dec 2026 12:00:00 GMT, GeoIP=IN:TS:Hyderabad:17.38:78.46:v4; Path=/; secure; Domain=.wikipedia.org, NetworkProbeLimit=0.001;Path=/;Secure;SameSite=None;Max-Age=3600, WMF-Uniq=p_90kWWxUXDu6XsMe41qwAQTAAAAAFvdZeMtAluQczLdMDe9aTi_XaoUQQOTdu1O;Domain=.wikipedia.org;Path=/;HttpOnly;secure;SameSite=None;Expires=Tue, 09 Nov 2027 00:00:00 GMT",
+          "x-client-ip": "16.112.101.31",
+          "vary": "Accept-Encoding,X-Subdomain,Treat-as-Untrusted,X-Forwarded-Proto,Cookie,Authorization,User-Agent",
+          "transfer-encoding": "chunked",
+          "x-request-id": "ef06f6ad-d9c1-4cf3-bd5e-ae8e1d720e6b",
+          "x-analytics": "",
+          "server-timing": "cache;desc=\"pass\", host;desc=\"cp5023\",co_id;desc=\"2542661735\""
+        },
+        "body": "out/raw/wiki-popular-2012-121145466567-0.body",
+        "sha256": "238deea77aa5cf409541cd15aceff0b760fe0a35d5e44092946d149b8cd0f908"
+      }
+    },
+    {
+      "year": 2016,
+      "winner": "Hillary Clinton",
+      "votes": {
+        "Donald Trump": 62984828,
+        "Hillary Clinton": 65853514
+      },
+      "total_votes": 136669276,
+      "sources": [
+        "https://www.fec.gov/resources/cms-content/documents/federalelections2016.xlsx",
+        "https://en.wikipedia.org/w/index.php?oldid=1384522704"
+      ],
+      "source_revision": 1384522704,
+      "checked_at": "2026-11-09T12:11:50.508833+00:00",
+      "denominator_scope": "FEC reported national sum of candidate-vote categories, including separately reported miscellaneous write-ins; not the two-nominee sum, turnout, blank/void ballots or Electoral College votes.",
+      "evidence": {
+        "primary": {
+          "sheet": "xl/worksheets/sheet2.xml",
+          "header": {
+            "A": "Candidate (Party Label)",
+            "B": "Popular Vote Total",
+            "C": "Percent of Popular Vote"
+          },
+          "candidate_rows": [
+            {
+              "A": "Hillary Clinton (Democrat, Women's Equality, Working Families)",
+              "B": "65853514",
+              "C": "0.48184578075909323"
+            },
+            {
+              "A": "Donald J. Trump (Republican, American Independent, Conservative)",
+              "B": "62984828",
+              "C": "0.46085579614836036"
+            },
+            {
+              "A": "Gary Johnson (Libertarian, Independence, Independent)",
+              "B": "4489341",
+              "C": "3.284820942491859E-2"
+            },
+            {
+              "A": "Jill Stein (Green, Mountain, Progressive, Independent)",
+              "B": "1457218",
+              "C": "1.0662367158511911E-2"
+            },
+            {
+              "A": "Evan McMullin (Better for America, Independence, Independent)",
+              "B": "731991",
+              "C": "5.3559294482543388E-3"
+            },
+            {
+              "A": "Write-In (Miscellaneous)",
+              "B": "698990",
+              "C": "5.1144633267831167E-3"
+            },
+            {
+              "A": "Darrell L. Castle (Constitution, Independent American, U.S. Taxpayers, Independent)",
+              "B": "203090",
+              "C": "1.4859960185930889E-3"
+            },
+            {
+              "A": "Gloria Estela La Riva (Liberty Union, Peace and Freedom, Socialism and Liberation)",
+              "B": "74401",
+              "C": "5.4438716716403762E-4"
+            },
+            {
+              "A": "Roque \"Rocky\" De La Fuente (American Delta, Reform, Independent)",
+              "B": "33136",
+              "C": "2.4245390748978577E-4"
+            },
+            {
+              "A": "None of These Candidates (Nevada)",
+              "B": "28863",
+              "C": "2.111886507688824E-4"
+            },
+            {
+              "A": "Richard Duncan (Nonpartisan)",
+              "B": "24307",
+              "C": "1.7785270187573103E-4"
+            },
+            {
+              "A": "Dan R. Vacek (Legal Marijuana Now)",
+              "B": "13537",
+              "C": "9.9049328394773959E-5"
+            },
+            {
+              "A": "Alyson Kennedy (Socialist Workers, Independent)",
+              "B": "12467",
+              "C": "9.1220209580974141E-5"
+            },
+            {
+              "A": "Mike Smith (Independent)",
+              "B": "9338",
+              "C": "6.8325524750712806E-5"
+            },
+            {
+              "A": "Chris Keniston (Veterans)",
+              "B": "7211",
+              "C": "5.2762407258234102E-5"
+            },
+            {
+              "A": "Michael A. Maturen (American Solidarity)",
+              "B": "6462",
+              "C": "4.7282024088574233E-5"
+            },
+            {
+              "A": "Lynn S. Kahn (New Independent, Independent)",
+              "B": "5733",
+              "C": "4.1947979588331177E-5"
+            },
+            {
+              "A": "James (Jim) Hedges (Prohibition, Independent)",
+              "B": "5617",
+              "C": "4.1099215305713627E-5"
+            },
+            {
+              "A": "Tom Hoefling (America's Party, Life Family Constititution) ",
+              "B": "4779",
+              "C": "3.4967625057148909E-5"
+            },
+            {
+              "A": "Monica Moorehead (Workers World, Unaffiliated)",
+              "B": "4317",
+              "C": "3.1587201793620389E-5"
+            },
+            {
+              "A": "Laurence Kotlikoff (It's Our Children)",
+              "B": "3581",
+              "C": "2.6201938759081448E-5"
+            },
+            {
+              "A": "Peter Skewes (American)",
+              "B": "3250",
+              "C": "2.3780033780233093E-5"
+            },
+            {
+              "A": "Rocky Giordani (Independent American)",
+              "B": "2752",
+              "C": "2.01362009117543E-5"
+            },
+            {
+              "A": "Emidio Soltysik (Natural Law, Socialist)",
+              "B": "2691",
+              "C": "1.9689867970033003E-5"
+            },
+            {
+              "A": "Scott Copeland (Constitution)",
+              "B": "2356",
+              "C": "1.7238695257301282E-5"
+            },
+            {
+              "A": "Kyle Kenley Kopitke (Independent American)",
+              "B": "1096",
+              "C": "8.0193590840416834E-6"
+            },
+            {
+              "A": "Joseph Allen Maldonado (Independent People of Colorado)",
+              "B": "962",
+              "C": "7.0388899989489954E-6"
+            },
+            {
+              "A": "Ryan Alan Scott (Unaffiliated)",
+              "B": "754",
+              "C": "5.5169678370140777E-6"
+            },
+            {
+              "A": "Rod Silva (Nutrition)",
+              "B": "751",
+              "C": "5.4950170366015546E-6"
+            },
+            {
+              "A": "Princess Jacob (Loyal Trustworthy Compassion)",
+              "B": "749",
+              "C": "5.4803831696598729E-6"
+            },
+            {
+              "A": "Jerry White (Socialism Equality Anti-War)",
+              "B": "475",
+              "C": "3.475543398649452E-6"
+            },
+            {
+              "A": "Bradford Lyttle (Nonviolent Resistance/Pacifist)",
+              "B": "382",
+              "C": "2.7950685858612436E-6"
+            },
+            {
+              "A": "Frank Atwood (Approval Voting)",
+              "B": "337",
+              "C": "2.4658065796734009E-6"
+            }
+          ],
+          "total_row": {
+            "A": "Total:",
+            "B": "136669276",
+            "C": ""
+          }
+        },
+        "secondary_votes": {
+          "Donald Trump": 62984828,
+          "Hillary Clinton": 65853514
+        }
+      },
+      "raw_primary": {
+        "year": 2016,
+        "url": "https://www.fec.gov/resources/cms-content/documents/federalelections2016.xlsx",
+        "method": "GET",
+        "started_at": "2026-11-09T11:55:25.246352+00:00",
+        "status": 200,
+        "latency_seconds": 1.6652738059929106,
+        "headers": {
+          "Content-Type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "Content-Length": "1549194",
+          "Connection": "keep-alive",
+          "Date": "Mon, 09 Nov 2026 11:55:25 GMT",
+          "X-Frame-Options": "DENY",
+          "Accept-Ranges": "bytes",
+          "ETag": "\"50600f045b76a2a4ee7c5419f7546702\"",
+          "Last-Modified": "Mon, 23 Jan 2023 14:07:32 GMT",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Amz-Server-Side-Encryption": "AES256",
+          "X-Amz-Version-Id": "mlFqhJx55d169e3eEAO1RsuzBbLsvsvV",
+          "X-Content-Type-Options": "nosniff",
+          "X-Vcap-Request-Id": "6dfbbf1f-3452-4951-73b7-eca99920d76e",
+          "X-Cache": "Miss from cloudfront",
+          "Via": "1.1 999db72f3a4f5e0d1b437b14dc781f5c.cloudfront.net (CloudFront)",
+          "X-Amz-Cf-Pop": "TLV55-P1",
+          "X-Amz-Cf-Id": "5FjTqis3rbfM6CVIEW40YAxqcpVcUAAVgGprAd6U2Xqg-DbQCTq6Ng=="
+        },
+        "body": "out/raw/fec-national-2016-0.body",
+        "sha256": "b4a1d1383602bc388cfbdf1fbea2476476d32e0b44b44236d3a3910fa9782eb6"
+      },
+      "raw_secondary": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvsection=0&titles=2016+United+States+presidential+election&format=json&formatversion=2",
+        "method": "GET",
+        "started_at": "2026-11-09T12:11:49.045488+00:00",
+        "status": 200,
+        "latency_seconds": 0.6589817870117258,
+        "headers": {
+          "date": "Mon, 09 Nov 2026 12:11:49 GMT",
+          "server": "mw-api-ext.eqiad.main-5cbfbb6c78-7szvz",
+          "x-content-type-options": "nosniff",
+          "content-security-policy": "default-src 'self'; script-src 'none'; object-src 'none'",
+          "x-frame-options": "DENY",
+          "content-disposition": "inline; filename=api-result.json",
+          "cache-control": "private, must-revalidate, max-age=0",
+          "content-type": "application/json; charset=utf-8",
+          "content-encoding": "gzip",
+          "age": "0",
+          "x-cache": "cp5023 miss, cp5023 pass",
+          "x-cache-status": "pass",
+          "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+          "report-to": "{ \"group\": \"wm_nel\", \"max_age\": 604800, \"endpoints\": [{ \"url\": \"https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0\" }] }",
+          "nel": "{ \"report_to\": \"wm_nel\", \"max_age\": 604800, \"failure_fraction\": 0.05, \"success_fraction\": 0.0}",
+          "set-cookie": "WMF-Last-Access=09-Nov-2026;Path=/;HttpOnly;secure;Expires=Fri, 11 Dec 2026 12:00:00 GMT, WMF-Last-Access-Global=09-Nov-2026;Path=/;Domain=.wikipedia.org;HttpOnly;secure;Expires=Fri, 11 Dec 2026 12:00:00 GMT, GeoIP=IN:TS:Hyderabad:17.38:78.46:v4; Path=/; secure; Domain=.wikipedia.org, NetworkProbeLimit=0.001;Path=/;Secure;SameSite=None;Max-Age=3600, WMF-Uniq=eKMk1oW6Uj9m-23ktyjBBwQTAAAAAFvdtsMT181fHynTul_l2YZ_2tupo7Zx9DCK;Domain=.wikipedia.org;Path=/;HttpOnly;secure;SameSite=None;Expires=Tue, 09 Nov 2027 00:00:00 GMT",
+          "x-client-ip": "16.112.101.31",
+          "vary": "Accept-Encoding,X-Subdomain,Treat-as-Untrusted,X-Forwarded-Proto,Cookie,Authorization,User-Agent",
+          "transfer-encoding": "chunked",
+          "x-request-id": "30806a16-7f94-4cc3-9141-9966553fc258",
+          "x-analytics": "",
+          "server-timing": "cache;desc=\"pass\", host;desc=\"cp5023\",co_id;desc=\"3811839924\""
+        },
+        "body": "out/raw/wiki-popular-2016-121149045450-0.body",
+        "sha256": "2bfcb3357811bfe9f19271d963a9dfc9f97484c9b0b07d0629a6eadb7da8f38d"
+      }
+    },
+    {
+      "year": 2020,
+      "winner": "Joe Biden",
+      "votes": {
+        "Joe Biden": 81283501,
+        "Donald Trump": 74223975
+      },
+      "total_votes": 158429631,
+      "sources": [
+        "https://www.fec.gov/resources/cms-content/documents/federalelections2020.xlsx",
+        "https://en.wikipedia.org/w/index.php?oldid=1384158795"
+      ],
+      "source_revision": 1384158795,
+      "checked_at": "2026-11-09T12:12:01.572535+00:00",
+      "denominator_scope": "FEC reported national sum of candidate-vote categories, including separately reported miscellaneous write-ins; not the two-nominee sum, turnout, blank/void ballots or Electoral College votes.",
+      "evidence": {
+        "primary": {
+          "sheet": "xl/worksheets/sheet2.xml",
+          "header": {
+            "A": "Candidate (Party Label)",
+            "B": "Popular Vote Total",
+            "C": "Percent of Popular Vote"
+          },
+          "candidate_rows": [
+            {
+              "A": "Joseph R. Biden (Democrat, Working Families)",
+              "B": "81283501",
+              "C": "0.51305744062485381"
+            },
+            {
+              "A": "Donald J. Trump (Republican, Conservative)",
+              "B": "74223975",
+              "C": "0.46849806145164852"
+            },
+            {
+              "A": "Jo Jorgensen (Libertarian, Independent)",
+              "B": "1865535",
+              "C": "1.1775164710192375E-2"
+            },
+            {
+              "A": "Howie Hawkins (Green, Green-Rainbow, Independent, Mountain, Pacific Green, Statehood Green)",
+              "B": "407068",
+              "C": "2.569393095411552E-3"
+            },
+            {
+              "A": "Write-In (Miscellaneous)",
+              "B": "179740",
+              "C": "1.1345099957974403E-3"
+            },
+            {
+              "A": "Roque \"Rocky\" De La Fuente (American Independent, Alliance, Independence-Alliance, Natural Law, Reform, Independent)",
+              "B": "88241",
+              "C": "5.5697283041705758E-4"
+            },
+            {
+              "A": "Gloria Estela La Riva (Liberty Union, Peace and Freedom, Socialism and Liberation, Independent)",
+              "B": "85685",
+              "C": "5.4083948475522239E-4"
+            },
+            {
+              "A": "Kanye West (Independent, The Birthday Party, Unaffiliated)",
+              "B": "70950",
+              "C": "4.4783289307793691E-4"
+            },
+            {
+              "A": "Don Blankenship (American Constitution, Constitution, Independent American, U.S. Taxpayers)",
+              "B": "60080",
+              "C": "3.7922199036113387E-4"
+            },
+            {
+              "A": "Brock Pierce (American Shopping, Freedom and Prosperity, Independence, Independent, Petition, Unaffiliated)",
+              "B": "49769",
+              "C": "3.1413946801403585E-4"
+            },
+            {
+              "A": "Brian Carroll (American Solidarity)",
+              "B": "40365",
+              "C": "2.5478188483567195E-4"
+            },
+            {
+              "A": "None of These Candidates (Nevada)",
+              "B": "14079",
+              "C": "8.8865952102103928E-5"
+            },
+            {
+              "A": "Jade Simmons Becoming One Nation, Independent)",
+              "B": "7211",
+              "C": "4.551547557413676E-5"
+            },
+            {
+              "A": "Alyson Kennedy (Socialist Workers, Independent)",
+              "B": "6791",
+              "C": "4.2864456333929101E-5"
+            },
+            {
+              "A": "Bill Hammons (Unity Party)",
+              "B": "6647",
+              "C": "4.1955535451572188E-5"
+            },
+            {
+              "A": "Jerome Segal (Bread and Roses)",
+              "B": "5949",
+              "C": "3.7549793952369936E-5"
+            },
+            {
+              "A": "Dario Hunter (Progressive)",
+              "B": "5405",
+              "C": "3.4116092841243818E-5"
+            },
+            {
+              "A": "Phil Collins (Prohibition, Independent)",
+              "B": "4857",
+              "C": "3.0657143927830017E-5"
+            },
+            {
+              "A": "James G. \"Jesse Ventura\" Janos (Green)",
+              "B": "3284",
+              "C": "2.0728445678195136E-5"
+            },
+            {
+              "A": "President Boddie (C.U.P.)",
+              "B": "3185",
+              "C": "2.0103562571574758E-5"
+            },
+            {
+              "A": "Mark Charles (Unaffiliated)",
+              "B": "3141",
+              "C": "1.9825836746410147E-5"
+            },
+            {
+              "A": "Joe McHugh (Unaffiliated)",
+              "B": "2843",
+              "C": "1.7944875475977093E-5"
+            },
+            {
+              "A": "Sheila \"Samm\" Tittle (Constitution)",
+              "B": "1806",
+              "C": "1.1399382732892939E-5"
+            },
+            {
+              "A": "C. L. Gammon (Independent)",
+              "B": "1475",
+              "C": "9.3101270935864271E-6"
+            },
+            {
+              "A": "John Richard Myers (Life and Liberty)",
+              "B": "1372",
+              "C": "8.6599961846783572E-6"
+            },
+            {
+              "A": "Tom Hoefling (Life Liberty Constitution)",
+              "B": "1331",
+              "C": "8.4012062112295136E-6"
+            },
+            {
+              "A": "H. Brooke Paige (Grumpy Old Patriots)",
+              "B": "1179",
+              "C": "7.441789724297218E-6"
+            },
+            {
+              "A": "Christopher LaFontaine (Independent)",
+              "B": "856",
+              "C": "5.4030296895660884E-6"
+            },
+            {
+              "A": "Kyle Kenley Kopitke (Independent American, Independent)",
+              "B": "815",
+              "C": "5.1442397161172458E-6"
+            },
+            {
+              "A": "Ricki Sue King (Genealogy Know Your Family History)",
+              "B": "546",
+              "C": "3.4463250122699583E-6"
+            },
+            {
+              "A": "Princess Khadijah Maryam Jacob-Fambro (Unaffiliated)",
+              "B": "505",
+              "C": "3.1875350388211157E-6"
+            },
+            {
+              "A": "Blake Huber (Approval Voting)",
+              "B": "409",
+              "C": "2.5815877839165073E-6"
+            },
+            {
+              "A": "Joseph Kishore (Socialist Equality)",
+              "B": "352",
+              "C": "2.2218066013168964E-6"
+            },
+            {
+              "A": "Richard Duncan (Independent)",
+              "B": "213",
+              "C": "1.3444454718195991E-6"
+            },
+            {
+              "A": "Jordan \"Cancer\" Scott (Unaffiliated)",
+              "B": "175",
+              "C": "1.1045913500865252E-6"
+            },
+            {
+              "A": "Gary Swing (Boiling Frog)",
+              "B": "141",
+              "C": "8.8998503064114313E-7"
+            },
+            {
+              "A": "Keith McCormic (Bull Moose)",
+              "B": "126",
+              "C": "7.9530577206229812E-7"
+            },
+            {
+              "A": "Zachary Scalf (Independent)",
+              "B": "29",
+              "C": "1.8304656658576704E-7"
+            }
+          ],
+          "total_row": {
+            "A": "Total:",
+            "B": "158429631",
+            "C": ""
+          }
+        },
+        "secondary_votes": {
+          "Joe Biden": 81283501,
+          "Donald Trump": 74223975
+        }
+      },
+      "raw_primary": {
+        "year": 2020,
+        "url": "https://www.fec.gov/resources/cms-content/documents/federalelections2020.xlsx",
+        "method": "GET",
+        "started_at": "2026-11-09T11:55:11.908751+00:00",
+        "status": 200,
+        "latency_seconds": 2.493572179984767,
+        "headers": {
+          "Content-Type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+          "Content-Length": "6251110",
+          "Connection": "keep-alive",
+          "Date": "Sun, 08 Nov 2026 19:09:26 GMT",
+          "X-Frame-Options": "DENY",
+          "Accept-Ranges": "bytes",
+          "Last-Modified": "Mon, 19 Dec 2022 15:00:14 GMT",
+          "Strict-Transport-Security": "max-age=31536000",
+          "X-Amz-Server-Side-Encryption": "AES256",
+          "X-Amz-Version-Id": "YfisdWWqox88OUjsiKw6FgKKl4qYk1Zd",
+          "X-Content-Type-Options": "nosniff",
+          "X-Vcap-Request-Id": "f8508f13-bff4-49f4-421c-ccb3460b8432",
+          "ETag": "\"ed533051916a6d12b1dbec5dee92eb84\"",
+          "X-Cache": "Hit from cloudfront",
+          "Via": "1.1 68ddf42fde430c16e0642830d8769642.cloudfront.net (CloudFront)",
+          "X-Amz-Cf-Pop": "TLV55-P1",
+          "X-Amz-Cf-Id": "si2NSLDm4u-e2wjqDyJpQQ1dyXwJLUgfkhN2tvJCK8X6cv7oYVeNnw==",
+          "Age": "60347"
+        },
+        "body": "out/raw/fec-national-2020-0.body",
+        "sha256": "5073b6d2c76c86c941508dfb1a11cc497e8529b0068c5132aceb0f385c19352e"
+      },
+      "raw_secondary": {
+        "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids%7Ctimestamp%7Ccontent&rvslots=main&rvsection=0&titles=2020+United+States+presidential+election&format=json&formatversion=2",
+        "method": "GET",
+        "started_at": "2026-11-09T12:11:59.592457+00:00",
+        "status": 200,
+        "latency_seconds": 1.17554520900012,
+        "headers": {
+          "date": "Mon, 09 Nov 2026 12:12:00 GMT",
+          "server": "mw-api-ext.eqiad.main-5cbfbb6c78-9lhl6",
+          "x-content-type-options": "nosniff",
+          "content-security-policy": "default-src 'self'; script-src 'none'; object-src 'none'",
+          "x-frame-options": "DENY",
+          "content-disposition": "inline; filename=api-result.json",
+          "cache-control": "private, must-revalidate, max-age=0",
+          "content-type": "application/json; charset=utf-8",
+          "content-encoding": "gzip",
+          "age": "0",
+          "accept-ranges": "bytes",
+          "x-cache": "cp5023 miss, cp5023 pass",
+          "x-cache-status": "pass",
+          "strict-transport-security": "max-age=106384710; includeSubDomains; preload",
+          "report-to": "{ \"group\": \"wm_nel\", \"max_age\": 604800, \"endpoints\": [{ \"url\": \"https://intake-logging.wikimedia.org/v1/events?stream=w3c.reportingapi.network_error&schema_uri=/w3c/reportingapi/network_error/1.0.0\" }] }",
+          "nel": "{ \"report_to\": \"wm_nel\", \"max_age\": 604800, \"failure_fraction\": 0.05, \"success_fraction\": 0.0}",
+          "set-cookie": "WMF-Last-Access=09-Nov-2026;Path=/;HttpOnly;secure;Expires=Fri, 11 Dec 2026 12:00:00 GMT, WMF-Last-Access-Global=09-Nov-2026;Path=/;Domain=.wikipedia.org;HttpOnly;secure;Expires=Fri, 11 Dec 2026 12:00:00 GMT, GeoIP=IN:TS:Hyderabad:17.38:78.46:v4; Path=/; secure; Domain=.wikipedia.org, NetworkProbeLimit=0.001;Path=/;Secure;SameSite=None;Max-Age=3600, WMF-Uniq=PCeRbwbNQtq-5rXFmGGOqAQTAAAAAFvdOis4lQoHu6FK0I8Ur3uiW3qqHIJCODFr;Domain=.wikipedia.org;Path=/;HttpOnly;secure;SameSite=None;Expires=Tue, 09 Nov 2027 00:00:00 GMT",
+          "x-client-ip": "16.112.101.31",
+          "vary": "Accept-Encoding,X-Subdomain,Treat-as-Untrusted,X-Forwarded-Proto,Cookie,Authorization,User-Agent",
+          "transfer-encoding": "chunked",
+          "x-request-id": "d6af4fb7-58ca-4f39-ad8b-33586d81481d",
+          "x-analytics": "",
+          "server-timing": "cache;desc=\"pass\", host;desc=\"cp5023\",co_id;desc=\"2703574473\""
+        },
+        "body": "out/raw/wiki-popular-2020-0.body",
+        "sha256": "70e8dc8bb3bc300cd0cdfd7fda30af3a3672858339cdbcdddea5b965134c7cbc"
+      }
+    }
+  ]
+}

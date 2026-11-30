@@ -1,0 +1,67 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/33f1e5b4eda4cfe22b626e92f1380d47588a43cf/s2/zk-regr-run.yaml
+version: '1'
+kind: miner
+id: 731090
+slug: zk-regr-run
+protocol: generic
+name: CodeWire Source-Bound CI Regression Evidence
+description: Reports actual public GitHub Actions run, job or Actions-backed check outcomes. A pass means only that
+  the requested complete CI scope reports successful checks without failures. It does not establish semantic correctness
+  or the absence of all regressions. Failures without a comparable baseline remain inconclusive. Inline diffs, PR
+  references and commit-only references are unsupported by this route.
+base_url: https://telegraph-code.margyn.workers.dev
+endpoints:
+- path: /regression-verify
+  method: GET
+  description: Supply one public GitHub Actions run, job or Actions-backed check URL as change. Preserve an explicit
+    attempt. Evidence binds the run, attempt, commit and job identities; skipped or neutral checks are not counted
+    as successful checks. Scoped passes expose regression_found=false. Other outcomes omit that boolean and return
+    verdict=inconclusive; upstream/coverage errors use non-200 status.
+input_schema:
+  properties:
+    change:
+      maxLength: 20000
+      minLength: 1
+      type: string
+  required:
+  - change
+  type: object
+output_schema:
+  properties:
+    checks:
+      type: array
+    evidence:
+      type: array
+    failing_tests:
+      description: No test is labelled newly regressed without comparable before/after evidence.
+      type: array
+    regression_found:
+      description: False only for a complete scoped CI pass; omitted when regression status is inconclusive.
+      type: boolean
+    summary:
+      type: string
+    verdict:
+      enum:
+      - pass
+      - inconclusive
+      type: string
+  required:
+  - verdict
+  - summary
+  type: object
+signal_mapping:
+  label_field: verdict
+  reason_field: summary
+supported_intents:
+- REGRESSION_VERIFY_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: One complete change reference, at most 20000 Unicode characters.
+  param: change
+  property: length
+  value_num: 20000
+  operator: lte
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

@@ -1,0 +1,73 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/master/assistwire-task-execution-quality.yaml
+version: '1'
+kind: miner
+id: 7442
+slug: assistwire-task-execution-quality
+protocol: generic
+name: AssistWire Task Execution Quality
+description: 'TASK_EXECUTION_QUALITY answers for queries that supply an agent or job''s output together with the
+  task it was given, produced by a language model at request time. Send the task, the output and any rubric or required
+  schema. The miner returns a quality assessment of whether the output did what was asked, meets each criterion,
+  matches the schema, with an overall verdict and the reasons tied to the rubric. The answer is produced with MiniMax
+  under a commercial plan held by the operator, so this miner is not keyless. Serves the TASK_EXECUTION_QUALITY
+  intent.
+
+  '
+base_url: https://telegraph-assist.margyn.workers.dev
+endpoints:
+- path: /task-quality
+  method: GET
+  description: 'Assess one execution, the task and output as a query parameter (?text=...). Also accepts a whole
+    question in ?question= or ?query= or the output in ?output=.
+
+    '
+input_schema:
+  properties:
+    output:
+      description: The agent or job output to assess, an alternative name for the text.
+      type: string
+    question:
+      description: 'The full natural-language query, verbatim, carrying the task, the agent output and any rubric
+        or schema, for example ''Here is the task spec and the agent output: score it against this rubric and the
+        required JSON schema.''. The miner reads what to score from it.
+
+        '
+      type: string
+    text:
+      description: The task, the output and the rubric, if supplied on their own.
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: Timestamp the answer was produced.
+      type: string
+    confidence:
+      description: 0.95 for a direct model answer, lower when the answer is degraded.
+      type: number
+    headline:
+      description: The first sentence of the assessment, a short label for a reader.
+      type: string
+    summary:
+      description: The quality assessment of the execution against the task and the rubric.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- TASK_EXECUTION_QUALITY_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: text is the task, the output and the rubric. A single execution, not a batch.
+  param: text
+  property: length
+  value_num: 8000
+  operator: lte
+docs:
+  documentation: https://telegraph-assist.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

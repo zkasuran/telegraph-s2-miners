@@ -1,0 +1,87 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/b7f83bd15eda7ae7a24647b6140c40d711de9107/s2/zk-hotel-room.yaml
+version: '1'
+kind: miner
+id: 7311554
+slug: zk-hotel-room
+protocol: generic
+name: ZK Hotel Bounded Direct Room Offers
+description: Source-backed exact-stay offers for one room, two adults and no children. Ordinary Xotelo quotes require
+  a stay shorter than one calendar month. Longer stays require a completed mapped Kampaeng Ngam Superior room offer
+  in THB, or an Off Beat Guesthouse twin/shared-bathroom room offer in EUR. If the Offbeat twin room explicitly
+  refuses, its already-published Queen room with balcony and shared bathroom is checked for the same full stay.
+  Missing or incomplete evidence is an error, never invented hotel-wide sold out.
+base_url: https://telegraph-s2-hotel-live.margyn.workers.dev
+endpoints:
+- path: /availability
+  method: GET
+  description: Supply hotel, check_in (YYYY-MM-DD), and nights (1–365). Exact catalog property names, known keys
+    and Tripadvisor URLs are accepted. Occupancy is one room, two adults, no children. Ordinary Xotelo stays must
+    be shorter than one calendar month and at most 30 nights; THB prices are the lowest returned channel rate. Longer
+    stays are conditional on completed direct Kampaeng Ngam Superior or Offbeat twin/shared-bathroom room offers.
+    An explicit Offbeat twin-room refusal permits one Queen/balcony/shared- bathroom room fallback, with unchanged
+    dates and occupancy. Direct THB or EUR prices are nightly averages of one completed full-stay room offer, not
+    a global minimum. Taxes, cancellation and OTA product equivalence are unverified. Availability is not a reservation
+    guarantee.
+input_schema:
+  properties:
+    check_in:
+      pattern: ^\d{4}-\d{2}-\d{2}$
+      type: string
+    hotel:
+      maxLength: 256
+      minLength: 1
+      type: string
+    nights:
+      maximum: 365
+      minimum: 1
+      type: integer
+  required:
+  - hotel
+  - check_in
+  - nights
+  type: object
+output_schema:
+  properties:
+    as_of:
+      type: string
+    available:
+      type: boolean
+    check_in:
+      type: string
+    currency:
+      type: string
+    hotel:
+      type: string
+    price_per_night:
+      maximum: 1000000
+      minimum: 0
+      type: number
+    source:
+      type: string
+    summary:
+      type: string
+  required:
+  - hotel
+  - check_in
+  - available
+  - price_per_night
+  - currency
+  - source
+  - as_of
+  - summary
+  type: object
+signal_mapping:
+  label_field: available
+  reason_field: summary
+supported_intents:
+- HOTEL_AVAILABILITY_GENERAL
+limitations:
+- code: SOURCE_QUOTA
+  message: Sparse source use; at most one new node request every ten seconds.
+  property: rate
+  value_num: 1
+  window_seconds: 10
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

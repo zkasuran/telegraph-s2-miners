@@ -1,0 +1,67 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "attribution": "F1DB, CC BY 4.0; English Wikipedia contributors, CC BY-SA 4.0. Official Formula 1 result pages were used only to verify factual identity, date and podium car numbers; no official prose or result-table content is redistributed in this database.",
+  "built_at": "2026-11-13T05:33:39.727747+00:00",
+  "records": [
+    {
+      "title": "2023 Monaco Grand Prix",
+      "date": "2023-05-28",
+      "utc_date": "2023-05-28",
+      "official_url": "https://www.formula1.com/en/results/2023/races/1210/monaco/race-result",
+      "checked_at": "2026-11-13T05:17:58.268386+00:00",
+      "licensed_sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2023/races/06-monaco/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2023/races/06-monaco/race-results.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1352752776"
+      ]
+    },
+    {
+      "title": "2024 Monaco Grand Prix",
+      "date": "2024-05-26",
+      "utc_date": "2024-05-26",
+      "official_url": "https://www.formula1.com/en/results/2024/races/1236/monaco/race-result",
+      "checked_at": "2026-11-13T05:17:59.399286+00:00",
+      "licensed_sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/08-monaco/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/08-monaco/race-results.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1371788657"
+      ]
+    },
+    {
+      "title": "2024 Italian Grand Prix",
+      "date": "2024-09-01",
+      "utc_date": "2024-09-01",
+      "official_url": "https://www.formula1.com/en/results/2024/races/1244/italy/race-result",
+      "checked_at": "2026-11-13T05:18:00.263214+00:00",
+      "licensed_sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/16-italy/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/16-italy/race-results.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1371633939"
+      ]
+    },
+    {
+      "title": "2024 Las Vegas Grand Prix",
+      "date": "2024-11-23",
+      "utc_date": "2024-11-24",
+      "official_url": "https://www.formula1.com/en/results/2024/races/1250/las-vegas/race-result",
+      "checked_at": "2026-11-13T05:18:01.132899+00:00",
+      "licensed_sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/22-las-vegas/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2024/races/22-las-vegas/race-results.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1371635320"
+      ]
+    },
+    {
+      "title": "2025 Monaco Grand Prix",
+      "date": "2025-05-25",
+      "utc_date": "2025-05-25",
+      "official_url": "https://www.formula1.com/en/results/2025/races/1261/monaco/race-result",
+      "checked_at": "2026-11-13T05:18:02.003536+00:00",
+      "licensed_sources": [
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2025/races/08-monaco/race.yml",
+        "https://raw.githubusercontent.com/f1db/f1db/98d8d7ca498d546acf9e45c76bd80e9c422615e6/src/data/seasons/2025/races/08-monaco/race-results.yml",
+        "https://en.wikipedia.org/w/index.php?oldid=1371642352"
+      ]
+    }
+  ]
+}

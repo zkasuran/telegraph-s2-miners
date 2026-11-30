@@ -1,0 +1,77 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/master/tripwire-return-policy-verify.yaml
+version: '1'
+kind: miner
+id: 7608
+slug: tripwire-return-policy-verify
+protocol: generic
+name: TripWire Return Policy Verify
+description: 'Return-policy check, answered by a language model at request time. Send the store or product return
+  and refund policy and a scenario and the miner returns a clear verdict (eligible, not eligible, eligible with
+  conditions or insufficient information) naming the clause that decides it such as the return window, the item
+  condition, a restocking fee or a final-sale category. This reads the stated policy, so no retailer order system
+  is used. The answer is produced with MiniMax under a commercial plan held by the operator, so this miner is not
+  keyless. Serves the RETURN_POLICY_VERIFY intent.
+
+  '
+base_url: https://telegraph-trip.margyn.workers.dev
+endpoints:
+- path: /return-policy-verify
+  method: GET
+  description: 'Return-policy check for one scenario, the policy and the scenario as a query parameter (?question=...).
+    Also accepts ?query=, ?text=, ?policy= or ?scenario=.
+
+    '
+input_schema:
+  properties:
+    policy:
+      description: The store or product return and refund policy.
+      type: string
+    query:
+      description: The subject to assess, if sent on its own rather than inside a question.
+      type: string
+    question:
+      description: The full natural-language question, verbatim. The miner reads the subject from it, so passing
+        the whole question works as well as passing the subject on its own.
+      type: string
+    scenario:
+      description: The return policy and the scenario to check against it.
+      type: string
+    text:
+      description: The subject text to assess.
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: Timestamp the answer was produced.
+      type: string
+    confidence:
+      description: 0.96 for a direct model answer, lower when the answer is degraded.
+      type: number
+    summary:
+      description: 'The answer the node grades: the verdict or figure followed by one or two sentences of reasoning.'
+      type: string
+    verdict:
+      description: The verdict, one of eligible, not eligible, eligible with conditions or insufficient information.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- RETURN_POLICY_VERIFY_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: question is the return policy and the scenario. Passing the whole question verbatim works too. A single
+    passage, not a batch.
+  param: question
+  property: length
+  value_num: 8000
+  operator: lte
+docs:
+  documentation: https://telegraph-trip.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

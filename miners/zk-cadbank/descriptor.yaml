@@ -1,0 +1,65 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/fdd40f5af1fc78dcde193641aa236f2176fa1d32/s2/zk-cadbank.yaml
+version: '1'
+kind: miner
+id: 73819
+slug: zk-cadbank
+protocol: generic
+name: VerifyWire CAD Daily Benchmark
+description: 'Latest published Bank of Canada daily-average USD/CAD reference rate, independently checked against
+  the ECB fixing. This is not an intraday executable quote. If BoC cannot be verified, returns a clearly labelled
+  ECB fallback. Bank of Canada data is available free of charge at https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=5;
+  ECB rates are free at https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml. Source attribution and transformations
+  are disclosed per answer; no endorsement by either central bank is implied. The service charge is for verification
+  and formatting, not access to the central banks'' freely available data.
+
+  '
+base_url: https://telegraph-verify.margyn.workers.dev
+endpoints:
+- path: /fxnow
+  method: GET
+  description: 'Read the latest USD/CAD daily benchmark as CAD per USD. Send currency=CAD. Returns numeric rate,
+    dated observation, named source, free-source notice, and independent ECB comparison. No live tradable quote
+    or spread is asserted.
+
+    '
+input_schema:
+  properties:
+    currency:
+      enum:
+      - CAD
+      type: string
+  required:
+  - currency
+  type: object
+output_schema:
+  properties:
+    cross_check:
+      type: object
+    data_notice:
+      type: string
+    fixing_date:
+      type: string
+    rate:
+      type: number
+    rate_unit:
+      type: string
+    source:
+      type: string
+  required:
+  - rate
+  - rate_unit
+  - fixing_date
+  - source
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- FX_NOW_CAD
+docs:
+  website: https://www.bankofcanada.ca/valet/docs
+  documentation: https://telegraph-verify.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

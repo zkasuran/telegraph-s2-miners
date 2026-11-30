@@ -1,0 +1,44 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/28962dd4c3aadd31ed23dd3a179146aff992bd8d/s2/zk-corp-reg.yaml
+version: '1'
+kind: miner
+id: 77393
+slug: zk-corp-reg
+protocol: generic
+name: ZK Corporate Registry — Exact Identity and Status
+description: 'Live legal identity from GLEIF, with exact legal-name/identifier and jurisdiction checks. Keeps entity
+  status separate from LEI renewal status. Cross-checks supported national profiles at Companies House, Norway''s
+  Enhetsregisteret and France''s Annuaire des Entreprises by registration identifier. Returns an undetermined verdict
+  for ambiguity, mismatched jurisdictions, conflicting sources or unavailable data.
+
+  '
+base_url: https://telegraph-data.margyn.workers.dev
+endpoints:
+- path: /company
+  method: GET
+  description: 'Look up one legal company identity by exact registered name, LEI or registry number and jurisdiction.
+    company is the canonical input. jurisdiction accepts ISO country/subdivision codes and common country/state
+    names. A country request includes its subdivisions. Never treats a fuzzy candidate as the queried entity.
+
+    '
+input_schema:
+  properties:
+    company:
+      maxLength: 256
+      type: string
+    jurisdiction:
+      maxLength: 256
+      type: string
+  required:
+  - company
+  - jurisdiction
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- CORPORATE_REGISTRY_LOOKUP_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

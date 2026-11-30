@@ -1,0 +1,188 @@
+{
+ "worker": "telegraph-text",
+ "entrypoint": "chat-entry.mjs",
+ "compatibility_date": "2025-06-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [
+  {
+   "name": "CHAT_DB",
+   "type": "d1"
+  },
+  {
+   "name": "EMBEDDING_AI",
+   "type": "ai"
+  },
+  {
+   "name": "MINIMAX_API_KEY",
+   "type": "secret_text"
+  }
+ ],
+ "modules": [
+  {
+   "name": "article_corpus.mjs",
+   "bytes": 14104,
+   "sha256": "25b5ace7385877deaaa036ebb1ad5ffbe4b045433766376b7af0338da8c9f490"
+  },
+  {
+   "name": "article_search.mjs",
+   "bytes": 4604,
+   "sha256": "263ee71ed70fe6e50a1b77d139964b3eeada83300a10f2464538e022f438561c"
+  },
+  {
+   "name": "bge-limits.mjs",
+   "bytes": 3823,
+   "sha256": "d2e6d141bf566865676a469a3035b7706ad630bd3466e2a127843b8b109cc75c"
+  },
+  {
+   "name": "bge-vocab.mjs",
+   "bytes": 280960,
+   "sha256": "0072853ec521c3fb0205265234260bcf76b87ec89af915f6795824e82efe35ad"
+  },
+  {
+   "name": "bge.mjs",
+   "bytes": 4212,
+   "sha256": "52d6357d51ff1dd7f46b3342cd900b8a93240506dbdce57daa311c0ee9b2332d"
+  },
+  {
+   "name": "calibrated-input.mjs",
+   "bytes": 2066,
+   "sha256": "67932a2bc75bb16633290bee6cd551e0a599eb44a167015dd8f5f68682c941e8"
+  },
+  {
+   "name": "calibration.mjs",
+   "bytes": 3509,
+   "sha256": "61b548b2b19bcf5d0152219206330503d9c26c64bb10dd34b6f264f1f8d728f9"
+  },
+  {
+   "name": "chat-entry.mjs",
+   "bytes": 199,
+   "sha256": "3263d208e0d67fabcf5b711a740d8536114636e48c087a74cba3e45b8074a09a"
+  },
+  {
+   "name": "chat-router.mjs",
+   "bytes": 368,
+   "sha256": "c3c53ed2c74794bcc3980710852d7a8052421b2b10eef0200a978868c69a88f1"
+  },
+  {
+   "name": "chat.mjs",
+   "bytes": 6808,
+   "sha256": "533522d44e5c783d29b77841d5267346960f95af864c04b29a408903367b99a5"
+  },
+  {
+   "name": "country_qa.mjs",
+   "bytes": 7470,
+   "sha256": "1eae40252f2fca261d9cccf3c56a54eb772d252d875dd0831ec164628849c638"
+  },
+  {
+   "name": "definition_qa.mjs",
+   "bytes": 10540,
+   "sha256": "79d6b3865f081b76e6fafd8ed5f124cb1c008650cd37fe1256396e7806cde6f4"
+  },
+  {
+   "name": "element-data.mjs",
+   "bytes": 143209,
+   "sha256": "2564a3405397b6f52db76a569dc22b97ac513802693ac51fe8581a9906e76c87"
+  },
+  {
+   "name": "element_qa.mjs",
+   "bytes": 3318,
+   "sha256": "7f68f915964c54dfea546b9249459cfaf7283379f33f57a6fd9bc64c5b15d42d"
+  },
+  {
+   "name": "embedding.mjs",
+   "bytes": 8555,
+   "sha256": "898137fad363dab703169cb89c5676554cd8363172f66273d89958b051c92a3b"
+  },
+  {
+   "name": "exact-count.mjs",
+   "bytes": 2570,
+   "sha256": "ca1583847246a16cc5c52360e8c2608f1cfe05d86cd8f1f736b0d52c6841ba06"
+  },
+  {
+   "name": "faq-data.mjs",
+   "bytes": 331169,
+   "sha256": "74902d263e3cee4680720e6ad23a2ae7a88039eb49ff5e19a5067de73d2b4128"
+  },
+  {
+   "name": "faq_qa.mjs",
+   "bytes": 12592,
+   "sha256": "8758f03f6b1b3018700b33ec745f2b1414a8cfc1882bec052d606c40a00bdf8d"
+  },
+  {
+   "name": "fomc_qa.mjs",
+   "bytes": 10618,
+   "sha256": "4d7c8f77c810313dcc6037123a4751375d721f2de46192bf102cff50e4a4384f"
+  },
+  {
+   "name": "go-faq-data.mjs",
+   "bytes": 16152,
+   "sha256": "8247223ca48a5c897b331ef7cab2cae9dd4b142c972cea5f9bb553ad68bfffe9"
+  },
+  {
+   "name": "keywords.mjs",
+   "bytes": 727914,
+   "sha256": "a1c401908eff6ca1306ea77c155f796e92fa2458be1188ce140c35a235a6faa4"
+  },
+  {
+   "name": "lexical.mjs",
+   "bytes": 1627,
+   "sha256": "3498d65f5e69981d4374ac694b75f647e92d123a7a31eddafcccc06d21db40e0"
+  },
+  {
+   "name": "noaa-faq-data.mjs",
+   "bytes": 10238,
+   "sha256": "5e9a4b773c863557c8ad32bc9a5d74ba7c52151c16480e201d57ad292d5a3deb"
+  },
+  {
+   "name": "plagiarism.mjs",
+   "bytes": 79034,
+   "sha256": "03c734d4248b713af612988917d965be569f460453e1e4869115b4133951bde3"
+  },
+  {
+   "name": "presentation.mjs",
+   "bytes": 588,
+   "sha256": "6c646cd28779a440e78bd4dc18f1186bfae1cfdee96cd0204251b4935d01ac5c"
+  },
+  {
+   "name": "public_corpus.mjs",
+   "bytes": 2871478,
+   "sha256": "3577a31209acb056c3d9d3febbd51af90f12b0a128d659e4b78a70f7bb4e0b92"
+  },
+  {
+   "name": "public_search.mjs",
+   "bytes": 15831,
+   "sha256": "bf81553512ab5b6fc35f1504a4798a86936a0cd94fe420cbbab7918c05b89c76"
+  },
+  {
+   "name": "publisher.mjs",
+   "bytes": 3051,
+   "sha256": "ed4a54fa611047d70dcb272518c9e464bf7130033598b1f42220123a97fc2b22"
+  },
+  {
+   "name": "similarity-calibrated.mjs",
+   "bytes": 10874,
+   "sha256": "20f66628ddd52c54030d003c2a318925761171f70948d74ad50022e8ad94cda2"
+  },
+  {
+   "name": "similarity-input.mjs",
+   "bytes": 1657,
+   "sha256": "c334d37c995e433f2baa801eebfa63467cd1c54a59b2a24784610561d32f3092"
+  },
+  {
+   "name": "summarization.mjs",
+   "bytes": 31593,
+   "sha256": "e803c7dcbc66c5a98e6be582626c909ddb3c7631274472e6288843beb28ffdfa"
+  },
+  {
+   "name": "worker.mjs",
+   "bytes": 38651,
+   "sha256": "bfcae9567313fb5ac77d259b0dbf86ee5d719a154b5ca1037b0089d2b1296627"
+  },
+  {
+   "name": "worldbank-country-data.mjs",
+   "bytes": 138252,
+   "sha256": "8b5af3426f9e95553f8ddb3a7a502ad4109164681b3a385e56c266ce7e09f6be"
+  }
+ ]
+}

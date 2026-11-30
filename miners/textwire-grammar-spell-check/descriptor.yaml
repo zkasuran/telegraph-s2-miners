@@ -1,0 +1,69 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/24e97af19d6529a13a1f463e2d2259a2c31f0eed/s2/textwire-grammar-spell-check.yaml
+version: '1'
+kind: miner
+id: 1900999016
+slug: textwire-grammar-spell-check
+protocol: generic
+name: TextWire Grammar and Spell Check
+description: 'Grammar and spelling check for a text, produced by a language model at request time. Send the text
+  and the miner returns the fully corrected version followed by one line per fix naming the original wording and
+  its correction. The answer is produced with MiniMax under a commercial plan held by the operator, so this miner
+  is not keyless. Serves the GRAMMAR_SPELL_CHECK intent.
+
+  '
+base_url: https://telegraph-text.margyn.workers.dev
+endpoints:
+- path: /grammar
+  method: GET
+  description: 'The grammar check for one passage, the text as ?text= (or the whole question as ?question=).
+
+    '
+input_schema:
+  properties:
+    question:
+      description: 'The full natural-language question, verbatim. The miner reads the input from it, so passing
+        the whole question works as well as passing the fields on their own.
+
+        '
+      type: string
+    text:
+      description: The text to check for grammar and spelling errors.
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: Timestamp the answer was produced.
+      type: string
+    confidence:
+      description: 0.9 to 0.96 for a direct answer, lower when the answer is degraded.
+      type: number
+    corrected_text:
+      description: The corrected text on its own.
+      type: string
+    has_error:
+      description: True when at least one error was corrected.
+      type: boolean
+    summary:
+      description: The corrected text followed by the list of fixes.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- GRAMMAR_SPELL_CHECK_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: text is capped at 8000 characters. A single passage, not a batch.
+  param: text
+  property: length
+  value_num: 8000
+  operator: lte
+docs:
+  documentation: https://telegraph-text.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

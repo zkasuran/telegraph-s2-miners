@@ -1,0 +1,1118 @@
+{
+  "built_at": "2026-11-09T01:39:25.266528+00:00",
+  "license": "LicenseRef-Retrosheet-Permissive-Notice AND CC-BY-SA-4.0",
+  "retrosheet_notice": "The information used here was obtained free of charge from and is copyrighted by Retrosheet. Interested parties may contact Retrosheet at \"www.retrosheet.org\".",
+  "attribution": "English Wikipedia contributors, CC BY-SA 4.0; Retrosheet, permissive use with notice. Series wins computed from logs and compared to championship infoboxes; historical aliases selected; no endorsement.",
+  "records": [
+    {
+      "year": 2000,
+      "title": "2000 World Series",
+      "winner": "New York Yankees",
+      "runner_up": "New York Mets",
+      "series_wins": {
+        "New York Yankees": 4,
+        "New York Mets": 1
+      },
+      "games_played": 5,
+      "resolved_at": "2000-10-26",
+      "date_agrees": true,
+      "aliases": {
+        "New York Yankees": [
+          "New York Yankees",
+          "Yankees"
+        ],
+        "New York Mets": [
+          "New York Mets",
+          "Mets"
+        ]
+      },
+      "sources": [
+        "https://www.retrosheet.org/gamelogs/glws.zip",
+        "https://en.wikipedia.org/w/index.php?oldid=1383104160",
+        "https://www.retrosheet.org/teams.zip"
+      ],
+      "source_revision": 1383104160,
+      "checked_at": "2026-11-09T01:36:25.319274+00:00",
+      "evidence_fields": {
+        "champion": "[[2000 New York Yankees season|New York Yankees]] (4)",
+        "runnerup": "[[2000 New York Mets season|New York Mets]] (1)",
+        "date": "October 21–26"
+      },
+      "retrosheet_line_numbers": [
+        560,
+        561,
+        562,
+        563,
+        564
+      ]
+    },
+    {
+      "year": 2001,
+      "title": "2001 World Series",
+      "winner": "Arizona Diamondbacks",
+      "runner_up": "New York Yankees",
+      "series_wins": {
+        "Arizona Diamondbacks": 4,
+        "New York Yankees": 3
+      },
+      "games_played": 7,
+      "resolved_at": "2001-11-04",
+      "date_agrees": true,
+      "aliases": {
+        "Arizona Diamondbacks": [
+          "Arizona Diamondbacks",
+          "Diamondbacks"
+        ],
+        "New York Yankees": [
+          "New York Yankees",
+          "Yankees"
+        ]
+      },
+      "sources": [
+        "https://www.retrosheet.org/gamelogs/glws.zip",
+        "https://en.wikipedia.org/w/index.php?oldid=1383833323",
+        "https://www.retrosheet.org/teams.zip"
+      ],
+      "source_revision": 1383833323,
+      "checked_at": "2026-11-09T01:36:26.552196+00:00",
+      "evidence_fields": {
+        "champion": "[[2001 Arizona Diamondbacks season|Arizona Diamondbacks]] (4)",
+        "runnerup": "[[2001 New York Yankees season|New York Yankees]] (3)",
+        "date": "October 27 – November 4"
+      },
+      "retrosheet_line_numbers": [
+        565,
+        566,
+        567,
+        568,
+        569,
+        570,
+        571
+      ]
+    },
+    {
+      "year": 2002,
+      "title": "2002 World Series",
+      "winner": "Anaheim Angels",
+      "runner_up": "San Francisco Giants",
+      "series_wins": {
+        "Anaheim Angels": 4,
+        "San Francisco Giants": 3
+      },
+      "games_played": 7,
+      "resolved_at": "2002-10-27",
+      "date_agrees": true,
+      "aliases": {
+        "Anaheim Angels": [
+          "Anaheim Angels",
+          "Angels"
+        ],
+        "San Francisco Giants": [
+          "San Francisco Giants",
+          "Giants"
+        ]
+      },
+      "sources": [
+        "https://www.retrosheet.org/gamelogs/glws.zip",
+        "https://en.wikipedia.org/w/index.php?oldid=1384210276",
+        "https://www.retrosheet.org/teams.zip"
+      ],
+      "source_revision": 1384210276,
+      "checked_at": "2026-11-09T01:36:27.746443+00:00",
+      "evidence_fields": {
+        "champion": "[[2002 Anaheim Angels season|Anaheim Angels]] (4)",
+        "runnerup": "[[2002 San Francisco Giants season|San Francisco Giants]] (3)",
+        "date": "October 19–27"
+      },
+      "retrosheet_line_numbers": [
+        572,
+        573,
+        574,
+        575,
+        576,
+        577,
+        578
+      ]
+    },
+    {
+      "year": 2003,
+      "title": "2003 World Series",
+      "winner": "Florida Marlins",
+      "runner_up": "New York Yankees",
+      "series_wins": {
+        "Florida Marlins": 4,
+        "New York Yankees": 2
+      },
+      "games_played": 6,
+      "resolved_at": "2003-10-25",
+      "date_agrees": true,
+      "aliases": {
+        "Florida Marlins": [
+          "Florida Marlins",
+          "Marlins"
+        ],
+        "New York Yankees": [
+          "New York Yankees",
+          "Yankees"
+        ]
+      },
+      "sources": [
+        "https://www.retrosheet.org/gamelogs/glws.zip",
+        "https://en.wikipedia.org/w/index.php?oldid=1381676888",
+        "https://www.retrosheet.org/teams.zip"
+      ],
+      "source_revision": 1381676888,
+      "checked_at": "2026-11-09T01:36:28.978865+00:00",
+      "evidence_fields": {
+        "champion": "[[2003 Florida Marlins season|Florida Marlins]] (4)",
+        "runnerup": "[[2003 New York Yankees season|New York Yankees]] (2)",
+        "date": "October 18–25"
+      },
+      "retrosheet_line_numbers": [
+        579,
+        580,
+        581,
+        582,
+        583,
+        584
+      ]
+    },
+    {
+      "year": 2004,
+      "title": "2004 World Series",
+      "winner": "Boston Red Sox",
+      "runner_up": "St. Louis Cardinals",
+      "series_wins": {
+        "Boston Red Sox": 4,
+        "St. Louis Cardinals": 0
+      },
+      "games_played": 4,
+      "resolved_at": "2004-10-27",
+      "date_agrees": true,
+      "aliases": {
+        "Boston Red Sox": [
+          "Boston Red Sox",
+          "Red Sox"
+        ],
+        "St. Louis Cardinals": [
+          "St. Louis Cardinals",
+          "Cardinals"
+        ]
+      },
+      "sources": [
+        "https://www.retrosheet.org/gamelogs/glws.zip",
+        "https://en.wikipedia.org/w/index.php?oldid=1382516414",
+        "https://www.retrosheet.org/teams.zip"
+      ],
+      "source_revision": 1382516414,
+      "checked_at": "2026-11-09T01:36:30.224385+00:00",
+      "evidence_fields": {
+        "champion": "[[2004 Boston Red Sox season|Boston Red Sox]] (4)",
+        "runnerup": "[[2004 St. Louis Cardinals season|St. Louis Cardinals]] (0)",
+        "date": "October 23–27"
+      },
+      "retrosheet_line_numbers": [
+        585,
+        586,
+        587,
+        588
+      ]
+    },
+    {
+      "year": 2005,
+      "title": "2005 World Series",
+      "winner": "Chicago White Sox",
+      "runner_up": "Houston Astros",
+      "series_wins": {
+        "Chicago White Sox": 4,
+        "Houston Astros": 0
+      },
+      "games_played": 4,
+      "resolved_at": "2005-10-26",
+      "date_agrees": true,
+      "aliases": {
+        "Chicago White Sox": [
+          "Chicago White Sox",
+          "White Sox"
+        ],
+        "Houston Astros": [
+          "Houston Astros",
+          "Astros"
+        ]
+      },
+      "sources": [
+        "https://www.retrosheet.org/gamelogs/glws.zip",
+        "https://en.wikipedia.org/w/index.php?oldid=1382440950",
+        "https://www.retrosheet.org/teams.zip"
+      ],
+      "source_revision": 1382440950,
+      "checked_at": "2026-11-09T01:36:31.462185+00:00",
+      "evidence_fields": {
+        "champion": "[[2005 Chicago White Sox season|Chicago White Sox]] (4)",
+        "runnerup": "[[2005 Houston Astros season|Houston Astros]] (0)",
+        "date": "October 22–26"
+      },
+      "retrosheet_line_numbers": [
+        589,
+        590,
+        591,
+        592
+      ]
+    },
+    {
+      "year": 2006,
+      "title": "2006 World Series",
+      "winner": "St. Louis Cardinals",
+      "runner_up": "Detroit Tigers",
+      "series_wins": {
+        "St. Louis Cardinals": 4,
+        "Detroit Tigers": 1
+      },
+      "games_played": 5,
+      "resolved_at": "2006-10-27",
+      "date_agrees": true,
+      "aliases": {
+        "Detroit Tigers": [
+          "Detroit Tigers",
+          "Tigers"
+        ],
+        "St. Louis Cardinals": [
+          "St. Louis Cardinals",
+          "Cardinals"
+        ]
+      },
+      "sources": [
+        "https://www.retrosheet.org/gamelogs/glws.zip",
+        "https://en.wikipedia.org/w/index.php?oldid=1381677298",
+        "https://www.retrosheet.org/teams.zip"
+      ],
+      "source_revision": 1381677298,
+      "checked_at": "2026-11-09T01:36:32.688478+00:00",
+      "evidence_fields": {
+        "champion": "[[2006 St. Louis Cardinals season|St. Louis Cardinals]] (4)",
+        "runnerup": "[[2006 Detroit Tigers season|Detroit Tigers]] (1)",
+        "date": "October 21–27"
+      },
+      "retrosheet_line_numbers": [
+        593,
+        594,
+        595,
+        596,
+        597
+      ]
+    },
+    {
+      "year": 2007,
+      "title": "2007 World Series",
+      "winner": "Boston Red Sox",
+      "runner_up": "Colorado Rockies",
+      "series_wins": {
+        "Boston Red Sox": 4,
+        "Colorado Rockies": 0
+      },
+      "games_played": 4,
+      "resolved_at": "2007-10-28",
+      "date_agrees": true,
+      "aliases": {
+        "Boston Red Sox": [
+          "Boston Red Sox",
+          "Red Sox"
+        ],
+        "Colorado Rockies": [
+          "Colorado Rockies",
+          "Rockies"
+        ]
+      },
+      "sources": [
+        "https://www.retrosheet.org/gamelogs/glws.zip",
+        "https://en.wikipedia.org/w/index.php?oldid=1382334146",
+        "https://www.retrosheet.org/teams.zip"
+      ],
+      "source_revision": 1382334146,
+      "checked_at": "2026-11-09T01:36:33.946197+00:00",
+      "evidence_fields": {
+        "champion": "[[2007 Boston Red Sox season|Boston Red Sox]] (4)",
+        "runnerup": "[[2007 Colorado Rockies season|Colorado Rockies]]  (0)",
+        "date": "October 24–28"
+      },
+      "retrosheet_line_numbers": [
+        598,
+        599,
+        600,
+        601
+      ]
+    },
+    {
+      "year": 2008,
+      "title": "2008 World Series",
+      "winner": "Philadelphia Phillies",
+      "runner_up": "Tampa Bay Rays",
+      "series_wins": {
+        "Philadelphia Phillies": 4,
+        "Tampa Bay Rays": 1
+      },
+      "games_played": 5,
+      "resolved_at": "2008-10-29",
+      "date_agrees": true,
+      "aliases": {
+        "Philadelphia Phillies": [
+          "Philadelphia Phillies",
+          "Phillies"
+        ],
+        "Tampa Bay Rays": [
+          "Tampa Bay Rays",
+          "Rays"
+        ]
+      },
+      "sources": [
+        "https://www.retrosheet.org/gamelogs/glws.zip",
+        "https://en.wikipedia.org/w/index.php?oldid=1382684220",
+        "https://www.retrosheet.org/teams.zip"
+      ],
+      "source_revision": 1382684220,
+      "checked_at": "2026-11-09T01:36:35.178022+00:00",
+      "evidence_fields": {
+        "champion": "[[2008 Philadelphia Phillies season|Philadelphia Phillies]] (4)",
+        "runnerup": "[[2008 Tampa Bay Rays season|Tampa Bay Rays]] (1)",
+        "date": "October 22–29"
+      },
+      "retrosheet_line_numbers": [
+        602,
+        603,
+        604,
+        605,
+        606
+      ]
+    },
+    {
+      "year": 2009,
+      "title": "2009 World Series",
+      "winner": "New York Yankees",
+      "runner_up": "Philadelphia Phillies",
+      "series_wins": {
+        "New York Yankees": 4,
+        "Philadelphia Phillies": 2
+      },
+      "games_played": 6,
+      "resolved_at": "2009-11-04",
+      "date_agrees": true,
+      "aliases": {
+        "New York Yankees": [
+          "New York Yankees",
+          "Yankees"
+        ],
+        "Philadelphia Phillies": [
+          "Philadelphia Phillies",
+          "Phillies"
+        ]
+      },
+      "sources": [
+        "https://www.retrosheet.org/gamelogs/glws.zip",
+        "https://en.wikipedia.org/w/index.php?oldid=1382517314",
+        "https://www.retrosheet.org/teams.zip"
+      ],
+      "source_revision": 1382517314,
+      "checked_at": "2026-11-09T01:36:36.428156+00:00",
+      "evidence_fields": {
+        "champion": "[[2009 New York Yankees season|New York Yankees]]&nbsp;(4)",
+        "runnerup": "[[2009 Philadelphia Phillies season|Philadelphia Phillies]]&nbsp;(2)",
+        "date": "October 28–November 4"
+      },
+      "retrosheet_line_numbers": [
+        607,
+        608,
+        609,
+        610,
+        611,
+        612
+      ]
+    },
+    {
+      "year": 2010,
+      "title": "2010 World Series",
+      "winner": "San Francisco Giants",
+      "runner_up": "Texas Rangers",
+      "series_wins": {
+        "San Francisco Giants": 4,
+        "Texas Rangers": 1
+      },
+      "games_played": 5,
+      "resolved_at": "2010-11-01",
+      "date_agrees": true,
+      "aliases": {
+        "San Francisco Giants": [
+          "San Francisco Giants",
+          "Giants"
+        ],
+        "Texas Rangers": [
+          "Texas Rangers",
+          "Rangers"
+        ]
+      },
+      "sources": [
+        "https://www.retrosheet.org/gamelogs/glws.zip",
+        "https://en.wikipedia.org/w/index.php?oldid=1380505257",
+        "https://www.retrosheet.org/teams.zip"
+      ],
+      "source_revision": 1380505257,
+      "checked_at": "2026-11-09T01:36:37.660195+00:00",
+      "evidence_fields": {
+        "champion": "[[2010 San Francisco Giants season|San Francisco Giants]] (4)",
+        "runnerup": "[[2010 Texas Rangers season|Texas Rangers]] (1)",
+        "date": "October 27 – November 1"
+      },
+      "retrosheet_line_numbers": [
+        613,
+        614,
+        615,
+        616,
+        617
+      ]
+    },
+    {
+      "year": 2011,
+      "title": "2011 World Series",
+      "winner": "St. Louis Cardinals",
+      "runner_up": "Texas Rangers",
+      "series_wins": {
+        "St. Louis Cardinals": 4,
+        "Texas Rangers": 3
+      },
+      "games_played": 7,
+      "resolved_at": "2011-10-28",
+      "date_agrees": true,
+      "aliases": {
+        "St. Louis Cardinals": [
+          "St. Louis Cardinals",
+          "Cardinals"
+        ],
+        "Texas Rangers": [
+          "Texas Rangers",
+          "Rangers"
+        ]
+      },
+      "sources": [
+        "https://www.retrosheet.org/gamelogs/glws.zip",
+        "https://en.wikipedia.org/w/index.php?oldid=1381053399",
+        "https://www.retrosheet.org/teams.zip"
+      ],
+      "source_revision": 1381053399,
+      "checked_at": "2026-11-09T01:36:38.895657+00:00",
+      "evidence_fields": {
+        "champion": "[[2011 St. Louis Cardinals season|St. Louis Cardinals]] (4)",
+        "runnerup": "[[2011 Texas Rangers season|Texas Rangers]] (3)",
+        "date": "October 19–28"
+      },
+      "retrosheet_line_numbers": [
+        618,
+        619,
+        620,
+        621,
+        622,
+        623,
+        624
+      ]
+    },
+    {
+      "year": 2012,
+      "title": "2012 World Series",
+      "winner": "San Francisco Giants",
+      "runner_up": "Detroit Tigers",
+      "series_wins": {
+        "San Francisco Giants": 4,
+        "Detroit Tigers": 0
+      },
+      "games_played": 4,
+      "resolved_at": "2012-10-28",
+      "date_agrees": true,
+      "aliases": {
+        "Detroit Tigers": [
+          "Detroit Tigers",
+          "Tigers"
+        ],
+        "San Francisco Giants": [
+          "San Francisco Giants",
+          "Giants"
+        ]
+      },
+      "sources": [
+        "https://www.retrosheet.org/gamelogs/glws.zip",
+        "https://en.wikipedia.org/w/index.php?oldid=1382340082",
+        "https://www.retrosheet.org/teams.zip"
+      ],
+      "source_revision": 1382340082,
+      "checked_at": "2026-11-09T01:36:40.112186+00:00",
+      "evidence_fields": {
+        "champion": "[[2012 San Francisco Giants season|San Francisco Giants]] (4)",
+        "runnerup": "[[2012 Detroit Tigers season|Detroit Tigers]] (0)",
+        "date": "October 24–28"
+      },
+      "retrosheet_line_numbers": [
+        625,
+        626,
+        627,
+        628
+      ]
+    },
+    {
+      "year": 2013,
+      "title": "2013 World Series",
+      "winner": "Boston Red Sox",
+      "runner_up": "St. Louis Cardinals",
+      "series_wins": {
+        "Boston Red Sox": 4,
+        "St. Louis Cardinals": 2
+      },
+      "games_played": 6,
+      "resolved_at": "2013-10-30",
+      "date_agrees": true,
+      "aliases": {
+        "Boston Red Sox": [
+          "Boston Red Sox",
+          "Red Sox"
+        ],
+        "St. Louis Cardinals": [
+          "St. Louis Cardinals",
+          "Cardinals"
+        ]
+      },
+      "sources": [
+        "https://www.retrosheet.org/gamelogs/glws.zip",
+        "https://en.wikipedia.org/w/index.php?oldid=1378083227",
+        "https://www.retrosheet.org/teams.zip"
+      ],
+      "source_revision": 1378083227,
+      "checked_at": "2026-11-09T01:36:41.346315+00:00",
+      "evidence_fields": {
+        "champion": "[[2013 Boston Red Sox season|Boston Red Sox]] (4)",
+        "runnerup": "[[2013 St. Louis Cardinals season|St. Louis Cardinals]] (2)",
+        "date": "October 23–30"
+      },
+      "retrosheet_line_numbers": [
+        629,
+        630,
+        631,
+        632,
+        633,
+        634
+      ]
+    },
+    {
+      "year": 2014,
+      "title": "2014 World Series",
+      "winner": "San Francisco Giants",
+      "runner_up": "Kansas City Royals",
+      "series_wins": {
+        "San Francisco Giants": 4,
+        "Kansas City Royals": 3
+      },
+      "games_played": 7,
+      "resolved_at": "2014-10-29",
+      "date_agrees": true,
+      "aliases": {
+        "Kansas City Royals": [
+          "Kansas City Royals",
+          "Royals"
+        ],
+        "San Francisco Giants": [
+          "San Francisco Giants",
+          "Giants"
+        ]
+      },
+      "sources": [
+        "https://www.retrosheet.org/gamelogs/glws.zip",
+        "https://en.wikipedia.org/w/index.php?oldid=1370964430",
+        "https://www.retrosheet.org/teams.zip"
+      ],
+      "source_revision": 1370964430,
+      "checked_at": "2026-11-09T01:36:42.557463+00:00",
+      "evidence_fields": {
+        "champion": "[[2014 San Francisco Giants season|San Francisco Giants]] (4)",
+        "runnerup": "[[2014 Kansas City Royals season|Kansas City Royals]] (3)",
+        "date": "October 21–29<ref name=MLBschedule>{{cite web|url=http://m.mlb.com/news/article/93224878/mlb-postseason-schedule-set-fall-classic-opens-oct-21|archive-url=https://web.archive.org/web/20140912165520/http://m.mlb.com/news/article/93224878/mlb-postseason-schedule-set-fall-classic-opens-oct-21|url-status=dead|archive-date=September 12, 2014|title=MLB Schedule|publisher=Major League Baseball|access-date=September 12, 2014}}</ref>"
+      },
+      "retrosheet_line_numbers": [
+        635,
+        636,
+        637,
+        638,
+        639,
+        640,
+        641
+      ]
+    },
+    {
+      "year": 2015,
+      "title": "2015 World Series",
+      "winner": "Kansas City Royals",
+      "runner_up": "New York Mets",
+      "series_wins": {
+        "Kansas City Royals": 4,
+        "New York Mets": 1
+      },
+      "games_played": 5,
+      "resolved_at": "2015-11-01",
+      "date_agrees": true,
+      "aliases": {
+        "Kansas City Royals": [
+          "Kansas City Royals",
+          "Royals"
+        ],
+        "New York Mets": [
+          "New York Mets",
+          "Mets"
+        ]
+      },
+      "sources": [
+        "https://www.retrosheet.org/gamelogs/glws.zip",
+        "https://en.wikipedia.org/w/index.php?oldid=1380512254",
+        "https://www.retrosheet.org/teams.zip"
+      ],
+      "source_revision": 1380512254,
+      "checked_at": "2026-11-09T01:36:43.793622+00:00",
+      "evidence_fields": {
+        "champion": "[[2015 Kansas City Royals season|Kansas City Royals]] (4)",
+        "runnerup": "[[2015 New York Mets season|New York Mets]] (1)",
+        "date": "October 27 – November 1"
+      },
+      "retrosheet_line_numbers": [
+        642,
+        643,
+        644,
+        645,
+        646
+      ]
+    },
+    {
+      "year": 2016,
+      "title": "2016 World Series",
+      "winner": "Chicago Cubs",
+      "runner_up": "Cleveland Indians",
+      "series_wins": {
+        "Chicago Cubs": 4,
+        "Cleveland Indians": 3
+      },
+      "games_played": 7,
+      "resolved_at": "2016-11-02",
+      "date_agrees": true,
+      "aliases": {
+        "Chicago Cubs": [
+          "Chicago Cubs",
+          "Cubs"
+        ],
+        "Cleveland Indians": [
+          "Cleveland Indians",
+          "Indians"
+        ]
+      },
+      "sources": [
+        "https://www.retrosheet.org/gamelogs/glws.zip",
+        "https://en.wikipedia.org/w/index.php?oldid=1383460157",
+        "https://www.retrosheet.org/teams.zip"
+      ],
+      "source_revision": 1383460157,
+      "checked_at": "2026-11-09T01:36:45.016204+00:00",
+      "evidence_fields": {
+        "champion": "[[2016 Chicago Cubs season|Chicago Cubs]] (4)",
+        "runnerup": "[[2016 Cleveland Indians season|Cleveland Indians]] (3)",
+        "date": "October 25 – November 2 <!-- NOT Nov 3. Please see talk page -->"
+      },
+      "retrosheet_line_numbers": [
+        647,
+        648,
+        649,
+        650,
+        651,
+        652,
+        653
+      ]
+    },
+    {
+      "year": 2017,
+      "title": "2017 World Series",
+      "winner": "Houston Astros",
+      "runner_up": "Los Angeles Dodgers",
+      "series_wins": {
+        "Houston Astros": 4,
+        "Los Angeles Dodgers": 3
+      },
+      "games_played": 7,
+      "resolved_at": "2017-11-01",
+      "date_agrees": true,
+      "aliases": {
+        "Houston Astros": [
+          "Houston Astros",
+          "Astros"
+        ],
+        "Los Angeles Dodgers": [
+          "Los Angeles Dodgers",
+          "Dodgers"
+        ]
+      },
+      "sources": [
+        "https://www.retrosheet.org/gamelogs/glws.zip",
+        "https://en.wikipedia.org/w/index.php?oldid=1384383969",
+        "https://www.retrosheet.org/teams.zip"
+      ],
+      "source_revision": 1384383969,
+      "checked_at": "2026-11-09T01:36:46.259625+00:00",
+      "evidence_fields": {
+        "champion": "[[2017 Houston Astros season|Houston Astros]] (4)",
+        "runnerup": "[[2017 Los Angeles Dodgers season|Los Angeles Dodgers]] (3)",
+        "date": "October 24 – November 1"
+      },
+      "retrosheet_line_numbers": [
+        654,
+        655,
+        656,
+        657,
+        658,
+        659,
+        660
+      ]
+    },
+    {
+      "year": 2018,
+      "title": "2018 World Series",
+      "winner": "Boston Red Sox",
+      "runner_up": "Los Angeles Dodgers",
+      "series_wins": {
+        "Boston Red Sox": 4,
+        "Los Angeles Dodgers": 1
+      },
+      "games_played": 5,
+      "resolved_at": "2018-10-28",
+      "date_agrees": true,
+      "aliases": {
+        "Boston Red Sox": [
+          "Boston Red Sox",
+          "Red Sox"
+        ],
+        "Los Angeles Dodgers": [
+          "Los Angeles Dodgers",
+          "Dodgers"
+        ]
+      },
+      "sources": [
+        "https://www.retrosheet.org/gamelogs/glws.zip",
+        "https://en.wikipedia.org/w/index.php?oldid=1382548653",
+        "https://www.retrosheet.org/teams.zip"
+      ],
+      "source_revision": 1382548653,
+      "checked_at": "2026-11-09T01:36:47.485269+00:00",
+      "evidence_fields": {
+        "champion": "[[2018 Boston Red Sox season|Boston Red Sox]] (4)",
+        "runnerup": "[[2018 Los Angeles Dodgers season|Los Angeles Dodgers]] (1)",
+        "date": "October 23–28"
+      },
+      "retrosheet_line_numbers": [
+        661,
+        662,
+        663,
+        664,
+        665
+      ]
+    },
+    {
+      "year": 2019,
+      "title": "2019 World Series",
+      "winner": "Washington Nationals",
+      "runner_up": "Houston Astros",
+      "series_wins": {
+        "Washington Nationals": 4,
+        "Houston Astros": 3
+      },
+      "games_played": 7,
+      "resolved_at": "2019-10-30",
+      "date_agrees": true,
+      "aliases": {
+        "Houston Astros": [
+          "Houston Astros",
+          "Astros"
+        ],
+        "Washington Nationals": [
+          "Washington Nationals",
+          "Nationals"
+        ]
+      },
+      "sources": [
+        "https://www.retrosheet.org/gamelogs/glws.zip",
+        "https://en.wikipedia.org/w/index.php?oldid=1379265431",
+        "https://www.retrosheet.org/teams.zip"
+      ],
+      "source_revision": 1379265431,
+      "checked_at": "2026-11-09T01:36:48.732864+00:00",
+      "evidence_fields": {
+        "champion": "[[2019 Washington Nationals season|Washington Nationals]] (4)",
+        "runnerup": "[[2019 Houston Astros season|Houston Astros]] (3)",
+        "date": "October 22–30"
+      },
+      "retrosheet_line_numbers": [
+        666,
+        667,
+        668,
+        669,
+        670,
+        671,
+        672
+      ]
+    },
+    {
+      "year": 2020,
+      "title": "2020 World Series",
+      "winner": "Los Angeles Dodgers",
+      "runner_up": "Tampa Bay Rays",
+      "series_wins": {
+        "Los Angeles Dodgers": 4,
+        "Tampa Bay Rays": 2
+      },
+      "games_played": 6,
+      "resolved_at": "2020-10-27",
+      "date_agrees": true,
+      "aliases": {
+        "Los Angeles Dodgers": [
+          "Los Angeles Dodgers",
+          "Dodgers"
+        ],
+        "Tampa Bay Rays": [
+          "Tampa Bay Rays",
+          "Rays"
+        ]
+      },
+      "sources": [
+        "https://www.retrosheet.org/gamelogs/glws.zip",
+        "https://en.wikipedia.org/w/index.php?oldid=1384531380",
+        "https://www.retrosheet.org/teams.zip"
+      ],
+      "source_revision": 1384531380,
+      "checked_at": "2026-11-09T01:36:49.967841+00:00",
+      "evidence_fields": {
+        "champion": "[[2020 Los Angeles Dodgers season|Los Angeles Dodgers]] (4)",
+        "runnerup": "[[2020 Tampa Bay Rays season|Tampa Bay Rays]] (2)",
+        "date": "October 20–27"
+      },
+      "retrosheet_line_numbers": [
+        673,
+        674,
+        675,
+        676,
+        677,
+        678
+      ]
+    },
+    {
+      "year": 2021,
+      "title": "2021 World Series",
+      "winner": "Atlanta Braves",
+      "runner_up": "Houston Astros",
+      "series_wins": {
+        "Atlanta Braves": 4,
+        "Houston Astros": 2
+      },
+      "games_played": 6,
+      "resolved_at": "2021-11-02",
+      "date_agrees": true,
+      "aliases": {
+        "Atlanta Braves": [
+          "Atlanta Braves",
+          "Braves"
+        ],
+        "Houston Astros": [
+          "Houston Astros",
+          "Astros"
+        ]
+      },
+      "sources": [
+        "https://www.retrosheet.org/gamelogs/glws.zip",
+        "https://en.wikipedia.org/w/index.php?oldid=1383453692",
+        "https://www.retrosheet.org/teams.zip"
+      ],
+      "source_revision": 1383453692,
+      "checked_at": "2026-11-09T01:36:51.219443+00:00",
+      "evidence_fields": {
+        "champion": "[[2021 Atlanta Braves season|Atlanta Braves]] (4)",
+        "runnerup": "[[2021 Houston Astros season|Houston Astros]] (2)",
+        "date": "October 26 – November 2"
+      },
+      "retrosheet_line_numbers": [
+        679,
+        680,
+        681,
+        682,
+        683,
+        684
+      ]
+    },
+    {
+      "year": 2022,
+      "title": "2022 World Series",
+      "winner": "Houston Astros",
+      "runner_up": "Philadelphia Phillies",
+      "series_wins": {
+        "Houston Astros": 4,
+        "Philadelphia Phillies": 2
+      },
+      "games_played": 6,
+      "resolved_at": "2022-11-05",
+      "date_agrees": true,
+      "aliases": {
+        "Houston Astros": [
+          "Houston Astros",
+          "Astros"
+        ],
+        "Philadelphia Phillies": [
+          "Philadelphia Phillies",
+          "Phillies"
+        ]
+      },
+      "sources": [
+        "https://www.retrosheet.org/gamelogs/glws.zip",
+        "https://en.wikipedia.org/w/index.php?oldid=1383879854",
+        "https://www.retrosheet.org/teams.zip"
+      ],
+      "source_revision": 1383879854,
+      "checked_at": "2026-11-09T01:36:52.453285+00:00",
+      "evidence_fields": {
+        "champion": "[[2022 Houston Astros season|Houston Astros]] (4)",
+        "runnerup": "[[2022 Philadelphia Phillies season|Philadelphia Phillies]] (2)",
+        "date": "October 28 – November 5"
+      },
+      "retrosheet_line_numbers": [
+        685,
+        686,
+        687,
+        688,
+        689,
+        690
+      ]
+    },
+    {
+      "year": 2023,
+      "title": "2023 World Series",
+      "winner": "Texas Rangers",
+      "runner_up": "Arizona Diamondbacks",
+      "series_wins": {
+        "Texas Rangers": 4,
+        "Arizona Diamondbacks": 1
+      },
+      "games_played": 5,
+      "resolved_at": "2023-11-01",
+      "date_agrees": true,
+      "aliases": {
+        "Arizona Diamondbacks": [
+          "Arizona Diamondbacks",
+          "Diamondbacks"
+        ],
+        "Texas Rangers": [
+          "Texas Rangers",
+          "Rangers"
+        ]
+      },
+      "sources": [
+        "https://www.retrosheet.org/gamelogs/glws.zip",
+        "https://en.wikipedia.org/w/index.php?oldid=1384531413",
+        "https://www.retrosheet.org/teams.zip"
+      ],
+      "source_revision": 1384531413,
+      "checked_at": "2026-11-09T01:36:53.678774+00:00",
+      "evidence_fields": {
+        "champion": "[[2023 Texas Rangers season|Texas Rangers]] (4)",
+        "runnerup": "[[2023 Arizona Diamondbacks season|Arizona Diamondbacks]] (1)",
+        "date": "October 27 – November 1"
+      },
+      "retrosheet_line_numbers": [
+        691,
+        692,
+        693,
+        694,
+        695
+      ]
+    },
+    {
+      "year": 2024,
+      "title": "2024 World Series",
+      "winner": "Los Angeles Dodgers",
+      "runner_up": "New York Yankees",
+      "series_wins": {
+        "Los Angeles Dodgers": 4,
+        "New York Yankees": 1
+      },
+      "games_played": 5,
+      "resolved_at": "2024-10-30",
+      "date_agrees": true,
+      "aliases": {
+        "Los Angeles Dodgers": [
+          "Los Angeles Dodgers",
+          "Dodgers"
+        ],
+        "New York Yankees": [
+          "New York Yankees",
+          "Yankees"
+        ]
+      },
+      "sources": [
+        "https://www.retrosheet.org/gamelogs/glws.zip",
+        "https://en.wikipedia.org/w/index.php?oldid=1383758844",
+        "https://www.retrosheet.org/teams.zip"
+      ],
+      "source_revision": 1383758844,
+      "checked_at": "2026-11-09T01:36:54.990022+00:00",
+      "evidence_fields": {
+        "champion": "[[2024 Los Angeles Dodgers season|Los Angeles Dodgers]] (4)",
+        "runnerup": "[[2024 New York Yankees season|New York Yankees]] (1)",
+        "date": "October 25–30"
+      },
+      "retrosheet_line_numbers": [
+        696,
+        697,
+        698,
+        699,
+        700
+      ]
+    },
+    {
+      "year": 2025,
+      "title": "2025 World Series",
+      "winner": "Los Angeles Dodgers",
+      "runner_up": "Toronto Blue Jays",
+      "series_wins": {
+        "Los Angeles Dodgers": 4,
+        "Toronto Blue Jays": 3
+      },
+      "games_played": 7,
+      "resolved_at": null,
+      "date_agrees": false,
+      "aliases": {
+        "Los Angeles Dodgers": [
+          "Los Angeles Dodgers",
+          "Dodgers"
+        ],
+        "Toronto Blue Jays": [
+          "Toronto Blue Jays",
+          "Blue Jays"
+        ]
+      },
+      "sources": [
+        "https://www.retrosheet.org/gamelogs/glws.zip",
+        "https://en.wikipedia.org/w/index.php?oldid=1383074301",
+        "https://www.retrosheet.org/teams.zip"
+      ],
+      "source_revision": 1383074301,
+      "checked_at": "2026-11-09T01:36:56.199882+00:00",
+      "evidence_fields": {
+        "champion": "[[2025 Los Angeles Dodgers season|Los Angeles Dodgers]] (4)",
+        "runnerup": "[[2025 Toronto Blue Jays season|Toronto Blue Jays]] (3)",
+        "date": "October 24 – November 1{{Efn|name=Game7|Game 7 concluded past midnight on November 2 local time.<ref>{{Cite web |last=Harris |first=Jack |date=November 1, 2025 |title=In a World Series finale for the ages, Dodgers cement their dynasty in triumph over Blue Jays |url=https://www.latimes.com/sports/dodgers/story/2025-11-01/dodgers-defeat-toronto-blue-jays-game-7-comeback |work=[[Los Angeles Times]] |access-date=December 31, 2025}}</ref>}}"
+      },
+      "retrosheet_line_numbers": [
+        701,
+        702,
+        703,
+        704,
+        705,
+        706,
+        707
+      ]
+    }
+  ]
+}

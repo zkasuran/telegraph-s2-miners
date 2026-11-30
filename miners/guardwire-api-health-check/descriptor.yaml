@@ -1,0 +1,89 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/master/guardwire-api-health-check.yaml
+version: '1'
+kind: miner
+id: 7351
+slug: guardwire-api-health-check
+protocol: generic
+name: GuardWire API Health Check
+description: 'Health of an HTTP API endpoint, read live at request time. It makes one manual-redirect GET to the
+  URL the caller names and reports whether the host answered, the HTTP status code and the response time in milliseconds.
+  Healthy means the host answered with a status below 400; a 4xx or 5xx is reachable but not healthy and an edge
+  failure is down. Answers the API_HEALTH_CHECK intent. No API key, the request is our own connection to a public
+  address, so no third-party data licence is involved. No port scanning, no path probing, only the single request
+  to the URL named.
+
+  '
+base_url: https://telegraph-guard.margyn.workers.dev
+endpoints:
+- path: /api-health
+  method: GET
+  description: 'Health of one API endpoint, the URL as a query parameter (?url=https://api.example.com). Also accepts
+    a whole question in ?query=.
+
+    '
+input_schema:
+  properties:
+    question:
+      description: 'The full natural-language question, verbatim, for example "Is https://api.github.com healthy?".
+        The miner reads the URL from it, so passing the whole question works as well as naming the URL.
+
+        '
+      type: string
+    url:
+      description: Absolute URL of the API endpoint to check, for example https://api.example.com. A bare host works
+        too.
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: ISO 8601 timestamp of the read.
+      type: string
+    confidence:
+      description: 0.96 when the host answered, 0.9 on a TLS failure, 0.8 when down.
+      type: number
+    healthy:
+      description: Whether the host answered with a status below 400.
+      type: boolean
+    https:
+      description: Whether the URL uses https.
+      type: boolean
+    redirect_location:
+      description: The Location header when the response is a redirect.
+      type: string
+    response_time_ms:
+      description: Time in milliseconds from request to response.
+      type: integer
+    status_code:
+      description: HTTP status code of the immediate response.
+      type: integer
+    summary:
+      description: One sentence on health, status code and response time.
+      type: string
+    up:
+      description: Whether the host answered a live request at all.
+      type: boolean
+    url:
+      description: The URL the answer refers to.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- API_HEALTH_CHECK_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: url is an absolute http or https URL such as https://api.example.com/health. A bare host works too and
+    https is assumed. A whole question is accepted, the URL is read from it.
+  param: url
+  property: length
+  value_num: 2048
+  operator: lte
+docs:
+  documentation: https://telegraph-guard.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

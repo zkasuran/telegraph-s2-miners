@@ -1,0 +1,75 @@
+{
+ "worker": "telegraph-s2-textproof",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2026-11-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "attribution-credits.mjs",
+   "bytes": 10416,
+   "sha256": "15408939e99f1ed4dfa56bc54cac2d833dc07184d201b8fc48992edac57189e7"
+  },
+  {
+   "name": "attribution.mjs",
+   "bytes": 7303,
+   "sha256": "97bbb658fa546c583c4eb1d465ffa6a4a1a556ba883cc2b59e62551132b9cf65"
+  },
+  {
+   "name": "corroboration-snapshots.mjs",
+   "bytes": 54111,
+   "sha256": "d4dfdd3710feb41eba0f52158a289d2e662ecae01bb492f6c086f04b6765770f"
+  },
+  {
+   "name": "government-corpus.mjs",
+   "bytes": 76233,
+   "sha256": "b153e464a8b4948dc8210935b23d5ec47fd5d25ab00e0c624625d930076175ce"
+  },
+  {
+   "name": "government-lookup.mjs",
+   "bytes": 8693,
+   "sha256": "47e962f704d3f4ca8375b03b4c24968114cc25ed30e7462434a981b3f246c649"
+  },
+  {
+   "name": "literary-corpus.mjs",
+   "bytes": 99291,
+   "sha256": "c5b78e28bfa190f578e2d9da4fbb022410616819d854079452804c551e686e46"
+  },
+  {
+   "name": "observed-corpus-data.mjs",
+   "bytes": 435540,
+   "sha256": "5f5473732b30e1a7599e1eccd4a4e62d3c8120b1e4270ecf5f3f96d8f2deb75a"
+  },
+  {
+   "name": "observed-corpus.mjs",
+   "bytes": 4005,
+   "sha256": "31c54ab0092b9e1ce56e1533c9d6a276166ee65ea1e21d2b23f66fee087f8fff"
+  },
+  {
+   "name": "observed-excerpts.mjs",
+   "bytes": 5454,
+   "sha256": "d0eb0b0d47775ae4b74280f843910d2e652c897e6734259d1500c4088a52410f"
+  },
+  {
+   "name": "observed-fragments-data.mjs",
+   "bytes": 2090042,
+   "sha256": "813ab631227fe82871f0d5a74b8cf7abf722110dd964139943501c887e7eda5b"
+  },
+  {
+   "name": "presentation.mjs",
+   "bytes": 1551,
+   "sha256": "0d32d52b6e164178b2faf664b468a13f1ed77380473b47e6ee210a4dd7a8821f"
+  },
+  {
+   "name": "supplemental-corpus.mjs",
+   "bytes": 33940,
+   "sha256": "edbae97c44e55b9b896323853b71fc1d0f9f6ee4ab79b6a06f45fad49424d1f5"
+  },
+  {
+   "name": "worker.js",
+   "bytes": 542952,
+   "sha256": "c473913a12c8287a33d1e28457ac6b89ce06044ed7cf305ceddc3dab66cbff7a"
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/509f0eda6f8d348484c7d5821435e068286460eb/s2/zk-media-auth.yaml
+version: '1'
+kind: miner
+id: 70202
+slug: zk-media-auth
+protocol: generic
+name: Media Evidence Authenticity
+description: Keyless image provenance and signed-byte integrity checks using the C2PA Rust WASM SDK. Reads the supplied
+  JPEG or PNG, verifies embedded signatures and hashes and extracts bounded EXIF/XMP declarations. An invalid signature,
+  absent provenance or an untrusted signer does not establish a fake scene; those cases are inconclusive.
+base_url: https://telegraph-s2-media.margyn.workers.dev
+endpoints:
+- path: /authenticity
+  method: GET
+  description: Direct HTTPS JPEG or PNG image, up to 1 MiB, on raw.githubusercontent.com, spec.c2pa.org, upload.wikimedia.org
+    or images-assets.nasa.gov; no redirects. Returns provenance scope explicitly; not a face-swap or scene-truth
+    detector.
+input_schema:
+  properties:
+    media_url:
+      description: Direct HTTPS JPEG or PNG image, up to 1 MiB, on raw.githubusercontent.com, spec.c2pa.org, upload.wikimedia.org
+        or images-assets.nasa.gov; no redirects.
+      format: uri
+      maxLength: 2048
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      type: string
+    confidence:
+      maximum: 1
+      minimum: 0
+      type: number
+    evidence:
+      type: array
+    source:
+      type:
+      - string
+      - 'null'
+    summary:
+      type: string
+    verdict:
+      enum:
+      - Authentic
+      - Likely authentic
+      - Manipulated
+      - Likely manipulated
+      - Synthetic
+      - Inconclusive
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- MEDIA_AUTHENTICITY_CHECK_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: Direct HTTPS JPEG or PNG image, up to 1 MiB, on raw.githubusercontent.com, spec.c2pa.org, upload.wikimedia.org
+    or images-assets.nasa.gov; no redirects.
+  param: media_url
+  property: length
+  value_num: 2048
+  operator: lte
+docs:
+  documentation: https://telegraph-s2-media.margyn.workers.dev/health
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

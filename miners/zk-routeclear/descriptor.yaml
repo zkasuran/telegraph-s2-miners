@@ -1,0 +1,112 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/7ab93e997178f5fbc4e1f7a6db2f9238160eae32/s2/zk-routeclear.yaml
+version: '1'
+kind: miner
+id: 78478
+slug: zk-routeclear
+protocol: generic
+name: RouteClear Confirmed Execution Decisions
+description: Exactly 1 ETH into Ethereum mainnet USDC. Two public RPC operators match 484 hash-pinned contract results
+  across a bounded multivenue route search. Count-aware direct splits preserve economical lower-swap alternatives.
+  Compact answers report exact gross output, fee-adjusted impact and conditional extra-cost ceilings; structured
+  plans and original source evidence are available.
+base_url: https://telegraph-s2-routeclear.margyn.workers.dev
+endpoints:
+- path: /route
+  method: GET
+  description: 'Quote selling exactly 1000000000000000000 wei ETH on Ethereum mainnet into USDC; send pair=ETH/USDC.
+    amount_out is integer USDC base units (1000000 per USDC), including pool fees and finite-size impact, before
+    actual gas. The answer includes exact allocations, swap fees, marginal impact and conditional extra-cost budgets
+    versus simpler routes. Bare /route and literal {pair} quote this same fixed trade. Optional audit header X-Telegraph-Evidence:
+    inline returns full source evidence.'
+input_schema:
+  additionalProperties: false
+  properties:
+    pair:
+      enum:
+      - ETH/USDC
+      maxLength: 8
+      type: string
+  required:
+  - pair
+  type: object
+output_schema:
+  allOf:
+  - else:
+      not:
+        required:
+        - amount_out
+    if:
+      properties:
+        status:
+          const: ok
+    then:
+      required:
+      - amount_out
+      - answer
+      - block_number
+      - block_hash
+      - confirmed_sources
+      - evidence_path
+  properties:
+    amount_out:
+      maximum: 100000000000
+      minimum: 100000000
+      type: integer
+    answer:
+      type: string
+    as_of:
+      type:
+      - string
+      - 'null'
+    block_hash:
+      pattern: ^0x[0-9a-fA-F]{64}$
+      type: string
+    block_number:
+      type: integer
+    confirmed_sources:
+      items:
+        type: string
+      maxItems: 2
+      minItems: 2
+      type: array
+      uniqueItems: true
+    decision:
+      type: object
+    error:
+      type: object
+    evidence_path:
+      type: string
+    source:
+      type:
+      - string
+      - 'null'
+    source_evidence:
+      type: object
+    status:
+      enum:
+      - ok
+      - unavailable
+      type: string
+    summary:
+      type: string
+  required:
+  - status
+  - summary
+  - source
+  - as_of
+  type: object
+signal_mapping:
+  label_field: answer
+  reason_field: summary
+supported_intents:
+- OPTIMAL_EXECUTION_ROUTE_GENERAL
+limitations:
+- code: ACCOUNT_QUOTA
+  message: Conservative cap of 200 node calls per day; free public RPC capacity is best-effort.
+  property: rate
+  value_num: 200
+  window_seconds: 86400
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

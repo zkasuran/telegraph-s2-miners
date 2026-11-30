@@ -1,0 +1,15 @@
+{
+ "worker": "telegraph-s2-fxconvert",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2026-11-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "worker.js",
+   "bytes": 10626,
+   "sha256": "7770d08ca768b20778b41486d63cb16921f1e618792388c26badc8c595060bef"
+  }
+ ]
+}

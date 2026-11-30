@@ -1,0 +1,50 @@
+{
+ "worker": "telegraph-travel",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2025-06-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [
+  {
+   "name": "FAA_SOURCE",
+   "type": "durable_object_namespace"
+  }
+ ],
+ "modules": [
+  {
+   "name": "airports.mjs",
+   "bytes": 1520491,
+   "sha256": "ab9df0405604622ffa0a73d84afe724dde01f7b258baa708aa64e2b735ea07b1"
+  },
+  {
+   "name": "commuter-stations.mjs",
+   "bytes": 21642,
+   "sha256": "1e8ae23d9d0e0d647a2f8ead924a8d4fbfedc414f7df2b25661cfc584e02baf8"
+  },
+  {
+   "name": "commuter.mjs",
+   "bytes": 7158,
+   "sha256": "89e25d1f270e2d5e2514fdf4ea6d65e76dad090f1507cda9cb3161a176901ec7"
+  },
+  {
+   "name": "current-request.mjs",
+   "bytes": 1722,
+   "sha256": "a1a4ad121e7ae4f702c23661651815e9318b7eb325e6afae881fe780527e0ee5"
+  },
+  {
+   "name": "mbta.mjs",
+   "bytes": 19254,
+   "sha256": "dbdf4e7ace238b94eabb6b8dc0ceb76fc1d922bbd88aea17426e206d3efb1f06"
+  },
+  {
+   "name": "stations.mjs",
+   "bytes": 69484,
+   "sha256": "71ee21fe4cec1a1be6672e325b965b0dcdf4fefbdab423fc24e8210fb5f6f62e"
+  },
+  {
+   "name": "worker.js",
+   "bytes": 35528,
+   "sha256": "0300135d4aa065a9b3e19ec1dab61f3c27d4878ef7b277dbcf473dc6ac9b7f92"
+  }
+ ]
+}

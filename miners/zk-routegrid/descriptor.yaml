@@ -1,0 +1,100 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/0676d907ec9ad5d35fa0693bdfa33f8c671d2abf/s2/zk-routegrid.yaml
+version: '1'
+kind: miner
+id: 78465
+slug: zk-routegrid
+protocol: generic
+name: RouteGrid Verified Ethereum Routing
+description: 'Keyless block-pinned quotes for exactly 1 ETH into Ethereum USDC. Compares Uniswap V2/V3, Pancake
+  V3 and Sushi V2 direct routes, DAI/USDT hub paths and tenth-ETH split allocations. Combines shared hub proceeds
+  before their final swap to avoid double counting. Returns the highest gross output in its bounded search, integer
+  USDC base units, explicit scope and reproducible pool evidence.
+
+  '
+base_url: https://telegraph-s2-routegrid.margyn.workers.dev
+endpoints:
+- path: /route
+  method: GET
+  description: 'Sell exactly 1000000000000000000 wei of ETH for Ethereum mainnet USDC; send pair=ETH/USDC. Returns
+    amount_out as integer USDC base units, with 1000000 base units per USDC. Includes pool fees and market impact,
+    excludes network gas. Compares ten direct pools (Uniswap V2/V3, Pancake V3 and Sushi V2), Uniswap DAI/USDT hub
+    routes, mixed V3/V2 paths and tenth-ETH splits. ETH wraps to WETH 1:1. Bare path and literal {pair} use this
+    fixed trade.
+
+    '
+input_schema:
+  additionalProperties: false
+  properties:
+    pair:
+      enum:
+      - ETH/USDC
+      maxLength: 32
+      type: string
+  required:
+  - pair
+  type: object
+output_schema:
+  allOf:
+  - if:
+      properties:
+        status:
+          const: ok
+    then:
+      required:
+      - amount_out
+      - readings
+      - observed_at
+  properties:
+    amount_out:
+      description: USDC base units; 1000000 base units equal 1 USDC.
+      maximum: 100000000000
+      minimum: 100000000
+      type: integer
+    as_of:
+      type:
+      - string
+      - 'null'
+    error:
+      type: object
+    observed_at:
+      type: string
+    readings:
+      type: object
+    source:
+      type:
+      - string
+      - 'null'
+    status:
+      enum:
+      - ok
+      - unavailable
+      type: string
+    summary:
+      type: string
+  required:
+  - status
+  - summary
+  - source
+  - as_of
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- OPTIMAL_EXECUTION_ROUTE_GENERAL
+limitations:
+- code: ACCOUNT_QUOTA
+  message: This miner conservatively caps node traffic at 200 calls per day.
+  property: rate
+  value_num: 200
+  window_seconds: 86400
+- code: MAX_PARAM_SIZE
+  message: Only the fixed ETH/USDC enum, at most 32 bytes, is accepted.
+  param: pair
+  property: size_bytes
+  value_bytes: 32
+  operator: lte
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

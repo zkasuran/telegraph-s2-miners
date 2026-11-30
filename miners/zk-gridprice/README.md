@@ -1,0 +1,20 @@
+# ZK CAISO Exact Grid Prices
+
+Registration `714108`, slug `zk-gridprice`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+
+## What it does
+
+Published CAISO day-ahead USD/MWh prices, with exact hourly UTC selection. Recent NP15/SP15/ZP26 hubs use Kardashev Labs; archive and other exact operator node IDs use Dryos. Missing observations return an error. Serves GRID_POWER_PRICE. Mission fit: Autonomous Systems, Conflict Intelligence, Mining and Power (listed intent).
+
+## How to run it
+
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-s2-caisodam.margyn.workers.dev/price?node_or_zone=TH_NP15_GEN-APND&interval_start=2026-11-20T10%3A00%3A00Z" 2. Expect HTTP 200 and JSON with fields as_of, as_of_kind, cache, collected_at, currency, intents. 3. Through Telegraph the node routes GRID_POWER_PRICE questions to this miner (registration 714108, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
+
+## Evidence
+
+Registration 714108 (zk-gridprice) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: GRID_POWER_PRICE: rank 14, score 0, epoch 74. The node counts 12 requests served by this miner. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields as_of, as_of_kind, cache, collected_at, currency, intents. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-gridprice.
+
+## Where the code is
+
+The Worker that serves this miner is `telegraph-s2-caisodam`. Its bundled modules are in `../../workers/telegraph-s2-caisodam/`.
+`descriptor.yaml` in this folder is the node's record of the miner. The descriptor file the node registered is https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/0116ca27253741454553bcd3aa01f26777fd3e4d/s2/zk-gridprice.yaml.

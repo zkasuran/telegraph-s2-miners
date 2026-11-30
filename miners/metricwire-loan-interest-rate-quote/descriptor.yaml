@@ -1,0 +1,87 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/fe34485422ee89f7981656ef6a23dd4f1b5a1c50/s2/metricwire-loan-interest-rate-quote.yaml
+version: '1'
+kind: miner
+id: 1900999011
+slug: metricwire-loan-interest-rate-quote
+protocol: generic
+name: MetricWire Loan Interest Rate Quote
+description: 'A country''s bank lending interest rate, the national benchmark a loan is priced against, read live
+  from World Bank Open Data (CC BY 4.0). The deposit rate, the real interest rate and the lending-deposit spread
+  travel alongside it. The answer states plainly that this is the national rate, not a quote for an individual loan,
+  because no keyless commercial-clean source of a personalised retail quote exists. Answers the LOAN_INTEREST_RATE_QUOTE
+  intent. No API key.
+
+  '
+base_url: https://telegraph-metric.margyn.workers.dev
+endpoints:
+- path: /loan
+  method: GET
+  description: 'The national bank lending interest rate for one country as a query parameter (?country=US). Also
+    accepts a whole question in ?question= or ?query=.
+
+    '
+input_schema:
+  properties:
+    country:
+      description: Country name or ISO code, for example US, India or BR.
+      type: string
+    question:
+      description: 'The full natural-language question, verbatim, for example "What is the loan interest rate in
+        India?". The miner reads the country from it.
+
+        '
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: ISO 8601 timestamp of the read.
+      type: string
+    confidence:
+      description: 0.9 for a World Bank lending-rate observation.
+      type: number
+    country:
+      description: The country the rate is for.
+      type: string
+    country_code:
+      description: ISO code of the country.
+      type: string
+    deposit_rate_percent:
+      description: Deposit interest rate, annual percent, when published.
+      type: number
+    lending_rate_percent:
+      description: Bank lending interest rate, annual percent.
+      type: number
+    real_interest_rate_percent:
+      description: Real interest rate, annual percent, when published.
+      type: number
+    spread_percent:
+      description: Lending-deposit interest rate spread, when published.
+      type: number
+    summary:
+      description: One sentence with the lending rate at several grains, the country and the year.
+      type: string
+    year:
+      description: The observation year.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- LOAN_INTEREST_RATE_QUOTE_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: country is a name or ISO code such as US, India or BR. A whole question is accepted too. Defaults to
+    the United States. The figure is a national benchmark lending rate, not a personalised loan quote.
+  param: country
+  property: length
+  value_num: 48
+  operator: lte
+docs:
+  documentation: https://telegraph-metric.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

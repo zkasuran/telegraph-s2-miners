@@ -1,0 +1,15 @@
+{
+ "worker": "telegraph-s2-routeclear",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2026-11-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "worker.js",
+   "bytes": 144778,
+   "sha256": "90202788b165e00414a2a12752eec5af6912de202f84a15916ec4e93eb72d91b"
+  }
+ ]
+}

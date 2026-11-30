@@ -1,0 +1,95 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/master/datawire-vendor-verify.yaml
+version: '1'
+kind: miner
+id: 7396
+slug: datawire-vendor-verify
+protocol: generic
+name: DataWire Vendor Verify
+description: 'Verify a vendor is a real, active, non-sanctioned legal entity, read live at request time. A legal
+  name or a Legal Entity Identifier is resolved against the Global LEI Index for its registered identity, entity
+  status and LEI registration status, then the resolved legal name is screened against the US Treasury OFAC Specially
+  Designated Nationals list. The answer leads with a verdict (verified, caution, flagged or not found) and names
+  both the registry status and the sanctions result. Answers VENDOR_VERIFY. No API key. GLEIF LEI data is CC0 and
+  the OFAC SDN list is a US Government work in the public domain. A name match is not legal clearance.
+
+  '
+base_url: https://telegraph-data.margyn.workers.dev
+endpoints:
+- path: /vendor-verify
+  method: GET
+  description: 'Verify a vendor, as query parameters (?name=Siemens AG or ?lei=...). Also accepts a whole question
+    in ?question=.
+
+    '
+input_schema:
+  properties:
+    lei:
+      description: A 20 character Legal Entity Identifier to verify directly.
+      type: string
+    name:
+      description: The vendor legal name to verify, for example Siemens AG.
+      type: string
+    question:
+      description: 'The full natural-language question, verbatim, for example "Verify the vendor Siemens AG". The
+        miner reads the vendor name or LEI from it.
+
+        '
+      type: string
+    vendor:
+      description: The vendor legal name, an alias of name.
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: Timestamp of the checks.
+      type: string
+    confidence:
+      description: 0.92 for a direct GLEIF read with the SDN list available, lower on a fuzzy match or an unavailable
+        list.
+      type: number
+    entity_status:
+      description: The entity status, for example ACTIVE.
+      type: string
+    legal_name:
+      description: The resolved registered legal name.
+      type: string
+    lei:
+      description: The Legal Entity Identifier, when found.
+      type: string
+    registration_status:
+      description: The LEI registration status, for example ISSUED.
+      type: string
+    sanctions:
+      description: The OFAC SDN screen result, including whether the list was available and the best match score.
+      type: object
+    summary:
+      description: The verdict followed by the registry identity, the registration status and the sanctions result.
+      type: string
+    verdict:
+      description: The verdict, one of Verified, Caution, Flagged or Not found.
+      type: string
+    verified:
+      description: True only when the vendor resolves to an active entity with an issued LEI and no OFAC SDN match.
+      type: boolean
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- VENDOR_VERIFY_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: name is a vendor legal name and lei is a 20 character Legal Entity Identifier. A whole question is accepted
+    too.
+  param: name
+  property: length
+  value_num: 120
+  operator: lte
+docs:
+  documentation: https://telegraph-data.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

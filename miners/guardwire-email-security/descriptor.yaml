@@ -1,0 +1,106 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/master/guardwire-email-security.yaml
+version: '1'
+kind: miner
+id: 7354
+slug: guardwire-email-security
+protocol: generic
+name: GuardWire Email Security Check
+description: 'A domain''s email-authentication posture, read live at request time over DNS-over-HTTPS. It reads
+  the domain''s own published records (SPF, DMARC with its policy, MX, MTA-STS, TLS-RPT and the DNSSEC authenticated-data
+  flag), probes the common DKIM selectors, then states an overall posture (strong, moderate, weak or none) covering
+  each aspect in one answer. Answers the EMAIL_SECURITY intent. No API key. DNS is a protocol lookup of the name''s
+  own published zone, so no third-party dataset licence is involved.
+
+  '
+base_url: https://telegraph-guard.margyn.workers.dev
+endpoints:
+- path: /email-security
+  method: GET
+  description: 'Email-security posture for one domain, the domain as a query parameter (?domain=example.com). Also
+    accepts a whole question in ?query=.
+
+    '
+input_schema:
+  properties:
+    domain:
+      description: Domain to assess, for example example.com. A full URL works too, the host is read from it.
+      type: string
+    question:
+      description: 'The full natural-language question, verbatim, for example "Does github.com have SPF and DMARC
+        set up?". The miner reads the domain from it, so passing the whole question works as well as naming the
+        domain.
+
+        '
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: ISO 8601 timestamp of the read.
+      type: string
+    confidence:
+      description: 0.95 for a live read, 0.4 when the records could not be read.
+      type: number
+    dkim_selectors_found:
+      description: Which common DKIM selectors published a key.
+      type: array
+    dmarc:
+      description: Whether the domain publishes a DMARC record.
+      type: boolean
+    dmarc_policy:
+      description: The DMARC policy, one of none, quarantine or reject.
+      type: string
+    dnssec:
+      description: Whether the DNS answer was DNSSEC-authenticated.
+      type: boolean
+    domain:
+      description: The domain the answer refers to.
+      type: string
+    mta_sts:
+      description: Whether the domain publishes an MTA-STS policy record.
+      type: boolean
+    mx:
+      description: Whether the domain has MX records for mail delivery.
+      type: boolean
+    mx_count:
+      description: Number of MX records.
+      type: integer
+    posture:
+      description: Overall email-security posture, one of strong, moderate, weak or none.
+      type: string
+    spf:
+      description: Whether the domain publishes an SPF record.
+      type: boolean
+    spf_policy:
+      description: The SPF all mechanism, for example hard fail (-all) or soft fail (~all).
+      type: string
+    spf_record:
+      description: The SPF record text when present.
+      type: string
+    summary:
+      description: One answer naming the posture and each record the question asks about.
+      type: string
+    tls_rpt:
+      description: Whether the domain publishes a TLS-RPT record.
+      type: boolean
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- EMAIL_SECURITY_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: domain is a domain such as example.com. A full URL or a whole question is accepted too, the domain is
+    read from it.
+  param: domain
+  property: length
+  value_num: 253
+  operator: lte
+docs:
+  documentation: https://telegraph-guard.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

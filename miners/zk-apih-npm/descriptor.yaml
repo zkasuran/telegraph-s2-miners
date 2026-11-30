@@ -1,0 +1,78 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/84eff7c776a8fc1b83e6c93b8ee29e55cdb01734/s2/zk-apih-npm.yaml
+version: '1'
+kind: miner
+id: 70149
+slug: zk-apih-npm
+protocol: generic
+name: GuardWire Public API Health
+description: Live manual-redirect HTTP GET to the public endpoint the caller names, with actual status and header
+  latency in milliseconds. Separately reports documented first-party publisher health for GitHub, Cloudflare, Discord,
+  DigitalOcean, Vercel, Coinbase, npm and Claude/Anthropic where supported. A returned authentication or method
+  error is not called a global outage.
+base_url: https://telegraph-guard.margyn.workers.dev
+endpoints:
+- path: /api-health
+  method: GET
+  description: Live HTTP observation of one endpoint and separately attributed official API/service status.
+input_schema:
+  properties:
+    url:
+      description: Complete endpoint URL or verbatim question naming one endpoint/provider; preserve port, path
+        and query.
+      maxLength: 2048
+      type: string
+  required:
+  - url
+  type: object
+output_schema:
+  properties:
+    as_of:
+      type: string
+    confidence:
+      type: number
+    healthy:
+      type:
+      - boolean
+      - 'null'
+    intent:
+      type: string
+    response_time_ms:
+      type:
+      - integer
+      - 'null'
+    status_code:
+      type:
+      - integer
+      - 'null'
+    summary:
+      type: string
+    up:
+      type: boolean
+    url:
+      type: string
+  required:
+  - intent
+  - url
+  - summary
+  - healthy
+  - up
+  - confidence
+  - as_of
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- API_HEALTH_CHECK_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: Exactly one public HTTP(S) endpoint, bare host or supported provider, at most 2048 characters.
+  param: url
+  property: length
+  value_num: 2048
+  operator: lte
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

@@ -1,0 +1,102 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://gateway.pinata.cloud/ipfs/QmU72P1SMK5xZZiK736pppv1FdhY2oMGve2K758Aox4WqZ
+version: '1'
+kind: miner
+id: 7329
+slug: newswire-search
+protocol: generic
+name: NewsWire News Search
+description: 'The most relevant recent article for a search query, read live at request time. Google News RSS search
+  is the primary source and the HackerNews Algolia API is a tech fallback when Google News returns nothing. It returns
+  the top match in one sentence, then the top five results with source, link and date. No API key, nothing cached
+  that can go stale.
+
+  '
+base_url: https://telegraph-news.margyn.workers.dev
+endpoints:
+- path: /news
+  method: GET
+  description: 'News search for one query, query as a parameter (?q=ai+regulation or ?query=). Also accepts a whole
+    question in ?question=. Defaults to technology when empty.
+
+    '
+- path: /news/{query}
+  method: GET
+  description: 'Same answer with the query in the path. An unsubstituted template resolves to technology rather
+    than erroring.
+
+    '
+input_schema:
+  properties:
+    query:
+      description: Search phrase to find news for, for example "ai regulation" or "electric vehicles". Leave empty
+        for technology.
+      type: string
+    question:
+      description: 'The full natural-language question, verbatim, for example "What is the latest news on AI regulation?".
+        The miner reads the query from it, so passing the whole question works as well as naming the search term.
+
+        '
+      type: string
+  required:
+  - query
+  type: object
+output_schema:
+  properties:
+    articles:
+      description: The top results, each with title, source, url and publish date.
+      type: array
+    as_of:
+      description: ISO 8601 timestamp of the read.
+      type: string
+    confidence:
+      description: 0.96 for a Google News read, 0.95 for the HackerNews fallback, 0.9 for no results.
+      type: number
+    headline:
+      description: Title of the top matching article.
+      type: string
+    published_at:
+      description: Publish date of the top match, stated as the source gives it.
+      type: string
+    published_unix:
+      description: Publish time of the top match as a Unix timestamp in seconds.
+      type: integer
+    query:
+      description: Search phrase the answer is for.
+      type: string
+    result_count:
+      description: Number of results returned in the readings, up to five.
+      type: integer
+    source:
+      description: Publisher of the top matching article.
+      type: string
+    source_feed:
+      description: Which feed produced the answer, Google News or HackerNews Algolia.
+      type: string
+    summary:
+      description: One sentence naming the top match, then Readings listing the top five with source, link and date.
+      type: string
+    url:
+      description: Link to the top matching article.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- NEWS_SEARCH_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: query is a search phrase such as "ai regulation" or "opensource funding". A whole question is accepted
+    too. An empty query defaults to technology.
+  param: query
+  property: length
+  value_num: 200
+  operator: lte
+docs:
+  documentation: https://telegraph-news.margyn.workers.dev/
+  repository: https://github.com/zkasuran/telegraph-newswire-miner
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

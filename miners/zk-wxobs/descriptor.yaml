@@ -1,0 +1,74 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/44c924787684169f38d3d4a043412c2932535a70/s2/zk-wxobs.yaml
+version: '1'
+kind: miner
+id: 78131
+slug: zk-wxobs
+protocol: generic
+name: SkyWire Recorded Weather Verification
+description: Recorded daily station observations for a named place or caller coordinates and exact past date. NOAA
+  GHCN-Daily primary with a bounded original ECCC daily-observation fallback when Canadian NOAA records are absent
+  or unavailable; official ECCC CSV corroboration, IEM/NWS distribution checks, 50 km station limit, quality flags
+  and provenance. Missing values and unresolved identities are withheld. No current forecast is substituted for
+  a past observation.
+base_url: https://telegraph-sky.margyn.workers.dev
+endpoints:
+- path: /forecast-verify
+  method: GET
+  description: Copy canonical location and exact past date as query parameters; returns recorded station high/low
+    in Celsius and precipitation in mm with source provenance.
+input_schema:
+  properties:
+    date:
+      description: Valid past calendar date in YYYY-MM-DD.
+      format: date
+      pattern: ^\d{4}-\d{2}-\d{2}$
+      type: string
+    location:
+      description: City/place with state/country, or latitude,longitude.
+      maxLength: 256
+      minLength: 1
+      type: string
+  required:
+  - location
+  - date
+  type: object
+output_schema:
+  properties:
+    condition:
+      type:
+      - string
+      - 'null'
+    date:
+      format: date
+      type: string
+    location:
+      type: string
+    precipitation_mm:
+      type:
+      - number
+      - 'null'
+    status:
+      type: string
+    summary:
+      type: string
+    temp_max_c:
+      type:
+      - number
+      - 'null'
+    temp_min_c:
+      type:
+      - number
+      - 'null'
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- WEATHER_FORECAST_VERIFY_GENERAL
+docs:
+  website: https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily
+  documentation: https://telegraph-sky.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

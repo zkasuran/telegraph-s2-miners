@@ -1,0 +1,87 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/42d4e0575b5339096c18d670658ccd4612128448/s2/zk-friendsec.yaml
+version: '1'
+kind: miner
+id: 731976
+slug: zk-friendsec
+protocol: generic
+name: FriendSec Independent Composer Advisory Review
+description: 'Reviews one exact published stable Composer dependency against the independently maintained FriendsOfPHP
+  advisory database via Packagist''s anonymous API. GitHub-only records are excluded. Unknown inventories and unsupported
+  version constraints fail without a vulnerability count. Zero is not a security guarantee.
+
+  '
+base_url: https://telegraph-s2-friendsec.margyn.workers.dev
+endpoints:
+- path: /review
+  method: GET
+  description: 'Copy canonical target verbatim. Accept one exact dependency as composer:vendor/package@1.2.3, packagist:vendor/package@1.2.3,
+    vendor/package@1.2.3 or pkg:composer/vendor/package@1.2.3. Supports three/four-component numeric stable release
+    pins, optional v prefix. Do not infer or invent a version or extract a pin from arbitrary prose. Reviews only
+    FriendsOfPHP-origin advisory identities, grouped by CVE when supplied and otherwise by PKSA; source-supplied
+    severity is ordered first. Unknown packages/releases, absent FriendsOfPHP coverage, prereleases, ranges, source
+    code, sites and incomplete sources return an error with no count. Probe templates return an explicitly unscored
+    HTTP 200 quickly.
+
+    '
+input_schema:
+  properties:
+    target:
+      maxLength: 512
+      type: string
+  required:
+  - target
+  type: object
+output_schema:
+  properties:
+    as_of:
+      type: string
+    issues:
+      items:
+        type: string
+      type: array
+    source:
+      items:
+        type: string
+      type: array
+    status:
+      enum:
+      - ok
+      type: string
+    summary:
+      type: string
+    verdict:
+      enum:
+      - Needs changes
+      type: string
+    vulnerability_count:
+      maximum: 100000
+      minimum: 0
+      type: integer
+  required:
+  - status
+  - verdict
+  - vulnerability_count
+  - issues
+  - summary
+  - source
+  - as_of
+  type: object
+signal_mapping:
+  label_field: verdict
+  reason_field: summary
+supported_intents:
+- SECURITY_REVIEW_GENERAL
+limitations:
+- code: MAX_PARAM_SIZE
+  message: One exact stable Composer dependency pin, at most 512 UTF-8 bytes.
+  param: target
+  property: size_bytes
+  value_bytes: 512
+  operator: lte
+docs:
+  documentation: https://packagist.org/apidoc
+  repository: https://github.com/FriendsOfPHP/security-advisories
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

@@ -1,0 +1,76 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/318cae46055fdef999d1f39e49c64bcc8c7fc4b5/s2/textwire-semantic-similarity.yaml
+version: '1'
+kind: miner
+id: 1900999020
+slug: textwire-semantic-similarity
+protocol: generic
+name: TextWire Semantic Similarity
+description: 'Semantic similarity between two sentences. The miner embeds both sentences with the MiniMax embeddings
+  model and reports their cosine similarity on a 0 to 1 scale with a short explanation. When the embeddings endpoint
+  is unavailable it falls back to a model judged similarity score. The answer is produced with MiniMax under a commercial
+  plan held by the operator, so this miner is not keyless. Serves the SEMANTIC_SIMILARITY intent.
+
+  '
+base_url: https://telegraph-text.margyn.workers.dev
+endpoints:
+- path: /similarity
+  method: GET
+  description: 'The similarity of two sentences, passed as ?text1= and ?text2= (or a single ?text= split by a blank
+    line).
+
+    '
+input_schema:
+  properties:
+    question:
+      description: 'The full natural-language question, verbatim. The miner reads the input from it, so passing
+        the whole question works as well as passing the fields on their own.
+
+        '
+      type: string
+    text1:
+      description: The first sentence.
+      type: string
+    text2:
+      description: The second sentence.
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: Timestamp the answer was produced.
+      type: string
+    confidence:
+      description: 0.9 to 0.96 for a direct answer, lower when the answer is degraded.
+      type: number
+    cosine_similarity:
+      description: The measured cosine on a 0 to 1 scale when embeddings are available.
+      type: number
+    measured:
+      description: True when the score is a measured cosine, false when it is a model judgment.
+      type: boolean
+    similarity:
+      description: The model judged similarity on a 0 to 1 scale when embeddings are not available.
+      type: number
+    summary:
+      description: The similarity stated in two sentences with the score.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- SEMANTIC_SIMILARITY_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: text1 is capped at 8000 characters. A single passage, not a batch.
+  param: text1
+  property: length
+  value_num: 8000
+  operator: lte
+docs:
+  documentation: https://telegraph-text.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

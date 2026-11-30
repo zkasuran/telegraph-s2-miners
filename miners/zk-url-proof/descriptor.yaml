@@ -1,0 +1,63 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/12b5c57a4a3a6a20e9000934f85b38d54405041b/s2/zk-url-proof.yaml
+version: '1'
+kind: miner
+id: 731440
+slug: zk-url-proof
+protocol: generic
+name: ZK Source-Grounded URL Verdict
+description: 'Keyless read-only URL assessment from the CERT Polska Warning List, Cloudflare malware/phishing DNS,
+  independent Google DNS, live HTTPS and bounded literal response content. Follows HTTP and HTML meta-refresh redirects,
+  checks up to two external form/frame hosts, and recognizes the exact published EICAR antivirus test-file bytes
+  without calling the inert test real malware. No model-generated facts, test-signature URL allowlists, script execution
+  or form submission. Inconclusive evidence yields safe: null.'
+base_url: https://telegraph-net.margyn.workers.dev
+endpoints:
+- path: /url-scan
+  method: GET
+  description: Assess the exact URL given as ?url=. Reports safe as a literal boolean or null, plus observed source
+    outcomes, transport status, redirects, bounded content facts and timestamps. Null is unknown, never false or
+    true.
+input_schema:
+  properties:
+    url:
+      description: Absolute public HTTP(S) URL, including the exact case-sensitive path and query.
+      maxLength: 2048
+      type: string
+  required:
+  - url
+  type: object
+output_schema:
+  properties:
+    as_of:
+      type: string
+    checks:
+      type: array
+    content_checks:
+      type: array
+    safe:
+      description: Limited scan decision. True for completed HTTPS checks with no known warning; false for a source-backed
+        warning or untrusted TLS; null when inconclusive.
+      type:
+      - boolean
+      - 'null'
+    summary:
+      type: string
+    verdict:
+      enum:
+      - safe
+      - unsafe
+      - suspicious
+      - unknown
+      type: string
+  type: object
+signal_mapping:
+  label_field: verdict
+  reason_field: summary
+supported_intents:
+- URL_SCAN_VERDICT
+docs:
+  documentation: https://telegraph-net.margyn.workers.dev/url-scan?url=https%3A%2F%2Fexample.com%2F
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

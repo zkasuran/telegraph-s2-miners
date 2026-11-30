@@ -1,0 +1,106 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://gateway.pinata.cloud/ipfs/QmRaoQEdSxfu6GgZco3rynUat4yiaToD4F1TmqHaJftxk4
+version: '1'
+kind: miner
+id: 7307
+slug: chainwire-tx-lookup
+protocol: generic
+name: ChainWire Transaction Lookup
+description: 'Full details of an on-chain transaction from its hash, read live over public RPC. Answers the ONCHAIN_TX_LOOKUP
+  intent: sender, recipient, value, success or failure, block, timestamp, gas used and fee. When the caller does
+  not name a chain the hash is probed across Ethereum, Base, Arbitrum, Optimism and Polygon in parallel and answered
+  for whichever one holds it. Every figure comes from eth_getTransactionByHash, its receipt and the block; no explorer,
+  no API key, nothing cached that can go stale.
+
+  '
+base_url: https://telegraph-chain.margyn.workers.dev
+endpoints:
+- path: /tx
+  method: GET
+  description: 'Details for one transaction, hash as a query parameter (?hash=0x...&chain=base). Chain is optional
+    and auto-detected when omitted. A whole question is accepted in ?query=.
+
+    '
+input_schema:
+  properties:
+    chain:
+      description: Optional chain to look on (ethereum, base, arbitrum, optimism, polygon). Omit to auto-detect.
+      type: string
+    hash:
+      description: Transaction hash, 0x followed by 64 hex characters.
+      type: string
+  type: object
+output_schema:
+  properties:
+    block_number:
+      description: Block the transaction was mined in.
+      type: integer
+    chain:
+      description: Chain the transaction was found on.
+      type: string
+    chain_id:
+      description: EVM chain id.
+      type: integer
+    confidence:
+      description: 0.98 for a mined transaction, 0.9 while pending.
+      type: number
+    confirmations:
+      description: Blocks mined since, from the current head.
+      type: integer
+    contract_created:
+      description: Address of any contract the transaction created.
+      type: string
+    fee:
+      description: Transaction fee in whole coins (gas used times effective gas price).
+      type: number
+    from:
+      description: Sender address.
+      type: string
+    gas_used:
+      description: Gas the transaction consumed.
+      type: integer
+    hash:
+      description: The transaction hash the answer is for.
+      type: string
+    status:
+      description: success, failed or pending.
+      type: string
+    summary:
+      description: One sentence stating the outcome, parties, value, block and fee.
+      type: string
+    symbol:
+      description: Native coin symbol, ETH or POL.
+      type: string
+    timestamp:
+      description: ISO 8601 time of the block.
+      type: string
+    to:
+      description: Recipient address, null for a contract creation.
+      type: string
+    value:
+      description: Native value transferred, in whole coins.
+      type: number
+    value_wei:
+      description: Same value in wei, as a decimal string.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- ONCHAIN_TX_LOOKUP_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: hash is a 66 character transaction hash (0x + 64 hex). chain is optional, one of ethereum, base, arbitrum,
+    optimism, polygon; omit it to auto-detect.
+  param: hash
+  property: length
+  value_num: 66
+  operator: lte
+docs:
+  documentation: https://telegraph-chain.margyn.workers.dev/
+  repository: https://github.com/zkasuran/telegraph-chainwire-miner
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

@@ -1,0 +1,92 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/f4a671fa035354ef4920799282a451b0ce770dee/s2/zk-filing.yaml
+version: '1'
+kind: miner
+id: 77131
+slug: zk-filing
+protocol: generic
+name: Filing Window
+description: 'Keyless SEC filing counts for named issuers and explicit filing-date windows. Returns all matching
+  form titles and live filing-metadata links with acceptance times and accession numbers. Reads SEC submissions
+  and any intersecting history files; refuses incomplete coverage.
+
+  '
+base_url: https://telegraph-s2-filing.margyn.workers.dev
+endpoints:
+- path: /filings
+  method: GET
+  description: 'Count SEC EDGAR filings for entity during period, based on inclusive filing dates. Entity is an
+    exact issuer name, stock ticker or CIK. An optional exact form suffix in entity, such as Tesla 10-Q or AAPL
+    10-K, filters the count without including amendments. Period accepts last N days, weeks, months or years; YYYY;
+    YYYY-Qn; since YYYY-MM-DD; a single YYYY-MM-DD; or YYYY-MM-DD..YYYY-MM-DD. Rolling windows use UTC calendar
+    dates. Returns complete matching titles and Worker-hosted live filing-metadata URLs. Each URL verifies one accession
+    in the SEC API and includes the official SEC index and document links. Metadata links work without a SEC contact
+    header; official documents retain SEC access requirements. Supports SEC issuers only and does not interpret
+    filing-body financial disclosures.
+
+    '
+input_schema:
+  properties:
+    entity:
+      maxLength: 256
+      type: string
+    form:
+      maxLength: 28
+      type: string
+    period:
+      maxLength: 256
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      type: string
+    confidence:
+      maximum: 1
+      minimum: 0
+      type: number
+    entity:
+      type: string
+    filing_count:
+      maximum: 500
+      minimum: 0
+      type: integer
+    filings:
+      items:
+        type: string
+      type: array
+    source:
+      type: string
+    status:
+      type: string
+    summary:
+      type: string
+    urls:
+      items:
+        type: string
+      type: array
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- REGULATORY_FILING_MONITOR_GENERAL
+limitations:
+- code: MAX_PARAM_SIZE
+  message: Entity and period are limited to 256 UTF-8 bytes each.
+  param: entity
+  property: size_bytes
+  value_bytes: 256
+  operator: lte
+- code: MAX_PARAM_VALUE
+  message: Search windows are limited to ten years, three history files and 500 matching filings.
+  property: value
+  value_num: 500
+  operator: lte
+docs:
+  website: https://telegraph-s2-filing.margyn.workers.dev/health
+  documentation: https://www.sec.gov/search-filings/edgar-application-programming-interfaces
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

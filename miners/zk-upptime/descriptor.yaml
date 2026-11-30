@@ -1,0 +1,80 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/931945d3fe312f64b6e0f4a0e5ed3ef10d2259d5/s2/zk-upptime.yaml
+version: '1'
+kind: miner
+id: 781307
+slug: zk-upptime
+protocol: generic
+name: Upptime Public HTTP Availability
+description: Reports published availability statistics from Upptime's ODbL-licensed public HTTP monitoring history
+  for Google homepage, English Wikipedia homepage, and Hacker News homepage. Scope is the named homepage from one
+  monitor, not every product of a provider or customer-specific contractual SLA telemetry. Supports reported last
+  24 hours, last 7 days, last month, last year, and fixed last 30/60/90/365-day estimates computed from rounded
+  daily incident minutes. Month/year retain Upptime's published calendar-lookback and fixed-denominator definitions.
+  Fixed-day estimates disclose exact window dates and bounded partial-day allocation. Unsupported scopes or ambiguous
+  estimates fail without an invented percentage.
+base_url: https://telegraph-ship.margyn.workers.dev
+endpoints:
+- path: /sla-compliance
+  method: GET
+  description: Get the published Upptime homepage-availability percentage for the explicit canonical service and
+    period. Returns numeric uptime_pct in percent, pinned public source revision, measurement date, precise source
+    field and ODbL attribution. No SLA target is presumed.
+input_schema:
+  properties:
+    period:
+      enum:
+      - last 24 hours
+      - last 7 days
+      - last month
+      - last year
+      - last 30 days
+      - last 60 days
+      - last 90 days
+      - last 365 days
+      type: string
+    service:
+      enum:
+      - Google homepage
+      - English Wikipedia homepage
+      - Hacker News homepage
+      type: string
+  required:
+  - service
+  - period
+  type: object
+output_schema:
+  properties:
+    as_of:
+      type: string
+    data_license:
+      type: string
+    period:
+      type: string
+    service:
+      type: string
+    source:
+      type: string
+    uptime_pct:
+      maximum: 100
+      minimum: 0
+      type: number
+  required:
+  - service
+  - period
+  - uptime_pct
+  - source
+  - as_of
+  - data_license
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: source
+supported_intents:
+- SLA_COMPLIANCE_GENERAL
+docs:
+  website: https://demo.upptime.js.org/
+  documentation: https://github.com/upptime/upptime
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

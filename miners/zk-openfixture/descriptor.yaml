@@ -1,0 +1,96 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/8959fe9b1e19b8dd1d84afe1066aadff42dd85d7/s2/zk-openfixture.yaml
+version: '1'
+kind: miner
+id: 73186
+slug: zk-openfixture
+protocol: generic
+name: OpenFixture Historical Football Results
+description: 'Exact dated completed men''s football league games from CC0 OpenFootball records, independently maintained
+  from ESPN, TheSportsDB and OpenLigaDB. Covers the English Premier League, Bundesliga, LaLiga, Serie A and Ligue
+  1 where a final is recorded. Returns source home/away orientation, integer final scores, winner or draw, date,
+  source URL and honest dataset fetch time. Historical coverage varies by league and season; no live or latest-game
+  substitution. Name both teams and an exact date.
+
+  '
+base_url: https://telegraph-s2-openfixture.margyn.workers.dev
+endpoints:
+- path: /result
+  method: GET
+  description: 'Read the completed game identified by game, copied verbatim: both teams, exact YYYY-MM-DD or English
+    month date, and one of Premier League, Bundesliga, LaLiga, Serie A or Ligue 1. League can be inferred for known
+    unambiguous teams. Full team names work; common verified aliases such as Bayern Munich and Internazionale are
+    supported. Team order in the question does not override the source''s home/away designations. Only recorded
+    historical finals are returned. Input clarification uses HTTP 200 with status needs_input, found false and null
+    result fields; no date is guessed. Missing records and source failures return HTTP 404 or 503.
+
+    '
+input_schema:
+  properties:
+    game:
+      maxLength: 256
+      minLength: 1
+      type: string
+  required:
+  - game
+  type: object
+output_schema:
+  properties:
+    as_of:
+      type:
+      - string
+      - 'null'
+    away_score:
+      maximum: 1000
+      minimum: 0
+      type:
+      - integer
+      - 'null'
+    away_team:
+      type:
+      - string
+      - 'null'
+    date:
+      type:
+      - string
+      - 'null'
+    final:
+      type: boolean
+    found:
+      type: boolean
+    home_score:
+      maximum: 1000
+      minimum: 0
+      type:
+      - integer
+      - 'null'
+    home_team:
+      type:
+      - string
+      - 'null'
+    source:
+      type: string
+    status:
+      enum:
+      - ok
+      - needs_input
+      - unavailable
+      type: string
+    summary:
+      type: string
+    winner:
+      type:
+      - string
+      - 'null'
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- GAME_RESULT_GENERAL
+docs:
+  website: https://github.com/openfootball/football.json
+  documentation: https://github.com/openfootball/football.json/blob/master/README.md
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

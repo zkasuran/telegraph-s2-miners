@@ -1,0 +1,240 @@
+{
+ "worker": "telegraph-metric",
+ "entrypoint": "canada-entry.mjs",
+ "compatibility_date": "2025-06-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "aqi-context-entry.mjs",
+   "bytes": 2615,
+   "sha256": "0ca7e6d6485bc9144d4704a21237529f4fe525958f0095b298a13b823ea82b96"
+  },
+  {
+   "name": "aqi-entry.mjs",
+   "bytes": 411,
+   "sha256": "f5b06db388d9dd692c9fc4b6db52461cef0204668725c819a8f84996ca520a69"
+  },
+  {
+   "name": "aqi-input-entry.mjs",
+   "bytes": 624,
+   "sha256": "ed9fec7feede44510c10b9e6c7478b4bff9390fb908a262e0840b741a978f8b8"
+  },
+  {
+   "name": "aqi-input-v3.mjs",
+   "bytes": 7508,
+   "sha256": "dd6564fd5bb76aea86a358a4c0ac723ba43756ea2c553752113078604c239e4c"
+  },
+  {
+   "name": "aqi.mjs",
+   "bytes": 20067,
+   "sha256": "61a4aaa5e18d86b5cedb35dad0f6aa55a65769fcd3cc3e914c90c94782ed263d"
+  },
+  {
+   "name": "calculation-audit.mjs",
+   "bytes": 8245,
+   "sha256": "06f942b03fa7a112be3f0eb3ef8e0ba2059f844b6f0bc697d2733160a55a68c8"
+  },
+  {
+   "name": "canada-aqhi.mjs",
+   "bytes": 14113,
+   "sha256": "2b030ec21249b2537a777d73c09282163ef002bfda7b9e878763636fb6955e96"
+  },
+  {
+   "name": "canada-entry.mjs",
+   "bytes": 346,
+   "sha256": "dcd2797367606b76db8d79f35f3e2e7774c70a6b0df79dade9f04d32e87860fa"
+  },
+  {
+   "name": "coinbase-json.mjs",
+   "bytes": 2472,
+   "sha256": "100c72fb9552ccd028ca4b84e2f2c32962190f156cc9e2545df67d57b973b156"
+  },
+  {
+   "name": "coordinate-syntax-entry.mjs",
+   "bytes": 785,
+   "sha256": "6126f2a24c9eed949301e134ccb71df3824ce65478848186b840d350a15363d3"
+  },
+  {
+   "name": "coordinate-syntax.mjs",
+   "bytes": 6058,
+   "sha256": "9e39c814e905143ffd02ecffbbf13bb1b5c6012ce531a12e91f5999b6ce73d25"
+  },
+  {
+   "name": "country-names.mjs",
+   "bytes": 12425,
+   "sha256": "f2d88e7118b64f1cc79025223bae3a9d5aa2d071017043041c074e2252675694"
+  },
+  {
+   "name": "defra-aqi.mjs",
+   "bytes": 16850,
+   "sha256": "9fc01e7d2fefb747f746710559566a0f0077da6147cd264a145d959222dd1ccd"
+  },
+  {
+   "name": "defra-entry.mjs",
+   "bytes": 971,
+   "sha256": "9af4404e20d945169b583f8a70f52c33672290893dfbb77bf1da8dc360370701"
+  },
+  {
+   "name": "defra-sites.mjs",
+   "bytes": 32825,
+   "sha256": "a893955fa4b79aac3077fabe50de6838712cf2840db4353e412a2d539e19620d"
+  },
+  {
+   "name": "downloaded-worker.mjs",
+   "bytes": 3966,
+   "sha256": "de37ae38b4c572e6cba1f77dce935c08947b3bb19b0abef7ef2f90e530ae8125"
+  },
+  {
+   "name": "geos-context.mjs",
+   "bytes": 11068,
+   "sha256": "2582eaf778b5e206d8ec02e8948258fd499b37785c4122dd05b2c4c075fd1db0"
+  },
+  {
+   "name": "health-guidance.mjs",
+   "bytes": 5720,
+   "sha256": "e4a55deca4f2740858d425b839c7767a9193668b3a3a66662b492bef94a43d6b"
+  },
+  {
+   "name": "height-parser.mjs",
+   "bytes": 4791,
+   "sha256": "1e14fe11ac701069b8df4e140d9ac5937aa49ad333bbeda7033e56f79dccb26f"
+  },
+  {
+   "name": "historical.mjs",
+   "bytes": 19909,
+   "sha256": "cef14a771c542c2e476c5a5d7827548fe361e2db79482a8aefcce010b021b9f1"
+  },
+  {
+   "name": "legacy.mjs",
+   "bytes": 39682,
+   "sha256": "d006a6ba4d50accf3eb0b4573c23c87d2056e94a65bc9a3c860a0f90c3514930"
+  },
+  {
+   "name": "loan.js",
+   "bytes": 92672,
+   "sha256": "55dc6da8acf55294614e32ac53a3d92427d4f28b8a32c28cbc131f40abafddfe"
+  },
+  {
+   "name": "macro.mjs",
+   "bytes": 20082,
+   "sha256": "cf52193b4c452e7622eda6c964625cc2505b9149d09adc03aa2461263b684e2d"
+  },
+  {
+   "name": "monthly.mjs",
+   "bytes": 7621,
+   "sha256": "54257b6466e3ee9ccdfd000e7fa9d2a817497daf177836196c221bd38f40cb30"
+  },
+  {
+   "name": "native-places.mjs",
+   "bytes": 28787,
+   "sha256": "5a4a4cc610b2bc84cb2bf7de28a7f179d3ed7340c1ee25e148318737c838b1a2"
+  },
+  {
+   "name": "nea-aqi.mjs",
+   "bytes": 8045,
+   "sha256": "c808280490b28e58bded3aa0e0c9be86d11b1bf300e67c64837657a51361ed47"
+  },
+  {
+   "name": "nea-coordinate-entry.mjs",
+   "bytes": 705,
+   "sha256": "3125c26a6d11d8105d55009a5a5ecba329f0275e5ec94c67381ca14852f995a4"
+  },
+  {
+   "name": "nea-coordinate.mjs",
+   "bytes": 4319,
+   "sha256": "3d005d717203430ec9111f94634ee67b3aa90ee76a62ab3936eb26369207d79b"
+  },
+  {
+   "name": "nea-entry.mjs",
+   "bytes": 702,
+   "sha256": "bd6c49e68bdee32674d4dfdab59a414648b55c8e70b73e68629e483d556300b1"
+  },
+  {
+   "name": "nea-native.mjs",
+   "bytes": 4502,
+   "sha256": "3d59f0500ff502915589aa199ef121c47991f32700ab83a5839f31e8bb42c2a9"
+  },
+  {
+   "name": "nea-psi-request.mjs",
+   "bytes": 8854,
+   "sha256": "192c8a17fe03c9b7808f559a0c253f3a419c8a04700626eaa7d7daa02b8ae023"
+  },
+  {
+   "name": "normalization.mjs",
+   "bytes": 11715,
+   "sha256": "456361373a0ee8915d554b79d69154a3b287234c114272d2965ceea72fbd0933"
+  },
+  {
+   "name": "original-entry.mjs",
+   "bytes": 444,
+   "sha256": "b5b239ea9c77f8346ef0c07cc2a75cf8d4fee05863be513214e38cf026229120"
+  },
+  {
+   "name": "places.mjs",
+   "bytes": 10253,
+   "sha256": "c197ef5c80b1a04e28c3a24d0d4497e23426dd83b7d3870b4a7ed4312ed41a76"
+  },
+  {
+   "name": "power.mjs",
+   "bytes": 17098,
+   "sha256": "35611b46f44110f7742c89085ef2120c389af35a2cf892400f939997bd8cdd28"
+  },
+  {
+   "name": "previous.mjs",
+   "bytes": 4847,
+   "sha256": "d807d7d36c8e12488dafdd13a443b51e03d79e38e393b2e16da73b41519d171e"
+  },
+  {
+   "name": "repair-entry.mjs",
+   "bytes": 748,
+   "sha256": "8023f635a7cc6a0037abe21e08035187b55e5324f63c38876302c3dfcad09c7d"
+  },
+  {
+   "name": "request-repair.mjs",
+   "bytes": 1191,
+   "sha256": "63c1abe9530f3770070bd9a358dcae9acdb4a41315dc43261fa16e20df25d4d7"
+  },
+  {
+   "name": "sg-territory.mjs",
+   "bytes": 6194,
+   "sha256": "42ebcd3f6948b704a28e272bfd7ad6181f675d242eafb3309d4c970cb6692feb"
+  },
+  {
+   "name": "shelf.mjs",
+   "bytes": 28715,
+   "sha256": "3ad5c6733b60c58194cc781a21f7cebc193e5271ba3fbefd94a9417c3062c8b7"
+  },
+  {
+   "name": "temporal.mjs",
+   "bytes": 6372,
+   "sha256": "e0abc8a635f7ad87dc82582b8d762479b3c29dba8c778361a1f6615b64873e1e"
+  },
+  {
+   "name": "uba-context.mjs",
+   "bytes": 12873,
+   "sha256": "f23cd331e9d2dbf651e5a87fee30588715db268cde6776e340eff73c6c106504"
+  },
+  {
+   "name": "uba-native-entry.mjs",
+   "bytes": 253,
+   "sha256": "d7e6910fa2db324fc813e1f45f5f8f94355dd951b7e707d44b7dc00267d8ce7a"
+  },
+  {
+   "name": "uba-native.mjs",
+   "bytes": 5204,
+   "sha256": "d44ce0d5f841f2a4d7e83947a3551c338c928d8ef939549d3c6766f17a9ae1f6"
+  },
+  {
+   "name": "uba-rolling.mjs",
+   "bytes": 8243,
+   "sha256": "e549c71c61234d46c75a57ce4298bf838ff7b99a35fe630de10726e2fbc3a5ce"
+  },
+  {
+   "name": "worker.mjs",
+   "bytes": 436,
+   "sha256": "af6ee8e3061b8b70834bde5f903d82bd7276913a88fcca0b10e2dae444fe5abe"
+  }
+ ]
+}

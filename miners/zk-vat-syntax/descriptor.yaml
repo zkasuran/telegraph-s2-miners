@@ -1,0 +1,66 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/6005176bb8060029c84326beefbdedd6d3eea0b6/s2/zk-vat-syntax.yaml
+version: '1'
+kind: miner
+id: 73110660
+slug: zk-vat-syntax
+protocol: generic
+name: DataWire Domestic VAT Registries and German Syntax Rejection
+description: 'Check Norwegian, Finnish and Polish domestic VAT registration using the official BRREG, PRH/YTJ and
+  MF/KAS sources. Structurally invalid German DE identifiers receive valid=false from the published ISO 7064 MOD
+  11,10 rule. A passing German checksum is not registration evidence and returns HTTP422 without a validity Boolean.
+  Registry names and addresses are returned only when actually supplied by the applicable register. German syntax
+  rejection does not infer a registered entity, allocation, current VAT registration or sanctions clearance. Source
+  scope and provenance accompany answers.
+
+  '
+base_url: https://telegraph-data.margyn.workers.dev
+endpoints:
+- path: /vendor-verify
+  method: GET
+  description: 'Supply vendor and vat_number. NO, FI and PL use the existing domestic registries. DE is negative-only
+    structural validation: invalid format or checksum gives valid=false; passing checksum returns HTTP422 because
+    no generally reusable German registration source is configured.
+
+    '
+input_schema:
+  properties:
+    vat_number:
+      maxLength: 256
+      minLength: 1
+      type: string
+    vendor:
+      maxLength: 256
+      minLength: 1
+      type: string
+  required:
+  - vendor
+  - vat_number
+  type: object
+output_schema:
+  properties:
+    registered_address:
+      type:
+      - string
+      - 'null'
+    registered_name:
+      type:
+      - string
+      - 'null'
+    valid:
+      type: boolean
+    validation_scope:
+      type: string
+    vat_number:
+      type: string
+    vendor:
+      type: string
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- VENDOR_VERIFY_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

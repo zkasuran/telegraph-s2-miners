@@ -1,0 +1,64 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/9f1e435445064f0263d6068ec34caaf488e63420/s2/zk-orbit-archive.yaml
+version: '1'
+kind: miner
+id: 70089
+slug: zk-orbit-archive
+protocol: generic
+name: VisionWire Archival Imagery Evidence
+description: 'Retrieve published descriptions of historical orbital imagery for a named place. Returns exact public-source
+  excerpts, image links, source credit, and explicitly documented acquisition dates. This is archival evidence retrieval,
+  not new pixel analysis. Requests for current conditions, unsupported measurements, or changes not established
+  by the selected source are reported as unverified.
+
+  '
+base_url: https://telegraph-vision.margyn.workers.dev
+endpoints:
+- path: /satellite
+  method: GET
+  description: 'Historical satellite or orbital image evidence for location. Send both location and question. Returns
+    source excerpts rather than inferred facts.
+
+    '
+input_schema:
+  properties:
+    location:
+      maxLength: 256
+      type: string
+    question:
+      maxLength: 16000
+      type: string
+  required:
+  - location
+  - question
+  type: object
+output_schema:
+  properties:
+    brief:
+      maxLength: 80
+      type: string
+    capture_date:
+      type:
+      - string
+      - 'null'
+    findings:
+      items:
+        type: string
+      type: array
+    location:
+      type: string
+    sources:
+      type: array
+    status:
+      type: string
+    summary:
+      type: string
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- SATELLITE_IMAGERY_ANALYSIS_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

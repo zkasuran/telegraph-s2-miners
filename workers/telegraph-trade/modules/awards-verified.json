@@ -1,0 +1,1145 @@
+{
+  "records": [
+    {
+      "year": 2024,
+      "edition": 96,
+      "category": "Best Picture",
+      "category_aliases": [
+        "Best Picture"
+      ],
+      "winner": "Oppenheimer",
+      "participants": [
+        "Oppenheimer",
+        "American Fiction",
+        "Anatomy of a Fall",
+        "Barbie",
+        "The Holdovers",
+        "Killers of the Flower Moon",
+        "Maestro",
+        "Past Lives",
+        "Poor Things",
+        "The Zone of Interest"
+      ],
+      "candidate_type": "film",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1370729225",
+        "https://www.theguardian.com/film/2024/mar/10/oscars-winners-list-live-updates"
+      ],
+      "source_revision": 1370729225,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2024,
+      "edition": 96,
+      "category": "Best Director",
+      "category_aliases": [
+        "Best Director",
+        "Best Directing"
+      ],
+      "winner": "Christopher Nolan",
+      "participants": [
+        "Christopher Nolan",
+        "Justine Triet",
+        "Martin Scorsese",
+        "Yorgos Lanthimos",
+        "Jonathan Glazer"
+      ],
+      "candidate_type": "person",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1370729225",
+        "https://www.theguardian.com/film/2024/mar/10/oscars-winners-list-live-updates"
+      ],
+      "source_revision": 1370729225,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2024,
+      "edition": 96,
+      "category": "Best Actor",
+      "category_aliases": [
+        "Best Actor",
+        "Best Actor in a Leading Role"
+      ],
+      "winner": "Cillian Murphy",
+      "participants": [
+        "Cillian Murphy",
+        "Bradley Cooper",
+        "Colman Domingo",
+        "Paul Giamatti",
+        "Jeffrey Wright"
+      ],
+      "candidate_type": "person",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1370729225",
+        "https://www.theguardian.com/film/2024/mar/10/oscars-winners-list-live-updates"
+      ],
+      "source_revision": 1370729225,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2024,
+      "edition": 96,
+      "category": "Best Actress",
+      "category_aliases": [
+        "Best Actress",
+        "Best Actress in a Leading Role"
+      ],
+      "winner": "Emma Stone",
+      "participants": [
+        "Emma Stone",
+        "Annette Bening",
+        "Lily Gladstone",
+        "Sandra Hüller",
+        "Carey Mulligan"
+      ],
+      "candidate_type": "person",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1370729225",
+        "https://www.theguardian.com/film/2024/mar/10/oscars-winners-list-live-updates"
+      ],
+      "source_revision": 1370729225,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2024,
+      "edition": 96,
+      "category": "Best Supporting Actor",
+      "category_aliases": [
+        "Best Supporting Actor",
+        "Best Actor in a Supporting Role"
+      ],
+      "winner": "Robert Downey Jr.",
+      "participants": [
+        "Robert Downey Jr.",
+        "Sterling K. Brown",
+        "Robert De Niro",
+        "Ryan Gosling",
+        "Mark Ruffalo"
+      ],
+      "candidate_type": "person",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1370729225",
+        "https://www.theguardian.com/film/2024/mar/10/oscars-winners-list-live-updates"
+      ],
+      "source_revision": 1370729225,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2024,
+      "edition": 96,
+      "category": "Best Supporting Actress",
+      "category_aliases": [
+        "Best Supporting Actress",
+        "Best Actress in a Supporting Role"
+      ],
+      "winner": "Da'Vine Joy Randolph",
+      "participants": [
+        "Da'Vine Joy Randolph",
+        "Emily Blunt",
+        "Danielle Brooks",
+        "America Ferrera",
+        "Jodie Foster"
+      ],
+      "candidate_type": "person",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1370729225",
+        "https://www.theguardian.com/film/2024/mar/10/oscars-winners-list-live-updates"
+      ],
+      "source_revision": 1370729225,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2024,
+      "edition": 96,
+      "category": "Best Original Screenplay",
+      "category_aliases": [
+        "Best Original Screenplay"
+      ],
+      "winner": "Anatomy of a Fall",
+      "participants": [
+        "Anatomy of a Fall",
+        "The Holdovers",
+        "Maestro",
+        "May December",
+        "Past Lives"
+      ],
+      "candidate_type": "film",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1370729225",
+        "https://www.theguardian.com/film/2024/mar/10/oscars-winners-list-live-updates"
+      ],
+      "source_revision": 1370729225,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2024,
+      "edition": 96,
+      "category": "Best Adapted Screenplay",
+      "category_aliases": [
+        "Best Adapted Screenplay"
+      ],
+      "winner": "American Fiction",
+      "participants": [
+        "American Fiction",
+        "Barbie",
+        "Oppenheimer",
+        "Poor Things",
+        "The Zone of Interest"
+      ],
+      "candidate_type": "film",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1370729225",
+        "https://www.theguardian.com/film/2024/mar/10/oscars-winners-list-live-updates"
+      ],
+      "source_revision": 1370729225,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2024,
+      "edition": 96,
+      "category": "Best Animated Feature",
+      "category_aliases": [
+        "Best Animated Feature",
+        "Best Animated Feature Film"
+      ],
+      "winner": "The Boy and the Heron",
+      "participants": [
+        "The Boy and the Heron",
+        "Elemental",
+        "Nimona",
+        "Robot Dreams",
+        "Spider-Man: Across the Spider-Verse"
+      ],
+      "candidate_type": "film",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1370729225",
+        "https://www.theguardian.com/film/2024/mar/10/oscars-winners-list-live-updates"
+      ],
+      "source_revision": 1370729225,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2024,
+      "edition": 96,
+      "category": "Best International Feature",
+      "category_aliases": [
+        "Best International Feature",
+        "Best International Feature Film"
+      ],
+      "winner": "The Zone of Interest",
+      "participants": [
+        "The Zone of Interest",
+        "Io capitano",
+        "Perfect Days",
+        "Society of the Snow",
+        "The Teachers' Lounge"
+      ],
+      "candidate_type": "film",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1370729225",
+        "https://www.theguardian.com/film/2024/mar/10/oscars-winners-list-live-updates"
+      ],
+      "source_revision": 1370729225,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2024,
+      "edition": 96,
+      "category": "Best Documentary Feature",
+      "category_aliases": [
+        "Best Documentary Feature",
+        "Best Documentary Feature Film"
+      ],
+      "winner": "20 Days in Mariupol",
+      "participants": [
+        "20 Days in Mariupol",
+        "Bobi Wine: The People's President",
+        "The Eternal Memory",
+        "Four Daughters",
+        "To Kill a Tiger"
+      ],
+      "candidate_type": "film",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1370729225",
+        "https://www.theguardian.com/film/2024/mar/10/oscars-winners-list-live-updates"
+      ],
+      "source_revision": 1370729225,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2024,
+      "edition": 96,
+      "category": "Best Documentary Short",
+      "category_aliases": [
+        "Best Documentary Short",
+        "Best Documentary Short Film"
+      ],
+      "winner": "The Last Repair Shop",
+      "participants": [
+        "The Last Repair Shop",
+        "The ABCs of Book Banning",
+        "The Barber of Little Rock",
+        "Island in Between",
+        "Nǎi Nai & Wài Pó"
+      ],
+      "candidate_type": "film",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1370729225",
+        "https://www.theguardian.com/film/2024/mar/10/oscars-winners-list-live-updates"
+      ],
+      "source_revision": 1370729225,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2024,
+      "edition": 96,
+      "category": "Best Live Action Short",
+      "category_aliases": [
+        "Best Live Action Short",
+        "Best Live Action Short Film"
+      ],
+      "winner": "The Wonderful Story of Henry Sugar",
+      "participants": [
+        "The Wonderful Story of Henry Sugar",
+        "The After",
+        "Invincible",
+        "Knight of Fortune",
+        "Red, White and Blue"
+      ],
+      "candidate_type": "film",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1370729225",
+        "https://www.theguardian.com/film/2024/mar/10/oscars-winners-list-live-updates"
+      ],
+      "source_revision": 1370729225,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2024,
+      "edition": 96,
+      "category": "Best Animated Short",
+      "category_aliases": [
+        "Best Animated Short",
+        "Best Animated Short Film"
+      ],
+      "winner": "War Is Over! Inspired by the Music of John and Yoko",
+      "participants": [
+        "War Is Over! Inspired by the Music of John and Yoko",
+        "Letter to a Pig",
+        "Ninety-Five Senses",
+        "Our Uniform",
+        "Pachyderme"
+      ],
+      "candidate_type": "film",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1370729225",
+        "https://www.theguardian.com/film/2024/mar/10/oscars-winners-list-live-updates"
+      ],
+      "source_revision": 1370729225,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2024,
+      "edition": 96,
+      "category": "Best Original Score",
+      "category_aliases": [
+        "Best Original Score"
+      ],
+      "winner": "Oppenheimer",
+      "participants": [
+        "Oppenheimer",
+        "American Fiction",
+        "Indiana Jones and the Dial of Destiny",
+        "Killers of the Flower Moon",
+        "Poor Things"
+      ],
+      "candidate_type": "film",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1370729225",
+        "https://www.theguardian.com/film/2024/mar/10/oscars-winners-list-live-updates"
+      ],
+      "source_revision": 1370729225,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2024,
+      "edition": 96,
+      "category": "Best Original Song",
+      "category_aliases": [
+        "Best Original Song"
+      ],
+      "winner": "What Was I Made For?",
+      "participants": [
+        "What Was I Made For?",
+        "The Fire Inside",
+        "I'm Just Ken",
+        "It Never Went Away",
+        "Wahzhazhe (A Song for My People)"
+      ],
+      "candidate_type": "song",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1370729225",
+        "https://www.theguardian.com/film/2024/mar/10/oscars-winners-list-live-updates"
+      ],
+      "source_revision": 1370729225,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2024,
+      "edition": 96,
+      "category": "Best Sound",
+      "category_aliases": [
+        "Best Sound"
+      ],
+      "winner": "The Zone of Interest",
+      "participants": [
+        "The Zone of Interest",
+        "The Creator",
+        "Maestro",
+        "Mission: Impossible – Dead Reckoning Part One",
+        "Oppenheimer"
+      ],
+      "candidate_type": "film",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1370729225",
+        "https://www.theguardian.com/film/2024/mar/10/oscars-winners-list-live-updates"
+      ],
+      "source_revision": 1370729225,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2024,
+      "edition": 96,
+      "category": "Best Production Design",
+      "category_aliases": [
+        "Best Production Design"
+      ],
+      "winner": "Poor Things",
+      "participants": [
+        "Poor Things",
+        "Barbie",
+        "Killers of the Flower Moon",
+        "Napoleon",
+        "Oppenheimer"
+      ],
+      "candidate_type": "film",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1370729225",
+        "https://www.theguardian.com/film/2024/mar/10/oscars-winners-list-live-updates"
+      ],
+      "source_revision": 1370729225,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2024,
+      "edition": 96,
+      "category": "Best Cinematography",
+      "category_aliases": [
+        "Best Cinematography"
+      ],
+      "winner": "Oppenheimer",
+      "participants": [
+        "Oppenheimer",
+        "El Conde",
+        "Killers of the Flower Moon",
+        "Maestro",
+        "Poor Things"
+      ],
+      "candidate_type": "film",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1370729225",
+        "https://www.theguardian.com/film/2024/mar/10/oscars-winners-list-live-updates"
+      ],
+      "source_revision": 1370729225,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2024,
+      "edition": 96,
+      "category": "Best Makeup and Hairstyling",
+      "category_aliases": [
+        "Best Makeup and Hairstyling"
+      ],
+      "winner": "Poor Things",
+      "participants": [
+        "Poor Things",
+        "Golda",
+        "Maestro",
+        "Oppenheimer",
+        "Society of the Snow"
+      ],
+      "candidate_type": "film",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1370729225",
+        "https://www.theguardian.com/film/2024/mar/10/oscars-winners-list-live-updates"
+      ],
+      "source_revision": 1370729225,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2024,
+      "edition": 96,
+      "category": "Best Costume Design",
+      "category_aliases": [
+        "Best Costume Design"
+      ],
+      "winner": "Poor Things",
+      "participants": [
+        "Poor Things",
+        "Barbie",
+        "Killers of the Flower Moon",
+        "Napoleon",
+        "Oppenheimer"
+      ],
+      "candidate_type": "film",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1370729225",
+        "https://www.theguardian.com/film/2024/mar/10/oscars-winners-list-live-updates"
+      ],
+      "source_revision": 1370729225,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2024,
+      "edition": 96,
+      "category": "Best Film Editing",
+      "category_aliases": [
+        "Best Film Editing",
+        "Best Editing"
+      ],
+      "winner": "Oppenheimer",
+      "participants": [
+        "Oppenheimer",
+        "Anatomy of a Fall",
+        "The Holdovers",
+        "Killers of the Flower Moon",
+        "Poor Things"
+      ],
+      "candidate_type": "film",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1370729225",
+        "https://www.theguardian.com/film/2024/mar/10/oscars-winners-list-live-updates"
+      ],
+      "source_revision": 1370729225,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2024,
+      "edition": 96,
+      "category": "Best Visual Effects",
+      "category_aliases": [
+        "Best Visual Effects"
+      ],
+      "winner": "Godzilla Minus One",
+      "participants": [
+        "Godzilla Minus One",
+        "The Creator",
+        "Guardians of the Galaxy Vol. 3",
+        "Mission: Impossible – Dead Reckoning Part One",
+        "Napoleon"
+      ],
+      "candidate_type": "film",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1370729225",
+        "https://www.theguardian.com/film/2024/mar/10/oscars-winners-list-live-updates"
+      ],
+      "source_revision": 1370729225,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2025,
+      "edition": 97,
+      "category": "Best Picture",
+      "category_aliases": [
+        "Best Picture"
+      ],
+      "winner": "Anora",
+      "participants": [
+        "Anora",
+        "The Brutalist",
+        "A Complete Unknown",
+        "Conclave",
+        "Dune: Part Two",
+        "Emilia Pérez",
+        "I'm Still Here",
+        "Nickel Boys",
+        "The Substance",
+        "Wicked"
+      ],
+      "candidate_type": "film",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1380826865",
+        "https://www.theguardian.com/film/2025/mar/02/oscars-academy-awards-winners-live"
+      ],
+      "source_revision": 1380826865,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2025,
+      "edition": 97,
+      "category": "Best Director",
+      "category_aliases": [
+        "Best Director",
+        "Best Directing"
+      ],
+      "winner": "Sean Baker",
+      "participants": [
+        "Sean Baker",
+        "Brady Corbet",
+        "James Mangold",
+        "Jacques Audiard",
+        "Coralie Fargeat"
+      ],
+      "candidate_type": "person",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1380826865",
+        "https://www.theguardian.com/film/2025/mar/02/oscars-academy-awards-winners-live"
+      ],
+      "source_revision": 1380826865,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2025,
+      "edition": 97,
+      "category": "Best Actor",
+      "category_aliases": [
+        "Best Actor",
+        "Best Actor in a Leading Role"
+      ],
+      "winner": "Adrien Brody",
+      "participants": [
+        "Adrien Brody",
+        "Timothée Chalamet",
+        "Colman Domingo",
+        "Ralph Fiennes",
+        "Sebastian Stan"
+      ],
+      "candidate_type": "person",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1380826865",
+        "https://www.theguardian.com/film/2025/mar/02/oscars-academy-awards-winners-live"
+      ],
+      "source_revision": 1380826865,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2025,
+      "edition": 97,
+      "category": "Best Actress",
+      "category_aliases": [
+        "Best Actress",
+        "Best Actress in a Leading Role"
+      ],
+      "winner": "Mikey Madison",
+      "participants": [
+        "Mikey Madison",
+        "Cynthia Erivo",
+        "Karla Sofía Gascón",
+        "Demi Moore",
+        "Fernanda Torres"
+      ],
+      "candidate_type": "person",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1380826865",
+        "https://www.theguardian.com/film/2025/mar/02/oscars-academy-awards-winners-live"
+      ],
+      "source_revision": 1380826865,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2025,
+      "edition": 97,
+      "category": "Best Supporting Actor",
+      "category_aliases": [
+        "Best Supporting Actor",
+        "Best Actor in a Supporting Role"
+      ],
+      "winner": "Kieran Culkin",
+      "participants": [
+        "Kieran Culkin",
+        "Yura Borisov",
+        "Edward Norton",
+        "Guy Pearce",
+        "Jeremy Strong"
+      ],
+      "candidate_type": "person",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1380826865",
+        "https://www.theguardian.com/film/2025/mar/02/oscars-academy-awards-winners-live"
+      ],
+      "source_revision": 1380826865,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2025,
+      "edition": 97,
+      "category": "Best Supporting Actress",
+      "category_aliases": [
+        "Best Supporting Actress",
+        "Best Actress in a Supporting Role"
+      ],
+      "winner": "Zoe Saldaña",
+      "participants": [
+        "Zoe Saldaña",
+        "Monica Barbaro",
+        "Ariana Grande",
+        "Felicity Jones",
+        "Isabella Rossellini"
+      ],
+      "candidate_type": "person",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1380826865",
+        "https://www.theguardian.com/film/2025/mar/02/oscars-academy-awards-winners-live"
+      ],
+      "source_revision": 1380826865,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2025,
+      "edition": 97,
+      "category": "Best Original Screenplay",
+      "category_aliases": [
+        "Best Original Screenplay"
+      ],
+      "winner": "Anora",
+      "participants": [
+        "Anora",
+        "The Brutalist",
+        "A Real Pain",
+        "September 5",
+        "The Substance"
+      ],
+      "candidate_type": "film",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1380826865",
+        "https://www.theguardian.com/film/2025/mar/02/oscars-academy-awards-winners-live"
+      ],
+      "source_revision": 1380826865,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2025,
+      "edition": 97,
+      "category": "Best Adapted Screenplay",
+      "category_aliases": [
+        "Best Adapted Screenplay"
+      ],
+      "winner": "Conclave",
+      "participants": [
+        "Conclave",
+        "A Complete Unknown",
+        "Emilia Pérez",
+        "Nickel Boys",
+        "Sing Sing"
+      ],
+      "candidate_type": "film",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1380826865",
+        "https://www.theguardian.com/film/2025/mar/02/oscars-academy-awards-winners-live"
+      ],
+      "source_revision": 1380826865,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2025,
+      "edition": 97,
+      "category": "Best Animated Feature",
+      "category_aliases": [
+        "Best Animated Feature",
+        "Best Animated Feature Film"
+      ],
+      "winner": "Flow",
+      "participants": [
+        "Flow",
+        "Inside Out 2",
+        "Memoir of a Snail",
+        "Wallace & Gromit: Vengeance Most Fowl",
+        "The Wild Robot"
+      ],
+      "candidate_type": "film",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1380826865",
+        "https://www.theguardian.com/film/2025/mar/02/oscars-academy-awards-winners-live"
+      ],
+      "source_revision": 1380826865,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2025,
+      "edition": 97,
+      "category": "Best International Feature",
+      "category_aliases": [
+        "Best International Feature",
+        "Best International Feature Film"
+      ],
+      "winner": "I'm Still Here",
+      "participants": [
+        "I'm Still Here",
+        "Emilia Pérez",
+        "Flow",
+        "The Girl with the Needle"
+      ],
+      "candidate_type": "film",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1380826865",
+        "https://www.theguardian.com/film/2025/mar/02/oscars-academy-awards-winners-live"
+      ],
+      "source_revision": 1380826865,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2025,
+      "edition": 97,
+      "category": "Best Documentary Feature",
+      "category_aliases": [
+        "Best Documentary Feature",
+        "Best Documentary Feature Film"
+      ],
+      "winner": "No Other Land",
+      "participants": [
+        "No Other Land",
+        "Black Box Diaries",
+        "Porcelain War",
+        "Soundtrack to a Coup d'Etat",
+        "Sugarcane"
+      ],
+      "candidate_type": "film",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1380826865",
+        "https://www.theguardian.com/film/2025/mar/02/oscars-academy-awards-winners-live"
+      ],
+      "source_revision": 1380826865,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2025,
+      "edition": 97,
+      "category": "Best Documentary Short",
+      "category_aliases": [
+        "Best Documentary Short",
+        "Best Documentary Short Film"
+      ],
+      "winner": "The Only Girl in the Orchestra",
+      "participants": [
+        "The Only Girl in the Orchestra",
+        "Death by Numbers",
+        "I Am Ready, Warden",
+        "Incident",
+        "Instruments of a Beating Heart"
+      ],
+      "candidate_type": "film",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1380826865",
+        "https://www.theguardian.com/film/2025/mar/02/oscars-academy-awards-winners-live"
+      ],
+      "source_revision": 1380826865,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2025,
+      "edition": 97,
+      "category": "Best Live Action Short",
+      "category_aliases": [
+        "Best Live Action Short",
+        "Best Live Action Short Film"
+      ],
+      "winner": "I'm Not a Robot",
+      "participants": [
+        "I'm Not a Robot",
+        "A Lien",
+        "Anuja",
+        "The Last Ranger",
+        "The Man Who Could Not Remain Silent"
+      ],
+      "candidate_type": "film",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1380826865",
+        "https://www.theguardian.com/film/2025/mar/02/oscars-academy-awards-winners-live"
+      ],
+      "source_revision": 1380826865,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2025,
+      "edition": 97,
+      "category": "Best Animated Short",
+      "category_aliases": [
+        "Best Animated Short",
+        "Best Animated Short Film"
+      ],
+      "winner": "In the Shadow of the Cypress",
+      "participants": [
+        "In the Shadow of the Cypress",
+        "Beautiful Men",
+        "Magic Candies",
+        "Wander to Wonder",
+        "Yuck!"
+      ],
+      "candidate_type": "film",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1380826865",
+        "https://www.theguardian.com/film/2025/mar/02/oscars-academy-awards-winners-live"
+      ],
+      "source_revision": 1380826865,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2025,
+      "edition": 97,
+      "category": "Best Original Score",
+      "category_aliases": [
+        "Best Original Score"
+      ],
+      "winner": "The Brutalist",
+      "participants": [
+        "The Brutalist",
+        "Conclave",
+        "Emilia Pérez",
+        "Wicked",
+        "The Wild Robot"
+      ],
+      "candidate_type": "film",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1380826865",
+        "https://www.theguardian.com/film/2025/mar/02/oscars-academy-awards-winners-live"
+      ],
+      "source_revision": 1380826865,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2025,
+      "edition": 97,
+      "category": "Best Original Song",
+      "category_aliases": [
+        "Best Original Song"
+      ],
+      "winner": "El Mal",
+      "participants": [
+        "El Mal",
+        "The Journey",
+        "Like a Bird",
+        "Mi camino",
+        "Never Too Late"
+      ],
+      "candidate_type": "song",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1380826865",
+        "https://www.theguardian.com/film/2025/mar/02/oscars-academy-awards-winners-live"
+      ],
+      "source_revision": 1380826865,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2025,
+      "edition": 97,
+      "category": "Best Sound",
+      "category_aliases": [
+        "Best Sound"
+      ],
+      "winner": "Dune: Part Two",
+      "participants": [
+        "Dune: Part Two",
+        "A Complete Unknown",
+        "Emilia Pérez",
+        "Wicked",
+        "The Wild Robot"
+      ],
+      "candidate_type": "film",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1380826865",
+        "https://www.theguardian.com/film/2025/mar/02/oscars-academy-awards-winners-live"
+      ],
+      "source_revision": 1380826865,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2025,
+      "edition": 97,
+      "category": "Best Production Design",
+      "category_aliases": [
+        "Best Production Design"
+      ],
+      "winner": "Wicked",
+      "participants": [
+        "Wicked",
+        "The Brutalist",
+        "Conclave",
+        "Dune: Part Two",
+        "Nosferatu"
+      ],
+      "candidate_type": "film",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1380826865",
+        "https://www.theguardian.com/film/2025/mar/02/oscars-academy-awards-winners-live"
+      ],
+      "source_revision": 1380826865,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2025,
+      "edition": 97,
+      "category": "Best Cinematography",
+      "category_aliases": [
+        "Best Cinematography"
+      ],
+      "winner": "The Brutalist",
+      "participants": [
+        "The Brutalist",
+        "Dune: Part Two",
+        "Emilia Pérez",
+        "Maria",
+        "Nosferatu"
+      ],
+      "candidate_type": "film",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1380826865",
+        "https://www.theguardian.com/film/2025/mar/02/oscars-academy-awards-winners-live"
+      ],
+      "source_revision": 1380826865,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2025,
+      "edition": 97,
+      "category": "Best Makeup and Hairstyling",
+      "category_aliases": [
+        "Best Makeup and Hairstyling"
+      ],
+      "winner": "The Substance",
+      "participants": [
+        "The Substance",
+        "A Different Man",
+        "Emilia Pérez",
+        "Nosferatu",
+        "Wicked"
+      ],
+      "candidate_type": "film",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1380826865",
+        "https://www.theguardian.com/film/2025/mar/02/oscars-academy-awards-winners-live"
+      ],
+      "source_revision": 1380826865,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2025,
+      "edition": 97,
+      "category": "Best Costume Design",
+      "category_aliases": [
+        "Best Costume Design"
+      ],
+      "winner": "Wicked",
+      "participants": [
+        "Wicked",
+        "A Complete Unknown",
+        "Conclave",
+        "Gladiator II",
+        "Nosferatu"
+      ],
+      "candidate_type": "film",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1380826865",
+        "https://www.theguardian.com/film/2025/mar/02/oscars-academy-awards-winners-live"
+      ],
+      "source_revision": 1380826865,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2025,
+      "edition": 97,
+      "category": "Best Film Editing",
+      "category_aliases": [
+        "Best Film Editing",
+        "Best Editing"
+      ],
+      "winner": "Anora",
+      "participants": [
+        "Anora",
+        "The Brutalist",
+        "Conclave",
+        "Emilia Pérez",
+        "Wicked"
+      ],
+      "candidate_type": "film",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1380826865",
+        "https://www.theguardian.com/film/2025/mar/02/oscars-academy-awards-winners-live"
+      ],
+      "source_revision": 1380826865,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    },
+    {
+      "year": 2025,
+      "edition": 97,
+      "category": "Best Visual Effects",
+      "category_aliases": [
+        "Best Visual Effects"
+      ],
+      "winner": "Dune: Part Two",
+      "participants": [
+        "Dune: Part Two",
+        "Alien: Romulus",
+        "Better Man",
+        "Kingdom of the Planet of the Apes",
+        "Wicked"
+      ],
+      "candidate_type": "film",
+      "sources": [
+        "https://en.wikipedia.org/w/index.php?oldid=1380826865",
+        "https://www.theguardian.com/film/2025/mar/02/oscars-academy-awards-winners-live"
+      ],
+      "source_revision": 1380826865,
+      "checked_at": "2026-11-10T18:31:30.754623+00:00",
+      "source_snapshot_built_at": "2026-11-10T18:31:30.754623+00:00"
+    }
+  ],
+  "built_at": "2026-11-10T18:31:30.754623+00:00",
+  "license": "CC-BY-SA-4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "attribution": "English Wikipedia contributors, linked revisions; categories, principal nominees and outcome flags selected and reformatted. Independent Guardian reports used solely to check facts; report prose excluded."
+}

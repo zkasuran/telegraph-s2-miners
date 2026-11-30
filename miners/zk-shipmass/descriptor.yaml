@@ -1,0 +1,41 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/21cdd8c65b168cddb5b6fd03ba557f4bc92f2848/s2/zk-shipmass.yaml
+version: '1'
+kind: miner
+id: 7310720
+slug: zk-shipmass
+protocol: generic
+name: ZK Precision-Preserving Prepaid Shipping Quotes
+description: 'Published 2026 La Poste and Chronopost prepaid-package prices from metropolitan France, with exact
+  finite numeric kilogram handling. Domestic Colissimo to 5 kg, Chrono 13 to 12 kg; EU to 5 kg; listed international
+  and OM1 destinations to 7 kg. Conditional calendar-day delivery estimate, not a booking or cheapest-carrier comparison.
+  Contents must fit the named package. Published tariffs expire in 2026.
+
+  '
+base_url: https://telegraph-s2-shiptariff.margyn.workers.dev
+endpoints:
+- path: /quote
+  method: GET
+  description: 'Quote a published prepaid package from metropolitan France. Preserve finite positive numeric kilograms
+    exactly, including decimal and scientific notation; do not round a weight across a package capacity. Domestic
+    Colissimo M/L to 5 kg, Chrono 13 6/12 kg boxes above 5 through 12 kg. EU M/L to 5 kg. United Kingdom, Canada,
+    Japan, Australia, Switzerland, Norway, Singapore, China and Brazil: Monde L to 5 kg, XL above 5 through 7 kg.
+    Guadeloupe, Martinique, Guyane/French Guiana, Réunion, Mayotte, Saint-Pierre-et-Miquelon, Saint-Martin and Saint-Barthélemy:
+    OM1 package to 7 kg. Preserve supplied country, territory and postcode. Unsupported/conflicting locations and
+    overweight requests are unquoted with no numeric rate. United States is unsupported. Contents must fit the prepaid
+    package; destination duties/taxes and optional services excluded. ETA assumes handover on the first day in the
+    disclosed conservative calendar, before collection cutoff; customs, disruption and destination holidays may
+    add time. No shipment date is supplied. Map calendar_transit_days to canonical transit_days. Prices/calendar
+    expire December 2026. Only status quoted is success.
+
+    '
+signal_mapping:
+  label_field: rate
+  reason_field: summary
+supported_intents:
+- SHIP_RATE_ETA_GENERAL
+docs:
+  documentation: https://data.laposte.fr/datasets/tarifs-postaux-particuliers-2026
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

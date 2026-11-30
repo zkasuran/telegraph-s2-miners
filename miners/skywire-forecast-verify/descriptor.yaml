@@ -1,0 +1,83 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/master/skywire-forecast-verify.yaml
+version: '1'
+kind: miner
+id: 7613
+slug: skywire-forecast-verify
+protocol: generic
+name: SkyWire Forecast Verify
+description: 'Verifies a weather-forecast claim against the authoritative forecast, read live at request time. Name
+  a place and the window and optionally a claim such as a temperature threshold or whether it will rain and the
+  miner returns a verdict (correct, incorrect or partially correct) with the real figures or states the authoritative
+  forecast when there is no claim to check. Forecast values come from MET Norway locationforecast 2.0 (CC BY 4.0
+  and NLOD 2.0) and the US National Weather Service, with place coordinates from Wikidata (CC0 1.0). Keyless, no
+  API key ever. Serves the WEATHER_FORECAST_VERIFY intent.
+
+  '
+base_url: https://telegraph-sky.margyn.workers.dev
+endpoints:
+- path: /forecast-verify
+  method: GET
+  description: 'Forecast verification for one place, the place as a query parameter (?location=London). Also accepts
+    a whole question with a claim in ?question=.
+
+    '
+input_schema:
+  properties:
+    days:
+      description: Number of days to cover, 1 to 7.
+      type: string
+    hours:
+      description: Number of hours to cover, 1 to 72.
+      type: string
+    location:
+      description: Place name the forecast is for, for example London or Tokyo.
+      type: string
+    question:
+      description: The full question, verbatim, for example 'will it rain in London tomorrow'. The miner reads the
+        place, the window and any claim from it.
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: Timestamp the answer was produced.
+      type: string
+    confidence:
+      description: 0.95 for a direct live read, lower when degraded.
+      type: number
+    country:
+      description: Country of the resolved place.
+      type: string
+    location:
+      description: Canonical place name the answer refers to.
+      type: string
+    summary:
+      description: The verdict followed by the authoritative forecast for the window.
+      type: string
+    verdict:
+      description: Correct, Incorrect, Partially correct or Reported when there was no claim to check.
+      type: string
+    window:
+      description: The window the forecast covers, for example tomorrow or over the next 3 days.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- WEATHER_FORECAST_VERIFY_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: location is a place name such as London or Paris. A whole question with a claim to check is accepted
+    too.
+  param: location
+  property: length
+  value_num: 80
+  operator: lte
+docs:
+  documentation: https://telegraph-sky.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

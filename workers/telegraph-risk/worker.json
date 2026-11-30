@@ -1,0 +1,155 @@
+{
+ "worker": "telegraph-risk",
+ "entrypoint": "worker.mjs",
+ "compatibility_date": "2025-06-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [
+  {
+   "name": "MINIMAX_API_KEY",
+   "type": "secret_text"
+  }
+ ],
+ "modules": [
+  {
+   "name": "cert-evidence.js",
+   "bytes": 10520,
+   "sha256": "5d7fdd621210eb4d0b73bb3772b94bc07aa4418d3e5c7b9d552d0a4fb3a61a28"
+  },
+  {
+   "name": "credit-bands-data.js",
+   "bytes": 3186,
+   "sha256": "0100100b01e7bc678bc02fea28e0db8d3d7f9641eaafd8e3d70ace12ae982ce7"
+  },
+  {
+   "name": "credit-bands.js",
+   "bytes": 2354,
+   "sha256": "87877a46db85448794256b8dc57df44030756bed786a3a179c8daa8e8f6c8414"
+  },
+  {
+   "name": "credit-crosschecks.js",
+   "bytes": 5289,
+   "sha256": "c30cc017d35c0c58845de9eedef0ec7c7f64e3a339a8e01a0b5767a45ac128dc"
+  },
+  {
+   "name": "credit-evidence.js",
+   "bytes": 16820,
+   "sha256": "a1255202b4dc66255c128b5cf78349bf6b6b9920e53d63d410213323f9641398"
+  },
+  {
+   "name": "credit-model-data.js",
+   "bytes": 2153,
+   "sha256": "e773f6d326ca66f201877ccb364be8ff462e33e7be6dcd8c92b2682a503a03fd"
+  },
+  {
+   "name": "credit-model.js",
+   "bytes": 10865,
+   "sha256": "968c68f87a67961ecfbc103cd113288407a9c5edea83464a4132515272a56b7e"
+  },
+  {
+   "name": "credit-mortgage-data.js",
+   "bytes": 2893,
+   "sha256": "81b08f0cfec70b95f3c38959e0908cf5d654d0b70257ddf83995489df0fd6adc"
+  },
+  {
+   "name": "credit-mortgage.js",
+   "bytes": 7784,
+   "sha256": "9828050066b53d875d62ef91f8129162ba280c65eae13b7b5ff6f864a81bf4bf"
+  },
+  {
+   "name": "credit-profile-data.js",
+   "bytes": 5367,
+   "sha256": "18437920ad6a7b7ed92486ed4eca65ef0ba1f818928103c0313ed6a1e2f115f3"
+  },
+  {
+   "name": "credit-profile.js",
+   "bytes": 7768,
+   "sha256": "917673edbe8b0eb934df083d0af134a344d9219d99d2016f7a21ea539aabc919"
+  },
+  {
+   "name": "credit-rules-data.js",
+   "bytes": 6378,
+   "sha256": "075beb9a9b395bfd7953c727c79038f7d0127ee676e32aa8b9b0c60a5e32414a"
+  },
+  {
+   "name": "credit-rules.js",
+   "bytes": 1906,
+   "sha256": "8f0084edc42ba8144c2288e9d9a7149d054ea85d3b9184b4d8eea09c1fb58965"
+  },
+  {
+   "name": "credit-verification-data.js",
+   "bytes": 12509,
+   "sha256": "a97cb40b3f94580dc8286dd4330b8da9d7600dc2a5b73dbfc36cc6e4ebb32236"
+  },
+  {
+   "name": "credit-verification.js",
+   "bytes": 5587,
+   "sha256": "c4f8dc18f9ec3ea399c9ea46cfd32789b47683afb310e0be698d15a557450d28"
+  },
+  {
+   "name": "evidence-data.js",
+   "bytes": 108227,
+   "sha256": "70ba72f74c0f1bd541a38a317d554391e6b9fe60dbf73d2dfd62e5b1caef0018"
+  },
+  {
+   "name": "evidence.js",
+   "bytes": 15219,
+   "sha256": "b198be2fcaec61dbf89f39ccf532291c2270238a5a21e99a78048c69ce976362"
+  },
+  {
+   "name": "fraud-risk-evidence.js",
+   "bytes": 20847,
+   "sha256": "01c589916b22742a509a1d39d24f07b17d38369c33d1cab36bc9a0a3a750390b"
+  },
+  {
+   "name": "live-evidence.js",
+   "bytes": 16475,
+   "sha256": "f61303efe2a2307e2df531a3d91d301d42435ba82dadd81ccf32a4b53cc9c424"
+  },
+  {
+   "name": "sanctions-data.js",
+   "bytes": 45634,
+   "sha256": "dd1e81a04d1e594b2cafffe80ccf58036cb78c7f9bdebdd21ec976c2a424df8e"
+  },
+  {
+   "name": "transaction-authority-data.js",
+   "bytes": 7483,
+   "sha256": "d6c255078302a7db4f8f76837b97af8cfa455112c4f37b65443d32d3cb4ed70b"
+  },
+  {
+   "name": "transaction-authority.js",
+   "bytes": 13257,
+   "sha256": "6653f87581459ff45f670db58c2617f91f0582a856a9d4bcbafe150c15340b63"
+  },
+  {
+   "name": "transaction-evidence.js",
+   "bytes": 29375,
+   "sha256": "3ed17c7d54499ba85e300888d0602dc65231c5b1216f358f4adeb3902c7943f8"
+  },
+  {
+   "name": "transaction-holder-hints.js",
+   "bytes": 11171,
+   "sha256": "48e17846df81d59deefd9bb75933647e8710f66614ca66f87ed564a4c0e34ecc"
+  },
+  {
+   "name": "transaction-pacing.js",
+   "bytes": 1112,
+   "sha256": "318e258fcac52800bd9048584dee91a6cd2c9a49e116543f9f7ad30b286a632b"
+  },
+  {
+   "name": "transaction-quote.js",
+   "bytes": 4886,
+   "sha256": "f4a202e3deaaa810744ed8a0955be35ada7f75ebc630bdda58e863fe183fc20a"
+  },
+  {
+   "name": "transaction-trade.js",
+   "bytes": 3422,
+   "sha256": "983899918b09b0363dc888156c0291c58453d027f85dfe9295175690ee594e99"
+  },
+  {
+   "name": "worker.mjs",
+   "bytes": 13881,
+   "sha256": "1cdc613263888edecc26aa56f4172b5eb326048b0a217bab43c4dc100029b39b"
+  }
+ ]
+}

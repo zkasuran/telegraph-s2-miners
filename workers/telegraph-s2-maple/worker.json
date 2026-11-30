@@ -1,0 +1,21 @@
+{
+ "worker": "telegraph-s2-maple",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2026-11-01",
+ "compatibility_flags": [],
+ "schedules": [
+  {
+   "cron": "17 */6 * * *",
+   "created_on": "2026-11-12T04:15:05.627587Z",
+   "modified_on": "2026-11-12T04:15:05.627587Z"
+  }
+ ],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "worker.js",
+   "bytes": 1579801,
+   "sha256": "36edc8ab03c2ce3da0a8b129448323fdcdc4aaeca232c7d38cc6d8735affe75d"
+  }
+ ]
+}

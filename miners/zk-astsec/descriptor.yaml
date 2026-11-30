@@ -1,0 +1,82 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/c5e1a910585f0eea577bf2f44a3cdd0e5e33955c/s2/zk-astsec.yaml
+version: '1'
+kind: miner
+id: 719217
+slug: zk-astsec
+protocol: generic
+name: ASTSec Published JavaScript Security Rules
+description: 'Independent JavaScript/JSX security-hotspot review using the unchanged eslint-plugin-security and
+  Mozilla no-unsanitized rules in ESLint, with AST, lexical scope, static expressions and source locations. Counts
+  rule diagnostics, not confirmed exploits. Each issue cites immutable upstream documentation. Security severity
+  remains Unrated. Needs changes means manual context review is required even when bounded rules report zero. No
+  dependency advisory lookup.
+
+  '
+base_url: https://telegraph-s2-astsec.margyn.workers.dev
+endpoints:
+- path: /review
+  method: GET
+  description: 'Send canonical target verbatim: a complete JavaScript/JSX program, or prose containing 1-8 complete
+    fences explicitly tagged js, javascript, jsx, mjs or cjs. Entire blocks are parsed with module syntax and Node
+    ambient bindings. Includes import/require aliases and lexical scope. Counts each published rule diagnostic once;
+    no CVSS, runtime exploit or safety claim. Unknown syntax, TypeScript, other languages, sites, dependency versions,
+    manifests, empty files and bare names return an error without a count. Do not convert packages or prose into
+    invented code. Literal /review probes expose unscored capabilities and return HTTP 200 quickly.
+
+    '
+input_schema:
+  properties:
+    target:
+      maxLength: 32768
+      minLength: 1
+      type: string
+  required:
+  - target
+  type: object
+output_schema:
+  properties:
+    as_of:
+      format: date-time
+      type: string
+    issues:
+      items:
+        type: object
+      type: array
+    source:
+      type: array
+    summary:
+      type: string
+    verdict:
+      enum:
+      - Secure
+      - Needs changes
+      - Insecure
+      type: string
+    vulnerability_count:
+      maximum: 100000
+      minimum: 0
+      type: integer
+  required:
+  - verdict
+  - vulnerability_count
+  - issues
+  - summary
+  - source
+  - as_of
+  type: object
+signal_mapping:
+  label_field: verdict
+  reason_field: summary
+supported_intents:
+- SECURITY_REVIEW_GENERAL
+limitations:
+- code: MAX_PARAM_SIZE
+  message: target must be at most 32768 UTF-8 bytes of JavaScript source.
+  param: target
+  property: size_bytes
+  value_bytes: 32768
+  operator: lte
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

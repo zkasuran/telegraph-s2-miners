@@ -1,0 +1,39 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/a5957cb48ab0bb9bac15b8a55e89ccb2e1c89533/s2/zk-vessel-verbatim.yaml
+version: '1'
+kind: miner
+id: 751084
+slug: zk-vessel-verbatim
+protocol: generic
+name: VesselWire Verbatim AIS Reports
+description: Source-reported AIS telemetry and bounded reported-field comparisons from Fintraffic Digitraffic marine
+  reception. Every request retains the complete question, including time, units, negation and other conditions.
+  Latest records are not substituted for historical snapshots or future measured telemetry.
+base_url: https://telegraph-vessel.margyn.workers.dev
+endpoints:
+- path: /vessel-telemetry-verify
+  method: GET
+  description: 'Send the entire question verbatim. It must identify one vessel by an exact nine-digit MMSI, explicit
+    checksum-valid IMO, unique provider vessel name or unique provider call sign. Do not reduce a question to its
+    identifier: the worker needs all requested fields, time conditions, units and negation. It returns sourced latest
+    AIS only; unsupported temporal scope and claims are explicitly unverified. Fintraffic reception is regional,
+    not global.'
+input_schema:
+  properties:
+    question:
+      description: Complete request verbatim; never extract only the vessel identifier.
+      maxLength: 400
+      minLength: 1
+      type: string
+  required:
+  - question
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- VESSEL_TELEMETRY_VERIFY_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

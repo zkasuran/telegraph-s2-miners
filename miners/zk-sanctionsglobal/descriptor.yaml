@@ -1,0 +1,70 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/75f706fe110fe9d78fcbe6a44ffab6d9b2c823a1/s2/zk-sanctionsglobal.yaml
+version: '1'
+kind: miner
+id: 731150
+slug: zk-sanctionsglobal
+protocol: generic
+name: ZK Official Sanctions Name Match
+description: Source-backed screening of complete published names, aliases, wallets and IMO identifiers against official
+  US OFAC SDN and Non-SDN, UK FCDO, EU and Canadian autonomous lists. Order-independent bounded typo review, native
+  canonical fields and explicit source freshness.
+base_url: https://telegraph-s2-sanctionsplus.margyn.workers.dev
+endpoints:
+- path: /screen
+  method: GET
+  description: Screen the full person/company name, published alias, wallet address or IMO number. Preserve original
+    script and all name components; use name for the subject only. Explicit trailing DOB/country/address labels
+    are recognized but not verified and such name hits require review. Optional lists scopes the checked jurisdictions.
+    matched means a list-entry candidate, not confirmed identity; match_score is 0-to-1 string similarity. No ownership
+    inference or universal clearance.
+input_schema:
+  properties:
+    lists:
+      type: string
+    name:
+      maxLength: 256
+      minLength: 1
+      type: string
+  required:
+  - name
+  type: object
+output_schema:
+  properties:
+    as_of:
+      type: string
+    lists:
+      type: array
+    match_score:
+      maximum: 1
+      minimum: 0
+      type: number
+    matched:
+      type: boolean
+    matches:
+      type: array
+    name:
+      type: string
+    source:
+      type: array
+    summary:
+      type: string
+  required:
+  - name
+  - matched
+  - matches
+  - lists
+  - match_score
+  - summary
+  - source
+  - as_of
+  type: object
+signal_mapping:
+  confidence_field: match_score
+  label_field: matched
+  reason_field: summary
+supported_intents:
+- SANCTIONS_SCREENING_MATCH_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

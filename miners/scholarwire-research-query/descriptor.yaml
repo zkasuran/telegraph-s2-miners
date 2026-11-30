@@ -1,0 +1,88 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://gateway.pinata.cloud/ipfs/QmcjF8f85pE4RVyPJ711PszL9z3onRLNc8xd3iudpj1Kcq
+version: '1'
+kind: miner
+id: 7326
+slug: scholarwire-research-query
+protocol: generic
+name: ScholarWire Research Query
+description: 'A factual answer to a research question, read live from the Wikipedia REST summary API at request
+  time. Answers the RESEARCH_QUERY intent: the question is mapped to a Wikipedia page then answered in one or two
+  plain sentences, followed by a Readings block with the page title, the canonical URL and the source. OpenAlex
+  is a scholarly backup when no page fits. No API key, nothing cached that can go stale.
+
+  '
+base_url: https://telegraph-scholar.margyn.workers.dev
+endpoints:
+- path: /research
+  method: GET
+  description: 'Answer for one question, question as a query parameter (?question=who%20discovered%20penicillin).
+    A bare subject works in ?topic= or ?query=.
+
+    '
+- path: /research/{question}
+  method: GET
+  description: 'Same answer with the question in the path. An unsubstituted template resolves to a default subject
+    rather than erroring, so a probe that does not fill the parameter still gets a valid answer.
+
+    '
+input_schema:
+  properties:
+    question:
+      description: 'The full natural-language question, verbatim, for example "who discovered penicillin?". The
+        miner maps it to the best Wikipedia page and answers from that page''s summary.
+
+        '
+      type: string
+    topic:
+      description: A subject to look up directly, for example "Photosynthesis" or "Black hole".
+      type: string
+  required:
+  - question
+  type: object
+output_schema:
+  properties:
+    answer:
+      description: The direct answer, one or two sentences from the page summary.
+      type: string
+    as_of:
+      description: ISO 8601 timestamp of the read.
+      type: string
+    confidence:
+      description: 0.95 for a Wikipedia read, 0.9 for the OpenAlex backup.
+      type: number
+    page_url:
+      description: Canonical URL of the source page.
+      type: string
+    question:
+      description: The question the answer is for.
+      type: string
+    summary:
+      description: The direct answer, then a Readings block with the page title, URL and source.
+      type: string
+    title:
+      description: Title of the Wikipedia page the answer came from.
+      type: string
+    topic:
+      description: The subject parsed from the question.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- RESEARCH_QUERY_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: question is a research question or a subject, for example "who discovered penicillin" or "Photosynthesis".
+    A whole question is accepted too.
+  param: question
+  property: length
+  value_num: 300
+  operator: lte
+docs:
+  documentation: https://telegraph-scholar.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

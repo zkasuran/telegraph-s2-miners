@@ -1,0 +1,137 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/5db274b720d6e9b6b2db4ca919d57f58488b4e4d/s2/zk-iprep-general.yaml
+version: '1'
+kind: miner
+id: 73550
+slug: zk-iprep-general
+protocol: generic
+name: GuardWire IP Reputation General
+description: 'Source-backed THREAT_IP_REPUTATION_GENERAL for one IPv4 or IPv6 address. Checks Spamhaus DROPv4, DROPv6
+  and ASN-DROP, dated Tor exit observations, CINS Army and blocklist.de attack-report exports. Conditional blocklist.de
+  SSH and web-login brute-force exports supply publisher-reported categories. Team Cymru DNS supplies origin-AS,
+  BGP-prefix and registry-country context. Findings include source dates and attribution. Absence from checked feeds
+  does not establish safety; Tor association does not prove maliciousness. No measured abuse score, report count
+  or botnet attribution is inferred.
+
+  '
+base_url: https://telegraph-guard.margyn.workers.dev
+endpoints:
+- path: /ip-reputation
+  method: GET
+  description: 'Assess the public-source reputation of one IP address. Supply the IPv4 or IPv6 address from the
+    question in the ip query parameter. Returns dated, source-specific threat-feed signals and network context with
+    honest coverage limits; does not manufacture abuse scores or botnet membership.
+
+    '
+input_schema:
+  properties:
+    ip:
+      description: One IPv4 or IPv6 address extracted from the user's question.
+      type: string
+  required:
+  - ip
+  type: object
+output_schema:
+  properties:
+    activity_listed:
+      description: Exact-IP activity-export membership, not an independently proven attack or botnet claim.
+      type:
+      - boolean
+      - 'null'
+    as_of:
+      description: Response observation timestamp; individual source snapshot dates may be earlier.
+      format: date-time
+      type: string
+    asn:
+      description: Origin autonomous system number from Team Cymru DNS, when available.
+      type:
+      - integer
+      - 'null'
+    assessment:
+      description: Explanation category for the source-scoped assessment, when applicable.
+      type: string
+    attribution:
+      description: Source attribution and use context.
+      type: string
+    bgp_prefix:
+      description: Announced prefix containing the requested address, when available.
+      type:
+      - string
+      - 'null'
+    confidence:
+      description: Legacy fixed evidence-completeness indicator, not a measured abuse-confidence score or calibrated
+        probability.
+      maximum: 1
+      minimum: 0
+      type: number
+    ip:
+      description: The requested address, normalized when valid.
+      type: string
+    listed:
+      description: Spamhaus do-not-route membership only; null for missing coverage or special-purpose input.
+      type:
+      - boolean
+      - 'null'
+    lists:
+      description: Matched Spamhaus do-not-route networks or autonomous systems, when checked.
+      items:
+        type: string
+      type: array
+    registry_country:
+      description: Registry country code, not physical geolocation.
+      type:
+      - string
+      - 'null'
+    reported_attack_categories:
+      description: Categories from checked blocklist.de service exports. An absent category is not proof of no such
+        activity.
+      items:
+        type: string
+      type: array
+    risk:
+      description: Source-scoped rule-based assessment, not a probability of maliciousness. None means public reputation
+        is inapplicable.
+      enum:
+      - high
+      - low
+      - none
+      - unknown
+      type: string
+    service_source_checks:
+      description: Conditional service-export findings, including not_checked and unavailable status.
+      items:
+        type: object
+      type: array
+    source_checks:
+      description: Publisher URLs, coverage status, dated snapshots and memberships for ordinary public addresses.
+      items:
+        type: object
+      type: array
+    summary:
+      description: Reputation assessment with source findings, network context and coverage limits.
+      type: string
+    tor_exit:
+      description: Dated Tor exit association; null when coverage is unavailable or inapplicable. Association alone
+        is not maliciousness.
+      type:
+      - boolean
+      - 'null'
+  required:
+  - ip
+  - listed
+  - risk
+  - summary
+  - confidence
+  - as_of
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- THREAT_IP_REPUTATION_GENERAL
+docs:
+  documentation: https://telegraph-guard.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

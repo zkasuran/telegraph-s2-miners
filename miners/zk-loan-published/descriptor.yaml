@@ -1,0 +1,53 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/a88ed8e8ae79c5800e4965eaef1167a835c9b8c5/s2/zk-loan-published.yaml
+version: '1'
+kind: miner
+id: 720041
+slug: zk-loan-published
+protocol: generic
+name: ZK Published Loan Reference Rates
+description: Published US bank prime, effective federal funds and primary-credit rates from Federal Reserve H.15;
+  Freddie Mac 30-year PMMS from its permitted official RSS; SOFR from the New York Fed; annual bank lending indicators
+  from World Bank. Preserves the requested series, observation period and published percentage. Returns unavailable
+  for unsupported series and historical or personalized quotes.
+base_url: https://telegraph-metric.margyn.workers.dev
+endpoints:
+- path: /loan
+  method: GET
+  description: Read the named published rate in percent with source and observation date.
+input_schema:
+  properties:
+    rate:
+      description: Which published rate; retain the full series, country and mortgage term.
+      maxLength: 256
+      type: string
+  required:
+  - rate
+  type: object
+output_schema:
+  properties:
+    observation_date:
+      type: string
+    rate_name:
+      type: string
+    rate_pct:
+      description: Published annual percent; null when unavailable.
+      type:
+      - number
+      - 'null'
+    source:
+      type: string
+    status:
+      type: string
+    summary:
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: source
+supported_intents:
+- LOAN_INTEREST_RATE_QUOTE_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

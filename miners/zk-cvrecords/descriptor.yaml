@@ -1,0 +1,69 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/9f1e435445064f0263d6068ec34caaf488e63420/s2/zk-cvrecords.yaml
+version: '1'
+kind: miner
+id: 782430
+slug: zk-cvrecords
+protocol: generic
+name: ZK Source Record Verification
+description: 'Keyless source-record verification for DOI/PLOS article titles and official Federal Register metadata
+  or quotations. Separately retrieves Crossref and publisher records or OFR and GPO records. Returns Inconclusive
+  for unsupported claims or unavailable corroboration. Publication is not proof of scientific truth, legal compliance,
+  media authenticity or the substance of a quotation.
+
+  '
+base_url: https://telegraph-fact.margyn.workers.dev
+endpoints:
+- path: /verify
+  method: GET
+  description: 'Send canonical content verbatim. Accepts DOI or supported HTTPS source links, JSON {doi,title} or
+    {document,title,publication_date,action,quote}, and complete sentences such as ''The article at https://doi.org/DOI
+    is titled "TITLE".'' or ''The Federal Register document at URL was published on YYYY-MM-DD.'' or ''The document
+    at URL contains the quotation "PASSAGE".'' Unsupported additional assertions abstain. A bare source identifies
+    a record and returns Inconclusive.
+
+    '
+input_schema:
+  properties:
+    content:
+      maxLength: 8000
+      type: string
+  required:
+  - content
+  type: object
+output_schema:
+  properties:
+    answer:
+      type: string
+    evidence:
+      items:
+        type: object
+      type: array
+    verdict:
+      enum:
+      - Verified
+      - Unverified
+      - Misleading
+      - false
+      - Inconclusive
+      type: string
+  required:
+  - verdict
+  - answer
+  - evidence
+  type: object
+signal_mapping:
+  label_field: verdict
+  reason_field: answer
+supported_intents:
+- CONTENT_VERIFICATION_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: One source-linked content claim, at most 8000 characters.
+  param: content
+  property: length
+  value_num: 8000
+  operator: lte
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

@@ -1,0 +1,39 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/699505940837a074423edb241d770c921a484638/s2/zk-carr-network.yaml
+version: '1'
+kind: miner
+id: 732080
+slug: zk-carr-network
+protocol: generic
+name: ZK Source-Verified Postal Networks
+description: USPS United States and Royal Mail Great Britain published postal networks, supported by public policy
+  and separately validated postcodes. Licensed Chunghwa Post Taiwan domestic-express coverage and international
+  EMS network/limit checks.
+base_url: https://telegraph-s2-carr.margyn.workers.dev
+endpoints:
+- path: /serviceability
+  method: GET
+  description: 'Published postal-network coverage. USPS: area must be exactly a five-digit US ZIP in one of the
+    50 states or DC; network policy comes from 39 USC 101(a) and 403(b)(1), separately from the GeoNames/Zippopotam
+    postcode record. Royal Mail: area must be a complete Great Britain postcode, e.g. SW1A 1AA, EC1A 1BB, EH1 1YZ
+    or CF10 1EP; public universal-service policy comes from HMRC and Ofcom, separately from Postcodes.io. These
+    return country-network coverage, not delivery to an individual address, a current disruption check, parcel product,
+    weight/dimensions, dangerous goods, origin lane, customs or shipment acceptance. Northern Ireland BT postcodes
+    need a commercial licence and are unsupported; military and Crown-dependency postcodes are also unsupported.
+    Missing postcode records abstain, never imply false. Taiwan: carrier Chunghwa Post or 中華郵政, with domestic express
+    explicitly specified for negative exclusions. area is a three-digit district code, unique Chinese county/city
+    and district, source-listed street/address or exact settlement. Finite numeric/parity and subnumber rules retain
+    their original meaning. International: carrier must explicitly name Chunghwa Post international EMS, Chunghwa
+    Post EMS or 中華郵政國際快捷; area is a source-listed Chinese/English country, optionally followed by supplied ;weight_kg=N
+    and/or ;box_cm=LxWxH. EMS table is freshly reconciled; hard-limit violations prove exclusion, but satisfying
+    measurements alone abstains. Preserve all carrier/product, address, date and shipment context. Do not substitute
+    a supported carrier or drop restrictions to get a verdict. Returns carrier, area, serviceable Boolean, services
+    and exact public evidence.'
+signal_mapping:
+  label_field: serviceable
+  reason_field: summary
+supported_intents:
+- CARRIER_SERVICEABILITY_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

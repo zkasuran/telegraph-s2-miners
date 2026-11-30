@@ -1,0 +1,195 @@
+{
+ "worker": "telegraph-net",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2025-06-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "bibtex.mjs",
+   "bytes": 3807,
+   "sha256": "9c87bc6f176ef5e84ecfa64727a0d9b6d9dbb388cf23ecfa6e9d68f062244989"
+  },
+  {
+   "name": "certlist.mjs",
+   "bytes": 1228,
+   "sha256": "8255bad144c59a11dcbdc4c52199858e3553c437547e0ec81970ae0462d7c301"
+  },
+  {
+   "name": "city-index.bin",
+   "bytes": 729192,
+   "sha256": "89373dd18db2315bd1afcdfccc97414f4ce8010f458c1658be368a0efa833361"
+  },
+  {
+   "name": "city-lookup.mjs",
+   "bytes": 4388,
+   "sha256": "dc7500a145b77e087ad5d209b49d272f32e97de0e44043dd5591a0ac5e379cd3"
+  },
+  {
+   "name": "city-meta.mjs",
+   "bytes": 6307,
+   "sha256": "c4fa0636bac3e2df0ff81c9133e6164effb4a88cd43e75d9d8ba29467ad5b433"
+  },
+  {
+   "name": "city-records.bin",
+   "bytes": 7355649,
+   "sha256": "b29b5a90fdf4e881bd5e8a18e120e4836ac3eec78ffe15944e855beb5479d497"
+  },
+  {
+   "name": "city-runs.bin",
+   "bytes": 16186251,
+   "sha256": "bbf23c3470d4fdc29d49f2a7248747fdeafc44f61ceeac0f3e404c6f2d6f9e1d"
+  },
+  {
+   "name": "city-strings.bin",
+   "bytes": 1462428,
+   "sha256": "5d2b95ff207eaea3cb6ebca7e8752081b85bdaab4a4efcb2a02ea11448e672b6"
+  },
+  {
+   "name": "collections.mjs",
+   "bytes": 2189,
+   "sha256": "fcc17647d05797672123c76c925a595e9f4373a2a35ba111dcd842f869e56949"
+  },
+  {
+   "name": "dbip-asn-data.mjs",
+   "bytes": 6984116,
+   "sha256": "2823a57be692960f7996b1cc627659893e30165c0bd8ae91e6b90cdba1174f98"
+  },
+  {
+   "name": "dbip-country-data.mjs",
+   "bytes": 5608484,
+   "sha256": "242858cea27e7d156b3f1b9098b701e743bf61bfb4f42bdab2c1ce2fd28519f4"
+  },
+  {
+   "name": "dnswire.mjs",
+   "bytes": 5158,
+   "sha256": "5050fd47438e2d8cc0c420f60bb329db564ad0393de299805daddc13b2869da4"
+  },
+  {
+   "name": "eicar-signature.mjs",
+   "bytes": 227,
+   "sha256": "164fefb29cf8aa9614d88987086778576d1dc28229f16dbc070a77ffb9140775"
+  },
+  {
+   "name": "entities.mjs",
+   "bytes": 36719,
+   "sha256": "b300c3e8813924bc51b2ec43f3d090f2dcd257959ba1ea225793fee300cbe05d"
+  },
+  {
+   "name": "extraction.mjs",
+   "bytes": 28667,
+   "sha256": "3a139833b48098dafe84171ab984c4206dfec539d7384763fcaca61d2dfec0f4"
+  },
+  {
+   "name": "formats.mjs",
+   "bytes": 5056,
+   "sha256": "305138415932a75d1946d4a0589b83fa593bc0c6c227ede7b05ffbf679694337"
+  },
+  {
+   "name": "geolocation.mjs",
+   "bytes": 15922,
+   "sha256": "0ec961e235a34b2c6db8443a8ce47c918e5671a6c29c75bdea179ae317d7149d"
+  },
+  {
+   "name": "html.mjs",
+   "bytes": 13153,
+   "sha256": "fbc74eed871d721e6b38e28839f0ff482fa5d15fc7cec93b6db610ce005058de"
+  },
+  {
+   "name": "iana-special-data.mjs",
+   "bytes": 6972,
+   "sha256": "e5447537fc9d33cc01737ba83f6c25b436929a4f8ab2729ced9e57bc9ea8531d"
+  },
+  {
+   "name": "literal.mjs",
+   "bytes": 7273,
+   "sha256": "1e34525007449d29cbb1593d4417f62f83915730181843dc3c66c8576bd2b978"
+  },
+  {
+   "name": "markdown.mjs",
+   "bytes": 3649,
+   "sha256": "09dd966e1903dbd16cb2ba6e87e0aa44fc79e1effe34aa12424684fa0b5bc097"
+  },
+  {
+   "name": "marked.mjs",
+   "bytes": 74854,
+   "sha256": "bba55def6d337f10260736dd45a30f5f88f0d09da2869c05fc26d07ceab1d75f"
+  },
+  {
+   "name": "mmdb.mjs",
+   "bytes": 4630,
+   "sha256": "dcfb8764e28d67f8b6650f26236b1ea1cd212866247d50303e88b72daf9032e2"
+  },
+  {
+   "name": "refresh.mjs",
+   "bytes": 1733,
+   "sha256": "ee52db942277ba5bed51c69ca2712d40ecead79c350c72663a56cf2191bfbcb7"
+  },
+  {
+   "name": "ssl.mjs",
+   "bytes": 9531,
+   "sha256": "1f680df6530b755ede2cc4d52103bd2b340c7647e29dbaba307ed0584ea81832"
+  },
+  {
+   "name": "threatlist.mjs",
+   "bytes": 8074,
+   "sha256": "8dfdc8db1e7d3ed65c11edbe65838b4add94c22f8451b02f47f42fc43923be13"
+  },
+  {
+   "name": "threatrows.mjs",
+   "bytes": 1046,
+   "sha256": "78b526414bff13f48bf37114f87365a9b2617e41552d8f6c6f4c75e008c641c1"
+  },
+  {
+   "name": "threatrows.wasm",
+   "bytes": 417,
+   "sha256": "0aa7cd6ec52eac449909d72d56027bd62feab6d8e1220b7deb742fb60d50dd5c"
+  },
+  {
+   "name": "toml.mjs",
+   "bytes": 32195,
+   "sha256": "17dcb856f8be4b217d35cf78c2608cd6c30889e8d2420fa5302d312e5519bb3a"
+  },
+  {
+   "name": "transport.mjs",
+   "bytes": 2460,
+   "sha256": "37c465b778ed8c3e2a3b0bd133691aae0d5a276718b371b05a691ef42f16a653"
+  },
+  {
+   "name": "urlcontent.mjs",
+   "bytes": 5513,
+   "sha256": "c10897cb665cd3a111b3ed109242af3797c32d62312965bad633469334e65c8a"
+  },
+  {
+   "name": "urlhtml.mjs",
+   "bytes": 5313,
+   "sha256": "1111df0a016e9dd7ae63fb0c3d17229fcdf45786ebb426d87b056df741ff37ea"
+  },
+  {
+   "name": "urlinput.mjs",
+   "bytes": 3821,
+   "sha256": "c2db1619d04cc8b0888f451af76f0730deecdd9411767a5f0b371be7b8d8c62e"
+  },
+  {
+   "name": "urlscan.mjs",
+   "bytes": 36314,
+   "sha256": "7026026b8f257439dc7ea1120dd6a2d480367657fe41c4c2a1c960dac40bb658"
+  },
+  {
+   "name": "worker.js",
+   "bytes": 21167,
+   "sha256": "9ec9aa11148457d1c9ed01cce4809079457de345095caec4384b2ed0060b30b6"
+  },
+  {
+   "name": "yaml.mjs",
+   "bytes": 199526,
+   "sha256": "1d11480d54204e106e73e39efdf114715000f322d5dc461f16ea767bb929b121"
+  },
+  {
+   "name": "zipcheck.mjs",
+   "bytes": 6306,
+   "sha256": "e7fb694deae11d76a49af75eea79f1dc42c54ef84704f520fff149f28fbd43df"
+  }
+ ]
+}

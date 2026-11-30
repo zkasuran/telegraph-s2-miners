@@ -1,0 +1,20 @@
+{
+ "worker": "telegraph-s2-secaudit",
+ "entrypoint": "worker.mjs",
+ "compatibility_date": "2026-11-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "python-patterns.mjs",
+   "bytes": 14942,
+   "sha256": "f242bf79e3f710f645a47fcc94f4a07214886d2f80e63ee8bd8539121d1bde3d"
+  },
+  {
+   "name": "worker.mjs",
+   "bytes": 43413,
+   "sha256": "3fe60559eb32172f966f7902a1c5792d7bd1e50eff3ab6259024c38e7d686677"
+  }
+ ]
+}

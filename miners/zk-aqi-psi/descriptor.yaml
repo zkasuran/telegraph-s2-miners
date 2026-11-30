@@ -1,0 +1,53 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/689d767ede21f22e87b76bd36ca15372359b01cc/s2/zk-aqi-psi.yaml
+version: '1'
+kind: miner
+id: 740112
+slug: zk-aqi-psi
+protocol: generic
+name: MetricWire Observed Particulate AQI and Singapore PSI
+description: Current source-backed US particulate AQI estimates and explicit requests for NEA's official native
+  Singapore Pollutant Standards Index (PSI). Native PSI answers contain source-reported regional PSI and pollutant
+  subindices. City requests report all five regions, never an invented official citywide scalar. Point requests
+  identify the nearest regional label, not a point measurement. The aqi field is separately labeled as the existing
+  derived US particulate estimate, never relabeled as PSI. Other national scales, historical/forecast dates, official
+  US AQI and EPA NowCast remain unsupported. Sparse observed coverage returns null AQI with separately labeled published
+  NASA model context.
+base_url: https://telegraph-metric.margyn.workers.dev
+endpoints:
+- path: /aqi
+  method: GET
+  description: Send the full question verbatim. Ordinary AQI queries return current source-backed rolling 24-hour
+    US particulate estimates. Explicit current Singapore PSI queries return NEA's official native regional PSI/subindices
+    separately from the derived US particulate estimate. Optional city or lat and lon provide the exact location.
+    No substitute city is used.
+input_schema:
+  properties:
+    city:
+      description: Exact city name, optionally with country qualifier.
+      type: string
+    lat:
+      description: Latitude in decimal degrees, supply with lon.
+      maximum: 90
+      minimum: -90
+      type: number
+    lon:
+      description: Longitude in decimal degrees, supply with lat.
+      maximum: 180
+      minimum: -180
+      type: number
+    question:
+      description: Full original question verbatim, retaining all scale, place and temporal qualifiers.
+      type: string
+  required:
+  - question
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- AIR_QUALITY_INDEX_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

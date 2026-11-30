@@ -1,0 +1,80 @@
+{
+ "worker": "telegraph-sport",
+ "entrypoint": "worker.mjs",
+ "compatibility_date": "2025-06-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "bundesliga-round.mjs",
+   "bytes": 10442,
+   "sha256": "f13176a3dea1aba5dee7b8a852fcf24a2da79144ccea3809ab6053d4e3a73be0"
+  },
+  {
+   "name": "finals.mjs",
+   "bytes": 8607,
+   "sha256": "4ab100bd2b9833ff569b0aa59cf1c48bc601eb64f1ffedb0386b80aebb12c1d4"
+  },
+  {
+   "name": "football.mjs",
+   "bytes": 20462,
+   "sha256": "9e2c8177bf53909fbbac3db5a2715754e33c95438ee61440d9da3bfbb550f05e"
+  },
+  {
+   "name": "league.mjs",
+   "bytes": 6326,
+   "sha256": "fcbccff0ab2297c4017fbed9d07ec9b92a2146d6b7c2e1f3ee801419481e7b12"
+  },
+  {
+   "name": "nba.mjs",
+   "bytes": 14909,
+   "sha256": "3ebbff9239d22d3dd6a43869444a6eb1f5a8d308c780275a1bf59db6fddafb92"
+  },
+  {
+   "name": "nfl.mjs",
+   "bytes": 34306,
+   "sha256": "ff8217f6751529102d058faaf9086472a1c0b256602a117573384661c98c0ca6"
+  },
+  {
+   "name": "nhl-league.mjs",
+   "bytes": 9381,
+   "sha256": "4790ac0e0f234d3e93268acd1211d9c224603c8202aa6c291a4797c2b0f77837"
+  },
+  {
+   "name": "nhl.mjs",
+   "bytes": 18649,
+   "sha256": "0c5fb7f01c22f9ac5c149767916a61133844fa7d9ac29d575dd854e98ddb94be"
+  },
+  {
+   "name": "premier.mjs",
+   "bytes": 13959,
+   "sha256": "dfe65058c23bf86d517f85841d647c1ede98cedbf30ec8b1e331ee5ac71e6d46"
+  },
+  {
+   "name": "request.mjs",
+   "bytes": 2252,
+   "sha256": "5254a5d2f8449733eb7b265d0f1340d9ce2ddf59d8a7d5857c6bcb1a2b2573cc"
+  },
+  {
+   "name": "ucl.mjs",
+   "bytes": 7166,
+   "sha256": "a45ef3e70328ad91c79f0bfd814919960aeadb1b1a5d51e849357e3600e2e8f7"
+  },
+  {
+   "name": "verified.mjs",
+   "bytes": 27845,
+   "sha256": "9f9f6d0b90cc67bbee6908f875529634dc6db817985d9aa068ef7bdf466e865b"
+  },
+  {
+   "name": "wiki.mjs",
+   "bytes": 9014,
+   "sha256": "3239ba15bb94418b51c230008567cfcd899ce0dc6887abe662bcbc239cbe3594"
+  },
+  {
+   "name": "worker.mjs",
+   "bytes": 52327,
+   "sha256": "750a31819b1e94e463d24e040786673edcfaf184a6f2b3d8e1b5323a1091c5a8"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/9c54da22a6274af128a067a9b9cc157d5c05682d/s2/zk-scholar-refs.yaml
+version: '1'
+kind: miner
+id: 78326817
+slug: zk-scholar-refs
+protocol: generic
+name: ScholarWire Source-Grounded Research
+description: 'RESEARCH_QUERY_GENERAL answers from fetched public records and licensed excerpts. Exact DOI checks,
+  listed-author positions, separately scoped Crossref/OpenAlex citation and reference counts, and bounded deposited/indexed
+  reference identifiers. Unavailable evidence, ambiguity and omissions are explicit.
+
+  '
+base_url: https://telegraph-scholar.margyn.workers.dev
+endpoints:
+- path: /research
+  method: GET
+  description: 'Copy the complete canonical question verbatim. Reference requests with an exact DOI return index-specific
+    counts or at most 20 reference identifiers per index. This is not a complete bibliography; reference titles
+    and authors are not resolved. OpenAlex supplies work IDs, Crossref supplies deposited DOIs. First/last author
+    means list position only. Historical windows, global totals and mixed citation/reference requests are unsupported.
+    Inspect status, uncertainty and brief_limitation for partial answers.
+
+    '
+input_schema:
+  properties:
+    question:
+      maxLength: 2048
+      minLength: 1
+      type: string
+  required:
+  - question
+  type: object
+output_schema:
+  properties:
+    answer:
+      description: One-paragraph source-attributed answer.
+      type: string
+    brief:
+      description: Bounded sentence; inspect brief_limitation.
+      maxLength: 80
+      type: string
+    source_count:
+      maximum: 1000
+      minimum: 0
+      type: integer
+    sources:
+      items:
+        type: string
+      type: array
+  required:
+  - answer
+  - brief
+  - source_count
+  - sources
+  type: object
+signal_mapping:
+  label_field: answer
+  reason_field: answer
+supported_intents:
+- RESEARCH_QUERY_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

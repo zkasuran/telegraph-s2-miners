@@ -1,0 +1,114 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/14fd74d71c2558ce04cd20eb25bb8de6ac7d7897/s2/zk-gridverified.yaml
+version: '1'
+kind: miner
+id: 714111
+slug: zk-gridverified
+protocol: generic
+name: ZK Corroborated CAISO Day-Ahead Prices
+description: Exact CAISO DAM USD/MWh observations with live independent-collector corroboration, explicit single-source
+  disclosure and conflict rejection.
+base_url: https://telegraph-s2-caisodam.margyn.workers.dev
+endpoints:
+- path: /price
+  method: GET
+  description: Return an exact CAISO day-ahead LMP in USD per MWh at the requested node and hourly settlement start.
+    NP15, SP15, ZP26, DLAP_PGAE, DLAP_SCE, DLAP_SDGE, TH_PACE_GEN and exact operator IDs are supported where observations
+    exist. Hub observations are compared across two public collectors; conflicts return 502/null. Missing observations
+    return 404/null. Preserve the requested node and instant; never assume a missing node or substitute a different
+    market, region or date.
+input_schema:
+  additionalProperties: false
+  properties:
+    interval_start:
+      pattern: ^\d{4}-\d{2}-\d{2}T(?:[01]\d|2[0-3]):[0-5]\d:00(?:\.000)?(?:Z|[+-](?:[01]\d|2[0-3]):[0-5]\d)$
+      type: string
+    node_or_zone:
+      maxLength: 100
+      minLength: 2
+      type: string
+  required:
+  - node_or_zone
+  - interval_start
+  type: object
+output_schema:
+  properties:
+    as_of:
+      format: date-time
+      type: string
+    currency:
+      enum:
+      - USD
+      type: string
+    interval_start:
+      format: date-time
+      type: string
+    lmp_usd_per_mwh:
+      maximum: 20000
+      minimum: -2000
+      type: number
+    market:
+      enum:
+      - DAM
+      type: string
+    node_or_zone:
+      type: string
+    source:
+      format: uri
+      type: string
+    summary:
+      type: string
+    verification:
+      properties:
+        attempts:
+          items:
+            type: object
+          maxItems: 2
+          minItems: 1
+          type: array
+        checked_at:
+          format: date-time
+          type: string
+        observations:
+          items:
+            type: object
+          maxItems: 2
+          minItems: 1
+          type: array
+        precision_decimals:
+          const: 6
+          type: integer
+        status:
+          enum:
+          - corroborated
+          - single_source
+          type: string
+      required:
+      - status
+      - observations
+      - attempts
+      - precision_decimals
+      - checked_at
+      type: object
+  required:
+  - lmp_usd_per_mwh
+  - node_or_zone
+  - market
+  - interval_start
+  - currency
+  - summary
+  - source
+  - as_of
+  - verification
+  type: object
+signal_mapping:
+  label_field: lmp_usd_per_mwh
+  reason_field: summary
+supported_intents:
+- GRID_POWER_PRICE_GENERAL
+docs:
+  website: https://kardashevlabs.org/
+  documentation: https://www.dryos.ai/data/caiso/dam-lmp
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

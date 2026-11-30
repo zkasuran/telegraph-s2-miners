@@ -1,0 +1,106 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/93437a80fb020e66db00b1274eb65395b5db0805/s2/zk-secaudit.yaml
+version: '1'
+kind: miner
+id: 731963
+slug: zk-secaudit
+protocol: generic
+name: SecAudit exact-version security review
+description: 'Keyless security review of pinned dependencies and supplied code snippets. Reads OSV advisories with
+  source-linked severity and patch boundaries. Deduplicates CVE, GHSA and PYSEC aliases into unique defects. Bounded
+  syntax checks identify six CWE patterns without executing code.
+
+  '
+base_url: https://telegraph-s2-secaudit.margyn.workers.dev
+endpoints:
+- path: /review
+  method: GET
+  description: 'Review the canonical target string verbatim. Accept exact dependencies such as npm:lodash@4.17.15,
+    django==2.2.0, maven:org.apache.logging.log4j:log4j-core@2.14.1, versioned package URLs or a package.json with
+    pinned dependencies. Also accepts source snippets or added diff lines for six bounded CWE syntax checks. Do
+    not send a repository URL alone. No arbitrary URL fetch or code execution occurs. Returns verdict, vulnerability_count
+    in whole vulnerabilities, issues most serious first and summary. Unknown or incomplete reads have null count
+    and explicit error status.
+
+    '
+input_schema:
+  properties:
+    target:
+      description: Canonical target string with pinned dependencies or supplied source code.
+      maxLength: 16000
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      type: string
+    attribution:
+      items:
+        type: object
+      type: array
+    confidence:
+      maximum: 1
+      minimum: 0
+      type: number
+    coverage:
+      type: object
+    error:
+      type: object
+    issues:
+      items:
+        type: object
+      type: array
+    source:
+      items:
+        type: string
+      type: array
+    status:
+      enum:
+      - ok
+      - partial
+      - unavailable
+      type: string
+    summary:
+      type: string
+    verdict:
+      enum:
+      - Secure
+      - Needs changes
+      - Insecure
+      type: string
+    vulnerability_count:
+      description: Unique known dependency defects plus individual matched code weaknesses; null when incomplete.
+      maximum: 100000
+      minimum: 0
+      type:
+      - number
+      - 'null'
+  required:
+  - verdict
+  - vulnerability_count
+  - issues
+  - summary
+  - status
+  - source
+  - as_of
+  - confidence
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- SECURITY_REVIEW_GENERAL
+limitations:
+- code: MAX_PARAM_SIZE
+  message: target must be at most 16000 UTF-8 bytes and contain at most four pinned package versions.
+  param: target
+  property: size_bytes
+  value_bytes: 16000
+  operator: lte
+docs:
+  website: https://osv.dev
+  documentation: https://google.github.io/osv.dev/post-v1-query/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

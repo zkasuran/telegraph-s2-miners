@@ -1,0 +1,29 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/57b480c3b5e83189718a94620d07a2547ccf6ea7/s2/zk-url-guard.yaml
+version: '1'
+kind: miner
+id: 771353
+slug: zk-url-guard
+protocol: generic
+name: GuardWire Source-Backed URL Safety
+description: URL safety findings from the active CERT Polska Warning List and public Cloudflare and Quad9 security
+  DNS compared with their unfiltered resolvers. Counts flagging databases, not transport warnings; distinguishes
+  missing source coverage from zero detections. Checks exact hostnames and listed ancestors under CERT Polska's
+  documented rule. Makes one manual-redirect HTTP request only to an unflagged URL, reporting TLS and encryption
+  observations separately. Checks a different-host redirect against the sources without following it. A zero-detection
+  URL is not declared proven safe.
+base_url: https://telegraph-guard.margyn.workers.dev
+endpoints:
+- path: /url-safe
+  method: GET
+  description: Check the supplied URL. Returns url, canonical verdict, detections, summary, source-level results
+    and source counts. Detections are hostname-level database findings, not an exact-path scan. Source failure returns
+    incomplete coverage; invalid input returns HTTP 400, with no substituted default URL.
+signal_mapping:
+  label_field: verdict
+  reason_field: summary
+supported_intents:
+- URL_SAFE_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

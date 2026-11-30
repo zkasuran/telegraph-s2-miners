@@ -1,0 +1,75 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/ae6250fab28f02c5f2e97c6c682ecbd283033408/s2/zk-maple.yaml
+version: '1'
+kind: miner
+id: 711637
+slug: zk-maple
+protocol: generic
+name: Maple Canadian Sanctions Evidence
+description: Independent, keyless screening against Global Affairs Canada's consolidated autonomous SEMA/JVCFOA
+  sanctions list, including listed individuals, entities, vessels and publisher aliases. Uses the Canadian government
+  XML rather than an OFAC mirror or another miner. Deterministic token alignment handles omitted middle names, name
+  order, accents and close spelling. A negative covers only this Canadian list; name alerts do not confirm identity.
+  Every result identifies its source, publication date, fetch time and SHA-256.
+base_url: https://telegraph-s2-maple.margyn.workers.dev
+endpoints:
+- path: /screen
+  method: GET
+  description: Screen exactly one person or entity using ?name=. This checks the complete official Canadian consolidated
+    autonomous sanctions XML, with publisher aliases, reordered names, omitted middle names and close spelling.
+    Return matched as a Canadian-list name alert, not confirmed identity or global sanctions clearance. Do not put
+    a full question, wallet, DOB or country in name.
+input_schema:
+  properties:
+    name:
+      description: One person, entity or vessel name; no full question or wallet address.
+      maxLength: 256
+      minLength: 1
+      type: string
+  required:
+  - name
+  type: object
+output_schema:
+  properties:
+    as_of:
+      type: string
+    lists:
+      items:
+        type: string
+      type: array
+    match_score:
+      maximum: 1
+      minimum: 0
+      type: number
+    matched:
+      type: boolean
+    matches:
+      items:
+        type: object
+      type: array
+    name:
+      type: string
+    source:
+      items:
+        type: object
+      type: array
+    summary:
+      type: string
+  type: object
+signal_mapping:
+  label_field: matched
+  reason_field: summary
+supported_intents:
+- SANCTIONS_SCREENING_MATCH_GENERAL
+limitations:
+- code: MAX_PARAM_SIZE
+  message: Name must be at most 256 UTF-8 bytes.
+  param: name
+  property: size_bytes
+  value_bytes: 256
+  operator: lte
+docs:
+  documentation: https://telegraph-s2-maple.margyn.workers.dev/health
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

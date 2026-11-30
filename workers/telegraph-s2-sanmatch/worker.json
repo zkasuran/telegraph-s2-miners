@@ -1,0 +1,15 @@
+{
+ "worker": "telegraph-s2-sanmatch",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2026-11-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "worker.js",
+   "bytes": 12289635,
+   "sha256": "9637e4a903c3e9b8c9576356f19d775d2548a5a3471c66b82eb75d01aaa9462a"
+  }
+ ]
+}

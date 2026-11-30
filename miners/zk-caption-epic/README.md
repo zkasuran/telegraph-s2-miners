@@ -1,0 +1,20 @@
+# Verified Published Image Captions
+
+Registration `72803`, slug `zk-caption-epic`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+
+## What it does
+
+Retrieve a published description for an exact public image in Wikimedia Commons, the NASA Image and Video Library or NASA EPIC natural/enhanced archives. Returns publisher text and provenance; no generated captions or inferred scene details. Unsupported images abstain. EPIC captions are brief camera-origin statements with the source observation time, not detailed alt text. Serves IMAGE_CAPTIONING. Mission fit: Autonomous Systems, Conflict Intelligence, Consumer Platform (listed intent).
+
+## How to run it
+
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-vision.margyn.workers.dev/caption-source" 2. Expect HTTP 200 and JSON with fields analysis_method, as_of, caption, intent, media_url, reason_code. 3. Through Telegraph the node routes IMAGE_CAPTIONING questions to this miner (registration 72803, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
+
+## Evidence
+
+Registration 72803 (zk-caption-epic) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: IMAGE_CAPTIONING: rank 11, score 0, epoch 68. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields analysis_method, as_of, caption, intent, media_url, reason_code. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-caption-epic.
+
+## Where the code is
+
+The Worker that serves this miner is `telegraph-vision`. Its bundled modules are in `../../workers/telegraph-vision/`.
+`descriptor.yaml` in this folder is the node's record of the miner. The descriptor file the node registered is https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/ec39373b4532a8b80dc8df93a97c04575e8ec13f/s2/zk-caption-epic.yaml.

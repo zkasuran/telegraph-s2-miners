@@ -1,0 +1,94 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://gateway.pinata.cloud/ipfs/QmUUcHRYxVJ13tuCdao1SpUrhSf8dzFGmQxfWeXCqudgnh
+version: '1'
+kind: miner
+id: 7301
+slug: gaswire-evm-fees
+protocol: generic
+name: GasWire EVM Fee Oracle
+description: 'Current transaction fee level on a named EVM network, read live from public RPC endpoints and classified
+  against a per-chain busy threshold. Answers the GAS_PRICE intent for Ethereum, Base, Arbitrum, Optimism, Polygon
+  and the Base Sepolia and Sepolia testnets. Every figure comes from eth_gasPrice and eth_feeHistory at request
+  time: no cached vendor feed, no API key, nothing that can silently go stale.
+
+  '
+base_url: https://telegraph-gas.margyn.workers.dev
+endpoints:
+- path: /gas
+  method: GET
+  description: 'Fee level for one network, network as a query parameter (?network=base). Also accepts ?chain= or
+    a whole question in ?query=. With no network named it answers for base and says so in the payload.
+
+    '
+- path: /gas/{network}
+  method: GET
+  description: 'Same answer with the network in the path. An unsubstituted template resolves to base rather than
+    erroring, so a probe that does not fill the parameter still gets a valid answer.
+
+    '
+input_schema:
+  properties:
+    network:
+      description: EVM network name or alias, for example base, ethereum, arbitrum, optimism, polygon, base-sepolia.
+      type: string
+  required:
+  - network
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: ISO 8601 timestamp of the read.
+      type: string
+    base_fee_gwei:
+      description: Latest block base fee in gwei, null when eth_feeHistory is unavailable.
+      type: number
+    block:
+      description: Block the base fee was read from.
+      type: integer
+    chain_id:
+      description: EVM chain id.
+      type: integer
+    confidence:
+      description: 0.98 when both RPC reads succeeded, 0.8 when only the gas price did.
+      type: number
+    gas_price_gwei:
+      description: Current gas price in gwei from eth_gasPrice.
+      type: number
+    gas_price_wei:
+      description: Same figure in wei, as a decimal string.
+      type: string
+    level:
+      description: low, normal or high, relative to this network's own busy threshold.
+      type: string
+    network:
+      description: Canonical network name the answer refers to.
+      type: string
+    priority_fee_gwei:
+      description: Median priority fee over the last five blocks in gwei.
+      type: number
+    source:
+      description: Which RPC methods produced the answer.
+      type: string
+    summary:
+      description: One sentence stating the network, the figure and the level.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- GAS_PRICE_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: network must be one of ethereum, base, arbitrum, optimism, polygon, base-sepolia, sepolia (aliases eth,
+    op, arb, matic and base sepolia are accepted).
+  param: network
+  property: length
+  value_num: 40
+  operator: lte
+docs:
+  documentation: https://telegraph-gas.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

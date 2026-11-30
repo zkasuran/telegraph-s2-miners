@@ -1,0 +1,72 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-factwire-miner/main/factwire-ai-text-detection.yaml
+version: '1'
+kind: miner
+id: 7430
+slug: factwire-ai-text-detection
+protocol: generic
+name: FactWire AI Text Detection
+description: 'AI text detection for a passage, answered by a language model at request time. Send the text or the
+  whole question and the miner returns a hedged verdict, Likely AI, Likely human or Uncertain, then the linguistic
+  signals it read, then a plain statement that AI text detection is not reliable and this is a low confidence assessment,
+  not proof. The answer is produced with MiniMax under a commercial plan held by the operator, so this miner is
+  not keyless. Serves the AI_TEXT_DETECTION intent.
+
+  '
+base_url: https://telegraph-fact.margyn.workers.dev
+endpoints:
+- path: /ai-detect
+  method: GET
+  description: 'Assess one passage, the text as a query parameter (?text=...). Also accepts a whole question in
+    ?question= or ?query= or the passage in ?passage=.
+
+    '
+input_schema:
+  properties:
+    passage:
+      description: The passage to assess, if supplied on its own.
+      type: string
+    question:
+      description: 'The full natural-language question, verbatim, for example ''Assess whether this text was written
+        by an AI or a human: "..."''. The miner reads the text from it, so passing the whole question works as well
+        as passing the text on its own.
+
+        '
+      type: string
+    text:
+      description: The passage to assess for AI authorship.
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: Timestamp the answer was produced.
+      type: string
+    confidence:
+      description: 0.6 by default, because AI text detection is not reliable, lower when degraded.
+      type: number
+    summary:
+      description: The verdict, the signals and a plain low confidence and not proof statement.
+      type: string
+    verdict:
+      description: The hedged verdict the answer leads with, Likely AI, Likely human or Uncertain.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- AI_TEXT_DETECTION_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: text is the passage to assess or the whole question. A single passage, not a batch.
+  param: text
+  property: length
+  value_num: 8000
+  operator: lte
+docs:
+  documentation: https://telegraph-fact.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

@@ -1,0 +1,33 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/c6ac3839086b9c3f20d85cbcc4c230d7d8277dcf/s2/zk-holders-pro.yaml
+version: '1'
+kind: miner
+id: 73102
+slug: zk-holders-pro
+protocol: generic
+name: ChainWire Sourced Token Holders
+description: 'Distinct token holder addresses from the token''s named chain through the supported Blockscout Universal
+  API. Canonical numeric count, token identity, source URL and observation timestamp. Two-minute reuse and at most
+  fifteen-minute explicitly stale fallback; unavailable sources are never converted to zero. Requires an operator-installed
+  Blockscout developer key inside the worker.
+
+  '
+base_url: https://telegraph-chain.margyn.workers.dev
+endpoints:
+- path: /holders
+  method: GET
+  description: 'Distinct addresses holding one ERC-20 token on the requested EVM chain. Supply token and chain.
+    Ethereum, Base, Arbitrum, Polygon and Optimism; unknown symbols or ambiguous identifiers require a contract
+    address. Responses include holders_count in addresses and retain the provider observation''s time rather than
+    claiming cached data was just read live.
+
+    '
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- TOKEN_HOLDER_COUNT_GENERAL
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

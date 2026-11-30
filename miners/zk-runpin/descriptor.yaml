@@ -1,0 +1,72 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/e1be0ef7f0b48b1ce35f8f57b0689f0193f6a1bc/s2/zk-runpin.yaml
+version: '1'
+kind: miner
+id: 74008118
+slug: zk-runpin
+protocol: generic
+name: Requested Attempt-Pinned CI Evidence
+description: Read the exact requested public GitHub workflow run and attempt. Return its recorded conclusion, native
+  passed boolean, full commit SHA and pipeline URL. Public CI execution records do not prove semantic patch correctness.
+  Supports GitHub run URLs, including ?attempt=N and /attempts/N; missing evidence is an HTTP error. This is a request-contract
+  draft for the existing CodeWire worker, not an independently operated service or an established ranking improvement.
+base_url: https://telegraph-code.margyn.workers.dev
+endpoints:
+- path: /patch-verify
+  method: GET
+  description: Pass the canonical patch input verbatim as the patch query parameter. End-to-end source-tested forms
+    are https://github.com/OWNER/REPO/actions/runs/RUN_ID, that URL with ?attempt=N, and the corresponding api.github.com
+    run URL. Conflicting nonempty aliases are rejected. No unrelated latest-project fallback. Inline diffs lack
+    public CI execution evidence and return HTTP 422.
+input_schema:
+  properties:
+    patch:
+      maxLength: 20000
+      minLength: 1
+      type: string
+  required:
+  - patch
+  type: object
+output_schema:
+  properties:
+    commit:
+      type: string
+    conclusion:
+      enum:
+      - success
+      - failure
+      - cancelled
+      - skipped
+      - neutral
+      - timed_out
+      - pending
+      type: string
+    passed:
+      type: boolean
+    pipeline:
+      type: string
+    summary:
+      type: string
+  required:
+  - conclusion
+  - passed
+  - commit
+  - pipeline
+  type: object
+signal_mapping:
+  label_field: conclusion
+  reason_field: summary
+supported_intents:
+- CODE_PATCH_VERIFY_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: One complete public CI target per request, at most 20000 characters.
+  param: patch
+  property: length
+  value_num: 20000
+  operator: lte
+docs:
+  documentation: https://docs.github.com/en/rest/actions/workflow-runs
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

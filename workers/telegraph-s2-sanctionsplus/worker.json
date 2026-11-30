@@ -1,0 +1,21 @@
+{
+ "worker": "telegraph-s2-sanctionsplus",
+ "entrypoint": "worker.js",
+ "compatibility_date": "2026-11-01",
+ "compatibility_flags": [],
+ "schedules": [
+  {
+   "cron": "37 * * * *",
+   "created_on": "2026-11-14T23:21:22.262999Z",
+   "modified_on": "2026-11-14T23:21:22.262999Z"
+  }
+ ],
+ "bindings": [],
+ "modules": [
+  {
+   "name": "worker.js",
+   "bytes": 20129708,
+   "sha256": "a5f17c8e9001f24541f0c9c1fb70c4782b34a7ca33edbc546f0aa099e9fcef47"
+  }
+ ]
+}

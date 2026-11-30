@@ -1,0 +1,200 @@
+{
+ "worker": "telegraph-ship",
+ "entrypoint": "main.worker.mjs",
+ "compatibility_date": "2025-06-01",
+ "compatibility_flags": [],
+ "schedules": [],
+ "bindings": [
+  {
+   "name": "MINIMAX_API_KEY",
+   "type": "secret_text"
+  }
+ ],
+ "modules": [
+  {
+   "name": "closure-facts.mjs",
+   "bytes": 4098,
+   "sha256": "985159d8e106c6151be7c95817f3de9b950326bb30403019eb2a71236aed04ba"
+  },
+  {
+   "name": "delivery-aliases.mjs",
+   "bytes": 1425,
+   "sha256": "addb7f39e7440c519506624d1d865578fcf492bbab7993e71072cd03afbbe74c"
+  },
+  {
+   "name": "delivery-facts.mjs",
+   "bytes": 1450,
+   "sha256": "5f2a8f19ba38e56a3b19dbcd5255786ea770ee0913904f4c546d80525eeca91f"
+  },
+  {
+   "name": "delivery-geography.mjs",
+   "bytes": 483914,
+   "sha256": "497c6351839ccd3cebfc013be3cc61b28e231f7e90104252398fe1fc4935a730"
+  },
+  {
+   "name": "delivery-international-extra.mjs",
+   "bytes": 7365,
+   "sha256": "7d303d1ac9bf3bfdff8df6cf7b0fb3fc95934f1e0c4d70714940dddb3fea17de"
+  },
+  {
+   "name": "delivery-international-geography.mjs",
+   "bytes": 11560,
+   "sha256": "19e6feb5da74a2aef32423ecf35eb01618e51dcf46db240d6869b06115a63526"
+  },
+  {
+   "name": "delivery-international.mjs",
+   "bytes": 2711,
+   "sha256": "513722c02b0c86c3af33dcc1c54ec64a38daf5c145276668de05672e8433bfd1"
+  },
+  {
+   "name": "delivery-postal-facts.mjs",
+   "bytes": 93454,
+   "sha256": "3a6b2cb217eb1320ea483324096d1fa9f3b3d69ff0296918b6c06140df099bab"
+  },
+  {
+   "name": "delivery-postal.mjs",
+   "bytes": 2662,
+   "sha256": "3c500534dc427c0c0fbc8fcec32a0e9496e2916aae029d549a1b344429b23259"
+  },
+  {
+   "name": "delivery-saver-facts.mjs",
+   "bytes": 1655,
+   "sha256": "ad5682266f89063c3b9d0ef456a832a0a1d2e13bf53be2389b1fc0cdf28e86e3"
+  },
+  {
+   "name": "delivery-saver.mjs",
+   "bytes": 6367,
+   "sha256": "6705bfdfd21e4047841d4b362afb1dfaf4c77f8906912a13fd2884ef5344de06"
+  },
+  {
+   "name": "delivery-ups-facts.mjs",
+   "bytes": 2166,
+   "sha256": "20923328c901980fdc6e68d7ba1029cf4f3c8373229d04882c4a40d1de774d2b"
+  },
+  {
+   "name": "delivery-ups.mjs",
+   "bytes": 8846,
+   "sha256": "f95fdd41568e06c45f0ac81711016f26f61e2858d6ecbb276c25c4fa057183a9"
+  },
+  {
+   "name": "delivery-window.mjs",
+   "bytes": 25373,
+   "sha256": "f71250db12e61bd384b3327bb2904a8d92a7c02d0e2fe3def0f4fbce8643bca8"
+  },
+  {
+   "name": "evidence-citation.mjs",
+   "bytes": 673,
+   "sha256": "e4a85816cb7915d3ada51aec6597f5caecb87024bb67a893061799e9e53f746e"
+  },
+  {
+   "name": "historical-advisory.mjs",
+   "bytes": 7336,
+   "sha256": "bf5b7c32d01019ef8171131b94a1ec6630fd34fa357c62c7fbe772cbb1c9d440"
+  },
+  {
+   "name": "historical-date.mjs",
+   "bytes": 1310,
+   "sha256": "7355b5477a6acab71096b66ac7df893f3140b72ea7426fd5fc252ce1d9d28804"
+  },
+  {
+   "name": "maersk-operations.mjs",
+   "bytes": 6737,
+   "sha256": "5e57eb07f575db4c57b0225adb867317732427e7d1dc726ecbcdb83ec98c19a9"
+  },
+  {
+   "name": "main.worker.mjs",
+   "bytes": 1866,
+   "sha256": "026f0265a28da5f579dc66cc9f9ed17c12ec4f923895ebd1422188b833680f69"
+  },
+  {
+   "name": "original.mjs",
+   "bytes": 12300,
+   "sha256": "8619b8a030fb7379798c6e8da7615d5daf78676bf0b5e5fe51a160b7841a261f"
+  },
+  {
+   "name": "port-arrival.mjs",
+   "bytes": 10192,
+   "sha256": "dcd1e3797b69d963373e8e1c93c91c4fe153a8b0cdb3936b0321508a763574c8"
+  },
+  {
+   "name": "port-closure.mjs",
+   "bytes": 3397,
+   "sha256": "100129afacb21e6a714104bd79aa507b8cf3569f0c79c0f11047d7026fea2d7f"
+  },
+  {
+   "name": "previous-entry.mjs",
+   "bytes": 652,
+   "sha256": "85e9e95a73eff1b6122dd1c941bb443efa80441473068316160b113394a05170"
+  },
+  {
+   "name": "redsea-evidence.mjs",
+   "bytes": 5034,
+   "sha256": "b9e5b0d73af85a36151a9bebb579c40d6f999b468cc6d232be5f80d5ccac8229"
+  },
+  {
+   "name": "sla-archive-revisions.mjs",
+   "bytes": 720,
+   "sha256": "27e954ffe0cb6f37661fdf49ca15b91a5dcfdeea7a7b36bee1f5804fcaeb5abe"
+  },
+  {
+   "name": "sla-archive.mjs",
+   "bytes": 12122,
+   "sha256": "44294aefb54914809d1b73ef1e6dfe7d887a654814d82f87e1d8108bf27381dd"
+  },
+  {
+   "name": "sla-calendar-coverage.mjs",
+   "bytes": 6990,
+   "sha256": "9c5b047ded11b47941fb3496b79855da067babc9f3f45272f2c581747fc963b1"
+  },
+  {
+   "name": "sla-extra-monitors.mjs",
+   "bytes": 4264,
+   "sha256": "1d25cb6f78980ee004fb8aca57c61ae17f16a08bf035c769a6a986169b1bb620"
+  },
+  {
+   "name": "sla-github-root.mjs",
+   "bytes": 13096,
+   "sha256": "58654335ea986258184374d409bf86eee2dc4ed6c307e696aaaeb9ed56538db5"
+  },
+  {
+   "name": "sla-gitlab.mjs",
+   "bytes": 10271,
+   "sha256": "1555470c3e68d86e7db1066735beac4f4de6ff97cae7267a32dc72f9351fd3c6"
+  },
+  {
+   "name": "sla-http-monitors.mjs",
+   "bytes": 16104,
+   "sha256": "4b017dce75fe1349522b0f0fa1008e6872510ab61e9b11bb804100f49a9a324e"
+  },
+  {
+   "name": "sla-period.mjs",
+   "bytes": 7309,
+   "sha256": "72623161b5a8c210daead1be9f74d5aee2e63fd0484ba1c0d29cd0e36d98a8fe"
+  },
+  {
+   "name": "sla-routing.mjs",
+   "bytes": 5042,
+   "sha256": "b63bddf2064a969748a62cf837424e496b1aff431fdf10108a53b837540ef4c7"
+  },
+  {
+   "name": "sla-service.mjs",
+   "bytes": 1219,
+   "sha256": "19bb163aa184d51b189b1305930a1d9e4feb2ed11fade1d50ffa8e34327e7efb"
+  },
+  {
+   "name": "sla-source-cache.mjs",
+   "bytes": 3614,
+   "sha256": "7ee8b4342eb34854330b1dc088f7d6c31cb66c171d78bf89f5df3d321fa4f760"
+  },
+  {
+   "name": "sla-upptime.mjs",
+   "bytes": 30713,
+   "sha256": "594cf48d62b67b0cf80950091e6aacbb29ec49a9cc192552e7ce4edfe4db6f1a"
+  },
+  {
+   "name": "suez-evidence.mjs",
+   "bytes": 6199,
+   "sha256": "77d98bb39ba35c1ad3b11703e1c6b62f4ace506a060f0f97592360a5c4d53c45"
+  }
+ ]
+}

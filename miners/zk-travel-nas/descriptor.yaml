@@ -1,0 +1,66 @@
+# The node's record of this miner, exported on 2026-11-30.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/bf584b121c4cf564bc842f2a0f51bec3258526cd/s2/zk-travel-nas.yaml
+version: '1'
+kind: miner
+id: 710639
+slug: zk-travel-nas
+protocol: generic
+name: FAA Travel Status with Typed Mapping
+description: 'Current US/NAS airport-level disruption status from the FAA, with explicit source timestamp and digest.
+  Supports airport codes, ICAO aliases, city names and US airport routes. Returns active ground stops, ground delays,
+  arrival or departure delays and time/scope-qualified closure NOTAMs. Airport-level status does not establish the
+  status of an individual flight. Unsupported coverage and source failures are explicit HTTP errors.
+
+  '
+base_url: https://telegraph-travel.margyn.workers.dev
+endpoints:
+- path: /travel-disruption
+  method: GET
+  description: 'Current FAA status for a US airport or airport route. Pass the canonical route_or_flight value verbatim
+    in airport; city names and full questions are accepted. Unsupported airports or individual flights without a
+    named airport return 422. An unavailable or stale FAA source returns 503.
+
+    '
+input_schema:
+  properties:
+    airport:
+      maxLength: 256
+      minLength: 1
+      type: string
+  required:
+  - airport
+  type: object
+output_schema:
+  properties:
+    checked_at:
+      type: string
+    delay_minutes:
+      type:
+      - number
+      - 'null'
+    disrupted:
+      type: boolean
+    feed_updated:
+      type: string
+    reason:
+      type: string
+    route_or_flight:
+      type: string
+    source_url:
+      type: string
+    status:
+      type: string
+    summary:
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: reason
+supported_intents:
+- TRAVEL_DISRUPTION_GENERAL
+docs:
+  documentation: https://telegraph-travel.margyn.workers.dev/health
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
