@@ -1,0 +1,69 @@
+version: "1"
+kind: miner
+id: 8800206
+slug: 0-wxmix-metno
+protocol: generic
+name: "Air temperature from MET Norway"
+description: >
+  Current air temperature in degrees Celsius for a place name or a latitude,longitude pair, read from MET Norway's
+  locationforecast API (air_temperature of the first hour at the coordinates of the place). Returns temperature_c,
+  the resolved place, the time of the value and the source. One of several single-source weather miners of this
+  wallet. A place that cannot be resolved gets a plain refusal.
+base_url: https://telegraph-mix.vercel.app
+auth:
+  type: none
+rate_limit_per_sec: 5
+cache_ttl_sec: 10
+circuit_threshold: 5
+circuit_cooldown_seconds: 30
+endpoints:
+  - path: /api/weather/metno
+    external_path: /api/weather/metno
+    method: GET
+    description: "Current air temperature in degrees Celsius for the place. Send the place name or latitude,longitude as location."
+    intents: [WEATHER_CHECK_TEMPERATURE]
+    params:
+      query:
+        required:
+          - name: location
+            type: string
+            intents: ["*"]
+            description: "A place name such as London or Tokyo or a signed latitude,longitude pair."
+input_schema:
+  type: object
+  required: [location]
+  properties:
+    location:
+      type: string
+      minLength: 1
+      maxLength: 200
+output_schema:
+  type: object
+  properties:
+    temperature_c:
+      type: number
+      description: Air temperature in degrees Celsius.
+    valid_at:
+      type: string
+    source:
+      type: string
+    confidence:
+      type: number
+    summary:
+      type: string
+semantics:
+  supported_intents: [WEATHER_CHECK_TEMPERATURE]
+  signal_mapping:
+    label_field: temperature_c
+    confidence_field: confidence
+    reason_field: summary
+intent_mapping:
+  WEATHER_CHECK_TEMPERATURE:
+    endpoint: /api/weather/metno
+    input:
+      location:
+        from: location
+    output:
+      temperature_c:
+        path: temperature_c
+        unit: degrees Celsius

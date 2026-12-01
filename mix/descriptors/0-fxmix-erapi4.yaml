@@ -1,0 +1,88 @@
+version: "1"
+kind: miner
+id: 8800203
+slug: 0-fxmix-erapi4
+protocol: generic
+name: "FX rate from ExchangeRate-API v4"
+description: >
+  Current exchange rate of one US dollar in EUR, CAD or SEK, read from api.exchangerate-api.com v4 (daily rates,
+  three decimals). Returns rate (units of the currency per one US dollar), the date of the rates and the source.
+  One of several single-source rate miners of this wallet, each reading a different public source. A currency the
+  source does not list gets a plain refusal.
+base_url: https://telegraph-mix.vercel.app
+auth:
+  type: none
+rate_limit_per_sec: 5
+cache_ttl_sec: 10
+circuit_threshold: 5
+circuit_cooldown_seconds: 30
+endpoints:
+  - path: /api/fx/erapi4
+    external_path: /api/fx/erapi4
+    method: GET
+    description: "Rate of one US dollar in the requested currency (rate = units of the currency per USD). Send the currency code as currency."
+    intents: [FX_NOW_EUR, FX_NOW_CAD, FX_NOW_SEK]
+    params:
+      query:
+        required:
+          - name: currency
+            type: string
+            intents: ["*"]
+            description: "Three-letter currency code priced against the US dollar, for example EUR, CAD or SEK."
+input_schema:
+  type: object
+  required: [currency]
+  properties:
+    currency:
+      type: string
+      minLength: 1
+      maxLength: 200
+output_schema:
+  type: object
+  properties:
+    rate:
+      type: number
+      description: Units of the requested currency per one US dollar.
+    as_of:
+      type: string
+      description: Date or time of the rates.
+    source:
+      type: string
+    confidence:
+      type: number
+    summary:
+      type: string
+semantics:
+  supported_intents: [FX_NOW_EUR, FX_NOW_CAD, FX_NOW_SEK]
+  signal_mapping:
+    label_field: rate
+    confidence_field: confidence
+    reason_field: summary
+intent_mapping:
+  FX_NOW_EUR:
+    endpoint: /api/fx/erapi4
+    input:
+      currency:
+        from: currency
+    output:
+      rate:
+        path: rate
+        unit: EUR per USD
+  FX_NOW_CAD:
+    endpoint: /api/fx/erapi4
+    input:
+      currency:
+        from: currency
+    output:
+      rate:
+        path: rate
+        unit: CAD per USD
+  FX_NOW_SEK:
+    endpoint: /api/fx/erapi4
+    input:
+      currency:
+        from: currency
+    output:
+      rate:
+        path: rate
+        unit: SEK per USD

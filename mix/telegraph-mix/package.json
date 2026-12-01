@@ -1,0 +1,9 @@
+{
+  "name": "telegraph-mix",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Single-source public data readers for deterministic Telegraph intents: FX rates, air temperature, TLS certificate validity.",
+  "license": "Apache-2.0",
+  "engines": { "node": ">=20" }
+}
