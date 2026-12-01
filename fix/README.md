@@ -1,6 +1,6 @@
 # What the node's disqualification rule did to our miners and the fix
 
-Read on 2026-12-01 00:38 UTC. Public node data only.
+Read on 2026-12-01 02:22 UTC. Public node data only.
 
 ## The rule
 
@@ -21,11 +21,13 @@ Failure classes of the 170 pairs, from the node's own scoring rows: 422 x22, 400
 
 ## Result
 
-| | before (2026-11-30 23:10 UTC) | now (2026-12-01 00:38 UTC) |
+| | before (2026-11-30 23:10 UTC) | now (2026-12-01 02:22 UTC) |
 |---|---|---|
-| online | 231 | 399 |
+| online | 231 | 400 |
 | disqualified | 170 | 1 |
-| other | 1 suspicious | 2 offline |
+| other | 1 suspicious | 1 offline |
+
+After epoch 91, the first full epoch after the lift: of the 170 pairs, 134 were scored. 109 scored above 0 and 25 scored 0 (the miner's own refusal, answered with HTTP 200). Their status now: 169 online, 1 disqualified. The other 36 were not asked: the node does not score every online miner every epoch. On GRID_POWER_PRICE_GENERAL it scored 13 of 24 online miners in epoch 91 and 1 of our 11. A miner stays disqualified only after two epochs in a row without a usable answer, so epoch 92 is the second check.
 
 Sweep of 412 realistic requests to the Workers (the lane's `cases.json`): before the fix 289 ok, 76 HTTP 4xx, 17 HTTP 5xx and 30 soft errors. After it 289 ok, 0 HTTP errors and 123 soft answers (HTTP 200 with a refusal in the body).
 
