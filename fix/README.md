@@ -1,6 +1,6 @@
 # What the node's disqualification rule did to our miners and the fix
 
-Read on 2026-12-01 00:33 UTC. Public node data only.
+Read on 2026-12-01 00:38 UTC. Public node data only.
 
 ## The rule
 
@@ -21,7 +21,7 @@ Failure classes of the 170 pairs, from the node's own scoring rows: 422 x22, 400
 
 ## Result
 
-| | before (2026-11-30 23:10 UTC) | now (2026-12-01 00:33 UTC) |
+| | before (2026-11-30 23:10 UTC) | now (2026-12-01 00:38 UTC) |
 |---|---|---|
 | online | 231 | 399 |
 | disqualified | 170 | 1 |
