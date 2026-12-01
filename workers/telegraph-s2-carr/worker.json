@@ -1,9 +1,12 @@
 {
  "worker": "telegraph-s2-carr",
- "entrypoint": "worker.mjs",
  "compatibility_date": "2026-11-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "worker.mjs",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [],
  "modules": [
   {
@@ -80,6 +83,11 @@
    "name": "worker.mjs",
    "bytes": 2069,
    "sha256": "e2c5d4a16ca6b52b05ba314e7a3fe59acd36514152bb31d5cf141ed737fcf920"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3800,
+   "sha256": "f0bb6b9146da0259e2b6aed3cd642707ab0eada8b4a8553cfad2579b9683a6fd"
   }
  ]
 }

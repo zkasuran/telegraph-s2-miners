@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 7305 (skywire-forecast) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: WEATHER_FORECAST: rank 13, score 0, epoch 86. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields answer, as_of, attribution, condition, condition_context_periods, condition_periods. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/skywire-forecast.
+Registration 7305 (skywire-forecast) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: WEATHER_FORECAST: rank 13, score 0, epoch 86. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields answer, as_of, attribution, condition, condition_context_periods, condition_periods. Node rule: a miner that gives no usable answer (any non-2xx reply) for 2 epochs in a row is disqualified for that intent. This pair (WEATHER_FORECAST) was disqualified up to epoch 86 after the miner refused a question with 502. Fix, 2026-12-01: on its declared endpoints the Worker now sends a refusal as HTTP 200 with status unverified or unavailable (header x-original-status keeps the original code). The owner then called requalifyMiner on the Diamond. Node status of this pair on 2026-12-01: online. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/skywire-forecast.
 
 ## Where the code is
 

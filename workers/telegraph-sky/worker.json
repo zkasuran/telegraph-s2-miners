@@ -1,9 +1,12 @@
 {
  "worker": "telegraph-sky",
- "entrypoint": "worker.js",
  "compatibility_date": "2025-06-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "worker.js",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [
   {
    "name": "NWS_STORM_SNAPSHOTS",
@@ -350,6 +353,11 @@
    "name": "worker.js",
    "bytes": 185463,
    "sha256": "b3a17ac4f72c9965151e6a77b0b15649899b360ea30470a3f809280ebc2a3d23"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3974,
+   "sha256": "17e51d1ad4e292c3142c45a12c71bb73b5ae8b43bdf936e45d2bb86cbcb12e46"
   }
  ]
 }

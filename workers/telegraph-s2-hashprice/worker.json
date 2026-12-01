@@ -1,9 +1,12 @@
 {
  "worker": "telegraph-s2-hashprice",
- "entrypoint": "native-entry.mjs",
  "compatibility_date": "2025-06-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "native-entry.mjs",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [
   {
    "name": "COMMERCE_DB",
@@ -224,6 +227,11 @@
    "name": "worker.mjs",
    "bytes": 994,
    "sha256": "48594b4dce6a9eaa219a021719a64518e2a6683b06ea446301b12c7b159e4b33"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3830,
+   "sha256": "87415b2743342d6bdca34acbd82ab82d76792466365ee2ea50a6ce870f9bced3"
   }
  ]
 }

@@ -1,0 +1,19 @@
+{
+ "read_at": "2026-12-01 00:33 UTC",
+ "before_2026-11-30T2310Z": {
+  "online": 231,
+  "suspicious": 1,
+  "disqualified": 170
+ },
+ "now": {
+  "online": 399,
+  "offline": 2,
+  "disqualified": 1
+ },
+ "network_others_now": {
+  "online": 1508,
+  "offline": 3,
+  "disqualified": 1180
+ },
+ "requalify_transactions_confirmed": 169
+}

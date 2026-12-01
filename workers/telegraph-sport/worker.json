@@ -1,9 +1,12 @@
 {
  "worker": "telegraph-sport",
- "entrypoint": "worker.mjs",
  "compatibility_date": "2025-06-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "worker.mjs",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [],
  "modules": [
   {
@@ -75,6 +78,11 @@
    "name": "worker.mjs",
    "bytes": 52327,
    "sha256": "750a31819b1e94e463d24e040786673edcfaf184a6f2b3d8e1b5323a1091c5a8"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3903,
+   "sha256": "02867fcb914daed49a527aaf015f1ea80bae714682d16e9c96d60991c0f59bc2"
   }
  ]
 }

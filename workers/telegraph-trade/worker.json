@@ -1,9 +1,12 @@
 {
  "worker": "telegraph-trade",
- "entrypoint": "worker.mjs",
  "compatibility_date": "2025-06-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "worker.mjs",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [
   {
    "name": "MINIMAX_API_KEY",
@@ -620,6 +623,11 @@
    "name": "world-series-verified.json",
    "bytes": 31900,
    "sha256": "27704ba8836ef0830bbd9353b224be0dfc906c75fe9a4713c34d7df44dba4751"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3966,
+   "sha256": "6c56ee4675d138d8a3988b5d3e0f0f18d00f74e7dd61df3612b943bffdfe85e2"
   }
  ]
 }

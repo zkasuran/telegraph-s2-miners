@@ -1,6 +1,5 @@
 {
  "worker": "telegraph-vessel",
- "entrypoint": "logistics-entry.mjs",
  "compatibility_date": "2025-06-01",
  "compatibility_flags": [],
  "schedules": [
@@ -10,6 +9,10 @@
    "modified_on": "2026-11-24T07:41:51.479026Z"
   }
  ],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "logistics-entry.mjs",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [
   {
    "name": "LOGISTICS_DB",
@@ -111,6 +114,11 @@
    "name": "worker.js",
    "bytes": 2561,
    "sha256": "d0cda15ff276162f353957cc722e2c4aaa90d6675e79b342fbdd2f21190cd3c2"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3900,
+   "sha256": "1649fe3ba05da0878dd2e7502e268c3ec1be754aec12e16e515dc1aab5f7f711"
   }
  ]
 }

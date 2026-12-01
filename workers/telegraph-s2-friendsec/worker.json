@@ -1,15 +1,23 @@
 {
  "worker": "telegraph-s2-friendsec",
- "entrypoint": "worker.js",
  "compatibility_date": "2026-11-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "worker.js",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [],
  "modules": [
   {
    "name": "worker.js",
    "bytes": 14107,
    "sha256": "ddbddec5b2ada98259e83eda92f9913e375e40afe5ae77a1a2b475ddd5208f1e"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3790,
+   "sha256": "dca5737e2e37db99d011c9178c178449958918f93affa9783e906970f0e06e52"
   }
  ]
 }

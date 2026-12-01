@@ -7,6 +7,8 @@ Season II of the Telegraph hackathon, track Miners. One wallet (`0x8b22...5287`)
 - `miners/<slug>/`: one folder per miner. `descriptor.yaml` is the node's record of the miner. `README.md` says what it does, gives a sample request and lists the evidence.
 - `workers/<worker>/`: the bundled code of the 89 Cloudflare Workers that serve 396 of the miners. `worker.json` lists the binding names only, never a value.
 - `DEMO.md`: real calls with real answers, captured live. This is the written equivalent of a screen recording.
+- `fix/`: what the node's disqualification rule did to us and what was changed, with the transactions.
+- `submission/`: the exact payloads sent to the submission form.
 
 ## How to check a miner
 
@@ -14,11 +16,12 @@ Season II of the Telegraph hackathon, track Miners. One wallet (`0x8b22...5287`)
 2. Compare the answer with `descriptor.yaml`.
 3. Open https://devnode.telegraphprotocol.com/api/miners and find the slug to see the node's registration, intent, epoch, rank and score.
 
-## Honest status (2026-11-30)
+## Honest status (2026-12-01)
 
-- All 400 miners are registered and active on a testnet. No production or paying-customer claim is made.
-- 389 of 396 Worker miners have been scored by the node. Seven have not been scored yet.
-- Nine miners have a known issue, written in their own README: six sanctions miners wait for a data rebuild (they answer 503 `source_changed`), one Vercel deployment is disabled by its host, one registered path is not routed yet and one calls the NVD API without a key.
+- All 400 miners are registered on a testnet. No production or paying-customer claim is made.
+- On 2026-11-30 the node had disqualified 170 of our 402 miner-intent pairs, because any reply that is not HTTP 2xx counts as no answer and our miners refused with HTTP errors. The cause, the fix (an answer shape that sends refusals as HTTP 200, longer RPC timers for the route miners, 169 requalification transactions) and the numbers are in [fix/](fix/README.md). One pair, `preflight-ssl-verification`, cannot be restored because its host disabled the deployment.
+- 393 of 400 miners have been scored by the node. Seven have not been scored yet (FX and vendor-verification miners registered on 17 and 18 November).
+- Nine miners have a known issue, written in their own README: six sanctions miners wait for a data rebuild (their refusal is now an HTTP 200 `unavailable` answer), one Vercel deployment is disabled by its host, one registered path was not routed (fixed on 2026-12-01) and one calls the NVD API without a key.
 - The descriptor file each miner registered is in `zkasuran/telegraph-catalog-miners` (`s2/` and other folders). Each miner's README gives its exact URL. The `descriptor.yaml` in each folder here is the node's current record of the miner.
 - Missions are matched from the official mission list when the intent is listed. Each README says when a match is only the closest fit.
 

@@ -1,6 +1,5 @@
 {
  "worker": "telegraph-s2-sanctionsplus",
- "entrypoint": "worker.js",
  "compatibility_date": "2026-11-01",
  "compatibility_flags": [],
  "schedules": [
@@ -10,12 +9,21 @@
    "modified_on": "2026-11-14T23:21:22.262999Z"
   }
  ],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "worker.js",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [],
  "modules": [
   {
    "name": "worker.js",
    "bytes": 20129708,
    "sha256": "a5f17c8e9001f24541f0c9c1fb70c4782b34a7ca33edbc546f0aa099e9fcef47"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3790,
+   "sha256": "7e528139753da45047229ba5cd2cb03592ecf176724d7ae38cf8328bbc57f5d7"
   }
  ]
 }

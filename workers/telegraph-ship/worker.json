@@ -1,9 +1,12 @@
 {
  "worker": "telegraph-ship",
- "entrypoint": "main.worker.mjs",
  "compatibility_date": "2025-06-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "main.worker.mjs",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [
   {
    "name": "MINIMAX_API_KEY",
@@ -195,6 +198,11 @@
    "name": "suez-evidence.mjs",
    "bytes": 6199,
    "sha256": "77d98bb39ba35c1ad3b11703e1c6b62f4ace506a060f0f97592360a5c4d53c45"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3897,
+   "sha256": "12d56563fafb7f352491be0c862cf62f7071fe96719321087a90ee1101b68b7d"
   }
  ]
 }

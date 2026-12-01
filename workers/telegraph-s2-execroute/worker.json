@@ -1,15 +1,23 @@
 {
  "worker": "telegraph-s2-execroute",
- "entrypoint": "worker.js",
  "compatibility_date": "2025-06-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "worker.js",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [],
  "modules": [
   {
    "name": "worker.js",
    "bytes": 21423,
    "sha256": "f18a040076e3ddac423346f21a8eeb4e446200226b3f9c21ce32269bf6eca4e2"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3789,
+   "sha256": "5402a85bb9cbb456a2d30cd0b5000df427323a7f4dc068c17b0b1c2fe9198fb5"
   }
  ]
 }

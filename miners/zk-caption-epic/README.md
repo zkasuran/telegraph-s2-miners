@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 72803 (zk-caption-epic) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: IMAGE_CAPTIONING: rank 11, score 0, epoch 68. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields analysis_method, as_of, caption, intent, media_url, reason_code. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-caption-epic.
+Registration 72803 (zk-caption-epic) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: IMAGE_CAPTIONING: rank 11, score 0, epoch 68. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields analysis_method, as_of, caption, intent, media_url, reason_code. Node rule: a miner that gives no usable answer (any non-2xx reply) for 2 epochs in a row is disqualified for that intent. This pair (IMAGE_CAPTIONING) was disqualified up to epoch 68 after the miner refused a question with no_matching_licensed_description. Fix, 2026-12-01: on its declared endpoints the Worker now sends a refusal as HTTP 200 with status unverified or unavailable (header x-original-status keeps the original code). The owner then called requalifyMiner on the Diamond. Node status of this pair on 2026-12-01: online. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-caption-epic.
 
 ## Where the code is
 

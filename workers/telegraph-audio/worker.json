@@ -1,9 +1,12 @@
 {
  "worker": "telegraph-audio",
- "entrypoint": "worker.js",
  "compatibility_date": "2025-06-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "worker.js",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [
   {
    "name": "MINIMAX_API_KEY",
@@ -15,6 +18,11 @@
    "name": "worker.js",
    "bytes": 39427,
    "sha256": "a46851968471e839de67d8ac5e31972a22098296aeaaa256a86af832efba8bbc"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3822,
+   "sha256": "5a4dde2ce54600f0f259a5cd55d441c559fbb8b59774b62021fd849122dc1034"
   }
  ]
 }

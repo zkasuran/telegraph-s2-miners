@@ -1,6 +1,6 @@
 # Demo walkthrough
 
-Captured live on 2026-11-30 17:10 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
+Captured live on 2026-12-01 00:33 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
 
 This page is the written equivalent of a screen recording: the real input, the real result and how the Telegraph node sees the same miner.
 
@@ -22,7 +22,7 @@ Request:
 curl "https://telegraph-s2-sanctions.margyn.workers.dev/screen?name=Rosneft"
 ```
 
-Result: HTTP 200 in 0.9 s.
+Result: HTTP 200 in 0.5 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -50,14 +50,14 @@ Request:
 curl "https://telegraph-news.margyn.workers.dev/news?query=climate+change"
 ```
 
-Result: HTTP 200 in 18.3 s.
+Result: HTTP 200 in 6.5 s.
 
 <!-- voice-gate:off -->
 ```json
 {
  "intent": "NEWS_SEARCH_GENERAL",
  "query": "climate change",
- "answer": "Dated reports matching \"climate change\" from the checked publishers:\n[1] GOV.UK; published 2026-11-30T16:28:22.000Z: \"Tens of thousands of clean energy roles for British NEETs\". Background mention. Publisher excerpt: \"The commitments made today prove that the transition to clean energy is not only about tackling climate change, but creating good opportunities across the country.\"\n[2] GOV.UK; published 2026-11-30T10:50:58.000Z: \"Lisa Tennant appointed as Environment Agency Chair\". Background mention. Publisher excerpt: \"With climate change bringing more flooding and drought, and the public expecting cleaner
+ "answer": "Dated reports matching \"climate change\" from the checked publishers:\n[1] European Commission; published 2026-11-22T23:00:00.000Z: \"EU stood firm for ambition and implementation at COP31\". Publisher excerpt: \"European Commission Joint press release Antalya, 23 Nov 2026 Yesterday at the COP31 UN Climate Change Conference in Antalya, the European Union and all 27 Member States in unity showed the world their firm stance to limit global warming through the Paris Agreement and their determination to implement climate commitments already made among global partners.\"\n[2] GOV.UK; published 2026-11-30T17:20:15.000Z: \
  ... (shortened)
 ```
 <!-- voice-gate:on -->
@@ -72,7 +72,7 @@ Request:
 curl "https://telegraph-text.margyn.workers.dev/answer?question=What+is+the+capital+of+France%3F"
 ```
 
-Result: HTTP 200 in 1.1 s.
+Result: HTTP 200 in 0.4 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -103,7 +103,7 @@ Request:
 curl "https://telegraph-guard.margyn.workers.dev/url-safe?url=https%3A%2F%2Fexample.com"
 ```
 
-Result: HTTP 200 in 3.4 s.
+Result: HTTP 200 in 0.8 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -127,7 +127,7 @@ Request:
 curl "https://telegraph-fact.margyn.workers.dev/document-authenticity?document=Invoice+1001+from+Acme+Ltd+for+250+USD+dated+2026-01-05."
 ```
 
-Result: HTTP 200 in 0.3 s.
+Result: HTTP 200 in 0.2 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -190,7 +190,7 @@ Result: HTTP 200 in 0.7 s.
  "verdict": "Insufficient information",
  "status": "unverified",
  "confidence": 0,
- "summary": "Insufficient information. This service has no authenticated reservation record for this reference; whether the fare, seat or booking is locked, its price and its expiry remain unverified. Airport METAR observations: KJFK VFR at 2026-11-30T16:51:00.000Z; KLAX IFR at 2026-11-30T16:53:00.000Z. Airport weather does not confirm a booking or guarantee a connection.",
+ "summary": "Insufficient information. This service has no authenticated reservation record for this reference; whether the fare, seat or booking is locked, its price and its expiry remain unverified. Airport METAR observations: KJFK VFR at 2026-11-30T23:51:00.000Z; KLAX VFR at 2026-11-30T23:53:00.000Z. Airport weather does not confirm a booking or guarantee a connection.",
  "reason": "Insufficient information. This service has no authenticated reservation record for this
  ... (shortened)
 ```

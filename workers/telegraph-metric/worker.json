@@ -1,9 +1,12 @@
 {
  "worker": "telegraph-metric",
- "entrypoint": "canada-entry.mjs",
  "compatibility_date": "2025-06-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "canada-entry.mjs",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [],
  "modules": [
   {
@@ -235,6 +238,11 @@
    "name": "worker.mjs",
    "bytes": 436,
    "sha256": "af6ee8e3061b8b70834bde5f903d82bd7276913a88fcca0b10e2dae444fe5abe"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3919,
+   "sha256": "6a6c8ad42074a13ced6e4649b8b8f8bd51c5cab1993e6742adf3855e8a4d59cc"
   }
  ]
 }

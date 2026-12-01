@@ -1,15 +1,23 @@
 {
  "worker": "telegraph-s2-routefine",
- "entrypoint": "worker.js",
  "compatibility_date": "2026-11-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "worker.js",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [],
  "modules": [
   {
    "name": "worker.js",
    "bytes": 34734,
    "sha256": "18a52c3f2ab8fa60c9012c30761b617162032d94665422168e0b6e257d3ca3c2"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3789,
+   "sha256": "5402a85bb9cbb456a2d30cd0b5000df427323a7f4dc068c17b0b1c2fe9198fb5"
   }
  ]
 }

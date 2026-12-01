@@ -1,9 +1,12 @@
 {
  "worker": "telegraph-news",
- "entrypoint": "search-worker.mjs",
  "compatibility_date": "2025-06-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "search-worker.mjs",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [],
  "modules": [
   {
@@ -40,6 +43,11 @@
    "name": "worker.js",
    "bytes": 84402,
    "sha256": "5cee13152dd89ddbaeb98d1d82d877b222fa7707eeaa237190360656fe661594"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3892,
+   "sha256": "a2aa42740ddc2decdc03548768c935a14097c8dc44e3cc28f202486c29e75396"
   }
  ]
 }

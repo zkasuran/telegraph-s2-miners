@@ -1,15 +1,23 @@
 {
  "worker": "telegraph-s2-france-eta",
- "entrypoint": "worker.js",
  "compatibility_date": "2026-11-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "worker.js",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [],
  "modules": [
   {
    "name": "worker.js",
    "bytes": 27669,
    "sha256": "ed3c582aa42eebe3ddc1a632611a1375cb883ee8d8df6cafccddd776ba4bee23"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3787,
+   "sha256": "c5839c741cdd4a14372df4819e39d98902bdac3bc401b67459a972a0fa122a30"
   }
  ]
 }

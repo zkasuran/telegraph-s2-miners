@@ -1,15 +1,23 @@
 {
  "worker": "telegraph-s2-sanction",
- "entrypoint": "worker.js",
  "compatibility_date": "2026-11-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "worker.js",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [],
  "modules": [
   {
    "name": "worker.js",
    "bytes": 12012315,
    "sha256": "4e0fcb15f36e42fb15da251e223a8b7a4cf8e1f1390272745470913730b6cf12"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3790,
+   "sha256": "7e528139753da45047229ba5cd2cb03592ecf176724d7ae38cf8328bbc57f5d7"
   }
  ]
 }

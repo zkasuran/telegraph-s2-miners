@@ -1,17 +1,25 @@
 {
  "worker": "telegraph-s2-astsec",
- "entrypoint": "worker.js",
  "compatibility_date": "2026-11-01",
  "compatibility_flags": [
   "nodejs_compat"
  ],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "worker.js",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [],
  "modules": [
   {
    "name": "worker.js",
    "bytes": 4275437,
    "sha256": "e00f1c5f9586bc9631e19b42fb090355890fb9cc1dba6e994bea325348f5822c"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3790,
+   "sha256": "dca5737e2e37db99d011c9178c178449958918f93affa9783e906970f0e06e52"
   }
  ]
 }

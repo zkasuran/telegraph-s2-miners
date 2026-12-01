@@ -1,15 +1,29 @@
 {
  "worker": "telegraph-s2-routeproof",
- "entrypoint": "worker.js",
  "compatibility_date": "2025-06-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "worker.js",
+ "answer_shape_wrapper": true,
+ "patches": [
+  {
+   "part": "worker.js",
+   "patch": "RPC abort timer 3.5 s -> 6.5 s",
+   "count": 1
+  }
+ ],
  "bindings": [],
  "modules": [
   {
    "name": "worker.js",
    "bytes": 24399,
-   "sha256": "ac3c2fb07ff5ccd63b901b1d6c70d5b0ef59543f0ae72f7c71d5cdd9cc8aa3f7"
+   "sha256": "e22f58aed1d6cab51b64e5e33234efe375ec5c283b444bcc0b3318878b856421"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3789,
+   "sha256": "5402a85bb9cbb456a2d30cd0b5000df427323a7f4dc068c17b0b1c2fe9198fb5"
   }
  ]
 }

@@ -1,9 +1,12 @@
 {
  "worker": "telegraph-travel",
- "entrypoint": "worker.js",
  "compatibility_date": "2025-06-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "worker.js",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [
   {
    "name": "FAA_SOURCE",
@@ -45,6 +48,11 @@
    "name": "worker.js",
    "bytes": 35528,
    "sha256": "0300135d4aa065a9b3e19ec1dab61f3c27d4878ef7b277dbcf473dc6ac9b7f92"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3803,
+   "sha256": "634ada885eac7d60dfe7a1290872e4ac709daf7dda8a13cedd8f2055087bd32a"
   }
  ]
 }

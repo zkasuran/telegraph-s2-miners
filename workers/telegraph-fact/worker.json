@@ -1,9 +1,12 @@
 {
  "worker": "telegraph-fact",
- "entrypoint": "worker.js",
  "compatibility_date": "2025-06-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "worker.js",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [
   {
    "name": "MINIMAX_API_KEY",
@@ -90,6 +93,11 @@
    "name": "worker.js",
    "bytes": 313004,
    "sha256": "806493fb12fc9fb0f43c1c4337e7bbad20640f2a15f92da814aeec8f8d556496"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3994,
+   "sha256": "2552b06a501c20f30472fbdc5afb6aef472575374f442d11511a1df13ab12986"
   }
  ]
 }

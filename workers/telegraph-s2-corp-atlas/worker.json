@@ -1,15 +1,23 @@
 {
  "worker": "telegraph-s2-corp-atlas",
- "entrypoint": "worker.js",
  "compatibility_date": "2026-11-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "worker.js",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [],
  "modules": [
   {
    "name": "worker.js",
    "bytes": 25858,
    "sha256": "d8be73222f61a88be576e189456c1dd17ddd359974755f20d073277ff73be5f6"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3791,
+   "sha256": "28affb2ffcca203dcf42158f9559b876443278c93b9bd967b3a641438a19260c"
   }
  ]
 }

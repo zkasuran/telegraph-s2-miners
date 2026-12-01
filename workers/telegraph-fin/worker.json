@@ -1,9 +1,12 @@
 {
  "worker": "telegraph-fin",
- "entrypoint": "_zkcmp_s2_20261118_entry_1362e8f9d4baadbc5a4565c6bd9200f44b9231321bf056583bf2ae686da21449.mjs",
  "compatibility_date": "2025-06-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "_zkcmp_s2_20261118_entry_1362e8f9d4baadbc5a4565c6bd9200f44b9231321bf056583bf2ae686da21449.mjs",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [],
  "modules": [
   {
@@ -100,6 +103,11 @@
    "name": "worker.js",
    "bytes": 205833,
    "sha256": "cecd9ea448728f24e28f64474c74c8bb6e9e6dff2d47fb9bed20d6c60f939249"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 4048,
+   "sha256": "c0be5acd2722032093d3fbac440805881c9ff1c2104c15b884ee699627e7c0dd"
   }
  ]
 }

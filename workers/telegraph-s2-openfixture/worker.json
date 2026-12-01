@@ -1,15 +1,23 @@
 {
  "worker": "telegraph-s2-openfixture",
- "entrypoint": "worker.js",
  "compatibility_date": "2026-11-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "worker.js",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [],
  "modules": [
   {
    "name": "worker.js",
    "bytes": 17539,
    "sha256": "4bc19e79cf6836edd063f7e0071273912efa397417982887563727d7d92abb13"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3790,
+   "sha256": "d890b6db8f2b40a6170621829b2558b569a87688422d55fc65562033da66951f"
   }
  ]
 }

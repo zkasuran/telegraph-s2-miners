@@ -1,15 +1,23 @@
 {
  "worker": "telegraph-s2-code-evidence",
- "entrypoint": "worker.js",
  "compatibility_date": "2025-06-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "worker.js",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [],
  "modules": [
   {
    "name": "worker.js",
    "bytes": 16410,
    "sha256": "1d23e9d01b36beb65f32c3732b69f295898c0bf489df15466b9885681c861bfb"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3815,
+   "sha256": "d6f8c8555ab72df1eff5535baa8b42b2b993261f2b98ecdb583155390ff54758"
   }
  ]
 }

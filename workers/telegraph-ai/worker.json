@@ -1,9 +1,12 @@
 {
  "worker": "telegraph-ai",
- "entrypoint": "worker.js",
  "compatibility_date": "2025-06-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "worker.js",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [
   {
    "name": "MINIMAX_API_KEY",
@@ -15,6 +18,11 @@
    "name": "worker.js",
    "bytes": 16289,
    "sha256": "00f9f6a3887947f5f5d6708fc5802de59136e061dd1c61b605cc162b0ca39630"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3858,
+   "sha256": "ef678cf738287a338fa862b0a00c0c5085414a32e146d0b3a42c5c5a3fdfc345"
   }
  ]
 }

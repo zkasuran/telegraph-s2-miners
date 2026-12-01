@@ -1,9 +1,12 @@
 {
  "worker": "telegraph-net",
- "entrypoint": "worker.js",
  "compatibility_date": "2025-06-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "worker.js",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [],
  "modules": [
   {
@@ -190,6 +193,11 @@
    "name": "zipcheck.mjs",
    "bytes": 6306,
    "sha256": "e7fb694deae11d76a49af75eea79f1dc42c54ef84704f520fff149f28fbd43df"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 4044,
+   "sha256": "6a2d7a6d7995b5b156466d98d25227881fa5a878af6832b5299bc6f06c108fac"
   }
  ]
 }

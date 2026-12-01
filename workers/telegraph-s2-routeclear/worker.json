@@ -1,15 +1,29 @@
 {
  "worker": "telegraph-s2-routeclear",
- "entrypoint": "worker.js",
  "compatibility_date": "2026-11-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "worker.js",
+ "answer_shape_wrapper": true,
+ "patches": [
+  {
+   "part": "worker.js",
+   "patch": "RPC timeout 3 s -> 6 s",
+   "count": 1
+  }
+ ],
  "bindings": [],
  "modules": [
   {
    "name": "worker.js",
    "bytes": 144778,
-   "sha256": "90202788b165e00414a2a12752eec5af6912de202f84a15916ec4e93eb72d91b"
+   "sha256": "3bdc9d09b8f9c3413939302013469a2c9b22d4a06cdb36d3aeb8cdadaa574a13"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3789,
+   "sha256": "5402a85bb9cbb456a2d30cd0b5000df427323a7f4dc068c17b0b1c2fe9198fb5"
   }
  ]
 }

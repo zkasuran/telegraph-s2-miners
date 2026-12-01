@@ -845,7 +845,7 @@ var cooldowns = /* @__PURE__ */ new Map();
 var diagnostics = [];
 async function fetchRpc(endpoint) {
   if ((cooldowns.get(endpoint) || 0) > Date.now()) throw Error("RPC cooldown.");
-  const controller = new AbortController(), timer = setTimeout(() => controller.abort(), 3500);
+  const controller = new AbortController(), timer = setTimeout(() => controller.abort(), 6500);
   try {
     const request = { jsonrpc: "2.0", id: 1, method: "eth_call", params: [{ to: SPEC.multicall, data: CALLDATA2, gas: "0x1c9c380" }, "latest"] };
     const response = await fetch(endpoint, { method: "POST", redirect: "manual", signal: controller.signal, headers: { "content-type": "application/json", accept: "application/json", "user-agent": "zkasuran-telegraph-s2-routenative/6.0 (public read-only quotes)" }, body: JSON.stringify(request) });

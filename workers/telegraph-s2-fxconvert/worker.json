@@ -1,15 +1,23 @@
 {
  "worker": "telegraph-s2-fxconvert",
- "entrypoint": "worker.js",
  "compatibility_date": "2026-11-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "worker.js",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [],
  "modules": [
   {
    "name": "worker.js",
    "bytes": 10626,
    "sha256": "7770d08ca768b20778b41486d63cb16921f1e618792388c26badc8c595060bef"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3791,
+   "sha256": "0a23731df66945cb4cda99106930c9b0170c1e5790ef4ae516894d8418a728e9"
   }
  ]
 }

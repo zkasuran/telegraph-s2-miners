@@ -1,15 +1,23 @@
 {
  "worker": "telegraph-s2-rfcproof",
- "entrypoint": "worker.js",
  "compatibility_date": "2026-11-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "worker.js",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [],
  "modules": [
   {
    "name": "worker.js",
    "bytes": 1696675,
    "sha256": "a7007faf6552035224369b7df6a817eb1d2039a8279b93f5d7e16579f8c0a0cf"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3796,
+   "sha256": "e34f523520b2d761dbd19357d91d444e348a6ba070724d47b3229118b50f555a"
   }
  ]
 }

@@ -574,7 +574,7 @@ var Ht = /* @__PURE__ */ new Map();
 var it = [];
 async function Te(e) {
   if ((Ht.get(e) || 0) > Date.now()) throw Error("RPC cooldown.");
-  let t = new AbortController(), a = setTimeout(() => t.abort(), 3500);
+  let t = new AbortController(), a = setTimeout(() => t.abort(), 6500);
   try {
     let r = { jsonrpc: "2.0", id: 1, method: "eth_call", params: [{ to: jt.multicall, data: xa, gas: "0x1c9c380" }, "latest"] }, o = await fetch(e, { method: "POST", redirect: "manual", signal: t.signal, headers: { "content-type": "application/json", accept: "application/json", "user-agent": "zkasuran-telegraph-s2-routenative/6.0 (public read-only quotes)" }, body: JSON.stringify(r) });
     if (o.status === 429) {
@@ -926,7 +926,7 @@ var $t = /* @__PURE__ */ new Map();
 var ct = [];
 async function Le(e) {
   if (($t.get(e) || 0) > Date.now()) throw Error("RPC cooldown.");
-  let t = new AbortController(), a = setTimeout(() => t.abort(), 3500);
+  let t = new AbortController(), a = setTimeout(() => t.abort(), 6500);
   try {
     let r = Da.map((p, f) => ({ jsonrpc: "2.0", id: f + 1, method: "eth_call", params: [{ to: je.multicall, data: p, gas: "0x1c9c380" }, "latest"] })), o = await fetch(e, { method: "POST", redirect: "manual", signal: t.signal, headers: { "content-type": "application/json", "user-agent": "zkasuran-telegraph-s2-routehub/7.0 (public read-only quotes)" }, body: JSON.stringify(r) });
     if (o.status === 429) {
@@ -1167,7 +1167,7 @@ var Wt = /* @__PURE__ */ new Map();
 var dt = [];
 async function gt(e) {
   if ((Wt.get(e) || 0) > Date.now()) throw Error("RPC cooldown.");
-  let t = new AbortController(), a = setTimeout(() => t.abort(), 3500);
+  let t = new AbortController(), a = setTimeout(() => t.abort(), 6500);
   try {
     let r = tt(), o = await fetch(e, { method: "POST", redirect: "manual", signal: t.signal, headers: { "content-type": "application/json", "user-agent": "zkasuran-telegraph-s2-routecost/8.0 (public read-only quotes)" }, body: JSON.stringify(r) });
     if (o.status === 429) {
@@ -1293,7 +1293,7 @@ __name22(Wa, "Wa");
 b(Wa, "compactAnswer");
 var de = b((e, t = 200, a = {}) => new Response(JSON.stringify(e), { status: t, headers: { "content-type": "application/json; charset=utf-8", "access-control-allow-origin": "*", "cache-control": "no-store", "x-content-type-options": "nosniff", ...a } }), "json");
 var fe = b((e, t, a = 200) => de({ status: "unavailable", error: { code: e, message: t }, summary: t, source: null, as_of: null }, a), "error");
-function Oa({ fetcher: e = b((...o) => fetch(...o), "fetcher"), clock: t = b(() => Date.now(), "clock"), cache: a = null, timeoutMs: r = 3e3 } = {}) {
+function Oa({ fetcher: e = b((...o) => fetch(...o), "fetcher"), clock: t = b(() => Date.now(), "clock"), cache: a = null, timeoutMs: r = 6e3 } = {}) {
   let o, n, c = /* @__PURE__ */ new Map(), i = [], s = /* @__PURE__ */ new Map();
   async function l(p, f) {
     if ((c.get(p) || 0) > t()) throw Error(`RPC cooldown at ${new URL(p).hostname}.`);
@@ -1500,7 +1500,7 @@ var json = /* @__PURE__ */ __name22((body, status = 200, headers = {}) => new Re
   ...headers
 } }), "json");
 var unavailable = /* @__PURE__ */ __name22((code, message, status = 200, extra = {}) => json({ status: "unavailable", error: { code, message }, summary: message, source: null, as_of: null, ...extra }, status), "unavailable");
-function createMiner2({ fetcher = /* @__PURE__ */ __name22((...args) => fetch(...args), "fetcher"), clock = /* @__PURE__ */ __name22(() => Date.now(), "clock"), cache = null, timeoutMs = 3e3, totalBudgetMs = 9e3 } = {}) {
+function createMiner2({ fetcher = /* @__PURE__ */ __name22((...args) => fetch(...args), "fetcher"), clock = /* @__PURE__ */ __name22(() => Date.now(), "clock"), cache = null, timeoutMs = 6e3, totalBudgetMs = 9e3 } = {}) {
   let memo, pending;
   const cooldowns = /* @__PURE__ */ new Map(), failures = [], proofs = /* @__PURE__ */ new Map();
   async function rpc(endpoint, request, deadline) {

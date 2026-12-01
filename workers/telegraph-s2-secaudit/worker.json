@@ -1,9 +1,12 @@
 {
  "worker": "telegraph-s2-secaudit",
- "entrypoint": "worker.mjs",
  "compatibility_date": "2026-11-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "worker.mjs",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [],
  "modules": [
   {
@@ -15,6 +18,11 @@
    "name": "worker.mjs",
    "bytes": 43413,
    "sha256": "3fe60559eb32172f966f7902a1c5792d7bd1e50eff3ab6259024c38e7d686677"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3792,
+   "sha256": "00b0ba1909a2ce0ca310022f21a796795f2dafd04ad058e39db6b18096f66c95"
   }
  ]
 }

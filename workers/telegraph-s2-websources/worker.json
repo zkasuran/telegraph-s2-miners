@@ -1,15 +1,23 @@
 {
  "worker": "telegraph-s2-websources",
- "entrypoint": "worker.mjs",
  "compatibility_date": "2026-11-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "worker.mjs",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [],
  "modules": [
   {
    "name": "worker.mjs",
    "bytes": 170285,
    "sha256": "e9a8fd98ef89554e27402313884ecfad2c53c7f77dc69b6461976ea8925840a5"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3798,
+   "sha256": "7d90b6092b3fc90c6794c3839fc33fed8e8c23aa18fbd411436e9fef5b556806"
   }
  ]
 }

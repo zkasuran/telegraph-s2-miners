@@ -1,9 +1,12 @@
 {
  "worker": "telegraph-s2-drafttext",
- "entrypoint": "fasttext.mjs",
  "compatibility_date": "2025-06-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "fasttext.mjs",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [
   {
    "name": "AI",
@@ -25,6 +28,11 @@
    "name": "worker.mjs",
    "bytes": 4698,
    "sha256": "5bd3ccffa08d9e71644ab66dda9152dc7619156e14bec113250eee81523a8188"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3798,
+   "sha256": "ee8764c1f01622c042fe09eeb472d5b8531a1c08cf06b8ab9198dcf1330221fd"
   }
  ]
 }

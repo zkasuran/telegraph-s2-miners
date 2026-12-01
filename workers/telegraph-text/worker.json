@@ -1,9 +1,12 @@
 {
  "worker": "telegraph-text",
- "entrypoint": "chat-entry.mjs",
  "compatibility_date": "2025-06-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "chat-entry.mjs",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [
   {
    "name": "CHAT_DB",
@@ -183,6 +186,11 @@
    "name": "worldbank-country-data.mjs",
    "bytes": 138252,
    "sha256": "8b5af3426f9e95553f8ddb3a7a502ad4109164681b3a385e56c266ce7e09f6be"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 4075,
+   "sha256": "e75ff43143bbda7df8bb5fafc4411c9e139af7e9b6513d4f7cea23c430c3c0d9"
   }
  ]
 }

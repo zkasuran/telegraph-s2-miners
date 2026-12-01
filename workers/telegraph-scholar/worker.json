@@ -1,9 +1,12 @@
 {
  "worker": "telegraph-scholar",
- "entrypoint": "worker.mjs",
  "compatibility_date": "2025-06-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "worker.mjs",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [],
  "modules": [
   {
@@ -245,6 +248,11 @@
    "name": "worker.mjs",
    "bytes": 5142,
    "sha256": "bce6a6007e908f1b0d294e7e33c12248de998fb10a8d86663fa2f198369b7dca"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3940,
+   "sha256": "2805e599a4495d3310825a86283c52aff4c47cdc2db0abdf723bcab1eeeab17e"
   }
  ]
 }

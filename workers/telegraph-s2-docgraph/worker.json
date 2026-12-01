@@ -1,17 +1,25 @@
 {
  "worker": "telegraph-s2-docgraph",
- "entrypoint": "src.js",
  "compatibility_date": "2026-11-01",
  "compatibility_flags": [
   "nodejs_compat"
  ],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "src.js",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [],
  "modules": [
   {
    "name": "src.js",
    "bytes": 3560259,
    "sha256": "533e9e4970b26779adbf70d99a3400edd2b52991d5f2b71b24a9148d2e7658ab"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3786,
+   "sha256": "217f0403afd5a1b512449b3a0c98c99b1c6c1bf89651b16c3cb1dc0a315f7248"
   }
  ]
 }

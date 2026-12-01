@@ -1,9 +1,12 @@
 {
  "worker": "telegraph-risk",
- "entrypoint": "worker.mjs",
  "compatibility_date": "2025-06-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "worker.mjs",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [
   {
    "name": "MINIMAX_API_KEY",
@@ -150,6 +153,11 @@
    "name": "worker.mjs",
    "bytes": 13881,
    "sha256": "1cdc613263888edecc26aa56f4172b5eb326048b0a217bab43c4dc100029b39b"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3898,
+   "sha256": "5011d87b663591bce9445f408a866a552c0d979214e805fec5cedeadd8115401"
   }
  ]
 }

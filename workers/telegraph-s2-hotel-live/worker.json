@@ -1,9 +1,12 @@
 {
  "worker": "telegraph-s2-hotel-live",
- "entrypoint": "worker.js",
  "compatibility_date": "2026-11-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "worker.js",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [
   {
    "name": "QUOTE_GATE",
@@ -15,6 +18,11 @@
    "name": "worker.js",
    "bytes": 1562638,
    "sha256": "61fbe09cda6488e42bc4a2cdf75c72df6d37be1c26d2520b8e2547420101c6c1"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3796,
+   "sha256": "c549672fc4a272c3a756b41fba30a274e3b3f61bd07c013df15cf5cc2700a70a"
   }
  ]
 }

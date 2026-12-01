@@ -1,9 +1,12 @@
 {
  "worker": "telegraph-verify",
- "entrypoint": "eur-entry.js",
  "compatibility_date": "2025-06-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "eur-entry.js",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [
   {
    "name": "BEACON_EVIDENCE",
@@ -260,6 +263,11 @@
    "name": "yield-rate.js",
    "bytes": 34266,
    "sha256": "f59d0c5e7f166d8250207f8fd33986e6cfda4b8b22f4116d09e1283d7ca2cfd0"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 4084,
+   "sha256": "ff8c0690d6c4b02d739cc399f131fa9565971a41b1d150bb12891d3bf1b00988"
   }
  ]
 }

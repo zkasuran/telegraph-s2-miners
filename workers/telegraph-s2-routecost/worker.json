@@ -1,15 +1,29 @@
 {
  "worker": "telegraph-s2-routecost",
- "entrypoint": "worker.js",
  "compatibility_date": "2026-11-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "worker.js",
+ "answer_shape_wrapper": true,
+ "patches": [
+  {
+   "part": "worker.js",
+   "patch": "RPC abort timer 3.5 s -> 6.5 s",
+   "count": 3
+  }
+ ],
  "bindings": [],
  "modules": [
   {
    "name": "worker.js",
    "bytes": 57828,
-   "sha256": "70ad5b2ced83c08fc3a04e1ce29558b9bb58f9350a899bef252651099731b183"
+   "sha256": "6ab7c3372a716279e2e8ca9a9f2e74c910f665e7b787daa4c04b8949d73bf927"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3789,
+   "sha256": "5402a85bb9cbb456a2d30cd0b5000df427323a7f4dc068c17b0b1c2fe9198fb5"
   }
  ]
 }

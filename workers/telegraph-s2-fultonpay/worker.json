@@ -1,9 +1,12 @@
 {
  "worker": "telegraph-s2-fultonpay",
- "entrypoint": "index.js",
  "compatibility_date": "2026-11-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "index.js",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [],
  "modules": [
   {
@@ -15,6 +18,11 @@
    "name": "worker.mjs",
    "bytes": 11938,
    "sha256": "b08b8e3f65ef65cc356275b3d59f92d64d9c5aaec01aaf2e9e2bfba2cda01e5a"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3788,
+   "sha256": "389c0cf1abbeffffb9a67a4ccd8ee2cbdf9b6092535f3ebdb91e8ae2e62b0a84"
   }
  ]
 }

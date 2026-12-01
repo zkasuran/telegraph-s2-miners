@@ -1,9 +1,12 @@
 {
  "worker": "telegraph-trip",
- "entrypoint": "worker.candidate.mjs",
  "compatibility_date": "2025-06-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "worker.candidate.mjs",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [
   {
    "name": "MINIMAX_API_KEY",
@@ -100,6 +103,11 @@
    "name": "worker.legacy.mjs",
    "bytes": 9699,
    "sha256": "515a4b855e73611803968d46504f38c69287097bea6687f8b48919f19293fbca"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3993,
+   "sha256": "f62c41cb8f1423f202462366e6cfe4c6d276b6289f0d18098052cd29b6aeb263"
   }
  ]
 }

@@ -483,7 +483,7 @@ function answerFromResult(result, rpc, observed = Date.now()) {
 __name(answerFromResult, "answerFromResult");
 async function fetchRpc(endpoint) {
   if ((cooldowns.get(endpoint) || 0) > Date.now()) throw Error("RPC cooldown.");
-  const controller = new AbortController(), timer = setTimeout(() => controller.abort(), 3500);
+  const controller = new AbortController(), timer = setTimeout(() => controller.abort(), 6500);
   try {
     const request = { jsonrpc: "2.0", id: 1, method: "eth_call", params: [{ to: chain_spec_default.multicall, data: multicallCalldata(), gas: "0x1c9c380" }, "latest"] };
     const response = await fetch(endpoint, {

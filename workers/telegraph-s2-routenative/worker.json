@@ -1,15 +1,29 @@
 {
  "worker": "telegraph-s2-routenative",
- "entrypoint": "worker.js",
  "compatibility_date": "2026-11-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "worker.js",
+ "answer_shape_wrapper": true,
+ "patches": [
+  {
+   "part": "worker.js",
+   "patch": "RPC abort timer 3.5 s -> 6.5 s",
+   "count": 1
+  }
+ ],
  "bindings": [],
  "modules": [
   {
    "name": "worker.js",
    "bytes": 45196,
-   "sha256": "c0f10312ba697615853a165514ef82fcaad9da77435c4ec80763662a22861dca"
+   "sha256": "317cbbb11adb3eecc0d4f19b83db5808deded5d00cebc50be6e40990d14ce12a"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3789,
+   "sha256": "5402a85bb9cbb456a2d30cd0b5000df427323a7f4dc068c17b0b1c2fe9198fb5"
   }
  ]
 }

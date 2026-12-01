@@ -1,9 +1,12 @@
 {
  "worker": "telegraph-chain",
- "entrypoint": "worker.mjs",
  "compatibility_date": "2025-06-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "worker.mjs",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [
   {
    "name": "HOLDERS",
@@ -145,6 +148,11 @@
    "name": "worker.mjs",
    "bytes": 4838,
    "sha256": "b7245357bf3f0f6854acd5ab0751cecfc7d6dec19d9b8e5807eea998820b0a9e"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3875,
+   "sha256": "b887708c31317d594d0e5b59e293aaf1f0da14c6c5de1f9f7d8a18e68107c740"
   }
  ]
 }

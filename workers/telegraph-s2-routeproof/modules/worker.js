@@ -227,7 +227,7 @@ __name(answerFromResult, "answerFromResult");
 async function readRpc(endpoint, request) {
   if ((cooldowns.get(endpoint) || 0) > Date.now()) throw new Error("RPC rate-limit cooldown.");
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 3500);
+  const timer = setTimeout(() => controller.abort(), 6500);
   try {
     const response = await fetch(endpoint, {
       method: "POST",

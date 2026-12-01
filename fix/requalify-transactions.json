@@ -1,0 +1,1185 @@
+[
+ {
+  "registration_id": 4430,
+  "intent": "CROSS_CHAIN_STATE_VERIFY_GENERAL",
+  "tx": "0x58ae7da0f5090dbe0e73530f4fc2cc6055274bcbd5ca595c9a89812b512ae77b",
+  "state": "confirmed",
+  "slug": "verifywire-cross-chain-state"
+ },
+ {
+  "registration_id": 4432,
+  "intent": "CRYPTO_YIELD_RATE_GENERAL",
+  "tx": "0x903d9fcca990bc7e22be300118e12edf92f74d6b81e705e97a77f7c1cc0904dc",
+  "state": "confirmed",
+  "slug": "verifywire-crypto-yield-rate"
+ },
+ {
+  "registration_id": 4434,
+  "intent": "LIQUIDITY_DEPTH_VERIFY_GENERAL",
+  "tx": "0xdc95cbe0e51a80d6d88dd1f86351e0026c6662a57cbcce9a6ffc6562806ca9b7",
+  "state": "confirmed",
+  "slug": "verifywire-liquidity-depth"
+ },
+ {
+  "registration_id": 4438,
+  "intent": "WASH_TRADING_DETECTION_GENERAL",
+  "tx": "0x6cb3be5f131acf7324568e7741ccb67da5238a891b6f042bb8fe8e93bd9c33e2",
+  "state": "confirmed",
+  "slug": "verifywire-wash-trading"
+ },
+ {
+  "registration_id": 4454,
+  "intent": "SLA_COMPLIANCE_GENERAL",
+  "tx": "0xe863e7ac27c420fd250b3031c524ed6a88667f98133ac812abb0a7680871bc1b",
+  "state": "confirmed",
+  "slug": "shipwire-sla-compliance"
+ },
+ {
+  "registration_id": 4455,
+  "intent": "WEATHER_FORECAST_VERIFY_GENERAL",
+  "tx": "0xc33f6a6b406a595818b19cc08f911ac8b2b39230b79612932c3ca58a1075cd79",
+  "state": "confirmed",
+  "slug": "skywire-forecast-verify"
+ },
+ {
+  "registration_id": 4459,
+  "intent": "TRAVEL_DISRUPTION_GENERAL",
+  "tx": "0x0c2f3e6c6282de943adee0f31b7c6510bb6d30424be811c0d133d1a2c0497dda",
+  "state": "confirmed",
+  "slug": "travelwire-travel-disruption"
+ },
+ {
+  "registration_id": 4470,
+  "intent": "VULNERABILITY_TRIAGE_GENERAL",
+  "tx": "0xb19d36b5a92a4c87fec1c17cdb8cd05def7ffb9d2dcb1f5860c8354a152df1b4",
+  "state": "confirmed",
+  "slug": "codewire-vulnerability-triage"
+ },
+ {
+  "registration_id": 4490,
+  "intent": "EVENT_OUTCOME_RESOLUTION_GENERAL",
+  "tx": "0xbe55222284fc3c5ffae1b77d2fd390113d0ad875143760bc697ec1588ef39d16",
+  "state": "confirmed",
+  "slug": "tradewire-event-outcome-resolution"
+ },
+ {
+  "registration_id": 4867,
+  "intent": "REGULATORY_FILING_MONITOR_GENERAL",
+  "tx": "0xc3371d5300a4136972d81c2bd8a1ed29425a2eebe0a015430031be742b7305b3",
+  "state": "confirmed",
+  "slug": "zk-filing"
+ },
+ {
+  "registration_id": 4876,
+  "intent": "SECURITY_REVIEW_GENERAL",
+  "tx": "0xb2c631187a4ecd96c3f95a35a022a804e9747df6f7987c2244406f0e04ac7be6",
+  "state": "confirmed",
+  "slug": "zk-secaudit"
+ },
+ {
+  "registration_id": 4897,
+  "intent": "IMAGE_CAPTIONING_GENERAL",
+  "tx": "0xe23df9779c4fdb7582aeead85224b5769133cffc7fd254a3a2d48218b5e77667",
+  "state": "confirmed",
+  "slug": "zk-caption-epic"
+ },
+ {
+  "registration_id": 4898,
+  "intent": "SHIP_RATE_ETA_GENERAL",
+  "tx": "0x3883aa3264edc3056efd5e92242a15accf0c8a9577cb8ccc3d38a1c8acd12738",
+  "state": "confirmed",
+  "slug": "zk-shiptariff"
+ },
+ {
+  "registration_id": 4902,
+  "intent": "GAS_PRICE_GENERAL",
+  "tx": "0x164b410c6f21ae5933dfc9989563ca5638631d7fb0a7a4c6d553854ceb428fdb",
+  "state": "confirmed",
+  "slug": "zk-gasfees"
+ },
+ {
+  "registration_id": 4911,
+  "intent": "RESEARCH_SYNTHESIS_GENERAL",
+  "tx": "0x4299f84e738894457f7f3a52f58b706c847c17a9783d6b41b0205336b171669e",
+  "state": "confirmed",
+  "slug": "zk-scholarsyn"
+ },
+ {
+  "registration_id": 4916,
+  "intent": "EVENT_OUTCOME_RESOLUTION_GENERAL",
+  "tx": "0xb17f5ca47391a980532f5847d5f8e84d0e36a9c959b536113727e0702b7f9518",
+  "state": "confirmed",
+  "slug": "zk-event-oracle"
+ },
+ {
+  "registration_id": 4923,
+  "intent": "RESEARCH_QUERY_GENERAL",
+  "tx": "0xd932369dafa8404b37db4b1c311db44035867b0837eb37c40ad52d2e531118b2",
+  "state": "confirmed",
+  "slug": "zk-scholar-rq"
+ },
+ {
+  "registration_id": 4925,
+  "intent": "WASH_TRADING_DETECTION_GENERAL",
+  "tx": "0xf9b1990204502ebf7f450097572e412efd8972c2414d08a38929e902d581de10",
+  "state": "confirmed",
+  "slug": "zk-wash-evidence"
+ },
+ {
+  "registration_id": 4942,
+  "intent": "SHIP_RATE_ETA_GENERAL",
+  "tx": "0x611d76a915d426a1a4b8ff8f66df626ce37eae7197dec632977065ce4142254c",
+  "state": "confirmed",
+  "slug": "zk-shipwide"
+ },
+ {
+  "registration_id": 4945,
+  "intent": "TEXT_TO_SPEECH_GENERAL",
+  "tx": "0xb94180ca05f2584f81136749f6d6bada1b4f61c64bdae8ab32f19a56ad334cef",
+  "state": "confirmed",
+  "slug": "zk-audiotts"
+ },
+ {
+  "registration_id": 4953,
+  "intent": "EVENT_OUTCOME_RESOLUTION_GENERAL",
+  "tx": "0xbb93672b93d76cfac8d83a6dd1cb3443c23856b152ee41232c382bf938cfe768",
+  "state": "confirmed",
+  "slug": "zk-event-classify"
+ },
+ {
+  "registration_id": 4955,
+  "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+  "tx": "0x942a9a0c96bbe4efb50f18cd1d2703c488750fe6719f6436da9ef205bb50a633",
+  "state": "confirmed",
+  "slug": "zk-supply-guard"
+ },
+ {
+  "registration_id": 4962,
+  "intent": "RETURN_POLICY_VERIFY_GENERAL",
+  "tx": "0x43d926177e9f6da6f9bc51ef4b33b4dc8bd84b03e1d66c9efa1d40b950879479",
+  "state": "confirmed",
+  "slug": "zk-policy-src"
+ },
+ {
+  "registration_id": 4964,
+  "intent": "SHIP_RATE_ETA_GENERAL",
+  "tx": "0xd5aee6e5939b19ed80942552ccdeda5fb15b2fd4a47313dd4ed53798195a0f9b",
+  "state": "confirmed",
+  "slug": "zk-shipatlas"
+ },
+ {
+  "registration_id": 4982,
+  "intent": "SECURITY_REVIEW_GENERAL",
+  "tx": "0xae7f2c7526dc8fca90ae7f83454c7ab1e282365cbb65f3bcf27c35e742bb4276",
+  "state": "confirmed",
+  "slug": "codewire-security-review"
+ },
+ {
+  "registration_id": 4983,
+  "intent": "SMART_CONTRACT_AUDIT_GENERAL",
+  "tx": "0x4bbe9e8f5ef73b85f2dc356d0ea541755fe8c630b0bb98fce8fc6838663f3146",
+  "state": "confirmed",
+  "slug": "codewire-smart-contract-audit"
+ },
+ {
+  "registration_id": 4984,
+  "intent": "AIR_QUALITY_INDEX_GENERAL",
+  "tx": "0x45028f9be47ab75716b51064dc2b256c338583c9a94fcf80bc9024422656e7f9",
+  "state": "confirmed",
+  "slug": "metricwire-air-quality-index"
+ },
+ {
+  "registration_id": 4995,
+  "intent": "GRAMMAR_SPELL_CHECK_GENERAL",
+  "tx": "0x61cde2d1ad1c4ef7067009a515cc8751cbc433960adb0e87b08620afb80a48e2",
+  "state": "confirmed",
+  "slug": "textwire-grammar-spell-check"
+ },
+ {
+  "registration_id": 4998,
+  "intent": "QUESTION_ANSWERING_GENERAL",
+  "tx": "0x1878063edf1909afd12ef148126c328e959bb1273ae84a4b000cb978b25a3018",
+  "state": "confirmed",
+  "slug": "textwire-question-answering"
+ },
+ {
+  "registration_id": 5000,
+  "intent": "TEXT_SUMMARIZATION_GENERAL",
+  "tx": "0x020594c9201d7726f3696a85513b09144e299de428fccc2d449f8e124f890e9e",
+  "state": "confirmed",
+  "slug": "textwire-text-summarization"
+ },
+ {
+  "registration_id": 5006,
+  "intent": "OPTIMAL_EXECUTION_ROUTE_GENERAL",
+  "tx": "0x672e1c3dad9361ac914aebb5c2020b4af648fc94dd7454500d3e96e314b9f9ff",
+  "state": "confirmed",
+  "slug": "zk-routenative"
+ },
+ {
+  "registration_id": 5007,
+  "intent": "RETURN_POLICY_VERIFY_GENERAL",
+  "tx": "0xf856acd01994054b4ff98bdeb7dac0c5a4483bf2a2d521408dbb325e21f182c9",
+  "state": "confirmed",
+  "slug": "zk-purism-rma"
+ },
+ {
+  "registration_id": 5009,
+  "intent": "OPTIMAL_EXECUTION_ROUTE_GENERAL",
+  "tx": "0x54172fb18d09835dec560c63e2e871d33e5e9900edcc647def8c4e3f19437691",
+  "state": "confirmed",
+  "slug": "zk-routecost"
+ },
+ {
+  "registration_id": 5020,
+  "intent": "RESEARCH_QUERY_GENERAL",
+  "tx": "0x62f21cb2bd4f5f09836386b8e6b7f1eb4c2951bc45efe7bb6ad44bce6ef11378",
+  "state": "confirmed",
+  "slug": "zk-scholar-rqg"
+ },
+ {
+  "registration_id": 5023,
+  "intent": "EVENT_OUTCOME_RESOLUTION_GENERAL",
+  "tx": "0x956a910d7d511d8dc83dd4122fdf120ae6c73a9282a17b436d656c29a3d70622",
+  "state": "confirmed",
+  "slug": "zk-event-macro"
+ },
+ {
+  "registration_id": 5029,
+  "intent": "RETURN_POLICY_VERIFY_GENERAL",
+  "tx": "0xb74b3f293955c44de89265d799da0a71771e61885bf8ef6958ff47172abd4bf9",
+  "state": "confirmed",
+  "slug": "zk-policy-plus"
+ },
+ {
+  "registration_id": 5048,
+  "intent": "WALLET_BALANCE_CHECK_GENERAL",
+  "tx": "0xc794fbdd7bebfd74302dad9938ba551c98ee2a192d33f47e0833bb8648d3e871",
+  "state": "confirmed",
+  "slug": "zk-wallet"
+ },
+ {
+  "registration_id": 5050,
+  "intent": "GAME_RESULT_GENERAL",
+  "tx": "0xc2e28e6f547d15030278399d200571f6850be51b0ae55451fe54fbf74266583d",
+  "state": "confirmed",
+  "slug": "zk-gameproof"
+ },
+ {
+  "registration_id": 5055,
+  "intent": "CRYPTO_YIELD_RATE_GENERAL",
+  "tx": "0x60b62622bfd7398d646b2daf1395605607125d2dd49f4b6a8b9a153851cfd5f7",
+  "state": "confirmed",
+  "slug": "zk-yield-core"
+ },
+ {
+  "registration_id": 5059,
+  "intent": "LIQUIDITY_DEPTH_VERIFY_GENERAL",
+  "tx": "0xedfb12394c10612fc02b33a5338332ded8d00d224fe1826e82a1c76fa27c89ab",
+  "state": "confirmed",
+  "slug": "zk-liq-verified"
+ },
+ {
+  "registration_id": 5088,
+  "intent": "MEDIA_FORENSIC_VERIFY_GENERAL",
+  "tx": "0x70fcbd48fdeb5768979b3a10c3cf7161a03d396e63d91ffed3c9087cabcfea32",
+  "state": "confirmed",
+  "slug": "zk-byte-forensic"
+ },
+ {
+  "registration_id": 5095,
+  "intent": "MEDIA_FORENSIC_VERIFY_GENERAL",
+  "tx": "0x4fbcf1d1a134945dce4cf2040becbecd7ad2278423e9a6b93a66e321f745bcb7",
+  "state": "confirmed",
+  "slug": "zk-provenance-media"
+ },
+ {
+  "registration_id": 5096,
+  "intent": "CODE_PATCH_VERIFY_GENERAL",
+  "tx": "0xb1c282d5ec78b0efbe46f355595a5dcec3820e83ba38b26855e8744540a567d8",
+  "state": "confirmed",
+  "slug": "zk-patchci"
+ },
+ {
+  "registration_id": 5099,
+  "intent": "OPTIMAL_EXECUTION_ROUTE_GENERAL",
+  "tx": "0xbb9c40fda48fff336687ad6db170eff1d25bd24ad96c79145c838695116991f4",
+  "state": "confirmed",
+  "slug": "zk-routebrief"
+ },
+ {
+  "registration_id": 5116,
+  "intent": "RESEARCH_QUERY_GENERAL",
+  "tx": "0x43f5dee5b08d629bd9d7bb8777c3ee5784fd3eca5b6936db82bbc98219e22b95",
+  "state": "confirmed",
+  "slug": "zk-scholar-counts"
+ },
+ {
+  "registration_id": 5117,
+  "intent": "RESEARCH_QUERY_GENERAL",
+  "tx": "0x5155e34e9601257d68ad475088515318bf15160cc11fba25f2a0ce971e3ef0a3",
+  "state": "confirmed",
+  "slug": "zk-scholar-metrics"
+ },
+ {
+  "registration_id": 5118,
+  "intent": "RESEARCH_QUERY_GENERAL",
+  "tx": "0xe79c63a632641722d558575dfbc05fd0726372f8fe448ed594df0ca21f552528",
+  "state": "confirmed",
+  "slug": "zk-scholar-position"
+ },
+ {
+  "registration_id": 5119,
+  "intent": "RESEARCH_QUERY_GENERAL",
+  "tx": "0xb5aaf285dcdffa0947108e3d67fee7807f542a5671b38f2a1d42a2dc6e5b903b",
+  "state": "confirmed",
+  "slug": "zk-scholar-refs"
+ },
+ {
+  "registration_id": 5126,
+  "intent": "RESEARCH_QUERY_GENERAL",
+  "tx": "0x476177c2b88ecd0f835a6c42e76e7b81e43a42f5007bad63cb9120cbc09451c9",
+  "state": "confirmed",
+  "slug": "zk-scholar-bound"
+ },
+ {
+  "registration_id": 5127,
+  "intent": "RESEARCH_QUERY_GENERAL",
+  "tx": "0xde8618237600c7ca0569cf3ec163274cc6a1f511146fc2ec9bd9f1df85c733e4",
+  "state": "confirmed",
+  "slug": "zk-scholar-links"
+ },
+ {
+  "registration_id": 5128,
+  "intent": "SECURITY_REVIEW_GENERAL",
+  "tx": "0x61734f451936c5f603a128726fecc7471cfdc5cab753b69185b31918b4ed51c7",
+  "state": "confirmed",
+  "slug": "zk-pysec"
+ },
+ {
+  "registration_id": 5153,
+  "intent": "CROSS_CHAIN_STATE_VERIFY_GENERAL",
+  "tx": "0xe129bf1b067e37fcd290ed662466501bcc4ac8290d95f1fca58a29737c82efe0",
+  "state": "confirmed",
+  "slug": "zk-xstate-general"
+ },
+ {
+  "registration_id": 5154,
+  "intent": "SECURITY_REVIEW_GENERAL",
+  "tx": "0x9156cb4edd7733a5ec9693f9137bbde39640ef081c237673102d894ce30f1e21",
+  "state": "confirmed",
+  "slug": "zk-astsec"
+ },
+ {
+  "registration_id": 5167,
+  "intent": "CROSS_CHAIN_STATE_VERIFY_GENERAL",
+  "tx": "0xf6ba720bda303f60b78567861debe61f09742e969f2fae849b27bdfc4a0f02a4",
+  "state": "confirmed",
+  "slug": "zk-xstate-ledger"
+ },
+ {
+  "registration_id": 5169,
+  "intent": "CRYPTO_YIELD_RATE_GENERAL",
+  "tx": "0xc624b2653da2f17280a39961aae22171dc4bff1291328c6b292cc8bb7690ab79",
+  "state": "confirmed",
+  "slug": "zk-yield-six"
+ },
+ {
+  "registration_id": 5178,
+  "intent": "SECURITY_REVIEW_GENERAL",
+  "tx": "0xe89dc30ee5fb909eeaea191402087d2764f066c22699fb3c819c9dde2e41d173",
+  "state": "confirmed",
+  "slug": "zk-friendsec"
+ },
+ {
+  "registration_id": 5180,
+  "intent": "B2B_IDENTITY_ENRICHMENT_GENERAL",
+  "tx": "0xf903888cd380d56415c88248513c774ac81a19b4c0e0d827f14971529886f714",
+  "state": "confirmed",
+  "slug": "zk-infobox"
+ },
+ {
+  "registration_id": 5181,
+  "intent": "EVENT_OUTCOME_RESOLUTION_GENERAL",
+  "tx": "0x732da8b3c29f80ae6a9632ab65f49369b7c1b1dbc325fe445569eca60b9ae46e",
+  "state": "confirmed",
+  "slug": "zk-event-final-g52"
+ },
+ {
+  "registration_id": 5182,
+  "intent": "EVENT_OUTCOME_RESOLUTION_GENERAL",
+  "tx": "0xfe26c4906b62aae61bd0ffa48c3c9f90324bf07970aeff39fe18b13899dfd11c",
+  "state": "confirmed",
+  "slug": "zk-event-sets-g53"
+ },
+ {
+  "registration_id": 5187,
+  "intent": "SHIP_RATE_ETA_GENERAL",
+  "tx": "0x45d0f3090b94054357fc6d550258425532bdfa3245f5a73356e73035bb4eff0f",
+  "state": "confirmed",
+  "slug": "zk-shipclock"
+ },
+ {
+  "registration_id": 5192,
+  "intent": "AIR_QUALITY_INDEX_GENERAL",
+  "tx": "0xb3ab6e104464b8deb5c94d6d7c896bbdf028302c20a9944777304798a4957a00",
+  "state": "confirmed",
+  "slug": "zk-aqi-observed"
+ },
+ {
+  "registration_id": 5193,
+  "intent": "AGENT_TASK_GENERAL",
+  "tx": "0xadb20b6732a535cae9bfe563802dc5db05173e89c5d541a24473faa38da06321",
+  "state": "confirmed",
+  "slug": "zk-agentref"
+ },
+ {
+  "registration_id": 5196,
+  "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+  "tx": "0x5dc71024691b7a0319eac37df76c44c12972fa05ae827ff6b16418fa080c26a3",
+  "state": "confirmed",
+  "slug": "zk-maple"
+ },
+ {
+  "registration_id": 5201,
+  "intent": "AGENT_TASK_GENERAL",
+  "tx": "0x47c1872a41f24b5e262385d522405f2241fa1a43c82cd197a1f3197e42e0edca",
+  "state": "confirmed",
+  "slug": "zk-agentgraph"
+ },
+ {
+  "registration_id": 5205,
+  "intent": "SHIP_RATE_ETA_GENERAL",
+  "tx": "0x2df3e3414d5e67fd2e7ec8d1908f424f6b8a7a09503cd20a4e3a4b78aa61dd9f",
+  "state": "confirmed",
+  "slug": "zk-shipmass"
+ },
+ {
+  "registration_id": 5215,
+  "intent": "AIR_QUALITY_INDEX_GENERAL",
+  "tx": "0x0446cda0fa09490511ea4d02e79f9519951f97b6082d8bba2a87b522b2a8ecbc",
+  "state": "confirmed",
+  "slug": "zk-aqi-psi"
+ },
+ {
+  "registration_id": 5219,
+  "intent": "LOAN_INTEREST_RATE_QUOTE_GENERAL",
+  "tx": "0x174fa901e33ce60127543f89c89175a01c242af82d3b86e32f1894ac86fd2024",
+  "state": "confirmed",
+  "slug": "zk-loan-rates-v12"
+ },
+ {
+  "registration_id": 5220,
+  "intent": "SHIP_RATE_ETA_GENERAL",
+  "tx": "0xdb3ee14ad8456877014e5d81b1b9d48c6a0e0045b15b301fdf9d1367ad68110d",
+  "state": "confirmed",
+  "slug": "zk-shipreturn"
+ },
+ {
+  "registration_id": 5234,
+  "intent": "CARRIER_SERVICEABILITY_GENERAL",
+  "tx": "0x1040e6aa569bc3975e13f70af03c1304c7752d4e0bc9adf83ee8ea87fc924b40",
+  "state": "confirmed",
+  "slug": "zk-carr"
+ },
+ {
+  "registration_id": 5238,
+  "intent": "GRID_POWER_PRICE_GENERAL",
+  "tx": "0x12112eca811c0a1e8087e594b609e1ae4085e7562417f3e8b1d402c5467a10d7",
+  "state": "confirmed",
+  "slug": "zk-caisodam"
+ },
+ {
+  "registration_id": 5240,
+  "intent": "SLA_COMPLIANCE_GENERAL",
+  "tx": "0x998a6f420eb81c7c9f59838b918d2fcb2b2ad59798e357ab96cdda175f182ca8",
+  "state": "confirmed",
+  "slug": "zk-sla-elapsed"
+ },
+ {
+  "registration_id": 5241,
+  "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+  "tx": "0xd436b9c6be15abe9cb0e28645a56b6e5db46547099eae4364baa19ec82150cd6",
+  "state": "confirmed",
+  "slug": "zk-sanction"
+ },
+ {
+  "registration_id": 5242,
+  "intent": "CARRIER_SERVICEABILITY_GENERAL",
+  "tx": "0x34c4c19108c23086b7ca8dec42b66920afa53fc6e3c9a1bb52218744c0a86d49",
+  "state": "confirmed",
+  "slug": "zk-carr-plus"
+ },
+ {
+  "registration_id": 5243,
+  "intent": "SLA_COMPLIANCE_GENERAL",
+  "tx": "0xe2fdbb4c8214cc520b57bcb599f80d7f4080aff5e81065485a5b3db685798aac",
+  "state": "confirmed",
+  "slug": "zk-sla-http"
+ },
+ {
+  "registration_id": 5244,
+  "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+  "tx": "0x44e984438606284d796c061d373709dbd9c1ee5044825c953bc50dedca38f00e",
+  "state": "confirmed",
+  "slug": "zk-sanmatch"
+ },
+ {
+  "registration_id": 5245,
+  "intent": "CARRIER_SERVICEABILITY_GENERAL",
+  "tx": "0x8507a7218dd5dba9442c4f2c50ce60ca977a01bc83ed2f825d9c9423c13a3d56",
+  "state": "confirmed",
+  "slug": "zk-carr-address"
+ },
+ {
+  "registration_id": 5247,
+  "intent": "SHIP_RATE_ETA_GENERAL",
+  "tx": "0xa367221ac70207265156f28cd3af9a841f07c7a9a6e0fdb2e6c5d14f2f67259e",
+  "state": "confirmed",
+  "slug": "zk-shipglobe"
+ },
+ {
+  "registration_id": 5250,
+  "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+  "tx": "0x5bd88027a3467afab39b0c48273f513f31faad1da757c251f1a70f959e76ef7a",
+  "state": "confirmed",
+  "slug": "zk-sanctionsplus"
+ },
+ {
+  "registration_id": 5253,
+  "intent": "CARRIER_SERVICEABILITY_GENERAL",
+  "tx": "0x15ce0710f50b03a46b15cec588106f3214efdec90e66f3ba25767a618f1690fe",
+  "state": "confirmed",
+  "slug": "zk-carr-locality"
+ },
+ {
+  "registration_id": 5256,
+  "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+  "tx": "0xe1dac2222163123c22f4810e38810be57d4579d728af02ed2b5d4a7f80ecad6e",
+  "state": "confirmed",
+  "slug": "zk-sanctionswide"
+ },
+ {
+  "registration_id": 5260,
+  "intent": "CARRIER_SERVICEABILITY_GENERAL",
+  "tx": "0xd0ded61def3a9367636d1f610bc26b7bf74250143b6c61d30a1f49ae306ace7f",
+  "state": "confirmed",
+  "slug": "zk-carr-rules"
+ },
+ {
+  "registration_id": 5261,
+  "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+  "tx": "0x2f7ed256615b4301e44689cfa0cb546eb20705673076a44c37486697db3fbdc8",
+  "state": "confirmed",
+  "slug": "zk-sanctionsglobal"
+ },
+ {
+  "registration_id": 5264,
+  "intent": "RETURN_POLICY_VERIFY_GENERAL",
+  "tx": "0xdf58d52f736cecc41785a3b97cf069c792536ecee04786f8af140c59c58fbef4",
+  "state": "confirmed",
+  "slug": "zk-policy-seven"
+ },
+ {
+  "registration_id": 5265,
+  "intent": "CARRIER_SERVICEABILITY_GENERAL",
+  "tx": "0xead3e081e5ba65a39a9d30d32111cec0ad4df69eb24d42f5cf9543aaa2e5bdb7",
+  "state": "confirmed",
+  "slug": "zk-carr-limits"
+ },
+ {
+  "registration_id": 5267,
+  "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+  "tx": "0x1ccd25b10aeff607c93bbd1e076172a2c3d651a78242ab0d3deccfb8254578b2",
+  "state": "confirmed",
+  "slug": "zk-sanctionsliteral"
+ },
+ {
+  "registration_id": 5278,
+  "intent": "CARRIER_SERVICEABILITY_GENERAL",
+  "tx": "0xab96a6034e7b5228904791834e9645bc82dee85d85be3488d4de2eaad49a5dfa",
+  "state": "confirmed",
+  "slug": "zk-carr-place"
+ },
+ {
+  "registration_id": 5366,
+  "intent": "WEATHER_FORECAST_GENERAL",
+  "tx": "0x8f74937ed80c2108ac42fa4bba458c7f9aee304792948740700e13320aef81e2",
+  "state": "confirmed",
+  "slug": "skywire-forecast"
+ },
+ {
+  "registration_id": 5372,
+  "intent": "GAS_PRICE_GENERAL",
+  "tx": "0x1c60a54f0bfa9e9829fa661fe8f13868c5cc99a2c776afa881f0651c1505a858",
+  "state": "confirmed",
+  "slug": "gaswire-evm-fees"
+ },
+ {
+  "registration_id": 5387,
+  "intent": "CONTENT_EXTRACTION_GENERAL",
+  "tx": "0xcd9b9d75f1c53f9d655c2fcbd8c2430008d0a50bc059ba5df0b87dda4edd18e9",
+  "state": "confirmed",
+  "slug": "netwire-content-extraction"
+ },
+ {
+  "registration_id": 5389,
+  "intent": "RESEARCH_QUERY_GENERAL",
+  "tx": "0x81f401271bebd978007cdaed0ee671f3773f29d6d4cb7b602dfb9afd848e136e",
+  "state": "confirmed",
+  "slug": "scholarwire-research-query"
+ },
+ {
+  "registration_id": 5390,
+  "intent": "RESEARCH_SYNTHESIS_GENERAL",
+  "tx": "0x258eabe5a121eeb9a31df7adc5525ea2f9a84a530f7c5fb96feac08659e7c58a",
+  "state": "confirmed",
+  "slug": "scholarwire-research-synthesis"
+ },
+ {
+  "registration_id": 5391,
+  "intent": "SPORTS_SCORE_GENERAL",
+  "tx": "0xb4b56928dd8dda177993e94cd6c021fdaa3fb66a6eb73831841ee756792700bb",
+  "state": "confirmed",
+  "slug": "sportwire-score"
+ },
+ {
+  "registration_id": 5392,
+  "intent": "GAME_RESULT_GENERAL",
+  "tx": "0x5dc1a67d47642de63d00c5d40c39942bc985ceae847f2cf913fefcec113e4975",
+  "state": "confirmed",
+  "slug": "sportwire-game-result"
+ },
+ {
+  "registration_id": 5404,
+  "intent": "ONCHAIN_TX_LOOKUP_GENERAL",
+  "tx": "0x11b1f05bc7553d4bc87ca80cae700dec5d1c032f09ea1c6d3e5d07d171f1be47",
+  "state": "confirmed",
+  "slug": "chainwire-tx-lookup"
+ },
+ {
+  "registration_id": 5405,
+  "intent": "WALLET_BALANCE_CHECK_GENERAL",
+  "tx": "0x60a5a3021d3526199a146381bbc808127d0b65fe0be9ea4d7a039ac26961a5ff",
+  "state": "confirmed",
+  "slug": "chainwire-wallet-balance"
+ },
+ {
+  "registration_id": 5411,
+  "intent": "LANGUAGE_TRANSLATION_GENERAL",
+  "tx": "0xe84712140270e3d67a990ef51a8a5214254d9fdfacb7b78fe56e7cf3ea7fa214",
+  "state": "confirmed",
+  "slug": "langwire-translation"
+ },
+ {
+  "registration_id": 5934,
+  "intent": "SPEECH_TO_TEXT_GENERAL",
+  "tx": "0x86f0100ad1f5ab2a2ae897753f3c04a16036520786b74756c93a39a04965f0d1",
+  "state": "confirmed",
+  "slug": "audiowire-speech-to-text"
+ },
+ {
+  "registration_id": 5935,
+  "intent": "TEXT_TO_SPEECH_GENERAL",
+  "tx": "0x62acd12ea20f944c8f0a8f095ccdf2a39833b1acfeb63c703633b57a06527c41",
+  "state": "confirmed",
+  "slug": "audiowire-text-to-speech"
+ },
+ {
+  "registration_id": 5936,
+  "intent": "ASSET_RESERVE_ATTESTATION_GENERAL",
+  "tx": "0x64d8d3637aa732d860cfc564b06c1e2b15a18bccf68577cbec574aae3f73bf89",
+  "state": "confirmed",
+  "slug": "verifywire-asset-reserve"
+ },
+ {
+  "registration_id": 5937,
+  "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+  "tx": "0x3c04757ac67a4a04c2cf269689fd1c7ad5fdd34c9eb600809b985f301a4cf514",
+  "state": "confirmed",
+  "slug": "verifywire-token-total-supply"
+ },
+ {
+  "registration_id": 5938,
+  "intent": "VALIDATOR_PERFORMANCE_VERIFY_GENERAL",
+  "tx": "0xf3e00274a8f1a7150fa0543d8d3d02356ac547094a0525b9f819b9fcb638da22",
+  "state": "confirmed",
+  "slug": "verifywire-validator-performance"
+ },
+ {
+  "registration_id": 6024,
+  "intent": "ROUTE_ETA_GENERAL",
+  "tx": "0x7cb476fe68ed10b4adae508fa1ca2c21f80eda066e0888b7c4a3b5207ca6c5c3",
+  "state": "confirmed",
+  "slug": "zk-france-eta"
+ },
+ {
+  "registration_id": 6026,
+  "intent": "REGRESSION_VERIFY_GENERAL",
+  "tx": "0xe1dc853e2832478fc10a5b9bd48f1db7c564c09aab8c67ed459c450ddff04849",
+  "state": "confirmed",
+  "slug": "zk-regr-ci"
+ },
+ {
+  "registration_id": 6027,
+  "intent": "TASK_COMPLETION_GENERAL",
+  "tx": "0xa096f4e9d57d55eb3c08097527ec55e45cb42b60358cb2678b83170b1136ac91",
+  "state": "confirmed",
+  "slug": "zk-taskexec3"
+ },
+ {
+  "registration_id": 6028,
+  "intent": "CODE_PATCH_VERIFY_GENERAL",
+  "tx": "0x9d3e569eab0a451ccf8c0d83bb47e999abd3a4890047df17996ac142956d95a7",
+  "state": "confirmed",
+  "slug": "zk-patchproof"
+ },
+ {
+  "registration_id": 6029,
+  "intent": "ASSET_RESERVE_ATTESTATION_GENERAL",
+  "tx": "0x00b2a5dff7f7aa017561351b9fddaf9eb6c40fe571a5e0597de06142587f365d",
+  "state": "confirmed",
+  "slug": "zk-reserve-por"
+ },
+ {
+  "registration_id": 6031,
+  "intent": "DATACENTER_TELEMETRY_VERIFY_GENERAL",
+  "tx": "0xb9c3ded206a38fdce16f462041813fba5c99c7c90463ffa2ac15c0dc6b37c5d4",
+  "state": "confirmed",
+  "slug": "zk-dc-archive"
+ },
+ {
+  "registration_id": 6032,
+  "intent": "SLA_COMPLIANCE_GENERAL",
+  "tx": "0xdba9212392d19449613301c753ee2dfa25fb81a6bb0025e998123ee2b111e581",
+  "state": "confirmed",
+  "slug": "zk-gh-uptime"
+ },
+ {
+  "registration_id": 6034,
+  "intent": "VULNERABILITY_TRIAGE_GENERAL",
+  "tx": "0xc2a90c0a83e27323c627ae9cb70f76b45a2e8b20055f7d901f38ca8ed23dbb12",
+  "state": "confirmed",
+  "slug": "zk-cve-triage"
+ },
+ {
+  "registration_id": 6039,
+  "intent": "REGRESSION_VERIFY_GENERAL",
+  "tx": "0x58650ff317412f127918a22c8846e130498041779a682c2caa05afc9850f68ac",
+  "state": "confirmed",
+  "slug": "zk-regr-ci2"
+ },
+ {
+  "registration_id": 6040,
+  "intent": "SENSOR_TELEMETRY_VERIFY_GENERAL",
+  "tx": "0x2af9731bf3dd9a88524d39bbefba7d64967e446ebd03301086d63788e0e625b1",
+  "state": "confirmed",
+  "slug": "zk-sensor-coastal"
+ },
+ {
+  "registration_id": 6041,
+  "intent": "WAREHOUSE_INVENTORY_GENERAL",
+  "tx": "0x9d963afec2ee6c77480c748961f4ff6e8eb86a867e3c1c00f42e4e0d2a645dfd",
+  "state": "confirmed",
+  "slug": "zk-wh-stock"
+ },
+ {
+  "registration_id": 6045,
+  "intent": "SPEECH_TO_TEXT_GENERAL",
+  "tx": "0xba7a772e958f668d11b4c1998f6e2d3e3fe6bba5f44b0e78ec8e045e42c046de",
+  "state": "confirmed",
+  "slug": "zk-audioasr"
+ },
+ {
+  "registration_id": 6049,
+  "intent": "CODE_PATCH_VERIFY_GENERAL",
+  "tx": "0x03143be02d213da52cdfdba6e949c419bb9e78decb8456c2fa4614d2ea811be2",
+  "state": "confirmed",
+  "slug": "codewire-code-patch-verify"
+ },
+ {
+  "registration_id": 6050,
+  "intent": "REGRESSION_VERIFY_GENERAL",
+  "tx": "0xa62bcc420bca39a05d1fe7951abc038345dcb0222dbaf06d2c07a38faf7cdc25",
+  "state": "confirmed",
+  "slug": "codewire-regression-verify"
+ },
+ {
+  "registration_id": 6051,
+  "intent": "GRID_POWER_PRICE_GENERAL",
+  "tx": "0xf40ae943e887951aa104eec797f5598cb86550667806b6a964ddbff433eb51db",
+  "state": "confirmed",
+  "slug": "metricwire-grid-power-price"
+ },
+ {
+  "registration_id": 6052,
+  "intent": "SENSOR_TELEMETRY_VERIFY_GENERAL",
+  "tx": "0xa4fecc5d7068e6a01ea797fa41b274e4606b7382598a744ba03f00745554b447",
+  "state": "confirmed",
+  "slug": "zk-sensor-observations"
+ },
+ {
+  "registration_id": 6053,
+  "intent": "SECURITY_REVIEW_GENERAL",
+  "tx": "0xb95b068aec7fd8245363a9233e367ebb8ba661efec46cea8d319a09e307dc27f",
+  "state": "confirmed",
+  "slug": "zk-code-deps"
+ },
+ {
+  "registration_id": 6054,
+  "intent": "CODE_PATCH_VERIFY_GENERAL",
+  "tx": "0x4029301057e5214781fc725415097302c2d98211869c5d2b73822b48b741d958",
+  "state": "confirmed",
+  "slug": "zk-code-ci"
+ },
+ {
+  "registration_id": 6061,
+  "intent": "CLOUD_RESOURCE_USAGE_GENERAL",
+  "tx": "0x735aca0baba1c283cd34de0d06db5500ad81431223d69bf112b2c0a552474887",
+  "state": "confirmed",
+  "slug": "zk-cloud-k8s"
+ },
+ {
+  "registration_id": 6062,
+  "intent": "MEDIA_AUTHENTICITY_CHECK_GENERAL",
+  "tx": "0x773739afa1e52d04023623acdcadcbbc163608b13120dd7cd1935cabca227937",
+  "state": "confirmed",
+  "slug": "zk-media-origin"
+ },
+ {
+  "registration_id": 6063,
+  "intent": "MEDIA_AUTHENTICITY_CHECK_GENERAL",
+  "tx": "0x21ddbee8ceb162e2c3df448b5e4e137d784e67d2c6d2127e9637a0c1e8412f3f",
+  "state": "confirmed",
+  "slug": "zk-media-record"
+ },
+ {
+  "registration_id": 6064,
+  "intent": "REGULATORY_FILING_MONITOR_GENERAL",
+  "tx": "0x8ef736e5a79a03792fdde111b595692666838d943100681348ed092adb03c0b4",
+  "state": "confirmed",
+  "slug": "zk-reg-window"
+ },
+ {
+  "registration_id": 6065,
+  "intent": "CODE_PATCH_VERIFY_GENERAL",
+  "tx": "0x4932aff09aaae3e8c490cc98ef11fb183a584940f10ade24b6290b829a65850d",
+  "state": "confirmed",
+  "slug": "zk-runpin"
+ },
+ {
+  "registration_id": 6066,
+  "intent": "ROUTE_ETA_GENERAL",
+  "tx": "0xbe548916eef43f35b0afb9b276a5ba569d47c7875a6005fb3519c97f29a897c9",
+  "state": "confirmed",
+  "slug": "zk-fr-net"
+ },
+ {
+  "registration_id": 6067,
+  "intent": "FARE_RULE_VERIFY_GENERAL",
+  "tx": "0x1aa5ec3a27e6638fbfe5eac9138d75d0097e847c8962adc28ce90c3686f97fcc",
+  "state": "confirmed",
+  "slug": "zk-fare-context"
+ },
+ {
+  "registration_id": 6068,
+  "intent": "FARE_RULE_VERIFY_GENERAL",
+  "tx": "0xe256a9d7d72fed41b67f880e4c090d77347be0a69c0947d5da984076f7da9a67",
+  "state": "confirmed",
+  "slug": "zk-fare-rules"
+ },
+ {
+  "registration_id": 6069,
+  "intent": "FARE_RULE_VERIFY_GENERAL",
+  "tx": "0xb942ef62bcb6cc4b9dab4f0655f566abc1fa088bc465c9f2bfa7dfd69373cf04",
+  "state": "confirmed",
+  "slug": "zk-fare-clause"
+ },
+ {
+  "registration_id": 6074,
+  "intent": "HOTEL_AVAILABILITY_GENERAL",
+  "tx": "0x172c64c8f63eed64fd001a2217614db01bf349f4446fb416a7931ceebd293b6d",
+  "state": "confirmed",
+  "slug": "zk-hotel-live"
+ },
+ {
+  "registration_id": 6075,
+  "intent": "REGRESSION_VERIFY_GENERAL",
+  "tx": "0x6797659d00a26d1ae58685c9cc3955be9b439df95d5e53583a8152ca7ec8f0cf",
+  "state": "confirmed",
+  "slug": "zk-regr-run"
+ },
+ {
+  "registration_id": 6077,
+  "intent": "LIVE_SHELF_PRICE_GENERAL",
+  "tx": "0xff516ddaddadf724341516467773d8b1bb57925ac65c30106866d2e2f899f4e6",
+  "state": "confirmed",
+  "slug": "zk-shelf-record"
+ },
+ {
+  "registration_id": 6078,
+  "intent": "REGRESSION_VERIFY_GENERAL",
+  "tx": "0x738a58f5ec5ac5f1ee309bb31ff5244ba5d82e38cd689892e1ed62b37a3e404f",
+  "state": "confirmed",
+  "slug": "zk-regr-ref"
+ },
+ {
+  "registration_id": 6080,
+  "intent": "HOTEL_AVAILABILITY_GENERAL",
+  "tx": "0x1ba77c8b1d14bbaff05f1f72fe6ca8793345c6c6aba282684ecdd83350f98d54",
+  "state": "confirmed",
+  "slug": "zk-hotel-long"
+ },
+ {
+  "registration_id": 6081,
+  "intent": "VENDOR_VERIFY_GENERAL",
+  "tx": "0xdcb3062162a11be3ea138e7172ccb2db0590bf148acdbf86f3b9aaf42f72d562",
+  "state": "confirmed",
+  "slug": "zk-vendor-reg-47"
+ },
+ {
+  "registration_id": 6082,
+  "intent": "HOTEL_AVAILABILITY_GENERAL",
+  "tx": "0xb1caebdd82b70f03acbecef77d8f0f15ab356a298572a9834cf5524e99f0b9a5",
+  "state": "confirmed",
+  "slug": "zk-hotel-direct"
+ },
+ {
+  "registration_id": 6083,
+  "intent": "WAREHOUSE_INVENTORY_GENERAL",
+  "tx": "0x82931f794365e284789777f31c43fd88426a2e6c71322be8da26f779557c2e9c",
+  "state": "confirmed",
+  "slug": "zk-wh-ledger"
+ },
+ {
+  "registration_id": 6084,
+  "intent": "WAREHOUSE_INVENTORY_GENERAL",
+  "tx": "0x1d98eec68d5bda11f0909f4fe44b53b607e8d8a9cea02c57d9db864cba72ffcb",
+  "state": "confirmed",
+  "slug": "zk-wh-proof"
+ },
+ {
+  "registration_id": 6085,
+  "intent": "GAME_RESULT_GENERAL",
+  "tx": "0x4c96e47d9b2357a7c4834efdacf83b35c65ba2eab3118092ab0cd72eb1978576",
+  "state": "confirmed",
+  "slug": "zk-openfixture"
+ },
+ {
+  "registration_id": 6086,
+  "intent": "HOTEL_AVAILABILITY_GENERAL",
+  "tx": "0xcfadffa641edc41c24b6bef04160fb907845af56a395bcd8b5b1870650c64067",
+  "state": "confirmed",
+  "slug": "zk-hotel-room"
+ },
+ {
+  "registration_id": 6088,
+  "intent": "SENSOR_TELEMETRY_VERIFY_GENERAL",
+  "tx": "0x0532266bf179e33f8c677ef0f02515ef49895d124b49526b43f4c213d90a7de5",
+  "state": "confirmed",
+  "slug": "zk-pegelsensor"
+ },
+ {
+  "registration_id": 6089,
+  "intent": "MEDIA_AUTHENTICITY_CHECK_GENERAL",
+  "tx": "0x9d55048d89100d8c681ca087cf9aac8f91759ad7eac4f161ce0236fdd479749a",
+  "state": "confirmed",
+  "slug": "zk-media-proof"
+ },
+ {
+  "registration_id": 6090,
+  "intent": "VENDOR_VERIFY_GENERAL",
+  "tx": "0x1bb8759d87f672bc2bb4aab77dffa4e4218c9568cc31fb4fe3b0ce2324cff752",
+  "state": "confirmed",
+  "slug": "zk-vat-syntax"
+ },
+ {
+  "registration_id": 6093,
+  "intent": "TRAVEL_DISRUPTION_GENERAL",
+  "tx": "0xdc27914708017fc64602db5e58dea54b7e35a80ffaa962c4332a93df34749398",
+  "state": "confirmed",
+  "slug": "zk-travel-events"
+ },
+ {
+  "registration_id": 6094,
+  "intent": "GRID_POWER_PRICE_GENERAL",
+  "tx": "0xd1fa1f391d23faa65470548e1215fd099622ad1b52599578cca5029f5f2306c5",
+  "state": "confirmed",
+  "slug": "zk-caisodamplus"
+ },
+ {
+  "registration_id": 6095,
+  "intent": "CARRIER_SERVICEABILITY_GENERAL",
+  "tx": "0x606a4d93d800d568c6567234a9b5c97fddf6110c1c05e7127d76c5f5f7f83813",
+  "state": "confirmed",
+  "slug": "zk-carr-scope"
+ },
+ {
+  "registration_id": 6096,
+  "intent": "GRID_POWER_PRICE_GENERAL",
+  "tx": "0x88d1cc45ebf8dd1a13999c2977918e5a9a0fbd22f9ff625d09d35e7b241f7f51",
+  "state": "confirmed",
+  "slug": "zk-gridprice"
+ },
+ {
+  "registration_id": 6097,
+  "intent": "EVENT_OUTCOME_RESOLUTION_GENERAL",
+  "tx": "0xfa42d0f9df4f2915dfb973ff4738a2f80dfec00f15e9978a33ef82567f6cd61a",
+  "state": "confirmed",
+  "slug": "zk-event-id-g75"
+ },
+ {
+  "registration_id": 6098,
+  "intent": "GRID_POWER_PRICE_GENERAL",
+  "tx": "0xbd507302531cbebcd770cd33a31f8efbbb7ba254136492ae992d632ce9fddf6e",
+  "state": "confirmed",
+  "slug": "zk-gridexact"
+ },
+ {
+  "registration_id": 6099,
+  "intent": "CARRIER_SERVICEABILITY_GENERAL",
+  "tx": "0xd1a3e8ae14300c0c5e153abd2cb584ef02fcf147c9f9b131110dfed05ad41673",
+  "state": "confirmed",
+  "slug": "zk-carr-lanes"
+ },
+ {
+  "registration_id": 6100,
+  "intent": "EVENT_OUTCOME_RESOLUTION_GENERAL",
+  "tx": "0x49070c0ff913d6c948bbf79d9da4943e2f962d892f457e052041a6de6f9fa205",
+  "state": "confirmed",
+  "slug": "zk-race-id"
+ },
+ {
+  "registration_id": 6101,
+  "intent": "SPORTS_SCORE_GENERAL",
+  "tx": "0xcfd68865de645201531583ba2eb65451e0d8d33ae8d5ba110b7951bcdf76f3f2",
+  "state": "confirmed",
+  "slug": "zk-scoreproof"
+ },
+ {
+  "registration_id": 6102,
+  "intent": "SHIP_RATE_ETA_GENERAL",
+  "tx": "0xd85dc18432437eaf68371d8669a2b8f46040ac37058407a40e22bcdcd0e9bc51",
+  "state": "confirmed",
+  "slug": "zk-shipask"
+ },
+ {
+  "registration_id": 6103,
+  "intent": "GRID_POWER_PRICE_GENERAL",
+  "tx": "0xa139c86e827727f3a5cfab46f75d78d12ca153a7411a702ce1404285a299855d",
+  "state": "confirmed",
+  "slug": "zk-gridreliable"
+ },
+ {
+  "registration_id": 6104,
+  "intent": "GRID_POWER_PRICE_GENERAL",
+  "tx": "0x090e087038598b7befc14b11b4c07681214e94c08074850413f03c65d3fc0674",
+  "state": "confirmed",
+  "slug": "zk-gridverified"
+ },
+ {
+  "registration_id": 6105,
+  "intent": "CARRIER_SERVICEABILITY_GENERAL",
+  "tx": "0x17cecfdf826c5eb3959922677851a7f29ed2089fcc9d6f6a4d03dc8b70a88276",
+  "state": "confirmed",
+  "slug": "zk-carr-finite"
+ },
+ {
+  "registration_id": 6106,
+  "intent": "CARRIER_SERVICEABILITY_GENERAL",
+  "tx": "0x8a283f925362f3172c9cf7fc8ea0b26862b28d0d171694e5fa350e3b091eef6a",
+  "state": "confirmed",
+  "slug": "zk-carr-network"
+ },
+ {
+  "registration_id": 6107,
+  "intent": "CARRIER_SERVICEABILITY_GENERAL",
+  "tx": "0xea77dbdba8c802422c6edad5f589b071ca0bd8b9787cc1838c23e0805bfda177",
+  "state": "confirmed",
+  "slug": "zk-carr-postal"
+ },
+ {
+  "registration_id": 6108,
+  "intent": "GRID_POWER_PRICE_GENERAL",
+  "tx": "0x257290fcca44fe0788d2cf85693f72e853ba8841e8a2ce9cdaec7f40a1c6fc97",
+  "state": "confirmed",
+  "slug": "zk-gridprecise"
+ },
+ {
+  "registration_id": 6110,
+  "intent": "GRID_POWER_PRICE_GENERAL",
+  "tx": "0x17e6ed4b4246961c71f905f1c31456044050106a80c70b5a0550b70d8c5a38dc",
+  "state": "confirmed",
+  "slug": "zk-gridbounded"
+ },
+ {
+  "registration_id": 6111,
+  "intent": "GRID_POWER_PRICE_GENERAL",
+  "tx": "0x9638710fbbadc84d682f398cf249477b3ba8ae601bb2388a716d0e09a0b09a0e",
+  "state": "confirmed",
+  "slug": "zk-gridshared"
+ },
+ {
+  "registration_id": 6112,
+  "intent": "GRID_POWER_PRICE_GENERAL",
+  "tx": "0x5bdc00783b40c9fd23051af2f86b4ff45f010f269b0d2b1e4825d53e7eacab96",
+  "state": "confirmed",
+  "slug": "zk-gridresilient"
+ },
+ {
+  "registration_id": 6132,
+  "intent": "SKU_IN_STOCK_GENERAL",
+  "tx": "0xc2856e14c041394bf95ddf103f8420628c63c2b538f5abce0fd1ac0631d5973a",
+  "state": "confirmed",
+  "slug": "zkasuran-s2-digital-stock"
+ },
+ {
+  "registration_id": 6133,
+  "intent": "CHAT_COMPLETION_GENERAL",
+  "tx": "0xc03775c057eaf4d9bd8120bf0dc89d15c78d4324e11f3e0be24bf102c7ee5c93",
+  "state": "confirmed",
+  "slug": "zkasuran-s2-chat"
+ },
+ {
+  "registration_id": 6138,
+  "intent": "DEEPFAKE_DETECTION_GENERAL",
+  "tx": "0x8cd3e09f6d5ad92ddfa2dea01e803bdec51f1796c3651b5d4db5683a4d64dd3a",
+  "state": "confirmed",
+  "slug": "zkasuran-s2-deepfake"
+ },
+ {
+  "registration_id": 6139,
+  "intent": "VIDEO_VERIFICATION_GENERAL",
+  "tx": "0xbeebcfc73764f857bc7aa5a9a008e3d241b855a0e546d5cdc0a8b61c914d56b7",
+  "state": "confirmed",
+  "slug": "zkasuran-s2-video-check"
+ },
+ {
+  "registration_id": 6140,
+  "intent": "TWITTER_SEARCH_GENERAL",
+  "tx": "0x46c07ce3f18cdc865c2d5be436a7c9daee1a5d796dc2539f463272857a5c5981",
+  "state": "confirmed",
+  "slug": "zkasuran-s2-x-search"
+ },
+ {
+  "registration_id": 6189,
+  "intent": "LIVE_PORT_CONGESTION_GENERAL",
+  "tx": "0x862508e8a40be1283196e9f7cf2036d543103950e87425868659347d544f461d",
+  "state": "confirmed",
+  "slug": "zkasuran-s2-baltic-port-anchorage"
+ },
+ {
+  "registration_id": 6190,
+  "intent": "PACKAGE_STATUS_GENERAL",
+  "tx": "0x6c22758b4f93cb20917342f1e3f75bf8e1fdd48944684c924ccb55da982e2882",
+  "state": "confirmed",
+  "slug": "zkasuran-s2-parcel-status"
+ },
+ {
+  "registration_id": 6207,
+  "intent": "LIQUIDITY_DEPTH_VERIFY_GENERAL",
+  "tx": "0xf032315c4ce494f4732262def07fba4c1f984906c87fd6d500882732acdb3919",
+  "state": "confirmed",
+  "slug": "paydate-solana-pool-depth"
+ }
+]

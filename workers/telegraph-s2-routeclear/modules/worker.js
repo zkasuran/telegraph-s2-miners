@@ -1396,7 +1396,7 @@ var json = /* @__PURE__ */ __name((body, status = 200, headers = {}) => new Resp
   ...headers
 } }), "json");
 var unavailable = /* @__PURE__ */ __name((code, message, status = 200, extra = {}) => json({ status: "unavailable", error: { code, message }, summary: message, source: null, as_of: null, ...extra }, status), "unavailable");
-function createMiner2({ fetcher = /* @__PURE__ */ __name((...args) => fetch(...args), "fetcher"), clock = /* @__PURE__ */ __name(() => Date.now(), "clock"), cache = null, timeoutMs = 3e3, totalBudgetMs = 9e3 } = {}) {
+function createMiner2({ fetcher = /* @__PURE__ */ __name((...args) => fetch(...args), "fetcher"), clock = /* @__PURE__ */ __name(() => Date.now(), "clock"), cache = null, timeoutMs = 6e3, totalBudgetMs = 9e3 } = {}) {
   let memo, pending;
   const cooldowns = /* @__PURE__ */ new Map(), failures = [], proofs = /* @__PURE__ */ new Map();
   async function rpc(endpoint, request, deadline) {

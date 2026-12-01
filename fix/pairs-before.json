@@ -1,0 +1,1362 @@
+[
+ {
+  "slug": "chainwire-tx-lookup",
+  "worker": "telegraph-chain",
+  "intent": "ONCHAIN_TX_LOOKUP_GENERAL",
+  "failure": "400",
+  "last_failing_epoch": 87,
+  "failure_reason": "call miner \"chainwire-tx-lookup\": upstream error 400: {\"error\":{\"code\":\"invalid_tx_hash\",\"message\":\"Supply exactly one complete transaction hash\"}}"
+ },
+ {
+  "slug": "zk-routebrief",
+  "worker": "telegraph-s2-routebrief",
+  "intent": "OPTIMAL_EXECUTION_ROUTE_GENERAL",
+  "failure": "source_unavailable",
+  "last_failing_epoch": 87,
+  "failure_reason": "call miner \"zk-routebrief\": miner error unavailable [source_unavailable]: Independently confirmed current quote unavailable: Invalid RPC batch."
+ },
+ {
+  "slug": "skywire-forecast",
+  "worker": "telegraph-sky",
+  "intent": "WEATHER_FORECAST_GENERAL",
+  "failure": "502",
+  "last_failing_epoch": 86,
+  "failure_reason": "call miner \"skywire-forecast\": upstream call failed: status 502: {\n \"error\": \"weather data unavailable for Bogota\",\n \"detail\": \"Error: a verified IANA timezone is required for a local calendar window; pass timezone or us"
+ },
+ {
+  "slug": "zk-cve-triage",
+  "worker": "telegraph-code",
+  "intent": "VULNERABILITY_TRIAGE_GENERAL",
+  "failure": "required_metric_unavailable",
+  "last_failing_epoch": 82,
+  "failure_reason": "call miner \"zk-cve-triage\": miner error 502 [required_metric_unavailable]: CVE-2025-8572: the fetched NVD record has no NVD Primary CVSS v3.1 assessment. The requested cvss_base_score is unavailable and is omitted. Not l"
+ },
+ {
+  "slug": "zk-routecost",
+  "worker": "telegraph-s2-routecost",
+  "intent": "OPTIMAL_EXECUTION_ROUTE_GENERAL",
+  "failure": "source_unavailable",
+  "last_failing_epoch": 82,
+  "failure_reason": "call miner \"zk-routecost\": miner error unavailable [source_unavailable]: Current quote unavailable: Invalid RPC batch."
+ },
+ {
+  "slug": "zk-routenative",
+  "worker": "telegraph-s2-routenative",
+  "intent": "OPTIMAL_EXECUTION_ROUTE_GENERAL",
+  "failure": "source_unavailable",
+  "last_failing_epoch": 82,
+  "failure_reason": "call miner \"zk-routenative\": miner error unavailable [source_unavailable]: Current quote unavailable: RPC failure: out of gas: gas required exceeds: 30000000"
+ },
+ {
+  "slug": "codewire-smart-contract-audit",
+  "worker": "telegraph-code",
+  "intent": "SMART_CONTRACT_AUDIT_GENERAL",
+  "failure": "502",
+  "last_failing_epoch": 81,
+  "failure_reason": "call miner \"codewire-smart-contract-audit\": upstream call failed: status 502: {\n \"intent\": \"SMART_CONTRACT_AUDIT_GENERAL\",\n \"error\": \"audit_unavailable\",\n \"detail\": \"TimeoutError: The operation was aborted due to timeout"
+ },
+ {
+  "slug": "paydate-solana-pool-depth",
+  "worker": "EXT:paydate.vercel.app",
+  "intent": "LIQUIDITY_DEPTH_VERIFY_GENERAL",
+  "failure": "422",
+  "last_failing_epoch": 81,
+  "failure_reason": "call miner \"paydate-solana-pool-depth\": upstream error 422: {\"error\":\"unsupported_chain\",\"message\":\"This miner answers for Solana pools only.\",\"supported_chains\":[\"solana\"]}"
+ },
+ {
+  "slug": "textwire-question-answering",
+  "worker": "telegraph-text",
+  "intent": "QUESTION_ANSWERING_GENERAL",
+  "failure": "422",
+  "last_failing_epoch": 80,
+  "failure_reason": "call miner \"textwire-question-answering\": upstream error 422: {\n \"intent\": \"QUESTION_ANSWERING\",\n \"error\": \"unsupported_source_context\",\n \"detail\": \"No unambiguous source passage with relevant question terms or complete "
+ },
+ {
+  "slug": "textwire-grammar-spell-check",
+  "worker": "telegraph-text",
+  "intent": "GRAMMAR_SPELL_CHECK_GENERAL",
+  "failure": "502",
+  "last_failing_epoch": 75,
+  "failure_reason": "call miner \"textwire-grammar-spell-check\": upstream call failed: status 502: {\n \"intent\": \"GRAMMAR_SPELL_CHECK\",\n \"error\": \"model unavailable\",\n \"detail\": \"Error: inconsistent grammar response\",\n \"summary\": \"An answer fo"
+ },
+ {
+  "slug": "netwire-content-extraction",
+  "worker": "telegraph-net",
+  "intent": "CONTENT_EXTRACTION_GENERAL",
+  "failure": "502",
+  "last_failing_epoch": 74,
+  "failure_reason": "call miner \"netwire-content-extraction\": upstream call failed: status 502: {\n \"intent\": \"CONTENT_EXTRACTION_GENERAL\",\n \"url\": \"https://api.crossref.org/works/10.1098%2Frspb.2020.2754:\",\n \"error\": \"Source HTTP 404\",\n \"cod"
+ },
+ {
+  "slug": "zk-code-deps",
+  "worker": "telegraph-s2-code-evidence",
+  "intent": "SECURITY_REVIEW_GENERAL",
+  "failure": "invalid_input",
+  "last_failing_epoch": 61,
+  "failure_reason": "call miner \"zk-code-deps\": miner error unavailable [invalid_input]: Pass one exact dependency as npm:name@version or pip:name@version."
+ },
+ {
+  "slug": "zk-wallet",
+  "worker": "telegraph-chain",
+  "intent": "WALLET_BALANCE_CHECK_GENERAL",
+  "failure": "invalid_params",
+  "last_failing_epoch": 76,
+  "failure_reason": "call miner \"zk-wallet\": miner error 400 [invalid_params]: Unknown token PYUSD on ethereum; supply its exact contract address"
+ },
+ {
+  "slug": "zk-aqi-observed",
+  "worker": "telegraph-metric",
+  "intent": "AIR_QUALITY_INDEX_GENERAL",
+  "failure": "400",
+  "last_failing_epoch": 76,
+  "failure_reason": "call miner \"zk-aqi-observed\": upstream error 400: {\"intent\":\"AIR_QUALITY_INDEX_GENERAL\",\"aqi\":null,\"location\":\"downtown Los Angeles\",\"error\":\"invalid_location_or_request\",\"summary\":\"Source HTTP 521\",\"confidence\":0}"
+ },
+ {
+  "slug": "zk-secaudit",
+  "worker": "telegraph-s2-secaudit",
+  "intent": "SECURITY_REVIEW_GENERAL",
+  "failure": "unsupported_target",
+  "last_failing_epoch": 76,
+  "failure_reason": "call miner \"zk-secaudit\": miner error unavailable [unsupported_target]: Supply pinned package versions with a registry, a versioned PyPI/npm release URL or a supported code pattern; whole repositories are not fetched"
+ },
+ {
+  "slug": "zk-friendsec",
+  "worker": "telegraph-s2-friendsec",
+  "intent": "SECURITY_REVIEW_GENERAL",
+  "failure": "unsupported_target",
+  "last_failing_epoch": 76,
+  "failure_reason": "call miner \"zk-friendsec\": miner error 422 [unsupported_target]: Use one exact Composer release: composer:vendor/package@1.2.3 or pkg:composer/vendor/package@1.2.3; source, sites, ranges, prereleases and prose are unsupp"
+ },
+ {
+  "slug": "zk-supply-guard",
+  "worker": "telegraph-verify",
+  "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+  "failure": "verification_unavailable",
+  "last_failing_epoch": 76,
+  "failure_reason": "call miner \"zk-supply-guard\": miner error 502 [verification_unavailable]: Two independent public sources could not corroborate the requested supply: rpc.mevblocker.io: Error: Contract did not return one ABI uint256; ethe"
+ },
+ {
+  "slug": "zk-caisodam",
+  "worker": "telegraph-s2-caisodam",
+  "intent": "GRID_POWER_PRICE_GENERAL",
+  "failure": "price_not_available",
+  "last_failing_epoch": 75,
+  "failure_reason": "call miner \"zk-caisodam\": miner error 404 [price_not_available]: Neither public publisher has the exact requested CAISO DAM node/interval; no substitute price is returned."
+ },
+ {
+  "slug": "zk-yield-six",
+  "worker": "telegraph-verify",
+  "intent": "CRYPTO_YIELD_RATE_GENERAL",
+  "failure": "invalid_params",
+  "last_failing_epoch": 75,
+  "failure_reason": "call miner \"zk-yield-six\": miner error 422 [invalid_params]: Unknown reserve symbol on the requested chain."
+ },
+ {
+  "slug": "zk-yield-core",
+  "worker": "telegraph-verify",
+  "intent": "CRYPTO_YIELD_RATE_GENERAL",
+  "failure": "invalid_params",
+  "last_failing_epoch": 75,
+  "failure_reason": "call miner \"zk-yield-core\": miner error 422 [invalid_params]: Unknown reserve symbol on the requested chain."
+ },
+ {
+  "slug": "chainwire-wallet-balance",
+  "worker": "telegraph-chain",
+  "intent": "WALLET_BALANCE_CHECK_GENERAL",
+  "failure": "400",
+  "last_failing_epoch": 74,
+  "failure_reason": "call miner \"chainwire-wallet-balance\": upstream error 400: {\"error\":\"invalid_params\",\"summary\":\"Unsupported chain: arbitrumOne\",\"balance\":null,\"token_symbol\":null,\"address\":null,\"chain\":null,\"confidence\":0,\"source_failur"
+ },
+ {
+  "slug": "zk-loan-rates-v12",
+  "worker": "telegraph-metric",
+  "intent": "LOAN_INTEREST_RATE_QUOTE_GENERAL",
+  "failure": "historical_rate_not_supported",
+  "last_failing_epoch": 74,
+  "failure_reason": "call miner \"zk-loan-rates-v12\": miner error unavailable [historical_rate_not_supported]: The requested published rate is unavailable: historical_rate_not_supported."
+ },
+ {
+  "slug": "shipwire-sla-compliance",
+  "worker": "telegraph-ship",
+  "intent": "SLA_COMPLIANCE_GENERAL",
+  "failure": "503",
+  "last_failing_epoch": 74,
+  "failure_reason": "call miner \"shipwire-sla-compliance\": upstream call failed: status 503: {\n \"intent\": \"SLA_COMPLIANCE\",\n \"error\": \"model unavailable\",\n \"detail\": \"Error: minimax returned no answer text\",\n \"summary\": \"An SLA compliance ch"
+ },
+ {
+  "slug": "zk-gridshared",
+  "worker": "telegraph-s2-caisodam",
+  "intent": "GRID_POWER_PRICE_GENERAL",
+  "failure": "upstream_unavailable",
+  "last_failing_epoch": 74,
+  "failure_reason": "call miner \"zk-gridshared\": miner error 503 [upstream_unavailable]: The source exceeded its response deadline."
+ },
+ {
+  "slug": "zk-gridreliable",
+  "worker": "telegraph-s2-caisodam",
+  "intent": "GRID_POWER_PRICE_GENERAL",
+  "failure": "upstream_unavailable",
+  "last_failing_epoch": 74,
+  "failure_reason": "call miner \"zk-gridreliable\": miner error 503 [upstream_unavailable]: The source exceeded its response deadline."
+ },
+ {
+  "slug": "zk-gridprecise",
+  "worker": "telegraph-s2-caisodam",
+  "intent": "GRID_POWER_PRICE_GENERAL",
+  "failure": "upstream_unavailable",
+  "last_failing_epoch": 74,
+  "failure_reason": "call miner \"zk-gridprecise\": miner error 503 [upstream_unavailable]: The source exceeded its response deadline."
+ },
+ {
+  "slug": "zk-gridexact",
+  "worker": "telegraph-s2-caisodam",
+  "intent": "GRID_POWER_PRICE_GENERAL",
+  "failure": "price_not_available",
+  "last_failing_epoch": 74,
+  "failure_reason": "call miner \"zk-gridexact\": miner error 404 [price_not_available]: Neither public publisher has the exact requested CAISO DAM node/interval; no substitute price is returned."
+ },
+ {
+  "slug": "zk-gridprice",
+  "worker": "telegraph-s2-caisodam",
+  "intent": "GRID_POWER_PRICE_GENERAL",
+  "failure": "price_not_available",
+  "last_failing_epoch": 74,
+  "failure_reason": "call miner \"zk-gridprice\": miner error 404 [price_not_available]: Neither public publisher has the exact requested CAISO DAM node/interval; no substitute price is returned."
+ },
+ {
+  "slug": "zk-gridbounded",
+  "worker": "telegraph-s2-caisodam",
+  "intent": "GRID_POWER_PRICE_GENERAL",
+  "failure": "price_not_available",
+  "last_failing_epoch": 74,
+  "failure_reason": "call miner \"zk-gridbounded\": miner error 404 [price_not_available]: Neither public publisher has the exact requested CAISO DAM node/interval; no substitute price is returned."
+ },
+ {
+  "slug": "zk-caisodamplus",
+  "worker": "telegraph-s2-caisodam",
+  "intent": "GRID_POWER_PRICE_GENERAL",
+  "failure": "price_not_available",
+  "last_failing_epoch": 74,
+  "failure_reason": "call miner \"zk-caisodamplus\": miner error 404 [price_not_available]: Neither public publisher has the exact requested CAISO DAM node/interval; no substitute price is returned."
+ },
+ {
+  "slug": "zk-gridresilient",
+  "worker": "telegraph-s2-caisodam",
+  "intent": "GRID_POWER_PRICE_GENERAL",
+  "failure": "price_not_available",
+  "last_failing_epoch": 74,
+  "failure_reason": "call miner \"zk-gridresilient\": miner error 404 [price_not_available]: Neither public publisher has the exact requested CAISO DAM node/interval; no substitute price is returned."
+ },
+ {
+  "slug": "zk-gridverified",
+  "worker": "telegraph-s2-caisodam",
+  "intent": "GRID_POWER_PRICE_GENERAL",
+  "failure": "price_not_available",
+  "last_failing_epoch": 74,
+  "failure_reason": "call miner \"zk-gridverified\": miner error 404 [price_not_available]: Neither public publisher has the exact requested CAISO DAM node/interval; no substitute price is returned."
+ },
+ {
+  "slug": "zk-dc-archive",
+  "worker": "telegraph-tele",
+  "intent": "DATACENTER_TELEMETRY_VERIFY_GENERAL",
+  "failure": "",
+  "last_failing_epoch": 74,
+  "failure_reason": "call miner \"zk-dc-archive\": miner error unavailable: Insufficient information. This endpoint reports only explicitly identified published historical Empa or AAU electrical measurements, not request-only readings or live "
+ },
+ {
+  "slug": "zk-byte-forensic",
+  "worker": "telegraph-vision",
+  "intent": "MEDIA_FORENSIC_VERIFY_GENERAL",
+  "failure": "",
+  "last_failing_epoch": 73,
+  "failure_reason": "call miner \"zk-byte-forensic\": miner error unverified: Inconclusive: Unsupported, 882044 bytes; 1 detected structural issue(s) (No supported JPEG, PNG, WebP or ISO BMFF signature; no pixel or audio analysis performed); e"
+ },
+ {
+  "slug": "zk-provenance-media",
+  "worker": "telegraph-vision",
+  "intent": "MEDIA_FORENSIC_VERIFY_GENERAL",
+  "failure": "",
+  "last_failing_epoch": 73,
+  "failure_reason": "call miner \"zk-provenance-media\": miner error unverified: Inconclusive: Unsupported, 882044 bytes; 1 detected structural issue(s) (No supported JPEG, PNG, WebP or ISO BMFF signature; no pixel or audio analysis performed)"
+ },
+ {
+  "slug": "zk-shiptariff",
+  "worker": "telegraph-s2-shiptariff",
+  "intent": "SHIP_RATE_ETA_GENERAL",
+  "failure": "UNSUPPORTED_DESTINATION",
+  "last_failing_epoch": 72,
+  "failure_reason": "call miner \"zk-shiptariff\": miner error unquoted [UNSUPPORTED_DESTINATION]: Use a metropolitan France, EU, United Kingdom or explicitly named OM1 destination (Guadeloupe, Martinique, Guyane, R\u00e9union, Mayotte, Saint-Pierr"
+ },
+ {
+  "slug": "zk-openfixture",
+  "worker": "telegraph-s2-openfixture",
+  "intent": "GAME_RESULT_GENERAL",
+  "failure": "LEAGUE_REQUIRED",
+  "last_failing_epoch": 72,
+  "failure_reason": "call miner \"zk-openfixture\": miner error needs_input [LEAGUE_REQUIRED]: Name the competition and both teams; this fixture's league could not be inferred unambiguously."
+ },
+ {
+  "slug": "zkasuran-s2-x-search",
+  "worker": "telegraph-vision",
+  "intent": "TWITTER_SEARCH_GENERAL",
+  "failure": "429",
+  "last_failing_epoch": 72,
+  "failure_reason": "call miner \"zkasuran-s2-x-search\": miner error 429: daily_source_budget"
+ },
+ {
+  "slug": "zk-purism-rma",
+  "worker": "telegraph-trip",
+  "intent": "RETURN_POLICY_VERIFY_GENERAL",
+  "failure": "primary_policy_unavailable_changed_or_unparseable",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-purism-rma\": miner error 503 [primary_policy_unavailable_changed_or_unparseable]"
+ },
+ {
+  "slug": "zk-pegelsensor",
+  "worker": "telegraph-s2-pegelsensor",
+  "intent": "SENSOR_TELEMETRY_VERIFY_GENERAL",
+  "failure": "station_not_found",
+  "last_failing_epoch": 66,
+  "failure_reason": "call miner \"zk-pegelsensor\": miner error 404 [station_not_found]: No exact PEGELONLINE station identity matches this sensor; use a current UUID."
+ },
+ {
+  "slug": "zk-agentgraph",
+  "worker": "telegraph-s2-agentgraph",
+  "intent": "AGENT_TASK_GENERAL",
+  "failure": "NO_DOCUMENTED_MATCH",
+  "last_failing_epoch": 64,
+  "failure_reason": "call miner \"zk-agentgraph\": miner error failed [NO_DOCUMENTED_MATCH]: No supported agent-documentation topic matched."
+ },
+ {
+  "slug": "verifywire-validator-performance",
+  "worker": "telegraph-verify",
+  "intent": "VALIDATOR_PERFORMANCE_VERIFY_GENERAL",
+  "failure": "422",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"verifywire-validator-performance\": upstream error 422: {\n \"intent\": \"VALIDATOR_PERFORMANCE_VERIFY_GENERAL\",\n \"validator_index\": 2381800,\n \"effective_balance\": null,\n \"verified\": false,\n \"error\": \"Historical p"
+ },
+ {
+  "slug": "zk-regr-run",
+  "worker": "telegraph-code",
+  "intent": "REGRESSION_VERIFY_GENERAL",
+  "failure": "422",
+  "last_failing_epoch": 67,
+  "failure_reason": "call miner \"zk-regr-run\": upstream error 422: {\"intent\":\"REGRESSION_VERIFY_GENERAL\",\"verdict\":\"inconclusive\",\"error\":\"unsupported_change\",\"headline\":\"This verifier needs one public GitHub Actions run, job, Actions-backed"
+ },
+ {
+  "slug": "zk-reg-window",
+  "worker": "telegraph-s2-filing",
+  "intent": "REGULATORY_FILING_MONITOR_GENERAL",
+  "failure": "upstream_unavailable",
+  "last_failing_epoch": 63,
+  "failure_reason": "call miner \"zk-reg-window\": miner error error [upstream_unavailable]: SEC returned HTTP 404; no filing count can be verified."
+ },
+ {
+  "slug": "zkasuran-s2-digital-stock",
+  "worker": "telegraph-s2-hashprice",
+  "intent": "SKU_IN_STOCK_GENERAL",
+  "failure": "404",
+  "last_failing_epoch": 67,
+  "failure_reason": "call miner \"zkasuran-s2-digital-stock\": miner error 404: sku_not_found"
+ },
+ {
+  "slug": "zk-pysec",
+  "worker": "telegraph-code",
+  "intent": "SECURITY_REVIEW_GENERAL",
+  "failure": "security_review_unavailable",
+  "last_failing_epoch": 67,
+  "failure_reason": "call miner \"zk-pysec\": miner error 502 [security_review_unavailable]: A complete security review could not be produced; the provider failed or returned an incomplete answer. No security conclusion was established."
+ },
+ {
+  "slug": "codewire-security-review",
+  "worker": "telegraph-code",
+  "intent": "SECURITY_REVIEW_GENERAL",
+  "failure": "502",
+  "last_failing_epoch": 67,
+  "failure_reason": "call miner \"codewire-security-review\": upstream call failed: status 502: {\n \"intent\": \"SECURITY_REVIEW\",\n \"error\": \"security_review_unavailable\",\n \"summary\": \"A complete security review could not be produced; the provide"
+ },
+ {
+  "slug": "zk-filing",
+  "worker": "telegraph-s2-filing",
+  "intent": "REGULATORY_FILING_MONITOR_GENERAL",
+  "failure": "upstream_unavailable",
+  "last_failing_epoch": 63,
+  "failure_reason": "call miner \"zk-filing\": miner error error [upstream_unavailable]: SEC returned HTTP 404; no filing count can be verified."
+ },
+ {
+  "slug": "zkasuran-s2-baltic-port-anchorage",
+  "worker": "telegraph-vessel",
+  "intent": "LIVE_PORT_CONGESTION_GENERAL",
+  "failure": "404",
+  "last_failing_epoch": 66,
+  "failure_reason": "call miner \"zkasuran-s2-baltic-port-anchorage\": miner error 404: port_not_covered: Tokyo is outside this miner's Finnish and Estonian AIS coverage"
+ },
+ {
+  "slug": "zk-regr-ci",
+  "worker": "telegraph-s2-regr-ci",
+  "intent": "REGRESSION_VERIFY_GENERAL",
+  "failure": "upstream_error",
+  "last_failing_epoch": 67,
+  "failure_reason": "call miner \"zk-regr-ci\": miner error 502 [upstream_error]: Public CI page returned HTTP 404."
+ },
+ {
+  "slug": "zk-regr-ref",
+  "worker": "telegraph-code",
+  "intent": "REGRESSION_VERIFY_GENERAL",
+  "failure": "404",
+  "last_failing_epoch": 67,
+  "failure_reason": "call miner \"zk-regr-ref\": upstream error 404: {\"intent\":\"REGRESSION_VERIFY_GENERAL\",\"verdict\":\"inconclusive\",\"error\":\"source_unavailable\",\"headline\":\"Public change evidence could not establish a source-bound regression r"
+ },
+ {
+  "slug": "zk-regr-ci2",
+  "worker": "telegraph-s2-regr-ci2",
+  "intent": "REGRESSION_VERIFY_GENERAL",
+  "failure": "upstream_error",
+  "last_failing_epoch": 67,
+  "failure_reason": "call miner \"zk-regr-ci2\": miner error 502 [upstream_error]: The public source returned HTTP 422."
+ },
+ {
+  "slug": "zk-sla-http",
+  "worker": "telegraph-ship",
+  "intent": "SLA_COMPLIANCE_GENERAL",
+  "failure": "422",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-sla-http\": upstream error 422: {\"intent\":\"SLA_COMPLIANCE_GENERAL\",\"service\":\"Google DNS levonk.com A query\",\"period\":\"calendar-month-lookback\",\"sla_target_pct\":null,\"compliant\":null,\"verdict\":\"Insufficient"
+ },
+ {
+  "slug": "zk-shipclock",
+  "worker": "telegraph-s2-shiptariff",
+  "intent": "SHIP_RATE_ETA_GENERAL",
+  "failure": "UNSUPPORTED_ORIGIN",
+  "last_failing_epoch": 67,
+  "failure_reason": "call miner \"zk-shipclock\": miner error unquoted [UNSUPPORTED_ORIGIN]: This origin/lane is not priced. Metropolitan France origins are supported; Guadeloupe/Martinique origins are priced only to metropolitan France up to "
+ },
+ {
+  "slug": "zk-shipreturn",
+  "worker": "telegraph-s2-shiptariff",
+  "intent": "SHIP_RATE_ETA_GENERAL",
+  "failure": "UNSUPPORTED_ORIGIN",
+  "last_failing_epoch": 67,
+  "failure_reason": "call miner \"zk-shipreturn\": miner error unquoted [UNSUPPORTED_ORIGIN]: This origin/lane is not priced. Metropolitan France origins are supported; Guadeloupe/Martinique origins are priced only to metropolitan France up to"
+ },
+ {
+  "slug": "zk-shipatlas",
+  "worker": "telegraph-s2-shiptariff",
+  "intent": "SHIP_RATE_ETA_GENERAL",
+  "failure": "UNSUPPORTED_ORIGIN",
+  "last_failing_epoch": 67,
+  "failure_reason": "call miner \"zk-shipatlas\": miner error unquoted [UNSUPPORTED_ORIGIN]: This origin/lane is not priced. Metropolitan France origins are supported; Guadeloupe/Martinique origins are priced only to metropolitan France up to "
+ },
+ {
+  "slug": "zk-shipmass",
+  "worker": "telegraph-s2-shiptariff",
+  "intent": "SHIP_RATE_ETA_GENERAL",
+  "failure": "UNSUPPORTED_ORIGIN",
+  "last_failing_epoch": 67,
+  "failure_reason": "call miner \"zk-shipmass\": miner error unquoted [UNSUPPORTED_ORIGIN]: This origin/lane is not priced. Metropolitan France origins are supported; Guadeloupe/Martinique origins are priced only to metropolitan France up to 7"
+ },
+ {
+  "slug": "zk-shipwide",
+  "worker": "telegraph-s2-shiptariff",
+  "intent": "SHIP_RATE_ETA_GENERAL",
+  "failure": "UNSUPPORTED_ORIGIN",
+  "last_failing_epoch": 67,
+  "failure_reason": "call miner \"zk-shipwide\": miner error unquoted [UNSUPPORTED_ORIGIN]: This origin/lane is not priced. Metropolitan France origins are supported; Guadeloupe/Martinique origins are priced only to metropolitan France up to 7"
+ },
+ {
+  "slug": "zk-shipglobe",
+  "worker": "telegraph-s2-shiptariff",
+  "intent": "SHIP_RATE_ETA_GENERAL",
+  "failure": "UNSUPPORTED_ORIGIN",
+  "last_failing_epoch": 67,
+  "failure_reason": "call miner \"zk-shipglobe\": miner error unquoted [UNSUPPORTED_ORIGIN]: This origin/lane is not priced. Metropolitan France origins are supported; Guadeloupe/Martinique origins are priced only to metropolitan France up to "
+ },
+ {
+  "slug": "zk-code-ci",
+  "worker": "telegraph-s2-code-evidence",
+  "intent": "CODE_PATCH_VERIFY_GENERAL",
+  "failure": "invalid_input",
+  "last_failing_epoch": 67,
+  "failure_reason": "call miner \"zk-code-ci\": miner error unavailable [invalid_input]: Pass an exact public GitHub Actions run URL."
+ },
+ {
+  "slug": "zk-patchci",
+  "worker": "telegraph-code",
+  "intent": "CODE_PATCH_VERIFY_GENERAL",
+  "failure": "source_too_large",
+  "last_failing_epoch": 66,
+  "failure_reason": "call miner \"zk-patchci\": miner error 502 [source_too_large]: CI source exceeds the bounded response size."
+ },
+ {
+  "slug": "zk-patchproof",
+  "worker": "telegraph-s2-patchproof",
+  "intent": "CODE_PATCH_VERIFY_GENERAL",
+  "failure": "invalid_patch",
+  "last_failing_epoch": 64,
+  "failure_reason": "call miner \"zk-patchproof\": miner error 400 [invalid_patch]: Use a public GitHub commit/PR/Actions run URL, owner/repo@ref, CircleCI build URL, or GitLab pipeline URL."
+ },
+ {
+  "slug": "zk-runpin",
+  "worker": "telegraph-code",
+  "intent": "CODE_PATCH_VERIFY_GENERAL",
+  "failure": "unsupported_patch",
+  "last_failing_epoch": 67,
+  "failure_reason": "call miner \"zk-runpin\": miner error 422 [unsupported_patch]: Supply one public GitHub Actions run or job URL (including the Actions job API URL), Actions-backed check-run URL, commit URL (including SHA-resolved .patch/.d"
+ },
+ {
+  "slug": "zk-fare-rules",
+  "worker": "telegraph-trip",
+  "intent": "FARE_RULE_VERIFY_GENERAL",
+  "failure": "",
+  "last_failing_epoch": 67,
+  "failure_reason": "call miner \"zk-fare-rules\": miner error insufficient_information: Insufficient information. No unambiguous ticket-refund rule was established.  Scope: Explicit statements supplied in this request; not an independent veri"
+ },
+ {
+  "slug": "zk-fare-context",
+  "worker": "telegraph-trip",
+  "intent": "FARE_RULE_VERIFY_GENERAL",
+  "failure": "",
+  "last_failing_epoch": 67,
+  "failure_reason": "call miner \"zk-fare-context\": miner error insufficient_information: Insufficient information. No unambiguous ticket-refund rule was established.  Scope: Explicit statements supplied in this request; not an independent ve"
+ },
+ {
+  "slug": "zk-fare-clause",
+  "worker": "telegraph-trip",
+  "intent": "FARE_RULE_VERIFY_GENERAL",
+  "failure": "",
+  "last_failing_epoch": 67,
+  "failure_reason": "call miner \"zk-fare-clause\": miner error insufficient_information: Insufficient information. No unambiguous ticket-refund rule was established.  Scope: Explicit statements supplied in this request; not an independent ver"
+ },
+ {
+  "slug": "langwire-translation",
+  "worker": "telegraph-lang",
+  "intent": "LANGUAGE_TRANSLATION_GENERAL",
+  "failure": "404",
+  "last_failing_epoch": 67,
+  "failure_reason": "call miner \"langwire-translation\": upstream error 404: {\n \"intent\": \"LANGUAGE_TRANSLATION\",\n \"source_text\": \"Erreur lors de la copie.\",\n \"target_language\": \"en\",\n \"translation\": null,\n \"summary\": \"An exact sourced transl"
+ },
+ {
+  "slug": "zk-vendor-reg-47",
+  "worker": "telegraph-data",
+  "intent": "VENDOR_VERIFY_GENERAL",
+  "failure": "unsupported_identifier",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-vendor-reg-47\": miner error 422 [unsupported_identifier]: Supported tax identifiers: Norway (NO + 9-digit organization number, optional MVA); Finland (FI + 8-digit Business ID without dash); Poland (PL + 1"
+ },
+ {
+  "slug": "zk-vat-syntax",
+  "worker": "telegraph-data",
+  "intent": "VENDOR_VERIFY_GENERAL",
+  "failure": "unsupported_identifier",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-vat-syntax\": miner error 422 [unsupported_identifier]: Supported tax identifiers: Norway (NO + 9-digit organization number, optional MVA); Finland (FI + 8-digit Business ID without dash); Poland (PL + 10-d"
+ },
+ {
+  "slug": "zk-cloud-k8s",
+  "worker": "telegraph-tele",
+  "intent": "CLOUD_RESOURCE_USAGE_GENERAL",
+  "failure": "insufficient_information",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-cloud-k8s\": miner error false [insufficient_information]: Insufficient information. No unambiguous observed usage was supplied. Pass the question together with metrics/data containing resource, used, capac"
+ },
+ {
+  "slug": "tradewire-event-outcome-resolution",
+  "worker": "telegraph-trade",
+  "intent": "EVENT_OUTCOME_RESOLUTION_GENERAL",
+  "failure": "404",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"tradewire-event-outcome-resolution\": upstream error 404: {\"intent\":\"EVENT_OUTCOME_RESOLUTION\",\"event\":\"Will Real Sociedad win La Liga?\",\"resolved\":false,\"outcome\":\"unresolved\",\"winner\":null,\"resolved_at\":null"
+ },
+ {
+  "slug": "textwire-text-summarization",
+  "worker": "telegraph-text",
+  "intent": "TEXT_SUMMARIZATION_GENERAL",
+  "failure": "400",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"textwire-text-summarization\": upstream error 400: {\n \"error\": \"source_required\",\n \"summary\": \"Supply the source passage as text, or a question with a clearly delimited source passage.\"\n}"
+ },
+ {
+  "slug": "zkasuran-s2-chat",
+  "worker": "telegraph-text",
+  "intent": "CHAT_COMPLETION_GENERAL",
+  "failure": "502",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zkasuran-s2-chat\": miner error 502: invalid_model_brief"
+ },
+ {
+  "slug": "zk-carr-lanes",
+  "worker": "telegraph-s2-carr",
+  "intent": "CARRIER_SERVICEABILITY_GENERAL",
+  "failure": "UNRESOLVED_AREA",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-carr-lanes\": miner error 422 [UNRESOLVED_AREA]: No unambiguous source record matches this area; missing data is not non-serviceability."
+ },
+ {
+  "slug": "zk-carr-scope",
+  "worker": "telegraph-s2-carr",
+  "intent": "CARRIER_SERVICEABILITY_GENERAL",
+  "failure": "UNRESOLVED_AREA",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-carr-scope\": miner error 422 [UNRESOLVED_AREA]: No unambiguous source record matches this area; missing data is not non-serviceability."
+ },
+ {
+  "slug": "zk-carr-address",
+  "worker": "telegraph-s2-carr",
+  "intent": "CARRIER_SERVICEABILITY_GENERAL",
+  "failure": "UNRESOLVED_AREA",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-carr-address\": miner error 422 [UNRESOLVED_AREA]: No unambiguous source record matches this area; missing data is not non-serviceability."
+ },
+ {
+  "slug": "zk-carr-plus",
+  "worker": "telegraph-s2-carr",
+  "intent": "CARRIER_SERVICEABILITY_GENERAL",
+  "failure": "UNRESOLVED_AREA",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-carr-plus\": miner error 422 [UNRESOLVED_AREA]: No unambiguous source record matches this area; missing data is not non-serviceability."
+ },
+ {
+  "slug": "zk-carr-locality",
+  "worker": "telegraph-s2-carr",
+  "intent": "CARRIER_SERVICEABILITY_GENERAL",
+  "failure": "UNRESOLVED_AREA",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-carr-locality\": miner error 422 [UNRESOLVED_AREA]: No unambiguous source record matches this area; missing data is not non-serviceability."
+ },
+ {
+  "slug": "zk-carr",
+  "worker": "telegraph-s2-carr",
+  "intent": "CARRIER_SERVICEABILITY_GENERAL",
+  "failure": "UNRESOLVED_AREA",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-carr\": miner error 422 [UNRESOLVED_AREA]: No unambiguous source record matches this area; missing data is not non-serviceability."
+ },
+ {
+  "slug": "zk-shelf-record",
+  "worker": "telegraph-metric",
+  "intent": "LIVE_SHELF_PRICE_GENERAL",
+  "failure": "product_not_resolved",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-shelf-record\": miner error unavailable [product_not_resolved]: No verified shelf price is available for this exact request (product_not_resolved). Open Prices contains dated contributed observations; no ot"
+ },
+ {
+  "slug": "zk-media-record",
+  "worker": "telegraph-s2-media-record",
+  "intent": "MEDIA_AUTHENTICITY_CHECK_GENERAL",
+  "failure": "invalid_media_url",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-media-record\": miner error 400 [invalid_media_url]: Supported: Wikimedia uploads, NASA image assets, official C2PA test files, and contentauth/c2pa-rs samples."
+ },
+ {
+  "slug": "zk-media-origin",
+  "worker": "telegraph-s2-media-origin",
+  "intent": "MEDIA_AUTHENTICITY_CHECK_GENERAL",
+  "failure": "400",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-media-origin\": upstream error 400: {\"error\":\"Supported media hosts: Wikimedia uploads, NASA image assets, official C2PA test files, and contentauth/c2pa-rs samples.\",\"code\":\"invalid_media_url\"}"
+ },
+ {
+  "slug": "zk-media-proof",
+  "worker": "telegraph-s2-media-origin",
+  "intent": "MEDIA_AUTHENTICITY_CHECK_GENERAL",
+  "failure": "400",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-media-proof\": upstream error 400: {\"error\":\"Supported media hosts: Wikimedia uploads, NASA image assets, official C2PA test files, and contentauth/c2pa-rs samples.\",\"code\":\"invalid_media_url\"}"
+ },
+ {
+  "slug": "codewire-regression-verify",
+  "worker": "telegraph-code",
+  "intent": "REGRESSION_VERIFY_GENERAL",
+  "failure": "422",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"codewire-regression-verify\": upstream error 422: {\"intent\":\"REGRESSION_VERIFY_GENERAL\",\"verdict\":\"inconclusive\",\"error\":\"unsupported_change\",\"headline\":\"This verifier needs one public GitHub Actions run, job,"
+ },
+ {
+  "slug": "verifywire-asset-reserve",
+  "worker": "telegraph-verify",
+  "intent": "ASSET_RESERVE_ATTESTATION_GENERAL",
+  "failure": "422",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"verifywire-asset-reserve\": upstream error 422: {\n \"error\": \"No attestation source for this asset; supply alone cannot establish reserves\",\n \"asset\": \"Are the reserves backing Tether (USDT) sufficient to cover"
+ },
+ {
+  "slug": "zk-reserve-por",
+  "worker": "telegraph-verify",
+  "intent": "ASSET_RESERVE_ATTESTATION_GENERAL",
+  "failure": "422",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-reserve-por\": miner error 422: No attestation source for this asset; supply alone cannot establish reserves"
+ },
+ {
+  "slug": "zk-event-final-g52",
+  "worker": "telegraph-trade",
+  "intent": "EVENT_OUTCOME_RESOLUTION_GENERAL",
+  "failure": "404",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-event-final-g52\": upstream error 404: {\"intent\":\"EVENT_OUTCOME_RESOLUTION\",\"event\":\"Will Real Sociedad win La Liga?\",\"resolved\":false,\"outcome\":\"unresolved\",\"winner\":null,\"resolved_at\":null,\"sources\":[],\"s"
+ },
+ {
+  "slug": "zk-event-id-g75",
+  "worker": "telegraph-trade",
+  "intent": "EVENT_OUTCOME_RESOLUTION_GENERAL",
+  "failure": "EVENT_NOT_FOUND",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-event-id-g75\": miner error 404 [EVENT_NOT_FOUND]: Unresolved. Name one event with its year or numbered edition. Winner questions and explicit 'Did X win the event?' claims are supported."
+ },
+ {
+  "slug": "zk-event-oracle",
+  "worker": "telegraph-trade",
+  "intent": "EVENT_OUTCOME_RESOLUTION_GENERAL",
+  "failure": "404",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-event-oracle\": upstream error 404: {\"intent\":\"EVENT_OUTCOME_RESOLUTION\",\"event\":\"Will Real Sociedad win La Liga?\",\"resolved\":false,\"outcome\":\"unresolved\",\"winner\":null,\"resolved_at\":null,\"sources\":[],\"summ"
+ },
+ {
+  "slug": "zk-event-macro",
+  "worker": "telegraph-trade",
+  "intent": "EVENT_OUTCOME_RESOLUTION_GENERAL",
+  "failure": "404",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-event-macro\": upstream error 404: {\"intent\":\"EVENT_OUTCOME_RESOLUTION\",\"event\":\"Will Real Sociedad win La Liga?\",\"resolved\":false,\"outcome\":\"unresolved\",\"winner\":null,\"resolved_at\":null,\"sources\":[],\"summa"
+ },
+ {
+  "slug": "zk-race-id",
+  "worker": "telegraph-trade",
+  "intent": "EVENT_OUTCOME_RESOLUTION_GENERAL",
+  "failure": "EVENT_NOT_FOUND",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-race-id\": miner error 404 [EVENT_NOT_FOUND]: Unresolved. Name one event with its year or numbered edition. Winner questions and explicit 'Did X win the event?' claims are supported."
+ },
+ {
+  "slug": "zk-event-sets-g53",
+  "worker": "telegraph-trade",
+  "intent": "EVENT_OUTCOME_RESOLUTION_GENERAL",
+  "failure": "404",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-event-sets-g53\": upstream error 404: {\"intent\":\"EVENT_OUTCOME_RESOLUTION\",\"event\":\"Will Real Sociedad win La Liga?\",\"resolved\":false,\"outcome\":\"unresolved\",\"winner\":null,\"resolved_at\":null,\"sources\":[],\"su"
+ },
+ {
+  "slug": "zk-event-classify",
+  "worker": "telegraph-trade",
+  "intent": "EVENT_OUTCOME_RESOLUTION_GENERAL",
+  "failure": "404",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-event-classify\": upstream error 404: {\"intent\":\"EVENT_OUTCOME_RESOLUTION\",\"event\":\"Will Real Sociedad win La Liga?\",\"resolved\":false,\"outcome\":\"unresolved\",\"winner\":null,\"resolved_at\":null,\"sources\":[],\"su"
+ },
+ {
+  "slug": "skywire-forecast-verify",
+  "worker": "telegraph-sky",
+  "intent": "WEATHER_FORECAST_VERIFY_GENERAL",
+  "failure": "400",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"skywire-forecast-verify\": upstream error 400: {\n \"error\": \"invalid historical date\",\n \"detail\": \"Error: ambiguous or conflicting dates; provide one past date\"\n}"
+ },
+ {
+  "slug": "codewire-vulnerability-triage",
+  "worker": "telegraph-code",
+  "intent": "VULNERABILITY_TRIAGE_GENERAL",
+  "failure": "400",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"codewire-vulnerability-triage\": upstream error 400: {\"intent\":\"VULNERABILITY_TRIAGE\",\"error\":\"invalid_input\",\"summary\":\"Supply exactly one CVE identifier as cve_id, vulnerability or question. No score was inf"
+ },
+ {
+  "slug": "zk-scholarsyn",
+  "worker": "telegraph-scholar",
+  "intent": "RESEARCH_SYNTHESIS_GENERAL",
+  "failure": "503",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-scholarsyn\": upstream call failed: status 503: {\"error\":\"source_unavailable\",\"detail\":\"No relevant licensed primary article passed the bounded source checks; no answer was invented.\",\"source_reads\":[{\"url\""
+ },
+ {
+  "slug": "scholarwire-research-synthesis",
+  "worker": "telegraph-scholar",
+  "intent": "RESEARCH_SYNTHESIS_GENERAL",
+  "failure": "503",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"scholarwire-research-synthesis\": upstream call failed: status 503: {\"error\":\"source_unavailable\",\"detail\":\"No relevant licensed primary article passed the bounded source checks; no answer was invented.\",\"sour"
+ },
+ {
+  "slug": "zk-liq-verified",
+  "worker": "telegraph-verify",
+  "intent": "LIQUIDITY_DEPTH_VERIFY_GENERAL",
+  "failure": "verification_unavailable",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-liq-verified\": miner error 503 [verification_unavailable]: Pool-name resolution unavailable; specify the exact pool address to use independent reserve sources."
+ },
+ {
+  "slug": "verifywire-liquidity-depth",
+  "worker": "telegraph-verify",
+  "intent": "LIQUIDITY_DEPTH_VERIFY_GENERAL",
+  "failure": "400",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"verifywire-liquidity-depth\": upstream error 400: {\"liquidity_usd\":null,\"intent\":\"LIQUIDITY_DEPTH_VERIFY_GENERAL\",\"verified\":false,\"confidence\":0,\"chain\":null,\"error\":\"invalid_pool_request\",\"summary\":\"Name the"
+ },
+ {
+  "slug": "zk-shipask",
+  "worker": "telegraph-s2-shiptariff",
+  "intent": "SHIP_RATE_ETA_GENERAL",
+  "failure": "QUERY_REQUIRES_CLARIFICATION",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-shipask\": miner error 400 [QUERY_REQUIRES_CLARIFICATION]: This endpoint quotes the retained La Poste/Chronopost service at its disclosed next-dispatch assumption; a requested dispatch date or different car"
+ },
+ {
+  "slug": "zk-caption-epic",
+  "worker": "telegraph-vision",
+  "intent": "IMAGE_CAPTIONING_GENERAL",
+  "failure": "no_matching_licensed_description",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-caption-epic\": miner error unverified [no_matching_licensed_description]: A published caption for this exact image could not be verified. No visual description was inferred."
+ },
+ {
+  "slug": "verifywire-token-total-supply",
+  "worker": "telegraph-verify",
+  "intent": "TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL",
+  "failure": "422",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"verifywire-token-total-supply\": upstream error 422: {\n \"intent\": \"TOKEN_TOTAL_SUPPLY_VERIFY_GENERAL\",\n \"chain\": \"ethereum\",\n \"contract_address\": null,\n \"total_supply\": null,\n \"verified\": false,\n \"confidence\":"
+ },
+ {
+  "slug": "zk-sanctionsglobal",
+  "worker": "telegraph-s2-sanctionsplus",
+  "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+  "failure": "source_changed",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-sanctionsglobal\": miner error 503 [source_changed]: An authority source changed; its complete audited rebuild has not been deployed."
+ },
+ {
+  "slug": "zk-sanctionswide",
+  "worker": "telegraph-s2-sanctionsplus",
+  "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+  "failure": "source_changed",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-sanctionswide\": miner error 503 [source_changed]: An authority source changed; its complete audited rebuild has not been deployed."
+ },
+ {
+  "slug": "zk-sanctionsplus",
+  "worker": "telegraph-s2-sanctionsplus",
+  "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+  "failure": "source_changed",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-sanctionsplus\": miner error 503 [source_changed]: An authority source changed; its complete audited rebuild has not been deployed."
+ },
+ {
+  "slug": "zk-agentref",
+  "worker": "telegraph-s2-agentref",
+  "intent": "AGENT_TASK_GENERAL",
+  "failure": "NO_DOCUMENTED_MATCH",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-agentref\": miner error failed [NO_DOCUMENTED_MATCH]: No supported agent-documentation topic matched this request."
+ },
+ {
+  "slug": "zk-scoreproof",
+  "worker": "telegraph-sport",
+  "intent": "SPORTS_SCORE_GENERAL",
+  "failure": "result_not_verified",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-scoreproof\": miner error 422 [result_not_verified]: No result matching every supplied team and competition was verified; no different fixture was substituted."
+ },
+ {
+  "slug": "sportwire-score",
+  "worker": "telegraph-sport",
+  "intent": "SPORTS_SCORE_GENERAL",
+  "failure": "422",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"sportwire-score\": upstream error 422: {\n \"intent\": \"SPORTS_SCORE_GENERAL\",\n \"supported\": false,\n \"final\": false,\n \"error\": \"result_not_verified\",\n \"summary\": \"No result matching every supplied team and compet"
+ },
+ {
+  "slug": "codewire-code-patch-verify",
+  "worker": "telegraph-code",
+  "intent": "CODE_PATCH_VERIFY_GENERAL",
+  "failure": "422",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"codewire-code-patch-verify\": upstream error 422: {\"error\":\"unsupported_patch\",\"detail\":\"Supply one public GitHub Actions run or job URL (including the Actions job API URL), Actions-backed check-run URL, commi"
+ },
+ {
+  "slug": "zk-sanction",
+  "worker": "telegraph-s2-sanction",
+  "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+  "failure": "source_changed",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-sanction\": miner error 503 [source_changed]: An official list has changed; recompilation is required before screening."
+ },
+ {
+  "slug": "zk-sanctionsliteral",
+  "worker": "telegraph-s2-sanctionsplus",
+  "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+  "failure": "source_changed",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-sanctionsliteral\": miner error 503 [source_changed]: An authority source changed; its complete audited rebuild has not been deployed."
+ },
+ {
+  "slug": "zk-maple",
+  "worker": "telegraph-s2-maple",
+  "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+  "failure": "stale_source",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-maple\": miner error 503 [stale_source]: Unable to revalidate the official source within 48 hours"
+ },
+ {
+  "slug": "zk-sanmatch",
+  "worker": "telegraph-s2-sanmatch",
+  "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+  "failure": "source_changed",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-sanmatch\": miner error 503 [source_changed]: An official list has changed; rebuild before screening."
+ },
+ {
+  "slug": "zk-travel-events",
+  "worker": "telegraph-s2-travel-events",
+  "intent": "TRAVEL_DISRUPTION_GENERAL",
+  "failure": "individual_flight_not_covered",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-travel-events\": miner error 422 [individual_flight_not_covered]: Airport events cannot verify an individual flight delay or cancellation."
+ },
+ {
+  "slug": "travelwire-travel-disruption",
+  "worker": "telegraph-travel",
+  "intent": "TRAVEL_DISRUPTION_GENERAL",
+  "failure": "422",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"travelwire-travel-disruption\": upstream error 422: {\n \"intent\": \"TRAVEL_DISRUPTION_GENERAL\",\n \"route_or_flight\": \"What's the status of United flight UA934 from London Heathrow to Newark Liberty International?"
+ },
+ {
+  "slug": "zk-wash-evidence",
+  "worker": "telegraph-verify",
+  "intent": "WASH_TRADING_DETECTION_GENERAL",
+  "failure": "invalid_subject",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-wash-evidence\": miner error 422 [invalid_subject]: Name exactly one full EVM address or bytes32 identifier"
+ },
+ {
+  "slug": "verifywire-crypto-yield-rate",
+  "worker": "telegraph-verify",
+  "intent": "CRYPTO_YIELD_RATE_GENERAL",
+  "failure": "422",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"verifywire-crypto-yield-rate\": upstream error 422: {\"intent\":\"CRYPTO_YIELD_RATE_GENERAL\",\"project\":null,\"chain\":null,\"supply_apy\":null,\"supply_apy_percent\":null,\"verified\":false,\"error\":\"invalid_params\",\"summ"
+ },
+ {
+  "slug": "verifywire-wash-trading",
+  "worker": "telegraph-verify",
+  "intent": "WASH_TRADING_DETECTION_GENERAL",
+  "failure": "422",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"verifywire-wash-trading\": upstream error 422: {\n \"intent\": \"WASH_TRADING_DETECTION_GENERAL\",\n \"subject\": \"Classify wash-trading vs organic flow for Base pair 0x66f5a6 (batch_v2_5): block_0_buyers=12, shared_f"
+ },
+ {
+  "slug": "zk-policy-seven",
+  "worker": "telegraph-trip",
+  "intent": "RETURN_POLICY_VERIFY_GENERAL",
+  "failure": "retailer_not_supported",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-policy-seven\": miner error 422 [retailer_not_supported]"
+ },
+ {
+  "slug": "metricwire-grid-power-price",
+  "worker": "telegraph-metric",
+  "intent": "GRID_POWER_PRICE_GENERAL",
+  "failure": "422",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"metricwire-grid-power-price\": upstream error 422: {\"intent\":\"GRID_POWER_PRICE_GENERAL\",\"version\":\"grid-interval-v3-2026-11-04\",\"status\":\"unavailable\",\"supported\":false,\"confidence\":0,\"lmp_usd_per_mwh\":null,\"p"
+ },
+ {
+  "slug": "zk-policy-src",
+  "worker": "telegraph-trip",
+  "intent": "RETURN_POLICY_VERIFY_GENERAL",
+  "failure": "retailer_not_supported",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-policy-src\": miner error 422 [retailer_not_supported]"
+ },
+ {
+  "slug": "zk-policy-plus",
+  "worker": "telegraph-trip",
+  "intent": "RETURN_POLICY_VERIFY_GENERAL",
+  "failure": "retailer_not_supported",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-policy-plus\": miner error 422 [retailer_not_supported]"
+ },
+ {
+  "slug": "zk-hotel-long",
+  "worker": "telegraph-s2-hotel-live",
+  "intent": "HOTEL_AVAILABILITY_GENERAL",
+  "failure": "past_stay",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-hotel-long\": miner error 422 [past_stay]: Historical availability is not supplied."
+ },
+ {
+  "slug": "zk-hotel-direct",
+  "worker": "telegraph-s2-hotel-live",
+  "intent": "HOTEL_AVAILABILITY_GENERAL",
+  "failure": "past_stay",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-hotel-direct\": miner error 422 [past_stay]: Historical availability is not supplied."
+ },
+ {
+  "slug": "zk-hotel-room",
+  "worker": "telegraph-s2-hotel-live",
+  "intent": "HOTEL_AVAILABILITY_GENERAL",
+  "failure": "past_stay",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-hotel-room\": miner error 422 [past_stay]: Historical availability is not supplied."
+ },
+ {
+  "slug": "zk-hotel-live",
+  "worker": "telegraph-s2-hotel-live",
+  "intent": "HOTEL_AVAILABILITY_GENERAL",
+  "failure": "past_stay",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-hotel-live\": miner error 422 [past_stay]: Historical availability is not supplied."
+ },
+ {
+  "slug": "zk-infobox",
+  "worker": "telegraph-s2-infobox",
+  "intent": "B2B_IDENTITY_ENRICHMENT_GENERAL",
+  "failure": "profile_unavailable",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-infobox\": miner error 404 [profile_unavailable]: No unambiguous company infobox with a dated or undated single headcount and all identity fields was found"
+ },
+ {
+  "slug": "zk-wh-proof",
+  "worker": "telegraph-s2-wh-stock",
+  "intent": "WAREHOUSE_INVENTORY_GENERAL",
+  "failure": "item_not_found",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-wh-proof\": miner error 404 [item_not_found]: No record exists for this item and warehouse in the published snapshot; absence is not zero stock."
+ },
+ {
+  "slug": "zk-wh-ledger",
+  "worker": "telegraph-s2-wh-stock",
+  "intent": "WAREHOUSE_INVENTORY_GENERAL",
+  "failure": "item_not_found",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-wh-ledger\": miner error 404 [item_not_found]: No record exists for this item and warehouse in the published snapshot; absence is not zero stock."
+ },
+ {
+  "slug": "zk-wh-stock",
+  "worker": "telegraph-s2-wh-stock",
+  "intent": "WAREHOUSE_INVENTORY_GENERAL",
+  "failure": "item_not_found",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-wh-stock\": miner error 404 [item_not_found]: No record exists for this item and warehouse in the published snapshot; absence is not zero stock."
+ },
+ {
+  "slug": "gaswire-evm-fees",
+  "worker": "telegraph-gas",
+  "intent": "GAS_PRICE_GENERAL",
+  "failure": "400",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"gaswire-evm-fees\": upstream error 400: {\"intent\":\"GAS_PRICE_GENERAL\",\"network\":\"Audit Linea zkEVM dynamic fee manager.\",\"gas_price_gwei\":null,\"summary\":\"A gas price is not served for Audit Linea zkEVM dynamic"
+ },
+ {
+  "slug": "zk-gasfees",
+  "worker": "telegraph-gas",
+  "intent": "GAS_PRICE_GENERAL",
+  "failure": "400",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-gasfees\": upstream error 400: {\"intent\":\"GAS_PRICE_GENERAL\",\"network\":\"linea\",\"gas_price_gwei\":null,\"summary\":\"A gas price is not served for linea. This miner covers ethereum, base, arbitrum, optimism, pol"
+ },
+ {
+  "slug": "zk-aqi-psi",
+  "worker": "telegraph-metric",
+  "intent": "AIR_QUALITY_INDEX_GENERAL",
+  "failure": "400",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-aqi-psi\": upstream error 400: {\"intent\":\"AIR_QUALITY_INDEX_GENERAL\",\"aqi\":null,\"location\":null,\"error\":\"invalid_location_or_request\",\"summary\":\"Only the latest rolling 24-hour particulate estimate is avail"
+ },
+ {
+  "slug": "metricwire-air-quality-index",
+  "worker": "telegraph-metric",
+  "intent": "AIR_QUALITY_INDEX_GENERAL",
+  "failure": "400",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"metricwire-air-quality-index\": upstream error 400: {\"intent\":\"AIR_QUALITY_INDEX_GENERAL\",\"aqi\":null,\"location\":null,\"error\":\"invalid_location_or_request\",\"summary\":\"Only the latest rolling 24-hour particulate"
+ },
+ {
+  "slug": "audiowire-speech-to-text",
+  "worker": "telegraph-audio",
+  "intent": "SPEECH_TO_TEXT_GENERAL",
+  "failure": "502",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"audiowire-speech-to-text\": upstream call failed: status 502: {\n \"intent\": \"SPEECH_TO_TEXT_GENERAL\",\n \"summary\": \"A transcription could not be produced at this time because the audio could not be read or the s"
+ },
+ {
+  "slug": "zkasuran-s2-video-check",
+  "worker": "telegraph-vision",
+  "intent": "VIDEO_VERIFICATION_GENERAL",
+  "failure": "403",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zkasuran-s2-video-check\": miner error 403: unsupported_media_origin"
+ },
+ {
+  "slug": "zk-audioasr",
+  "worker": "telegraph-audio",
+  "intent": "SPEECH_TO_TEXT_GENERAL",
+  "failure": "transcription_failed",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-audioasr\": miner error 502 [transcription_failed]: Error: audio fetch http 530"
+ },
+ {
+  "slug": "preflight-ssl-verification",
+  "worker": "EXT:preflight-ssl-verification.vercel.app",
+  "intent": "WEATHER_FORECAST_GENERAL",
+  "failure": "402",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"preflight-ssl-verification\": upstream error 402: {\"error\": {\"code\": \"402\", \"message\": \"Payment required\"}}"
+ },
+ {
+  "slug": "zk-taskexec3",
+  "worker": "telegraph-task",
+  "intent": "TASK_COMPLETION_GENERAL",
+  "failure": "422",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-taskexec3\": upstream error 422: {\n \"intent\": \"TASK_COMPLETION_GENERAL\",\n \"result\": \"\",\n \"status\": \"failed\",\n \"steps\": [],\n \"sources\": [],\n \"brief\": \"The requested final output was not completed; see the ex"
+ },
+ {
+  "slug": "zk-xstate-ledger",
+  "worker": "telegraph-verify",
+  "intent": "CROSS_CHAIN_STATE_VERIFY_GENERAL",
+  "failure": "422",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-xstate-ledger\": upstream error 422: {\n \"intent\": \"CROSS_CHAIN_STATE_VERIFY_GENERAL\",\n \"verified\": false,\n \"confidence\": 0,\n \"error\": \"LayerZero V2 receipt observations require explicit source/destination c"
+ },
+ {
+  "slug": "zk-xstate-general",
+  "worker": "telegraph-verify",
+  "intent": "CROSS_CHAIN_STATE_VERIFY_GENERAL",
+  "failure": "422",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-xstate-general\": upstream error 422: {\n \"intent\": \"CROSS_CHAIN_STATE_VERIFY_GENERAL\",\n \"verified\": false,\n \"confidence\": 0,\n \"error\": \"LayerZero V2 receipt observations require explicit source/destination "
+ },
+ {
+  "slug": "verifywire-cross-chain-state",
+  "worker": "telegraph-verify",
+  "intent": "CROSS_CHAIN_STATE_VERIFY_GENERAL",
+  "failure": "422",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"verifywire-cross-chain-state\": upstream error 422: {\n \"intent\": \"CROSS_CHAIN_STATE_VERIFY_GENERAL\",\n \"verified\": false,\n \"confidence\": 0,\n \"error\": \"LayerZero V2 receipt observations require explicit source/d"
+ },
+ {
+  "slug": "zk-scholar-rqg",
+  "worker": "telegraph-scholar",
+  "intent": "RESEARCH_QUERY_GENERAL",
+  "failure": "source_unavailable",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-scholar-rqg\": miner error 503 [source_unavailable]: No relevant source text was retrieved; no answer has been invented."
+ },
+ {
+  "slug": "zk-gameproof",
+  "worker": "telegraph-sport",
+  "intent": "GAME_RESULT_GENERAL",
+  "failure": "unsupported_game",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-gameproof\": miner error 422 [unsupported_game]: Specify one historical NBA Finals game or an exact dated supported football fixture."
+ },
+ {
+  "slug": "sportwire-game-result",
+  "worker": "telegraph-sport",
+  "intent": "GAME_RESULT_GENERAL",
+  "failure": "422",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"sportwire-game-result\": upstream error 422: {\n \"intent\": \"GAME_RESULT_GENERAL\",\n \"supported\": false,\n \"final\": false,\n \"finished\": false,\n \"error\": \"result_not_verified\",\n \"summary\": \"Game number and date do "
+ },
+ {
+  "slug": "zk-scholar-refs",
+  "worker": "telegraph-scholar",
+  "intent": "RESEARCH_QUERY_GENERAL",
+  "failure": "source_unavailable",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-scholar-refs\": miner error 503 [source_unavailable]: No relevant source text was retrieved; no answer has been invented."
+ },
+ {
+  "slug": "zk-scholar-position",
+  "worker": "telegraph-scholar",
+  "intent": "RESEARCH_QUERY_GENERAL",
+  "failure": "source_unavailable",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-scholar-position\": miner error 503 [source_unavailable]: No relevant source text was retrieved; no answer has been invented."
+ },
+ {
+  "slug": "zk-scholar-counts",
+  "worker": "telegraph-scholar",
+  "intent": "RESEARCH_QUERY_GENERAL",
+  "failure": "503",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-scholar-counts\": upstream call failed: status 503: {\"error\":\"source_unavailable\",\"detail\":\"No relevant source text was retrieved; no answer has been invented.\",\"source_reads\":[{\"url\":\"https://en.wikipedia."
+ },
+ {
+  "slug": "zk-scholar-links",
+  "worker": "telegraph-scholar",
+  "intent": "RESEARCH_QUERY_GENERAL",
+  "failure": "503",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-scholar-links\": upstream call failed: status 503: {\"error\":\"source_unavailable\",\"detail\":\"No relevant source text was retrieved; no answer has been invented.\",\"source_reads\":[{\"url\":\"https://en.wikipedia.o"
+ },
+ {
+  "slug": "zk-scholar-metrics",
+  "worker": "telegraph-scholar",
+  "intent": "RESEARCH_QUERY_GENERAL",
+  "failure": "source_unavailable",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-scholar-metrics\": miner error 503 [source_unavailable]: No relevant source text was retrieved; no answer has been invented."
+ },
+ {
+  "slug": "zk-scholar-bound",
+  "worker": "telegraph-scholar",
+  "intent": "RESEARCH_QUERY_GENERAL",
+  "failure": "503",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-scholar-bound\": upstream call failed: status 503: {\"error\":\"source_unavailable\",\"detail\":\"No relevant source text was retrieved; no answer has been invented.\",\"source_reads\":[{\"url\":\"https://en.wikipedia.o"
+ },
+ {
+  "slug": "zk-scholar-rq",
+  "worker": "telegraph-scholar",
+  "intent": "RESEARCH_QUERY_GENERAL",
+  "failure": "503",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-scholar-rq\": upstream call failed: status 503: {\"error\":\"source_unavailable\",\"detail\":\"No relevant source text was retrieved; no answer has been invented.\",\"source_reads\":[{\"url\":\"https://en.wikipedia.org/"
+ },
+ {
+  "slug": "scholarwire-research-query",
+  "worker": "telegraph-scholar",
+  "intent": "RESEARCH_QUERY_GENERAL",
+  "failure": "400",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"scholarwire-research-query\": upstream error 400: {\"error\":\"invalid_research_request\",\"detail\":\"This route returns reference identifiers and index counts only, not resolved titles, authors or findings.\"}"
+ },
+ {
+  "slug": "audiowire-text-to-speech",
+  "worker": "telegraph-audio",
+  "intent": "TEXT_TO_SPEECH_GENERAL",
+  "failure": "502",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"audiowire-text-to-speech\": upstream call failed: status 502: {\n \"intent\": \"TEXT_TO_SPEECH_GENERAL\",\n \"summary\": \"Speech synthesis could not be completed. No audio is available in this response; see detail for"
+ },
+ {
+  "slug": "zk-audiotts",
+  "worker": "telegraph-audio",
+  "intent": "TEXT_TO_SPEECH_GENERAL",
+  "failure": "502",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-audiotts\": miner error 502: Error: minimax tts status 2054"
+ },
+ {
+  "slug": "zk-sla-elapsed",
+  "worker": "telegraph-ship",
+  "intent": "SLA_COMPLIANCE_GENERAL",
+  "failure": "unsupported_measurement",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-sla-elapsed\": miner error 422 [unsupported_measurement]: No verified measurement for this scope. Supported: Google homepage, English Wikipedia homepage, Hacker News homepage; last 24 hours, last 7 days, la"
+ },
+ {
+  "slug": "zk-gh-uptime",
+  "worker": "telegraph-ship",
+  "intent": "SLA_COMPLIANCE_GENERAL",
+  "failure": "unsupported_measurement",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-gh-uptime\": miner error 422 [unsupported_measurement]: No verified measurement for this scope. Supported: Google homepage, English Wikipedia homepage, Hacker News homepage; last 24 hours, last 7 days, last"
+ },
+ {
+  "slug": "zkasuran-s2-deepfake",
+  "worker": "telegraph-vision",
+  "intent": "DEEPFAKE_DETECTION_GENERAL",
+  "failure": "403",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zkasuran-s2-deepfake\": miner error 403: unsupported_media_origin"
+ },
+ {
+  "slug": "zk-sensor-observations",
+  "worker": "telegraph-tele",
+  "intent": "SENSOR_TELEMETRY_VERIFY_GENERAL",
+  "failure": "insufficient_information",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-sensor-observations\": miner error false [insufficient_information]: Insufficient information. Supply an explicit Sensor.Community sensor ID, NOAA NDBC station, NWS station, USGS site, or NOAA CO-OPS statio"
+ },
+ {
+  "slug": "zk-sensor-coastal",
+  "worker": "telegraph-tele",
+  "intent": "SENSOR_TELEMETRY_VERIFY_GENERAL",
+  "failure": "insufficient_information",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-sensor-coastal\": miner error false [insufficient_information]: Insufficient information. Supply an explicit Sensor.Community sensor ID, NOAA NDBC station, NWS station, USGS site, or NOAA CO-OPS station wit"
+ },
+ {
+  "slug": "zk-astsec",
+  "worker": "telegraph-s2-astsec",
+  "intent": "SECURITY_REVIEW_GENERAL",
+  "failure": "parse_error",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-astsec\": miner error 422 [parse_error]: The complete JavaScript source could not be parsed; no vulnerability count is returned."
+ },
+ {
+  "slug": "zk-carr-network",
+  "worker": "telegraph-s2-carr",
+  "intent": "CARRIER_SERVICEABILITY_GENERAL",
+  "failure": "422",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-carr-network\": upstream error 422: {\"error\":\"UNRESOLVED_AREA\",\"message\":\"No unambiguous source record matches this area; missing data is not non-serviceability.\",\"carrier\":\"Chunghwa Post\",\"area\":\"104 Taipe"
+ },
+ {
+  "slug": "zk-carr-rules",
+  "worker": "telegraph-s2-carr",
+  "intent": "CARRIER_SERVICEABILITY_GENERAL",
+  "failure": "UNRESOLVED_AREA",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-carr-rules\": miner error 422 [UNRESOLVED_AREA]: No unambiguous source record matches this area; missing data is not non-serviceability."
+ },
+ {
+  "slug": "zk-carr-postal",
+  "worker": "telegraph-s2-carr",
+  "intent": "CARRIER_SERVICEABILITY_GENERAL",
+  "failure": "422",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-carr-postal\": upstream error 422: {\"error\":\"UNRESOLVED_AREA\",\"message\":\"No unambiguous source record matches this area; missing data is not non-serviceability.\",\"carrier\":\"Chunghwa Post\",\"area\":\"104 Taipei"
+ },
+ {
+  "slug": "zk-carr-finite",
+  "worker": "telegraph-s2-carr",
+  "intent": "CARRIER_SERVICEABILITY_GENERAL",
+  "failure": "UNRESOLVED_AREA",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-carr-finite\": miner error 422 [UNRESOLVED_AREA]: No unambiguous source record matches this area; missing data is not non-serviceability."
+ },
+ {
+  "slug": "zk-carr-place",
+  "worker": "telegraph-s2-carr",
+  "intent": "CARRIER_SERVICEABILITY_GENERAL",
+  "failure": "UNRESOLVED_AREA",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-carr-place\": miner error 422 [UNRESOLVED_AREA]: No unambiguous source record matches this area; missing data is not non-serviceability."
+ },
+ {
+  "slug": "zk-carr-limits",
+  "worker": "telegraph-s2-carr",
+  "intent": "CARRIER_SERVICEABILITY_GENERAL",
+  "failure": "UNRESOLVED_AREA",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-carr-limits\": miner error 422 [UNRESOLVED_AREA]: No unambiguous source record matches this area; missing data is not non-serviceability."
+ },
+ {
+  "slug": "zk-fr-net",
+  "worker": "telegraph-s2-france-eta",
+  "intent": "ROUTE_ETA_GENERAL",
+  "failure": "AMBIGUOUS_LOCATION",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-fr-net\": miner error error [AMBIGUOUS_LOCATION]: IGN could not verify a French address or municipality. For a landmark, supply its type or append ', France'; locations outside the French network are unsupp"
+ },
+ {
+  "slug": "zk-france-eta",
+  "worker": "telegraph-s2-france-eta",
+  "intent": "ROUTE_ETA_GENERAL",
+  "failure": "AMBIGUOUS_LOCATION",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zk-france-eta\": miner error error [AMBIGUOUS_LOCATION]: IGN could not verify a French address or municipality. For a landmark, supply its type or append ', France'; locations outside the French network are un"
+ },
+ {
+  "slug": "zkasuran-s2-parcel-status",
+  "worker": "telegraph-vessel",
+  "intent": "PACKAGE_STATUS_GENERAL",
+  "failure": "404",
+  "last_failing_epoch": 68,
+  "failure_reason": "call miner \"zkasuran-s2-parcel-status\": miner error 404: carrier_not_supported: USPS is not one of InPost, Poczta Polska"
+ }
+]

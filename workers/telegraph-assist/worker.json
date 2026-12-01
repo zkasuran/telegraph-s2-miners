@@ -1,9 +1,12 @@
 {
  "worker": "telegraph-assist",
- "entrypoint": "task-format-annotation-entry.mjs",
  "compatibility_date": "2025-06-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "task-format-annotation-entry.mjs",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [
   {
    "name": "MINIMAX_API_KEY",
@@ -240,6 +243,11 @@
    "name": "worker.js",
    "bytes": 871851,
    "sha256": "76c4c31785f1955b6a239ee5c6f6da692b179dd40c6b817707ccf9fe3ef1bb15"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3977,
+   "sha256": "a62bc465953c48679608f03b0aa828c8ac6f2f4595d24cb294cf31a13b134b02"
   }
  ]
 }

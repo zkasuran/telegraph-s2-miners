@@ -1,9 +1,12 @@
 {
  "worker": "telegraph-task",
- "entrypoint": "worker.js",
  "compatibility_date": "2025-06-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "worker.js",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [
   {
    "name": "MINIMAX_API_KEY",
@@ -65,6 +68,11 @@
    "name": "worker.js",
    "bytes": 111611,
    "sha256": "341ddd8b7af60910bf1cc612796408fcf92866cffbe1a84824a204ba90d3d048"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3861,
+   "sha256": "68f5ea2f5c0ceb8ad6c451a904982f8dbf7d8d70c96cfb8ddc4470284475b353"
   }
  ]
 }

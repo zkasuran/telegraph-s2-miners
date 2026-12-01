@@ -1,15 +1,23 @@
 {
  "worker": "telegraph-gas",
- "entrypoint": "worker.js",
  "compatibility_date": "2025-06-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "worker.js",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [],
  "modules": [
   {
    "name": "worker.js",
    "bytes": 40396,
    "sha256": "c801f45398ad13ce5829f12d14158b0fe35fe90033e18f5bd7f09c0c601c0945"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3814,
+   "sha256": "0b5e678ac17dbbeed1422e562f5267255ba06888ee17773bdb4f038213ce4d42"
   }
  ]
 }

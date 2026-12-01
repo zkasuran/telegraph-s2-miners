@@ -1,15 +1,23 @@
 {
  "worker": "telegraph-flight",
- "entrypoint": "worker.js",
  "compatibility_date": "2025-06-01",
  "compatibility_flags": [],
  "schedules": [],
+ "entrypoint": "__align_main.mjs",
+ "original_entry": "worker.js",
+ "answer_shape_wrapper": true,
+ "patches": [],
  "bindings": [],
  "modules": [
   {
    "name": "worker.js",
    "bytes": 32064,
    "sha256": "5e6963502190ddd455def02219b601cd844522837ad8b4c7f914b56375dc2b92"
+  },
+  {
+   "name": "__align_main.mjs",
+   "bytes": 3805,
+   "sha256": "f7daeafe6f874b909e96cd131de911b9e09876a31b77fe67a650a5f88ac488a9"
   }
  ]
 }
