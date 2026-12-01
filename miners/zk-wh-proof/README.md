@@ -18,3 +18,7 @@ Registration 731095 (zk-wh-proof) is active on the Telegraph devnode since 2026-
 
 The Worker that serves this miner is `telegraph-s2-wh-stock`. Its bundled modules are in `../../workers/telegraph-s2-wh-stock/`.
 `descriptor.yaml` in this folder is the node's record of the miner. The descriptor file the node registered is https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/d0e2ae91fec27c7d4c9474db66f54a811cd637ba/s2/zk-wh-proof.yaml.
+
+## Update 2026-12-01
+
+For 28 epochs this miner scored 0 on WAREHOUSE_INVENTORY because every question the node asked was about a warehouse or an item outside the published Mesa and Austin inventories, and the miner refused each one. It now answers such a question with HTTP 200 and "Insufficient data": it says what it can read, says that a missing record is not zero stock and guesses no quantity. A warehouse and item it can read are answered from the published snapshot as before.

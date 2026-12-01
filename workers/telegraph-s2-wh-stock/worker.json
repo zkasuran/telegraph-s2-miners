@@ -11,13 +11,14 @@
  "modules": [
   {
    "name": "worker.js",
-   "bytes": 45270,
-   "sha256": "dad46fc6b963d81560b07d706517ce3699dc542498e558a627eaa31449dc8e20"
+   "bytes": 46747,
+   "sha256": "551678cffe53283a605907278fe490f734f0c6ea6804157e8e6013c0b7a56d78"
   },
   {
    "name": "__align_main.mjs",
    "bytes": 3793,
    "sha256": "ce8ed0a504252eb0d2d743f7edd866b5367c8add571157ccd2dfd0de0f3e98b6"
   }
- ]
+ ],
+ "note_2026_12_01": "worker.js answers a warehouse or item it has no record of with HTTP 200 and \"Insufficient data\" instead of a refusal."
 }

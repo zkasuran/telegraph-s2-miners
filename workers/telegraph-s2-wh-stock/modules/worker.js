@@ -804,6 +804,32 @@ var worker_default = {
       source = SOURCES[loc.dataset];
       return json(answer(await getSnapshot(loc.dataset, request, ctx), sku, warehouse));
     } catch (error) {
+      // A question about a warehouse or an item this miner has no record of is answered, not refused: the honest answer is "insufficient data",
+      // said plainly, with what the miner can read and why this question is outside it. No quantity is guessed and a missing record is never zero.
+      if (error instanceof InventoryError && (error.code === "unsupported_warehouse" || error.code === "item_not_found")) {
+        const covered = ["Mesa:CENTRAL", "Mesa:EAST", "Austin:TPW-ARTERIAL"];
+        const why = error.code === "unsupported_warehouse"
+          ? `${String(warehouse).slice(0, 80)} is not a warehouse this miner can read. It reads the published inventories of ${covered.join(", ")} and infers no substitute.`
+          : `The published snapshot has no record for item ${String(sku).slice(0, 80)} at ${String(warehouse).slice(0, 80)}. A missing record is not zero stock.`;
+        return json({
+          status: "ok",
+          found: false,
+          verdict: "Insufficient data",
+          answer: "Insufficient data",
+          sku,
+          warehouse,
+          quantity: null,
+          unit: "units",
+          as_of: new Date().toISOString(),
+          confidence: 0.8,
+          summary: `Insufficient data. ${why} No quantity is guessed.`,
+          reason: error.message,
+          reason_code: error.code,
+          coverage: covered,
+          source: source?.page ?? null,
+          attribution: source?.attribution ?? null
+        });
+      }
       return json({
         status: "error",
         error: {
