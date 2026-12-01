@@ -102,6 +102,34 @@ export function normalizePeriod(period, now = new Date()) {
   p = p.replace(/^(last|past)\s+(\d{1,3})\s+(days?|weeks?|months?|years?)(?:\s+(?:to date|until today|until now|so far))?$/, '$1 $2 $3');
   if (/^(?:this year|year to date|ytd|current year|calendar year to date)$/.test(p)) return `since ${now.toISOString().slice(0, 4)}-01-01`;
   if (/^(?:this month|month to date|mtd|current month)$/.test(p)) return `since ${now.toISOString().slice(0, 7)}-01`;
+  return naturalCalendar(p, now);
+}
+
+// More calendar phrasings, each mapped onto the strict grammar without guessing: an explicit calendar quarter, month, half or month span.
+// Anything that is still ambiguous (for example "2024-2025", which could be a fiscal span) stays refused.
+const MONTH_NAMES = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'];
+const MONTH_RX = '(jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|june?|july?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)';
+const ORDINAL_Q = {first: 1, '1st': 1, second: 2, '2nd': 2, third: 3, '3rd': 3, fourth: 4, '4th': 4};
+const two = (n) => String(n).padStart(2, '0');
+const monthOf = (word) => MONTH_NAMES.findIndex((name) => name.startsWith(word.slice(0, 3)));
+const monthSpan = (y, m1, m2) => `${y}-${two(m1 + 1)}-01..${y}-${two(m2 + 1)}-${two(new Date(Date.UTC(y, m2 + 1, 0)).getUTCDate())}`;
+function naturalCalendar(p, now) {
+  let m;
+  if ((m = /^(first|second|third|fourth|1st|2nd|3rd|4th)\s+(?:calendar\s+)?quarter(?:\s+of)?\s+(\d{4})$/.exec(p))) return `${m[2]}-q${ORDINAL_Q[m[1]]}`;
+  if ((m = /^q([1-4])\s+of\s+(\d{4})$/.exec(p))) return `${m[2]}-q${m[1]}`;
+  const y0 = now.getUTCFullYear(), q0 = Math.floor(now.getUTCMonth() / 3);
+  if (/^last (?:calendar )?quarter$/.test(p)) return q0 === 0 ? `${y0 - 1}-q4` : `${y0}-q${q0}`;
+  if (/^(?:this|current) (?:calendar )?quarter(?: to date)?$/.test(p)) return `since ${y0}-${two(q0 * 3 + 1)}-01`;
+  if ((m = new RegExp(`^${MONTH_RX}(?:\\s+of)?,?\\s+(\\d{4})$`).exec(p))) { const mo = monthOf(m[1]); return monthSpan(Number(m[2]), mo, mo); }
+  if ((m = /^(?:h([12])\s+(\d{4})|(first|second)\s+half(?:\s+of)?\s+(\d{4}))$/.exec(p))) {
+    const half = m[1] ? Number(m[1]) : (m[3] === 'first' ? 1 : 2), y = Number(m[2] || m[4]);
+    return half === 1 ? monthSpan(y, 0, 5) : monthSpan(y, 6, 11);
+  }
+  if ((m = new RegExp(`^(?:(?:between|from)\\s+)?${MONTH_RX}\\s+(?:and|to|through|until)\\s+${MONTH_RX}(?:\\s+of)?,?\\s+(\\d{4})$`).exec(p))) {
+    const a = monthOf(m[1]), b = monthOf(m[2]);
+    if (a <= b) return monthSpan(Number(m[3]), a, b);
+  }
+  if ((m = /^(?:(?:between|from)\s+)?(\d{4})\s+(?:and|to|through)\s+(\d{4})$/.exec(p)) && Number(m[1]) <= Number(m[2])) return `${m[1]}-01-01..${m[2]}-12-31`;
   return p;
 }
 

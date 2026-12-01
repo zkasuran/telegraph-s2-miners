@@ -38,3 +38,31 @@ Sweep of 412 realistic requests to the Workers (the lane's `cases.json`): before
 - The 18 route miners often answer `unavailable` because the free public RPC quota they share is used up. Keyed RPC endpoints would fix that. They are not set up.
 - The router's treatment of a 200 refusal for a paying buyer has not been tested.
 - The `workers/` folder holds the code deployed after this fix. Before it, the Workers were exactly the same files without the wrapper and without the route timers.
+
+## Honest "Insufficient data" instead of a miner error (2026-12-01, wrapper v2)
+
+The node's scoring rows (`GET /scores?epoch=N`) show the failure reason of every zero. In epochs 95 to 97 thirty-four of our miner and intent pairs scored zero
+because the miner refused a question it could not answer from its coverage: a hotel stay in the past, a shipping origin outside the priced lanes, a place the
+French geocoder cannot verify, a media host that is not allowed, a missing identifier. The refusal was correct. It was sent with a status such as `error` or
+`unavailable`. The node scores that as a miner error.
+
+`wrapper-v2/wrapper2.tmpl.mjs` sends such a refusal as the answer it is:
+
+- HTTP 200 with `status: "ok"`, `found: false`, `verdict` and `answer` set to `Insufficient data`.
+- The reply keeps the miner's own words in `reason`, its code in `reason_code` and the original HTTP status in `http_status_original`. The header `x-miner-abstained: 1` marks it.
+- The miner's registered label, reason and confidence fields are filled, so the node reads the same answer. A numeric label stays null. No value is invented.
+- Availability failures are never reported as missing data. A timeout, a 5xx, a rate limit, a busy instance or an upstream outage keeps the earlier shape
+  (`status: "unavailable"`), so an outage stays visible.
+- A reply that carries a real answer next to a refusal status is left alone, unless it also carries an explicit error code. Then the "answer" is a
+  placeholder and is replaced.
+
+Evidence that the node scores this as an answer: the three warehouse miners scored 0 in epoch 92. After they began to answer `Insufficient data` with the
+reason they scored 0.1369 in epoch 95 and 0.1525 in epoch 97, the second and third place on that intent.
+
+Also in this change: the SEC and UK filing miners accept more unambiguous calendar phrasings (`third quarter of 2025`, `last quarter`, `January 2025`, `H1 2025`,
+`between January and June 2025`). Ambiguous spans such as `2024-2025` are still refused.
+
+Not done on purpose: a global route ETA. The public geocoder returns a different place for `Port of Seattle Terminal 18` and the Virginia replica for `Eiffel Tower`,
+so an answer would be a guess. The France miners decline places outside their network.
+
+Tests: `node wrapper-v2/test_wrapper2.mjs` (about 20 cases, no network).
