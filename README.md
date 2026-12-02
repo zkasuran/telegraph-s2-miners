@@ -22,7 +22,7 @@ Season II of the Telegraph hackathon, track Miners. One wallet (`0x8b22...5287`)
 All miners are registered on a testnet. No production or paying-customer claim is made.
 
 <!-- ready:stats -->
-Measured 2026-12-02 16:03 UTC from the node (devnode.telegraphprotocol.com: `/api/miners`, `/miner-status`):
+Measured 2026-12-02 16:06 UTC from the node (devnode.telegraphprotocol.com: `/api/miners`, `/miner-status`):
 
 - Registered and active under the wallet: 413 miners. 400 are in the index below and in the Track 1 submission. The other 13 are 7 tie-break aliases ([aliases/](aliases/README.md)) and 6 single-source miners ([mix/](mix/README.md)), documented there and not submitted one by one.
 - Scored by the node: 406 of 413 (393 of the 400 listed).
