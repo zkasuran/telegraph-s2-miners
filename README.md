@@ -6,7 +6,7 @@ Season II of the Telegraph hackathon, track Miners. One wallet (`0x8b22...5287`)
 
 - `miners/<slug>/`: one folder per listed miner. `descriptor.yaml` is the node's record of the miner. `README.md` says what it does, gives a sample request and lists the evidence.
 - `workers/<worker>/`: the bundled code of the Cloudflare Workers that serve the miners. `worker.json` lists the binding names only, never a value.
-- `aliases/` and `mix/`: miners registered on 1 December that are not in the index (see the status block).
+- `aliases/` and `mix/`: the descriptors of the miners registered on 1 December that sort first on a tie or read one source. They are in the index like the others.
 - `DEMO.md`: real calls with real answers, captured live. This is the written equivalent of a screen recording.
 - `fix/`: what the node's disqualification rule did to us and what was changed, with the transactions.
 - `submission/`: the exact payloads sent to the submission form.
@@ -22,24 +22,22 @@ Season II of the Telegraph hackathon, track Miners. One wallet (`0x8b22...5287`)
 All miners are registered on a testnet. No production or paying-customer claim is made.
 
 <!-- ready:stats -->
-Measured 2026-12-02 19:18 UTC from the node (devnode.telegraphprotocol.com: `/api/miners`, `/miner-status`):
+Measured 2026-12-02 22:27 UTC from the node (devnode.telegraphprotocol.com: `/api/miners`, `/miner-status`):
 
-- Registered and active under the wallet: 413 miners. 400 are in the index below and in the Track 1 submission. The other 13 are 7 tie-break aliases ([aliases/](aliases/README.md)) and 6 single-source miners ([mix/](mix/README.md)), documented there and not submitted one by one.
-- Scored by the node: 406 of 413 (393 of the 400 listed).
-- Miner-intent pairs: 434. 430 online, 2 disqualified, 1 suspicious, 1 offline.
-- Rank 1 on 26 intents in epoch 103 (ties count).
+- Registered and active under the wallet: 413 miners. 413 are in the index below and in the Track 1 submission.
+- 7 of them are tie-break aliases ([aliases/](aliases/README.md)) and 6 are single-source miners ([mix/](mix/README.md)). Their entries say so.
+- Scored by the node: 406 of 413.
+- Miner-intent pairs: 434. 432 online, 2 disqualified.
+- Rank 1 on 20 intents in epoch 104 (ties count).
 - Registration numbers in the index and in each descriptor are the node's current registration ids.
 
 Pairs that are not online now:
 
-- `zk-threat-verdict` on THREAT_INTELLIGENCE_INDICATOR: suspicious (spot check: empty answer)
-- `datawire-threat-intelligence` on THREAT_INTELLIGENCE_INDICATOR: offline (spot check: empty answer, 2 times in a row)
 - `zkasuran-s2-chat` on CHAT_COMPLETION_GENERAL: disqualified (unresponsive in 2 consecutive epochs (up to epoch 100))
 - `preflight-ssl-verification` on WEATHER_FORECAST_GENERAL: disqualified (unresponsive in 2 consecutive epochs (up to epoch 69))
 
-Known issues (11 miners, each also in the miner's own README):
+Known issues (9 miners, each also in the miner's own README):
 
-- `datawire-threat-intelligence`: The node lists THREAT_INTELLIGENCE_INDICATOR as offline on 2026-12-02.
 - `preflight-ssl-verification`: The host (Vercel) has disabled this deployment (HTTP 402), so the miner does not answer until it is redeployed. The node lists WEATHER_FORECAST as disqualified on 2026-12-02. The owner calls requalifyMiner to lift a disqualification.
 - `zk-cve-triage`: Calls the NVD API without a key, which allows 5 requests per 30 seconds per address, so a burst of different CVE ids can return 429.
 - `zk-sanction`: The compiled sanctions data is older than the official list, so the miner refuses with source_changed until it is rebuilt. The refusal is sent as an HTTP 200 answer with status unavailable (the original status 503 is kept in the body).
@@ -48,7 +46,6 @@ Known issues (11 miners, each also in the miner's own README):
 - `zk-sanctionsplus`: The compiled sanctions data is older than an official list, so the miner refuses with source_changed until it is rebuilt. The refusal is sent as an HTTP 200 answer with status unavailable (the original status 503 is kept in the body).
 - `zk-sanctionswide`: The compiled sanctions data is older than an official list, so the miner refuses with source_changed until it is rebuilt. The refusal is sent as an HTTP 200 answer with status unavailable (the original status 503 is kept in the body).
 - `zk-sanmatch`: The compiled sanctions data is older than the official list, so the miner refuses with source_changed until it is rebuilt. The refusal is sent as an HTTP 200 answer with status unavailable (the original status 503 is kept in the body).
-- `zk-threat-verdict`: The node lists THREAT_INTELLIGENCE_INDICATOR as suspicious on 2026-12-02.
 - `zkasuran-s2-chat`: In epochs 98 and 100 the node recorded miner error 502 invalid_model_brief: the chat handler refused a model brief over 80 characters instead of shortening it and it stopped at its daily budget of 20 calls. On 2026-12-02 the Worker was changed to cut an over-long brief at a word boundary, to store replies for 6 hours and to allow 48 calls a day. The node lists CHAT_COMPLETION as disqualified on 2026-12-02. The owner calls requalifyMiner to lift a disqualification.
 <!-- /ready:stats -->
 
@@ -60,6 +57,19 @@ Known issues (11 miners, each also in the miner's own README):
 
 | Miner | Registration | Name | Missions | Worker |
 |---|---|---|---|---|
+| [`0-finwire-currency-exchange`](miners/0-finwire-currency-exchange) | 6279 | FinWire Currency Exchange (alias) | Stablecoin | `telegraph-fin` |
+| [`0-fxmix-boc`](miners/0-fxmix-boc) | 6288 | FX rate from the Bank of Canada | Stablecoin | `telegraph-mix` |
+| [`0-fxmix-erapi`](miners/0-fxmix-erapi) | 6286 | FX rate from open.er-api.com | Stablecoin | `telegraph-mix` |
+| [`0-fxmix-erapi4`](miners/0-fxmix-erapi4) | 6287 | FX rate from ExchangeRate-API v4 | Stablecoin | `telegraph-mix` |
+| [`0-fxmix-fawaz`](miners/0-fxmix-fawaz) | 6285 | FX rate from the fawazahmed0 currency API | Stablecoin | `telegraph-mix` |
+| [`0-netwire-ssl`](miners/0-netwire-ssl) | 6278 | NetWire SSL Verification (alias) | Model Economy | `telegraph-net` |
+| [`0-sslmix-handshake`](miners/0-sslmix-handshake) | 6292 | TLS certificate validity from a direct handshake | Model Economy | `telegraph-mix` |
+| [`0-tradewire-social-bot-detection`](miners/0-tradewire-social-bot-detection) | 6283 | TradeWire Social Bot Detection (alias) | Conflict Intelligence, Consumer Platform | `telegraph-trade` |
+| [`0-verifywire-fx-now`](miners/0-verifywire-fx-now) | 6280 | VerifyWire FX Now (alias) | Stablecoin | `telegraph-verify` |
+| [`0-wxmix-metno`](miners/0-wxmix-metno) | 6290 | Air temperature from MET Norway | Resources and Agriculture | `telegraph-mix` |
+| [`0-zk-airtemp`](miners/0-zk-airtemp) | 6295 | SkyWire Observed Air Temperature (alias) | Resources and Agriculture | `telegraph-sky` |
+| [`0-zk-holders-fresh`](miners/0-zk-holders-fresh) | 6284 | ChainWire Dated Holder Observations (alias) | Web3 Native and DeFi | `telegraph-chain` |
+| [`0-zk-usd-price`](miners/0-zk-usd-price) | 6282 | ZK USD Spot Price (alias) | Web3 Native and DeFi | `telegraph-fin` |
 | [`aiwire-language-generation`](miners/aiwire-language-generation) | 2952 | AIWire Language Generation | Personal Agent | `telegraph-ai` |
 | [`aiwire-sentiment-analysis`](miners/aiwire-sentiment-analysis) | 2950 | AIWire Sentiment Analysis | Conflict Intelligence, Legal | `telegraph-ai` |
 | [`aiwire-text-classification`](miners/aiwire-text-classification) | 2951 | AIWire Text Classification | Autonomous Systems, Consumer Platform | `telegraph-ai` |

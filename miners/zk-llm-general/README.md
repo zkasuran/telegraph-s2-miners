@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 4880 (zk-llm-general) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: LLM_OUTPUT_EVALUATION: rank 4, score 0.3175, epoch 103. The node counts 52 requests served by this miner. In the 24 hours to 2026-11-30 the node routed 9 calls to it and 9 succeeded. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields as_of, attribution, confidence, headline, intent, model. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-llm-general.
+Registration 4880 (zk-llm-general) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: LLM_OUTPUT_EVALUATION: rank 5, score 0.1006, epoch 104. The node counts 52 requests served by this miner. In the 24 hours to 2026-11-30 the node routed 9 calls to it and 9 succeeded. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields as_of, attribution, confidence, headline, intent, model. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-llm-general.
 
 ## Where the code is
 

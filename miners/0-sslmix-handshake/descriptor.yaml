@@ -1,0 +1,54 @@
+# The node's record of this miner, exported on 2026-12-02.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-s2-miners/78ee92e5da5916199500085cb59ae3e0acc99958/mix/descriptors/0-sslmix-handshake.yaml
+version: '1'
+kind: miner
+id: 6292
+slug: 0-sslmix-handshake
+protocol: generic
+name: TLS certificate validity from a direct handshake
+description: 'Whether the TLS certificate of a host is valid, read from a real TLS handshake made by a Node.js server.
+  certificate_valid is true only when the chain builds to a trusted root, the certificate is inside its validity
+  window and the host name matches. Self-signed, untrusted, expired, wrong-host and unreachable hosts are false
+  and the verdict says which. Private and reserved addresses are refused before any connection.
+
+  '
+base_url: https://telegraph-mix.vercel.app
+endpoints:
+- path: /api/ssl
+  method: GET
+  description: Certificate validity of one host, the host as a query parameter (?host=example.com). A URL or host:port
+    is accepted too.
+input_schema:
+  properties:
+    host:
+      maxLength: 200
+      minLength: 1
+      type: string
+  required:
+  - host
+  type: object
+output_schema:
+  properties:
+    certificate_valid:
+      description: True only for a trusted, in-date certificate that matches the host name.
+      type: boolean
+    confidence:
+      type: number
+    days_remaining:
+      type: integer
+    issuer:
+      type: string
+    summary:
+      type: string
+    verdict:
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: certificate_valid
+  reason_field: summary
+supported_intents:
+- SSL_VERIFICATION_CERT
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

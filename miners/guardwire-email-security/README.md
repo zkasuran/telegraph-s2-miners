@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 4445 (guardwire-email-security) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: EMAIL_SECURITY: rank 4, score 0.4511, epoch 103. The node counts 8 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields Status, as_of, attribution, cache_ttl_seconds, confidence, confidence_basis. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/guardwire-email-security.
+Registration 4445 (guardwire-email-security) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: EMAIL_SECURITY: rank 5, score 0.7061, epoch 104. The node counts 8 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields Status, as_of, attribution, cache_ttl_seconds, confidence, confidence_basis. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/guardwire-email-security.
 
 ## Where the code is
 

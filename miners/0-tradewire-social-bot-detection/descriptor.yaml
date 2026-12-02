@@ -1,0 +1,85 @@
+# The node's record of this miner, exported on 2026-12-02.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-s2-miners/f53e5fd6924eae533bf673620fc4f53d1c912c37/aliases/0-tradewire-social-bot-detection.yaml
+version: '1'
+kind: miner
+id: 6283
+slug: 0-tradewire-social-bot-detection
+protocol: generic
+name: TradeWire Social Bot Detection (alias)
+description: 'Assess whether a social media account is automated, from the account signals in the request. Send
+  the follower and following counts, the account age, the post volume, the username and the profile state. The miner
+  derives the signals it can (the following to follower ratio, posting cadence against account age, a username that
+  is a word plus a long digit run, an empty profile), then returns a clear verdict (likely automated, likely human,
+  suspicious or insufficient information) naming the decisive signal. The verdict is produced with MiniMax under
+  a commercial plan held by the operator and grounded in the derived signals, so this miner is not keyless. Serves
+  the SOCIAL_BOT_DETECTION intent. This registration is an alias of the miner tradewire-social-bot-detection: the
+  same Worker, the same routes and the same answers, listed under a slug that sorts first so that equal scores are
+  ordered by slug.
+
+  '
+base_url: https://telegraph-trade.margyn.workers.dev
+endpoints:
+- path: /bot-detect
+  method: GET
+  description: 'Assess one account''s automation signals, as a query parameter (?question=...). Also accepts ?account=,
+    ?text=, ?followers= or ?following=.
+
+    '
+input_schema:
+  properties:
+    account:
+      description: The account and its signals to assess.
+      type: string
+    followers:
+      description: The follower count, read directly when supplied.
+      type: integer
+    following:
+      description: The following count, read directly when supplied.
+      type: integer
+    question:
+      description: 'The account and its signals, verbatim, for example "account age 5 days, following 5000, followers
+        10, 3000 posts, username spam_12345678, no bio". The miner reads the signals from it.
+
+        '
+      type: string
+    text:
+      description: The account signals text to assess.
+      type: string
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: Timestamp the answer was produced.
+      type: string
+    confidence:
+      description: 0.94 for a grounded model verdict, lower when degraded to the signal heuristics.
+      type: number
+    signals:
+      description: The concrete signals derived from the supplied account facts.
+      type: array
+    summary:
+      description: The verdict followed by one or two sentences naming the decisive signals.
+      type: string
+    verdict:
+      description: The verdict, one of Likely automated, Likely human, Suspicious or Insufficient information.
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- SOCIAL_BOT_DETECTION_GENERAL
+limitations:
+- code: MAX_PARAM_VALUE
+  message: question is the account and its signals to assess. A single account, not a batch. The miner judges the
+    described signals, it does not fetch a live account.
+  param: question
+  property: length
+  value_num: 8000
+  operator: lte
+docs:
+  documentation: https://telegraph-trade.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

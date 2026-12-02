@@ -1,0 +1,42 @@
+# The node's record of this miner, exported on 2026-12-02.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-s2-miners/f53e5fd6924eae533bf673620fc4f53d1c912c37/aliases/0-zk-holders-fresh.yaml
+version: '1'
+kind: miner
+id: 6284
+slug: 0-zk-holders-fresh
+protocol: generic
+name: ChainWire Dated Holder Observations (alias)
+description: 'Source-attributed distinct token-holder addresses from GeckoTerminal''s public beta token-info index.
+  Counts This registration is an alias of the miner zk-holders-fresh: the same Worker, the same routes and the same
+  answers, listed under a slug that sorts first so that equal scores are ordered by slug. retain the provider update
+  timestamp; two-minute reuse and at most fifteen-minute explicitly stale fallback. Ethereum, Base, Arbitrum, Polygon
+  and Optimism. Missing counts are failures, never zero. Indexes can disagree; the observation is not independently
+  verified.
+
+  '
+base_url: https://telegraph-chain.margyn.workers.dev
+endpoints:
+- path: /holders
+  method: GET
+  description: 'Report distinct holder addresses for one chain and token. Provide a complete EVM contract address
+    or USDC, USDT/Tether, DAI, WETH, UNI/Uniswap, WBTC/Wrapped Bitcoin where supported. Counts are dated source
+    observations and beta indexes may disagree. Source outage or unsupported/missing data is an error.
+
+    '
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- TOKEN_HOLDER_COUNT_GENERAL
+limitations:
+- code: SOURCE_QUOTA
+  message: Public source allows approximately 10 calls/minute; use no more than 6 requests/minute on this miner.
+  property: rate
+  value_num: 6
+  window_seconds: 60
+docs:
+  documentation: https://telegraph-chain.margyn.workers.dev/holders-terms
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

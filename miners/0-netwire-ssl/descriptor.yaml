@@ -1,0 +1,101 @@
+# The node's record of this miner, exported on 2026-12-02.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-s2-miners/f53e5fd6924eae533bf673620fc4f53d1c912c37/aliases/0-netwire-ssl.yaml
+version: '1'
+kind: miner
+id: 6278
+slug: 0-netwire-ssl
+protocol: generic
+name: NetWire SSL Verification (alias)
+description: 'Validity of a domain''s TLS certificate, read live at request time. A Cloudflare Worker cannot read
+  the raw peer certificate off the socket, so this combines two keyless read-only signals. A live HTTPS request
+  confirms the handshake completes against a currently valid chain. The public crt.sh certificate transparency logs
+  give the most recent certificate''s issuer and validity window. Answers the SSL_VERIFICATION intent with whether
+  HTTPS connects, the issuer, the expiry date and the days remaining. No API key, nothing cached that can go stale,
+  no port scanning or intrusive checks. This registration is an alias of the miner netwire-ssl: the same Worker,
+  the same routes and the same answers, listed under a slug that sorts first so that equal scores are ordered by
+  slug.
+
+  '
+base_url: https://telegraph-net.margyn.workers.dev
+endpoints:
+- path: /ssl-check
+  method: GET
+  description: 'Certificate check for one domain, the domain as a query parameter (?domain=example.com). Also accepts
+    a whole question in ?query= or a full URL in ?url=.
+
+    '
+- path: /ssl-check/{domain}
+  method: GET
+  description: 'Same answer with the domain in the path. An unsubstituted template resolves to example.com rather
+    than erroring.
+
+    '
+input_schema:
+  properties:
+    domain:
+      description: Hostname to check, for example example.com. A full URL works too, the host is read from it.
+      type: string
+    question:
+      description: 'The full natural-language question, verbatim, for example "Is the TLS certificate for example.com
+        valid?". The miner reads the domain from it, so passing the whole question works as well as naming the domain.
+
+        '
+      type: string
+  required:
+  - domain
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: ISO 8601 timestamp of the read.
+      type: string
+    confidence:
+      description: 0.96 when both signals agree, 0.9 when only one is available.
+      type: number
+    days_remaining:
+      description: Whole days between now and the certificate expiry.
+      type: integer
+    domain:
+      description: The hostname the answer refers to.
+      type: string
+    https_reachable:
+      description: Whether a live HTTPS request to the domain completed its handshake.
+      type: boolean
+    issuer:
+      description: Certificate issuer organisation, from the crt.sh transparency logs.
+      type: string
+    not_after:
+      description: End of the certificate validity window (expiry).
+      type: string
+    not_before:
+      description: Start of the certificate validity window.
+      type: string
+    serial:
+      description: Certificate serial number when the transparency log records it.
+      type: string
+    summary:
+      description: One sentence on validity, issuer and expiry, then a Readings block with every value.
+      type: string
+    valid:
+      description: Whether the certificate is currently valid, from the live handshake and the transparency logs.
+      type: boolean
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: summary
+  reason_field: summary
+supported_intents:
+- SSL_VERIFICATION_CERT
+limitations:
+- code: MAX_PARAM_VALUE
+  message: domain is a hostname such as example.com or github.com. A full URL or a whole question is accepted too,
+    the host is read from it.
+  param: domain
+  property: length
+  value_num: 253
+  operator: lte
+docs:
+  documentation: https://telegraph-net.margyn.workers.dev/
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

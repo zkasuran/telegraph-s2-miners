@@ -1,0 +1,52 @@
+# The node's record of this miner, exported on 2026-12-02.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-s2-miners/78ee92e5da5916199500085cb59ae3e0acc99958/mix/descriptors/0-wxmix-metno.yaml
+version: '1'
+kind: miner
+id: 6290
+slug: 0-wxmix-metno
+protocol: generic
+name: Air temperature from MET Norway
+description: 'Current air temperature in degrees Celsius for a place name or a latitude,longitude pair, read from
+  MET Norway''s locationforecast API (air_temperature of the first hour at the coordinates of the place). Returns
+  temperature_c, the resolved place, the time of the value and the source. One of several single-source weather
+  miners of this wallet. A place that cannot be resolved gets a plain refusal.
+
+  '
+base_url: https://telegraph-mix.vercel.app
+endpoints:
+- path: /api/weather/metno
+  method: GET
+  description: Current air temperature in degrees Celsius for the place. Send the place name or latitude,longitude
+    as location.
+input_schema:
+  properties:
+    location:
+      maxLength: 200
+      minLength: 1
+      type: string
+  required:
+  - location
+  type: object
+output_schema:
+  properties:
+    confidence:
+      type: number
+    source:
+      type: string
+    summary:
+      type: string
+    temperature_c:
+      description: Air temperature in degrees Celsius.
+      type: number
+    valid_at:
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: temperature_c
+  reason_field: summary
+supported_intents:
+- WEATHER_CHECK_TEMPERATURE
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 4992 (metricwire-mining-hashprice-verify) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: MINING_HASHPRICE_VERIFY: rank 3, score 0.4501, epoch 103. The node counts 46 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields as_of, attribution, block_hash, block_height, block_reward_sats, block_time. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/metricwire-mining-hashprice-verify.
+Registration 4992 (metricwire-mining-hashprice-verify) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: MINING_HASHPRICE_VERIFY: rank 5, score 0.0169, epoch 104. The node counts 46 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields as_of, attribution, block_hash, block_height, block_reward_sats, block_time. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/metricwire-mining-hashprice-verify.
 
 ## Where the code is
 

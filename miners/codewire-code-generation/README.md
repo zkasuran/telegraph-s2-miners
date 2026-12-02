@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 6048 (codewire-code-generation) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CODE_GENERATION: rank 3, score 0.1295, epoch 103. The node counts 6 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields as_of, confidence, summary. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/codewire-code-generation.
+Registration 6048 (codewire-code-generation) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CODE_GENERATION: rank 3, score 0.1159, epoch 104. The node counts 6 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields as_of, confidence, summary. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/codewire-code-generation.
 
 ## Where the code is
 

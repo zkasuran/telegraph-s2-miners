@@ -1,0 +1,55 @@
+# The node's record of this miner, exported on 2026-12-02.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-s2-miners/78ee92e5da5916199500085cb59ae3e0acc99958/mix/descriptors/0-fxmix-boc.yaml
+version: '1'
+kind: miner
+id: 6288
+slug: 0-fxmix-boc
+protocol: generic
+name: FX rate from the Bank of Canada
+description: 'Current exchange rate of one US dollar in EUR, CAD or SEK, read from the Bank of Canada Valet API
+  (published CAD per USD, other currencies as a cross rate through CAD). Returns rate (units of the currency per
+  one US dollar), the date of the rates and the source. One of several single-source rate miners of this wallet,
+  each reading a different public source. A currency the source does not list gets a plain refusal.
+
+  '
+base_url: https://telegraph-mix.vercel.app
+endpoints:
+- path: /api/fx/boc
+  method: GET
+  description: Rate of one US dollar in the requested currency (rate = units of the currency per USD). Send the
+    currency code as currency.
+input_schema:
+  properties:
+    currency:
+      maxLength: 200
+      minLength: 1
+      type: string
+  required:
+  - currency
+  type: object
+output_schema:
+  properties:
+    as_of:
+      description: Date or time of the rates.
+      type: string
+    confidence:
+      type: number
+    rate:
+      description: Units of the requested currency per one US dollar.
+      type: number
+    source:
+      type: string
+    summary:
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: rate
+  reason_field: summary
+supported_intents:
+- FX_NOW_EUR
+- FX_NOW_CAD
+- FX_NOW_SEK
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

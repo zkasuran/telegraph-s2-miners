@@ -1,0 +1,43 @@
+# The node's record of this miner, exported on 2026-12-02.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-s2-miners/f53e5fd6924eae533bf673620fc4f53d1c912c37/aliases/0-zk-usd-price.yaml
+version: '1'
+kind: miner
+id: 6282
+slug: 0-zk-usd-price
+protocol: generic
+name: ZK USD Spot Price (alias)
+description: 'Returns one exact, source-attributed USD spot price for the requested asset. The candidate reads Kraken''s
+  public ticker, with Bitstamp and Gemini fallbacks. A UTC-day change is distinguished from a rolling 24-hour change.
+  This registration is an alias of the miner zk-usd-price: the same Worker, the same routes and the same answers,
+  listed under a slug that sorts first so that equal scores are ordered by slug.
+
+  '
+base_url: https://telegraph-fin.margyn.workers.dev
+endpoints:
+- path: /price
+  method: GET
+  description: Exact numeric USD spot price of the single requested asset.
+input_schema:
+  properties:
+    symbol:
+      maxLength: 60
+      minLength: 1
+      type: string
+  required:
+  - symbol
+  type: object
+output_schema:
+  properties:
+    price_usd:
+      description: Exact positive USD price returned by the attributed public ticker.
+      type: number
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: price_usd
+  reason_field: summary
+supported_intents:
+- CRYPTO_PRICE_USD
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

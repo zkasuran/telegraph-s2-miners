@@ -1,20 +1,20 @@
 # Demo walkthrough
 
-Captured live on 2026-12-02 19:18 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
+Captured live on 2026-12-02 22:27 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
 
 This page is the written equivalent of a screen recording: the real input, the real result and how the Telegraph node sees the same miner.
 
 ## How the miners fit together
 
-- 413 miners are registered on the Telegraph devnode (Ethereum Sepolia testnet) from one wallet, `0x8b22...5287`. 400 are listed in `miners/` and submitted one by one. The others are tie-break aliases and single-source miners, documented in `aliases/` and `mix/`.
-- 396 of the listed miners run as Cloudflare Workers (89 Workers). The Worker bundles are in `workers/`. The other 4 use public beacon APIs or a Vercel app.
+- 413 miners are registered on the Telegraph devnode (Ethereum Sepolia testnet) from one wallet, `0x8b22...5287`. All of them are listed in `miners/` and submitted. 13 of them are tie-break aliases and single-source miners, described in `aliases/` and `mix/`.
+- 403 of the listed miners run as Cloudflare Workers (89 Workers). The Worker bundles are in `workers/`. The other 10 use public beacon APIs or a Vercel app.
 - The node routes a question to the best-ranked miner for the intent and records its score. Each miner folder in `miners/` carries the descriptor and a short README.
 
 ## Calls
 
 ### GasWire EVM Fee Oracle (`gaswire-evm-fees`)
 
-Intent: GAS_PRICE: rank 10, score 0.0876, epoch 103.
+Intent: GAS_PRICE: rank 10, score 0.0117, epoch 104.
 
 Request:
 
@@ -22,34 +22,34 @@ Request:
 curl "https://telegraph-gas.margyn.workers.dev/gas?network=ethereum"
 ```
 
-Result: HTTP 200 in 0.9 s.
+Result: HTTP 200 in 1.6 s.
 
 <!-- voice-gate:off -->
 ```json
 {
- "answer": "Current gas price on Ethereum: 0.373192789 gwei (373192789 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-02T19:18:44.775Z.",
+ "answer": "Current gas price on Ethereum: 0.06069302 gwei (60693020 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-02T22:27:08.426Z.",
  "chain": "ethereum",
  "network": "ethereum",
  "chain_id": 1,
- "gas_price_gwei": 0.373192789,
- "gas_price_wei": "373192789",
- "as_of": "2026-12-02T19:18:44.775Z",
+ "gas_price_gwei": 0.06069302,
+ "gas_price_wei": "60693020",
+ "as_of": "2026-12-02T22:27:08.426Z",
  "source": "https://rpc.mevblocker.io",
- "head_block": 26544479,
- "head_hash": "0xcb70ef491c4f7933b1d1100de5e8ac51329f6efda1845900d4a4e9092d48629b",
- "head_as_of": "2026-12-02T19:18:35.000Z",
- "head_base_fee_gwei": 0.373185633,
- "base_fee_gwei": 0.373185633,
- "next_base_fee_gwei": 0.342543064,
- "priority_fee_gwei": 0.087309972,
- "priority_fee_method": "Median of per-block 50t
+ "head_block": 26545417,
+ "head_hash": "0x3b3e02537f065c91ccdeee12964083cab0c366496096580925347fdf16f7bf77",
+ "head_as_of": "2026-12-02T22:26:59.000Z",
+ "head_base_fee_gwei": 0.060687472,
+ "base_fee_gwei": 0.060687472,
+ "next_base_fee_gwei": null,
+ "priority_fee_gwei": null,
+ "priority_fee_method": "Median of per-block 50th-percentile rewar
  ... (shortened)
 ```
 <!-- voice-gate:on -->
 
 ### Sanctions Name Evidence (`zk-sanctions`)
 
-Intent: SANCTIONS_SCREENING_MATCH: rank 6, score 0.5658, epoch 103.
+Intent: SANCTIONS_SCREENING_MATCH: rank 8, score 0.6815, epoch 104.
 
 Request:
 
@@ -57,7 +57,7 @@ Request:
 curl "https://telegraph-s2-sanctions.margyn.workers.dev/screen?name=Rosneft"
 ```
 
-Result: HTTP 200 in 0.7 s.
+Result: HTTP 200 in 0.5 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -77,7 +77,7 @@ Result: HTTP 200 in 0.7 s.
 
 ### ChainWire Verified Transaction Read (`zk-txread`)
 
-Intent: ONCHAIN_TX_LOOKUP: rank 4, score 0.1266, epoch 103.
+Intent: ONCHAIN_TX_LOOKUP: rank 11, score 0.069, epoch 104.
 
 Request:
 
@@ -85,7 +85,7 @@ Request:
 curl "https://telegraph-chain.margyn.workers.dev/tx?tx_hash=0xb7e643e097101f2e7364c26f08dd8c5c642e2de47707596de348dd312cf0b1b6&chain=ethereum"
 ```
 
-Result: HTTP 200 in 4.8 s.
+Result: HTTP 200 in 1.3 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -104,7 +104,7 @@ Result: HTTP 200 in 4.8 s.
 
 ### NewsWire News Search (`newswire-search`)
 
-Intent: NEWS_SEARCH: rank 2, score 0.9464, epoch 103.
+Intent: NEWS_SEARCH: rank 4, score 0.5758, epoch 104.
 
 Request:
 
@@ -112,7 +112,7 @@ Request:
 curl "https://telegraph-news.margyn.workers.dev/news?query=climate+change"
 ```
 
-Result: HTTP 200 in 5.6 s.
+Result: HTTP 200 in 5.7 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -126,7 +126,7 @@ Result: HTTP 200 in 5.6 s.
 
 ### ZK Verbatim QA Proof Candidate (`zk-qa-proof`)
 
-Intent: QUESTION_ANSWERING: rank 14, score 0.0004, epoch 103.
+Intent: QUESTION_ANSWERING: rank 13, score 0.0006, epoch 104.
 
 Request:
 
@@ -134,7 +134,7 @@ Request:
 curl "https://telegraph-text.margyn.workers.dev/answer?question=What+is+the+capital+of+France%3F"
 ```
 
-Result: HTTP 200 in 0.6 s.
+Result: HTTP 200 in 0.5 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -157,7 +157,7 @@ Result: HTTP 200 in 0.6 s.
 
 ### GuardWire Source-Backed URL Safety (`zk-url-guard`)
 
-Intent: URL_SAFE: rank 4, score 0.257, epoch 103.
+Intent: URL_SAFE: rank 6, score 0.292, epoch 104.
 
 Request:
 
@@ -165,7 +165,7 @@ Request:
 curl "https://telegraph-guard.margyn.workers.dev/url-safe?url=https%3A%2F%2Fexample.com"
 ```
 
-Result: HTTP 200 in 6.6 s.
+Result: HTTP 200 in 2.3 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -181,7 +181,7 @@ Result: HTTP 200 in 6.6 s.
 
 ### ZK Public Document Provenance V4 (`zk-docref4`)
 
-Intent: DOCUMENT_AUTHENTICITY: rank 3, score 0, epoch 103.
+Intent: DOCUMENT_AUTHENTICITY: rank 4, score 0.9994, epoch 104.
 
 Request:
 
@@ -189,7 +189,7 @@ Request:
 curl "https://telegraph-fact.margyn.workers.dev/document-authenticity?document=Invoice+1001+from+Acme+Ltd+for+250+USD+dated+2026-01-05."
 ```
 
-Result: HTTP 200 in 0.3 s.
+Result: HTTP 200 in 0.2 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -206,7 +206,7 @@ Result: HTTP 200 in 0.3 s.
 
 ### Wikipedia and NASA Public Source Discovery (`zk-sourceatlas`)
 
-Intent: WEB_SEARCH: rank 11, score 0.0523, epoch 103.
+Intent: WEB_SEARCH: rank 4, score 0.8915, epoch 104.
 
 Request:
 
@@ -214,7 +214,7 @@ Request:
 curl "https://telegraph-s2-websources.margyn.workers.dev/web-search?query=climate+change"
 ```
 
-Result: HTTP 200 in 1.0 s.
+Result: HTTP 200 in 0.9 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -237,5 +237,5 @@ Result: HTTP 200 in 1.0 s.
 ## Limits
 
 - Everything is on a testnet. No production or paying-customer claim is made.
-- 11 miners have a known issue, stated in their own README and in the status block of the main README. A few miner-intent pairs are offline or disqualified on the node today: the status block names them.
+- 9 miners have a known issue, stated in their own README and in the status block of the main README. A few miner-intent pairs are offline or disqualified on the node today: the status block names them.
 - The mission each miner serves is matched from the official mission list when the intent is listed. It is marked as a closest fit when it is not.
