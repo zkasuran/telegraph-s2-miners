@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 5230 (zk-docgraph) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CONTENT_EXTRACTION: rank 14, score 0.0027, epoch 102. The node counts 2 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields as_of, as_of_basis, brief, brief_omitted_fields, cache_status, content. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-docgraph.
+Registration 5230 (zk-docgraph) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CONTENT_EXTRACTION: rank 3, score 0.9777, epoch 105. The node counts 2 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields as_of, as_of_basis, brief, brief_omitted_fields, cache_status, content. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-docgraph.
 
 ## Where the code is
 

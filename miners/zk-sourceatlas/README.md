@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 5161 (zk-sourceatlas) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: WEB_SEARCH: rank 4, score 0.8915, epoch 104. The node counts 29 requests served by this miner. In the 24 hours to 2026-11-30 the node routed 4 calls to it and 4 succeeded. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields answer, answer_evidence, as_of, attribution, brief, brief_evidence. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-sourceatlas.
+Registration 5161 (zk-sourceatlas) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: WEB_SEARCH: rank 10, score 0.05, epoch 105. The node counts 29 requests served by this miner. In the 24 hours to 2026-11-30 the node routed 4 calls to it and 4 succeeded. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields answer, answer_evidence, as_of, attribution, brief, brief_evidence. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-sourceatlas.
 
 ## Where the code is
 

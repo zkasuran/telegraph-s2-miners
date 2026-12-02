@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 6278 (0-netwire-ssl) is active on the Telegraph devnode since 2026-12-01, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: SSL_VERIFICATION_CERT: rank 1, score 1, epoch 104. The node counts 68 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields answer, as_of, attribution, certificate_valid, confidence, domain. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/0-netwire-ssl.
+Registration 6278 (0-netwire-ssl) is active on the Telegraph devnode since 2026-12-01, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: SSL_VERIFICATION_CERT: rank 1, score 1, epoch 105. The node counts 68 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields answer, as_of, attribution, certificate_valid, confidence, domain. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/0-netwire-ssl.
 
 ## Where the code is
 

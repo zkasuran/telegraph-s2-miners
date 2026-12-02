@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 5013 (zk-routeproof) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: OPTIMAL_EXECUTION_ROUTE: rank 12, score 0, epoch 81. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields amount_out, amount_out_usdc, as_of, attribution, best_route, confidence. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-routeproof.
+Registration 5013 (zk-routeproof) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: OPTIMAL_EXECUTION_ROUTE: rank 8, score 0.0674, epoch 105. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields amount_out, amount_out_usdc, as_of, attribution, best_route, confidence. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-routeproof.
 
 ## Where the code is
 
