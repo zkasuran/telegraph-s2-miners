@@ -1,6 +1,6 @@
 # Demo walkthrough
 
-Captured live on 2026-12-02 16:22 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
+Captured live on 2026-12-02 16:26 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
 
 This page is the written equivalent of a screen recording: the real input, the real result and how the Telegraph node sees the same miner.
 
@@ -22,25 +22,25 @@ Request:
 curl "https://telegraph-gas.margyn.workers.dev/gas?network=ethereum"
 ```
 
-Result: HTTP 200 in 1.0 s.
+Result: HTTP 200 in 0.9 s.
 
 <!-- voice-gate:off -->
 ```json
 {
- "answer": "Current gas price on Ethereum: 0.117778847 gwei (117778847 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-02T16:22:22.424Z.",
+ "answer": "Current gas price on Ethereum: 0.115328747 gwei (115328747 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-02T16:26:25.117Z.",
  "chain": "ethereum",
  "network": "ethereum",
  "chain_id": 1,
- "gas_price_gwei": 0.117778847,
- "gas_price_wei": "117778847",
- "as_of": "2026-12-02T16:22:22.424Z",
+ "gas_price_gwei": 0.115328747,
+ "gas_price_wei": "115328747",
+ "as_of": "2026-12-02T16:26:25.117Z",
  "source": "https://rpc.mevblocker.io",
- "head_block": 26543600,
- "head_hash": "0xd79134a9481e2fb1e7016ebf83124b751e2cc5d560b38cb484b7241369695ce5",
- "head_as_of": "2026-12-02T16:22:11.000Z",
- "head_base_fee_gwei": 0.117775249,
- "base_fee_gwei": 0.117775249,
- "next_base_fee_gwei": 0.127038912,
+ "head_block": 26543620,
+ "head_hash": "0x4ff49a65e5f7b750273268751a1db42b2f9aa426e729f9a9e8cf1990f195d2b2",
+ "head_as_of": "2026-12-02T16:26:11.000Z",
+ "head_base_fee_gwei": 0.115325149,
+ "base_fee_gwei": 0.115325149,
+ "next_base_fee_gwei": 0.112034215,
  "priority_fee_gwei": 0.05,
  "priority_fee_method": "Median of per-block 50th-perce
  ... (shortened)
@@ -85,7 +85,7 @@ Request:
 curl "https://telegraph-chain.margyn.workers.dev/tx?tx_hash=0xb7e643e097101f2e7364c26f08dd8c5c642e2de47707596de348dd312cf0b1b6&chain=ethereum"
 ```
 
-Result: HTTP 200 in 1.1 s.
+Result: HTTP 200 in 3.9 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -112,7 +112,7 @@ Request:
 curl "https://telegraph-news.margyn.workers.dev/news?query=climate+change"
 ```
 
-Result: HTTP 200 in 2.9 s.
+Result: HTTP 200 in 5.6 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -165,7 +165,7 @@ Request:
 curl "https://telegraph-guard.margyn.workers.dev/url-safe?url=https%3A%2F%2Fexample.com"
 ```
 
-Result: HTTP 200 in 0.7 s.
+Result: HTTP 200 in 2.3 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -214,7 +214,7 @@ Request:
 curl "https://telegraph-s2-websources.margyn.workers.dev/web-search?query=climate+change"
 ```
 
-Result: HTTP 200 in 0.8 s.
+Result: HTTP 200 in 0.7 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -223,7 +223,7 @@ Result: HTTP 200 in 0.8 s.
  "status": "ok",
  "query": "climate change",
  "search_query": "climate change",
- "answer": "[1] Climate change\nPresent-day climate change includes both global warming—the ongoing increase in global average temperature—and its wider effects on Earth's climate system. In a broader sense, climate change also includes previous long-term changes to Earth's climate.\nSource: https://en.wikipedia.org/wiki/Climate_change\nRevision: https://en.wikipedia.org/w/index.php?title=Climate%20change&oldid=1387329611\n\n[2] Climate change denial\nClimate change denial (also global warming denial) is a form of science denial characterized by rejecting, refusing to acknowledg
+ "answer": "[1] Climate change\nPresent-day climate change includes both global warming—the ongoing increase in global average temperature—and its wider effects on Earth's climate system. In a broader sense, climate change also includes previous long-term changes to Earth's climate.\nSource: https://en.wikipedia.org/wiki/Climate_change\nRevision: https://en.wikipedia.org/w/index.php?title=Climate%20change&oldid=1387329611\n\n[2] United Nations Climate Change Conference\nThe United Nations Climate Change Conferences are yearly conferences held as part of the United Nations Framew
  ... (shortened)
 ```
 <!-- voice-gate:on -->
