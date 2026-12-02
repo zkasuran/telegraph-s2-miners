@@ -1,6 +1,6 @@
 # Demo walkthrough
 
-Captured live on 2026-12-02 15:52 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
+Captured live on 2026-12-02 16:03 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
 
 This page is the written equivalent of a screen recording: the real input, the real result and how the Telegraph node sees the same miner.
 
@@ -27,22 +27,22 @@ Result: HTTP 200 in 1.0 s.
 <!-- voice-gate:off -->
 ```json
 {
- "answer": "Current gas price on Ethereum: 0.17438087 gwei (174380870 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-02T15:52:24.443Z.",
+ "answer": "Current gas price on Ethereum: 0.147267991 gwei (147267991 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-02T16:03:44.716Z.",
  "chain": "ethereum",
  "network": "ethereum",
  "chain_id": 1,
- "gas_price_gwei": 0.17438087,
- "gas_price_wei": "174380870",
- "as_of": "2026-12-02T15:52:24.443Z",
+ "gas_price_gwei": 0.147267991,
+ "gas_price_wei": "147267991",
+ "as_of": "2026-12-02T16:03:44.716Z",
  "source": "https://rpc.mevblocker.io",
- "head_block": 26543451,
- "head_hash": "0xa4be31248540017db52c32518b7e5951b8a2006f9639dde8b6308c4743ea6f4d",
- "head_as_of": "2026-12-02T15:52:11.000Z",
- "head_base_fee_gwei": 0.174377272,
- "base_fee_gwei": 0.174377272,
- "next_base_fee_gwei": 0.181183804,
- "priority_fee_gwei": 0.052303818,
- "priority_fee_method": "Median of per-block 50th-
+ "head_block": 26543507,
+ "head_hash": "0xa317588d842eb21cede34e4312b17e7bac8bc16eaedf715baeb75a4d840afb82",
+ "head_as_of": "2026-12-02T16:03:35.000Z",
+ "head_base_fee_gwei": 0.147264393,
+ "base_fee_gwei": 0.147264393,
+ "next_base_fee_gwei": 0.14452815,
+ "priority_fee_gwei": 0.052735607,
+ "priority_fee_method": "Median of per-block 50th
  ... (shortened)
 ```
 <!-- voice-gate:on -->
@@ -57,7 +57,7 @@ Request:
 curl "https://telegraph-s2-sanctions.margyn.workers.dev/screen?name=Rosneft"
 ```
 
-Result: HTTP 200 in 0.6 s.
+Result: HTTP 200 in 0.7 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -85,7 +85,7 @@ Request:
 curl "https://telegraph-chain.margyn.workers.dev/tx?tx_hash=0xb7e643e097101f2e7364c26f08dd8c5c642e2de47707596de348dd312cf0b1b6&chain=ethereum"
 ```
 
-Result: HTTP 200 in 6.9 s.
+Result: HTTP 200 in 5.9 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -112,7 +112,7 @@ Request:
 curl "https://telegraph-news.margyn.workers.dev/news?query=climate+change"
 ```
 
-Result: HTTP 200 in 2.7 s.
+Result: HTTP 200 in 6.2 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -134,7 +134,7 @@ Request:
 curl "https://telegraph-text.margyn.workers.dev/answer?question=What+is+the+capital+of+France%3F"
 ```
 
-Result: HTTP 200 in 0.3 s.
+Result: HTTP 200 in 0.5 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -165,7 +165,7 @@ Request:
 curl "https://telegraph-guard.margyn.workers.dev/url-safe?url=https%3A%2F%2Fexample.com"
 ```
 
-Result: HTTP 200 in 1.0 s.
+Result: HTTP 200 in 3.9 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -214,7 +214,7 @@ Request:
 curl "https://telegraph-s2-websources.margyn.workers.dev/web-search?query=climate+change"
 ```
 
-Result: HTTP 200 in 0.9 s.
+Result: HTTP 200 in 0.7 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -237,5 +237,5 @@ Result: HTTP 200 in 0.9 s.
 ## Limits
 
 - Everything is on a testnet. No production or paying-customer claim is made.
-- 11 miners have a known issue, stated in their own README and in the status block of the main README. A few miner-intent pairs are offline or disqualified on the node today: the status block names them.
+- 12 miners have a known issue, stated in their own README and in the status block of the main README. A few miner-intent pairs are offline or disqualified on the node today: the status block names them.
 - The mission each miner serves is matched from the official mission list when the intent is listed. It is marked as a closest fit when it is not.
