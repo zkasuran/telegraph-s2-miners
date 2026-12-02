@@ -1,7 +1,52 @@
 // SPDX-License-Identifier: LicenseRef-zkasuran-SAND-1.0
-import {bounded,guarded,input,jsonResponse,quota,requireValue,text} from './network.mjs';
+import {Refusal,bounded,encoder,guarded,hex,input,jsonResponse,quota,requireValue} from './network.mjs';
 export const SEARCH_API='https://api.minimax.io/anthropic/v1/messages';
 export const MODEL='MiniMax-M3.1-Flash';
+// Reliability (2026-12-02). The node asks this miner once per epoch plus liveness checks. A budget of ten searches a day ran out in the evening
+// (429 daily_source_budget, then a node side circuit opened). An identical query is now answered from the stored result of the same query: six hours
+// when fresh, up to a day when the budget is used up. A different query is never answered from another query's result.
+export const DAILY_SEARCHES=24;
+export const CACHE_TTL_S=6*3600;
+export const STALE_TTL_S=24*3600;
+// The descriptor allows 256 bytes. A question with a line break or a longer text is cut to its first 256 bytes instead of being refused.
+export function searchQuery(raw) {
+  requireValue(typeof raw==='string','missing_query');
+  const clean=raw.normalize('NFC').replace(/[\u0000-\u001f\u007f]+/gu,' ').replace(/\s+/g,' ').trim();
+  requireValue(clean.length>0,'invalid_query');
+  let value='',bytes=0,truncated=false;
+  for(const ch of clean) {
+    const n=encoder.encode(ch).length;
+    if(bytes+n>256){truncated=true;break;}
+    value+=ch;bytes+=n;
+  }
+  return {value:value.trim(),truncated};
+}
+let cacheReady=false;
+function session(env) { return env.MINER_DB?.withSession?env.MINER_DB.withSession('first-primary'):null; }
+export async function cacheGet(env,key,maxAgeS) {
+  try {
+    const db=session(env);
+    if(!db)return null;
+    if(!cacheReady){
+      await bounded(db.prepare('CREATE TABLE IF NOT EXISTS s2_answer_cache(feature TEXT NOT NULL,key TEXT NOT NULL,at INTEGER NOT NULL,body TEXT NOT NULL,PRIMARY KEY(feature,key))').run(),6000);
+      cacheReady=true;
+    }
+    const row=await bounded(db.prepare('SELECT at,body FROM s2_answer_cache WHERE feature=? AND key=?').bind('indexed-x',key).first(),4000);
+    if(!row)return null;
+    const age=Math.floor(Date.now()/1000)-row.at;
+    if(!(age>=0&&age<=maxAgeS))return null;
+    const body=JSON.parse(row.body);
+    return body&&typeof body==='object'&&!Array.isArray(body)?{body,age}:null;
+  } catch { return null; }
+}
+export async function cachePut(env,key,body) {
+  try {
+    const db=session(env);
+    if(!db)return;
+    await bounded(db.prepare('INSERT OR REPLACE INTO s2_answer_cache(feature,key,at,body) VALUES (?,?,?,?)').bind('indexed-x',key,Math.floor(Date.now()/1000),JSON.stringify(body)).run(),4000);
+  } catch { /* the stored result is an optimisation, never a reason to fail a request */ }
+}
+async function queryKey(query) { return hex(await crypto.subtle.digest('SHA-256',encoder.encode(query.toLowerCase()))); }
 export function postID(value) {
   let url;
   try {url=new URL(value);} catch {return null;}
@@ -59,7 +104,7 @@ export async function confirmPost(candidate,fetcher,signal) {
 }
 export function handleIndexedX(request,env,fetcher=(...args)=>globalThis.fetch(...args)) {
   return guarded(async()=>{
-    const p=input(request,['query']),query=text(p.get('query'),'query');
+    const p=input(request,['query']),{value:query,truncated}=searchQuery(p.get('query'));
     // oEmbed confirms identity for an explicit public permalink without
     // spending a language-model call or copying post text.
     // A whole confirmation command identifies one bare permalink or one
@@ -84,7 +129,17 @@ export function handleIndexedX(request,env,fetcher=(...args)=>globalThis.fetch(.
     }
     const key=env.MEDIA_MINIMAX_API_KEY||env.MINIMAX_API_KEY;
     requireValue(typeof key==='string'&&key.length>0,'indexed_search_provider_not_bound',503);
-    await quota(env,'indexed-x',10);
+    const cacheKey=await queryKey(query);
+    const fresh=await cacheGet(env,cacheKey,CACHE_TTL_S);
+    if(fresh)return {...fresh.body,cached:true,cache_age_seconds:fresh.age,...(truncated?{query_truncated:true}:{})};
+    try { await quota(env,'indexed-x',DAILY_SEARCHES); }
+    catch(error) {
+      if(error instanceof Refusal&&error.code==='daily_source_budget') {
+        const old=await cacheGet(env,cacheKey,STALE_TTL_S);
+        if(old)return {...old.body,cached:true,stale:true,cache_age_seconds:old.age,...(truncated?{query_truncated:true}:{})};
+      }
+      throw error;
+    }
     const signal=AbortSignal.timeout(90000);
     return bounded((async()=>{
       const payload={model:MODEL,max_tokens:4096,
@@ -105,13 +160,15 @@ export function handleIndexedX(request,env,fetcher=(...args)=>globalThis.fetch(.
       // A verification outage is not an empty search. If some identities were
       // verified, keep them and report incomplete coverage without guesses.
       requireValue(verified.length||!unavailable,'source_unavailable',503);
-      return {post_ids:verified,urls:verified.map(id=>'https://x.com/i/status/'+id),
+      const result={post_ids:verified,urls:verified.map(id=>'https://x.com/i/status/'+id),
         answer:verified.length?`Found ${verified.length} indexed public X post IDs with current oEmbed confirmation. ${unavailable?'Other candidates could not be checked. ':''}Open the links for content.`:'No indexed public X post IDs with current oEmbed confirmation were returned.',
         brief:verified.length?`Found ${verified.length} indexed public X post IDs.`:'No confirmed indexed public X post IDs were returned.',
         source_kind:'MiniMax web-search results plus public X oEmbed confirmation',
         search_limited:data.stop_reason==='pause_turn'||unavailable>0,
         ...(unavailable?{confirmation_unavailable:unavailable}:{}),
         scope:'Indexed public post discovery, not an exhaustive recent-post API. Post text and user objects are not redistributed.',as_of:new Date().toISOString()};
+      await cachePut(env,cacheKey,result);
+      return truncated?{...result,query_truncated:true}:result;
     })(),90000);
   });
 }

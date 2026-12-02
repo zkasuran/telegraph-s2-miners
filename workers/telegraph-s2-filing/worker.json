@@ -26,8 +26,8 @@
   },
   {
    "name": "deployed/deployed/worker.mjs",
-   "bytes": 60816,
-   "sha256": "947aae6912dd403b3bcd6cb17536a6beb1340e84f29c35fab20b4da4850ce8ce"
+   "bytes": 63147,
+   "sha256": "b2a4f43480e2bad851d01afbfb0d7bc3de23522c9406bd53661f9ed0ba6deda1"
   },
   {
    "name": "deployed/out/sec-search.mjs",
@@ -86,8 +86,8 @@
   },
   {
    "name": "repair/__align_main.mjs",
-   "bytes": 3848,
-   "sha256": "cc7c68ce01d79c02dc8f6e9b7a347456af310b9768b2e2add522fd79c4613651"
+   "bytes": 10247,
+   "sha256": "9295743f66233b70457e1942a2f7236000b2f6f2718f6b296f160fa42928423f"
   }
  ]
 }

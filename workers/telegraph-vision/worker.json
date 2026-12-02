@@ -109,8 +109,8 @@
   },
   {
    "name": "indexed-x.mjs",
-   "bytes": 7694,
-   "sha256": "276e80f69f8fd6d2bb4377c86d1a0b183081dea9bb4efcee0cf0f11bc81efccf"
+   "bytes": 10899,
+   "sha256": "ae4c8d234dc0f4f59ea440ea8cd472692eb9529775a8b0b20c47d7d67314ec62"
   },
   {
    "name": "media.mjs",
@@ -174,8 +174,8 @@
   },
   {
    "name": "__align_main.mjs",
-   "bytes": 4058,
-   "sha256": "a88d0a17dad70fe1619b1fad52e4fb888e956cce26a342ab5eac48da7bbe969d"
+   "bytes": 10812,
+   "sha256": "92be5055dfc09eca9884dc581345cc12307f7b44e65d93fce83bb76f955ed6cd"
   }
  ]
 }

@@ -66,3 +66,7 @@ Not done on purpose: a global route ETA. The public geocoder returns a different
 so an answer would be a guess. The France miners decline places outside their network.
 
 Tests: `node wrapper-v2/test_wrapper2.mjs` (about 20 cases, no network).
+
+## Later change: reliable-2026-12-02
+
+Two Workers were made more reliable on 2 December (the X search miner and the chat miner). What changed, the exact deployed modules, the tests and the numbers are in [reliable-2026-12-02/](reliable-2026-12-02/README.md).
