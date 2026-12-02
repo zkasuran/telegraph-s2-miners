@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://gateway.pinata.cloud/ipfs/Qmc8Bx5cVDKBvDfr4KXpBsMstKsstRDYUSSCFx31d57EEh
 version: '1'
 kind: miner
-id: 7331
+id: 5392
 slug: sportwire-game-result
 protocol: generic
 name: SportWire Game Result

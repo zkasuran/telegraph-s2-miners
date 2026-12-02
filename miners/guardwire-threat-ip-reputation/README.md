@@ -1,6 +1,6 @@
 # GuardWire Threat IP Reputation
 
-Registration `7355`, slug `guardwire-threat-ip-reputation`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `4449`, slug `guardwire-threat-ip-reputation`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Whether an IP address has an adverse reputation, read live at request time. It c
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-guard.margyn.workers.dev/ip-reputation?ip=8.8.8.8" 2. Expect HTTP 200 and JSON with fields activity_listed, activity_reported, activity_sources, as_name, as_of, asn. 3. Through Telegraph the node routes THREAT_IP_REPUTATION questions to this miner (registration 7355, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: ip is an IPv4 or IPv6 address such as 8.8.8.8. A whole question is accepted too, the address is read from it.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-guard.margyn.workers.dev/ip-reputation?ip=8.8.8.8" 2. Expect HTTP 200 and JSON with fields activity_listed, activity_reported, activity_sources, as_name, as_of, asn. 3. Through Telegraph the node routes THREAT_IP_REPUTATION questions to this miner (registration 4449, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: ip is an IPv4 or IPv6 address such as 8.8.8.8. A whole question is accepted too, the address is read from it.
 
 ## Evidence
 
-Registration 7355 (guardwire-threat-ip-reputation) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: THREAT_IP_REPUTATION: rank 4, score 0.1344, epoch 87. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields activity_listed, activity_reported, activity_sources, as_name, as_of, asn. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/guardwire-threat-ip-reputation.
+Registration 4449 (guardwire-threat-ip-reputation) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: THREAT_IP_REPUTATION: rank 9, score 0.0594, epoch 102. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields activity_listed, activity_reported, activity_sources, as_name, as_of, asn. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/guardwire-threat-ip-reputation.
 
 ## Where the code is
 

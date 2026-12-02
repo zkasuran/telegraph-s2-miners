@@ -1,6 +1,6 @@
 # TextProof Published-Text Provenance
 
-Registration `731285`, slug `zk-textproof`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `5156`, slug `zk-textproof`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Keyless Wikisource quotation verification with independently checked Standard Eb
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-s2-textproof.margyn.workers.dev/authenticity?text=The+quick+brown+fox+jumps+over+the+lazy+dog.+It+then+ran+across+the+field+and+rested+under+a+tree." 2. Expect HTTP 200 and JSON with fields additional_checks, additional_source_status, as_of, authorship, checked_at, checked_candidates. 3. Through Telegraph the node routes TEXT_AUTHENTICITY_CHECK questions to this miner (registration 731285, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: One passage or authenticity question per call, at most 8000 Unicode characters.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-s2-textproof.margyn.workers.dev/authenticity?text=The+quick+brown+fox+jumps+over+the+lazy+dog.+It+then+ran+across+the+field+and+rested+under+a+tree." 2. Expect HTTP 200 and JSON with fields additional_checks, additional_source_status, as_of, authorship, checked_at, checked_candidates. 3. Through Telegraph the node routes TEXT_AUTHENTICITY_CHECK questions to this miner (registration 5156, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: One passage or authenticity question per call, at most 8000 Unicode characters.
 
 ## Evidence
 
-Registration 731285 (zk-textproof) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: TEXT_AUTHENTICITY_CHECK: rank 10, score 0.1569, epoch 87. The node counts 1 requests served by this miner. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields additional_checks, additional_source_status, as_of, authorship, checked_at, checked_candidates. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-textproof.
+Registration 5156 (zk-textproof) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: TEXT_AUTHENTICITY_CHECK: rank 6, score 0.0958, epoch 102. The node counts 1 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields additional_checks, additional_source_status, as_of, authorship, checked_at, checked_candidates. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-textproof.
 
 ## Where the code is
 

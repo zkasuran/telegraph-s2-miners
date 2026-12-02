@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/f4a671fa035354ef4920799282a451b0ce770dee/s2/zk-filing.yaml
 version: '1'
 kind: miner
-id: 77131
+id: 4867
 slug: zk-filing
 protocol: generic
 name: Filing Window

@@ -1,6 +1,6 @@
 # ZK Source-Excerpt QA Candidate
 
-Registration `780019`, slug `zk-qa-source`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `5028`, slug `zk-qa-source`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Candidate source-excerpt retrieval for QUESTION_ANSWERING_GENERAL. Quotes comple
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-text.margyn.workers.dev/answer?question=What+is+the+capital+of+France%3F" 2. Expect HTTP 200 and JSON with fields answer, as_of, attribution, country, country_id, evidence. 3. Through Telegraph the node routes QUESTION_ANSWERING questions to this miner (registration 780019, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-text.margyn.workers.dev/answer?question=What+is+the+capital+of+France%3F" 2. Expect HTTP 200 and JSON with fields answer, as_of, attribution, country, country_id, evidence. 3. Through Telegraph the node routes QUESTION_ANSWERING questions to this miner (registration 5028, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
 
 ## Evidence
 
-Registration 780019 (zk-qa-source) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: QUESTION_ANSWERING: rank 13, score 0, epoch 88. The node counts 14 requests served by this miner. In the 24 hours to 2026-11-30 the node routed 10 calls to it and 10 succeeded. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields answer, as_of, attribution, country, country_id, evidence. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-qa-source.
+Registration 5028 (zk-qa-source) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: QUESTION_ANSWERING: rank 1, score 0.9142, epoch 102. The node counts 21 requests served by this miner. In the 24 hours to 2026-11-30 the node routed 10 calls to it and 10 succeeded. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields answer, as_of, attribution, country, country_id, evidence. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-qa-source.
 
 ## Where the code is
 

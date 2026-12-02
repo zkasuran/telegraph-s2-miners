@@ -1,6 +1,6 @@
 # AssistWire Chatbot Conversation
 
-Registration `7440`, slug `assistwire-chatbot-conversation`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `4422`, slug `assistwire-chatbot-conversation`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ CHATBOT_CONVERSATION answers for conversational queries, produced by a language 
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-assist.margyn.workers.dev/" 2. Expect a JSON answer; the endpoint and parameters are in the descriptor. 3. Through Telegraph the node routes CHATBOT_CONVERSATION questions to this miner (registration 7440, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: message is the user message or the whole question. A single turn, not a batch.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-assist.margyn.workers.dev/" 2. Expect a JSON answer; the endpoint and parameters are in the descriptor. 3. Through Telegraph the node routes CHATBOT_CONVERSATION questions to this miner (registration 4422, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: message is the user message or the whole question. A single turn, not a batch.
 
 ## Evidence
 
-Registration 7440 (assistwire-chatbot-conversation) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CHATBOT_CONVERSATION: rank 4, score 0.167, epoch 87. Checked on 2026-11-30: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/assistwire-chatbot-conversation.
+Registration 4422 (assistwire-chatbot-conversation) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CHATBOT_CONVERSATION: rank 1, score 0.1418, epoch 102. Checked on 2026-12-02: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/assistwire-chatbot-conversation.
 
 ## Where the code is
 

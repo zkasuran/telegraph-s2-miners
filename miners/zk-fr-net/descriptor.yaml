@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/be1aa5cfae8c57dea6e0beb9a2a64a63e89946b1/s2/zk-fr-net.yaml
 version: '1'
 kind: miner
-id: 73013
+id: 6066
 slug: zk-fr-net
 protocol: generic
 name: IGN France Network Driving ETA

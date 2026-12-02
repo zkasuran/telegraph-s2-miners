@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/18473112df04eaa1589f50cec0d725989a646551/s2/textwire-embedding-generation.yaml
 version: '1'
 kind: miner
-id: 1900999014
+id: 4993
 slug: textwire-embedding-generation
 protocol: generic
 name: TextWire Embedding Generation

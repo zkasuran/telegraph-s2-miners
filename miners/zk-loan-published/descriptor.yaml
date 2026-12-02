@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/a88ed8e8ae79c5800e4965eaef1167a835c9b8c5/s2/zk-loan-published.yaml
 version: '1'
 kind: miner
-id: 720041
+id: 5041
 slug: zk-loan-published
 protocol: generic
 name: ZK Published Loan Reference Rates

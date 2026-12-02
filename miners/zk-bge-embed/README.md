@@ -1,6 +1,6 @@
 # ZK BGE Short-Passage Embeddings
 
-Registration `702861`, slug `zk-bge-embed`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `5036`, slug `zk-bge-embed`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Generates a real 768-dimensional vector for supplied short text using BAAI bge-b
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-text.margyn.workers.dev/" 2. Expect a JSON answer; the endpoint and parameters are in the descriptor. 3. Through Telegraph the node routes EMBEDDING_GENERATION questions to this miner (registration 702861, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: The extracted source passage must be at most 500 UTF-8 bytes. Longer inputs fail without truncation.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-text.margyn.workers.dev/" 2. Expect a JSON answer; the endpoint and parameters are in the descriptor. 3. Through Telegraph the node routes EMBEDDING_GENERATION questions to this miner (registration 5036, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: The extracted source passage must be at most 500 UTF-8 bytes. Longer inputs fail without truncation.
 
 ## Evidence
 
-Registration 702861 (zk-bge-embed) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: EMBEDDING_GENERATION: rank 2, score 0.1926, epoch 87. Checked on 2026-11-30: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-bge-embed.
+Registration 5036 (zk-bge-embed) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: EMBEDDING_GENERATION: rank 6, score 0.1286, epoch 102. Checked on 2026-12-02: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-bge-embed.
 
 ## Where the code is
 

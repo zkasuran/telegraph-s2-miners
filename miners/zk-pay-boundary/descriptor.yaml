@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/905abdef0dd9fdeaecde799376fc7cf26a3b80ed/s2/zk-pay-boundary.yaml
 version: '1'
 kind: miner
-id: 730403
+id: 5053
 slug: zk-pay-boundary
 protocol: generic
 name: ZK Payment Method Boundaries

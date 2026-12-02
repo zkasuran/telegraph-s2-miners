@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/a1e3938b10894e84af365d16b9374757c4ed94be/s2/zk-scholar.yaml
 version: '1'
 kind: miner
-id: 78251
+id: 4922
 slug: zk-scholar
 protocol: generic
 name: ScholarWire Verified Academic Search

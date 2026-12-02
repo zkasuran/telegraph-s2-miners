@@ -1,6 +1,6 @@
 # VisionWire Image Captioning
 
-Registration `7446`, slug `visionwire-image-captioning`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `4439`, slug `visionwire-image-captioning`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Generate a concise descriptive alt-text caption of the primary subjects and the 
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-vision.margyn.workers.dev/caption?image_url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F47%2FPNG_transparency_demonstration_1.png%2F280px-PNG_transparency_demonstration_1.png" 2. Expect HTTP 200 and JSON with fields analysis_method, as_of, attribution, caption, image_license, image_license_url. 3. Through Telegraph the node routes IMAGE_CAPTIONING questions to this miner (registration 7446, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: image_url is a public URL to the image. A whole question carrying the URL is accepted too.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-vision.margyn.workers.dev/caption?image_url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F47%2FPNG_transparency_demonstration_1.png%2F280px-PNG_transparency_demonstration_1.png" 2. Expect HTTP 200 and JSON with fields analysis_method, as_of, attribution, caption, image_license, image_license_url. 3. Through Telegraph the node routes IMAGE_CAPTIONING questions to this miner (registration 4439, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: image_url is a public URL to the image. A whole question carrying the URL is accepted too.
 
 ## Evidence
 
-Registration 7446 (visionwire-image-captioning) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: IMAGE_CAPTIONING: rank 5, score 0.1464, epoch 87. The node counts 3 requests served by this miner. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields analysis_method, as_of, attribution, caption, image_license, image_license_url. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/visionwire-image-captioning.
+Registration 4439 (visionwire-image-captioning) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: IMAGE_CAPTIONING: rank 3, score 0.8663, epoch 102. The node counts 3 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields analysis_method, as_of, attribution, caption, image_license, image_license_url. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/visionwire-image-captioning.
 
 ## Where the code is
 

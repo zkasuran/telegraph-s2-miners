@@ -1,6 +1,6 @@
 # VerifyWire Verified SEK Reference
 
-Registration `794005`, slug `zk-sek-verified`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `6060`, slug `zk-sek-verified`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Latest published USD/SEK ECB daily reference fixing via Frankfurter, with equiva
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-verify.margyn.workers.dev/fxnow?currency=EUR" 2. Expect HTTP 200 and JSON with fields as_of, ask, attribution, base, bid, cache_age_seconds. 3. Through Telegraph the node routes FX_NOW_SEK questions to this miner (registration 794005, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-verify.margyn.workers.dev/fxnow?currency=EUR" 2. Expect HTTP 200 and JSON with fields as_of, ask, attribution, base, bid, cache_age_seconds. 3. Through Telegraph the node routes FX_NOW_SEK questions to this miner (registration 6060, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
 
 ## Evidence
 
-Registration 794005 (zk-sek-verified) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields as_of, ask, attribution, base, bid, cache_age_seconds. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-sek-verified.
+Registration 6060 (zk-sek-verified) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. The node counts 2 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields as_of, ask, attribution, base, bid, cache_age_seconds. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-sek-verified.
 
 ## Where the code is
 

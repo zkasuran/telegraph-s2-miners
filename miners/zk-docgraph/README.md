@@ -1,6 +1,6 @@
 # ZK DocGraph PDF and Structured Document Extraction
 
-Registration `731419`, slug `zk-docgraph`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `5230`, slug `zk-docgraph`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Extract requested source values using Mozilla PDF.js text-layer decoding, a pars
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-s2-docgraph.margyn.workers.dev/extract" 2. Expect HTTP 200 and JSON with fields as_of, as_of_basis, brief, brief_omitted_fields, cache_status, content. 3. Through Telegraph the node routes CONTENT_EXTRACTION questions to this miner (registration 731419, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-s2-docgraph.margyn.workers.dev/extract" 2. Expect HTTP 200 and JSON with fields as_of, as_of_basis, brief, brief_omitted_fields, cache_status, content. 3. Through Telegraph the node routes CONTENT_EXTRACTION questions to this miner (registration 5230, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
 
 ## Evidence
 
-Registration 731419 (zk-docgraph) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CONTENT_EXTRACTION: rank 12, score 0.1208, epoch 86. The node counts 2 requests served by this miner. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields as_of, as_of_basis, brief, brief_omitted_fields, cache_status, content. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-docgraph.
+Registration 5230 (zk-docgraph) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CONTENT_EXTRACTION: rank 14, score 0.0027, epoch 102. The node counts 2 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields as_of, as_of_basis, brief, brief_omitted_fields, cache_status, content. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-docgraph.
 
 ## Where the code is
 

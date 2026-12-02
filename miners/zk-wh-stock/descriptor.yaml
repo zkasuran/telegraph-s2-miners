@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/e0f00d327c5ad56237a492d122044a719f2281f9/s2/zk-wh-stock.yaml
 version: '1'
 kind: miner
-id: 731091
+id: 6041
 slug: zk-wh-stock
 protocol: generic
 name: ZK Mesa Warehouse Stock

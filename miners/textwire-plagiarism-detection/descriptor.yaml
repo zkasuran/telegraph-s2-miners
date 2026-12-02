@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/5b621812cd6c8595c7cd5216906a9886949dea48/s2/textwire-plagiarism-detection.yaml
 version: '1'
 kind: miner
-id: 1900999018
+id: 4997
 slug: textwire-plagiarism-detection
 protocol: generic
 name: TextWire Plagiarism Detection

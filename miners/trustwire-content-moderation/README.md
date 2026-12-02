@@ -1,6 +1,6 @@
 # TrustWire Content Moderation
 
-Registration `7423`, slug `trustwire-content-moderation`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `4414`, slug `trustwire-content-moderation`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Content moderation for a user message, answered by a language model at request t
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-trust.margyn.workers.dev/" 2. Expect a JSON answer; the endpoint and parameters are in the descriptor. 3. Through Telegraph the node routes CONTENT_MODERATION questions to this miner (registration 7423, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: text is the message to moderate or the whole question. A single passage, not a batch.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-trust.margyn.workers.dev/" 2. Expect a JSON answer; the endpoint and parameters are in the descriptor. 3. Through Telegraph the node routes CONTENT_MODERATION questions to this miner (registration 4414, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: text is the message to moderate or the whole question. A single passage, not a batch.
 
 ## Evidence
 
-Registration 7423 (trustwire-content-moderation) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CONTENT_MODERATION: rank 5, score 0.1348, epoch 87. The node counts 32 requests served by this miner. Checked on 2026-11-30: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/trustwire-content-moderation.
+Registration 4414 (trustwire-content-moderation) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CONTENT_MODERATION: rank 3, score 0.9951, epoch 102. The node counts 50 requests served by this miner. Checked on 2026-12-02: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/trustwire-content-moderation.
 
 ## Where the code is
 

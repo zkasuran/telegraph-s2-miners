@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/master/datawire-threat-intelligence.yaml
 version: '1'
 kind: miner
-id: 7394
+id: 4473
 slug: datawire-threat-intelligence
 protocol: generic
 name: DataWire Threat Intelligence

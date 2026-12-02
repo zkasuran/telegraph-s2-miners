@@ -1,6 +1,6 @@
 # ShipWire Delivery Window Verify
 
-Registration `7605`, slug `shipwire-delivery-window-verify`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `4452`, slug `shipwire-delivery-window-verify`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Delivery-window check for a described order, answered by a language model at req
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-ship.margyn.workers.dev/" 2. Expect a JSON answer; the endpoint and parameters are in the descriptor. 3. Through Telegraph the node routes DELIVERY_WINDOW_VERIFY questions to this miner (registration 7605, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: question is the promised window and the facts around it. Passing the whole question verbatim works too. A single passage, not a batch.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-ship.margyn.workers.dev/" 2. Expect a JSON answer; the endpoint and parameters are in the descriptor. 3. Through Telegraph the node routes DELIVERY_WINDOW_VERIFY questions to this miner (registration 4452, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: question is the promised window and the facts around it. Passing the whole question verbatim works too. A single passage, not a batch.
 
 ## Evidence
 
-Registration 7605 (shipwire-delivery-window-verify) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: DELIVERY_WINDOW_VERIFY: rank 3, score 0.1726, epoch 87. The node counts 2 requests served by this miner. Checked on 2026-11-30: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/shipwire-delivery-window-verify.
+Registration 4452 (shipwire-delivery-window-verify) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: DELIVERY_WINDOW_VERIFY: rank 1, score 0.2621, epoch 102. The node counts 2 requests served by this miner. Checked on 2026-12-02: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/shipwire-delivery-window-verify.
 
 ## Where the code is
 

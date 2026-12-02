@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/d62215813b57c49de23a2286e559b6623235e947/s2/zk-pysec.yaml
 version: '1'
 kind: miner
-id: 719190
+id: 5128
 slug: zk-pysec
 protocol: generic
 name: CodeWire Published Python API Warnings

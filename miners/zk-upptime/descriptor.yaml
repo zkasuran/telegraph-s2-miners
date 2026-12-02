@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/931945d3fe312f64b6e0f4a0e5ed3ef10d2259d5/s2/zk-upptime.yaml
 version: '1'
 kind: miner
-id: 781307
+id: 4951
 slug: zk-upptime
 protocol: generic
 name: Upptime Public HTTP Availability

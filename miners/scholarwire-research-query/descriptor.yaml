@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://gateway.pinata.cloud/ipfs/QmcjF8f85pE4RVyPJ711PszL9z3onRLNc8xd3iudpj1Kcq
 version: '1'
 kind: miner
-id: 7326
+id: 5389
 slug: scholarwire-research-query
 protocol: generic
 name: ScholarWire Research Query

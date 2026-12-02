@@ -1,6 +1,6 @@
 # VerifyWire Crypto Transfer Verify
 
-Registration `7374`, slug `verifywire-crypto-transfer`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `4431`, slug `verifywire-crypto-transfer`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Verifies an on-chain transaction from its hash and covers what the intent asks: 
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-verify.margyn.workers.dev/" 2. Expect a JSON answer; the endpoint and parameters are in the descriptor. 3. Through Telegraph the node routes CRYPTO_TRANSFER_VERIFY questions to this miner (registration 7374, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: hash is a 66 character transaction hash (0x and 64 hex). chain is optional, one of ethereum, base, arbitrum, optimism, polygon; omit it to auto-detect.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-verify.margyn.workers.dev/" 2. Expect a JSON answer; the endpoint and parameters are in the descriptor. 3. Through Telegraph the node routes CRYPTO_TRANSFER_VERIFY questions to this miner (registration 4431, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: hash is a 66 character transaction hash (0x and 64 hex). chain is optional, one of ethereum, base, arbitrum, optimism, polygon; omit it to auto-detect.
 
 ## Evidence
 
-Registration 7374 (verifywire-crypto-transfer) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CRYPTO_TRANSFER_VERIFY: rank 4, score 0.1651, epoch 87. Checked on 2026-11-30: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/verifywire-crypto-transfer.
+Registration 4431 (verifywire-crypto-transfer) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CRYPTO_TRANSFER_VERIFY: rank 6, score 0.1214, epoch 102. Checked on 2026-12-02: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/verifywire-crypto-transfer.
 
 ## Where the code is
 

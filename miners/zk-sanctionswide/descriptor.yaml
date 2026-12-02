@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/a308f85c35600d6b715a10edefb882487948e705/s2/zk-sanctionswide.yaml
 version: '1'
 kind: miner
-id: 731149
+id: 5256
 slug: zk-sanctionswide
 protocol: generic
 name: ZK Official Sanctions Match

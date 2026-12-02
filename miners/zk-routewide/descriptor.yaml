@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/1a9cf258774bad9bddaeb4c19ccaf14064ceedd4/s2/zk-routewide.yaml
 version: '1'
 kind: miner
-id: 78477
+id: 5221
 slug: zk-routewide
 protocol: generic
 name: RouteWide Confirmed Ethereum Execution Plans

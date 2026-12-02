@@ -1,6 +1,6 @@
 # GuardWire API Health Check
 
-Registration `7351`, slug `guardwire-api-health-check`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `4443`, slug `guardwire-api-health-check`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Health of an HTTP API endpoint, read live at request time. It makes one manual-r
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-guard.margyn.workers.dev/api-health?url=https%3A%2F%2Fexample.com" 2. Expect HTTP 200 and JSON with fields as_of, attribution, checked_at, confidence, detail, health_rule. 3. Through Telegraph the node routes API_HEALTH_CHECK questions to this miner (registration 7351, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: url is an absolute http or https URL such as https://api.example.com/health. A bare host works too and https is assumed. A whole question is accepted, the URL is read from it.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-guard.margyn.workers.dev/api-health?url=https%3A%2F%2Fexample.com" 2. Expect HTTP 200 and JSON with fields as_of, attribution, checked_at, confidence, detail, health_rule. 3. Through Telegraph the node routes API_HEALTH_CHECK questions to this miner (registration 4443, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: url is an absolute http or https URL such as https://api.example.com/health. A bare host works too and https is assumed. A whole question is accepted, the URL is read from it.
 
 ## Evidence
 
-Registration 7351 (guardwire-api-health-check) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: API_HEALTH_CHECK: rank 6, score 0.1401, epoch 87. The node counts 3 requests served by this miner. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields as_of, attribution, checked_at, confidence, detail, health_rule. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/guardwire-api-health-check.
+Registration 4443 (guardwire-api-health-check) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: API_HEALTH_CHECK: rank 9, score 0.0235, epoch 102. The node counts 3 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields as_of, attribution, checked_at, confidence, detail, health_rule. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/guardwire-api-health-check.
 
 ## Where the code is
 

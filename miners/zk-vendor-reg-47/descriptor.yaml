@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/33bda7d63fcf67cd35dde8c7aa35f0b102cab9ff/s2/zk-vendor-reg-47.yaml
 version: '1'
 kind: miner
-id: 73110747
+id: 6081
 slug: zk-vendor-reg-47
 protocol: generic
 name: ZK Public Vendor Registration

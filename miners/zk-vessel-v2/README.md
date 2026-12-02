@@ -1,6 +1,6 @@
 # VesselWire Source-Reported AIS v2
 
-Registration `70068`, slug `zk-vessel-v2`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `5047`, slug `zk-vessel-v2`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Source-reported ship AIS from Fintraffic Digitraffic. Reads one MMSI or a unique
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-vessel.margyn.workers.dev/vessel-telemetry-verify" 2. Expect HTTP 200 and JSON with fields as_of, candidates, confidence, intent, summary, verdict. 3. Through Telegraph the node routes VESSEL_TELEMETRY_VERIFY questions to this miner (registration 70068, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: One vessel per request; question maximum 400 characters.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-vessel.margyn.workers.dev/vessel-telemetry-verify" 2. Expect HTTP 200 and JSON with fields as_of, candidates, confidence, intent, summary, verdict. 3. Through Telegraph the node routes VESSEL_TELEMETRY_VERIFY questions to this miner (registration 5047, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: One vessel per request; question maximum 400 characters.
 
 ## Evidence
 
-Registration 70068 (zk-vessel-v2) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: VESSEL_TELEMETRY_VERIFY: rank 7, score 0.1055, epoch 85. The node counts 36 requests served by this miner. In the 24 hours to 2026-11-30 the node routed 2 calls to it and 2 succeeded. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields as_of, candidates, confidence, intent, summary, verdict. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-vessel-v2.
+Registration 5047 (zk-vessel-v2) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: VESSEL_TELEMETRY_VERIFY: rank 7, score 0.2135, epoch 100. The node counts 37 requests served by this miner. In the 24 hours to 2026-11-30 the node routed 2 calls to it and 2 succeeded. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields as_of, candidates, confidence, intent, summary, verdict. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-vessel-v2.
 
 ## Where the code is
 

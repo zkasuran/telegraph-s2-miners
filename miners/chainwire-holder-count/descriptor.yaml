@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://gateway.pinata.cloud/ipfs/QmSVAgbPQViu3cLA5rSS3iLM9za54xnpb2tAVmgUeGEPJr
 version: '1'
 kind: miner
-id: 7302
+id: 5375
 slug: chainwire-holder-count
 protocol: generic
 name: ChainWire Token Holder Count

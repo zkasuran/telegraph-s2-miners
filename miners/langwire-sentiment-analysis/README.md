@@ -1,6 +1,6 @@
 # LangWire Sentiment Analysis
 
-Registration `7338`, slug `langwire-sentiment-analysis`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `4410`, slug `langwire-sentiment-analysis`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Sentiment analysis for a piece of text, answered by a language model at request 
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-lang.margyn.workers.dev/sentiment?text=The+quick+brown+fox+jumps+over+the+lazy+dog.+It+then+ran+across+the+field+and+rested+under+a+tree." 2. Expect HTTP 200 and JSON with fields as_of, attribution, confidence, intent, model, reason. 3. Through Telegraph the node routes SENTIMENT_ANALYSIS questions to this miner (registration 7338, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: text is the text to analyse or the whole question. A single passage, not a batch.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-lang.margyn.workers.dev/sentiment?text=The+quick+brown+fox+jumps+over+the+lazy+dog.+It+then+ran+across+the+field+and+rested+under+a+tree." 2. Expect HTTP 200 and JSON with fields as_of, attribution, confidence, intent, model, reason. 3. Through Telegraph the node routes SENTIMENT_ANALYSIS questions to this miner (registration 4410, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: text is the text to analyse or the whole question. A single passage, not a batch.
 
 ## Evidence
 
-Registration 7338 (langwire-sentiment-analysis) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: SENTIMENT_ANALYSIS: rank 5, score 0.1646, epoch 87. The node counts 3 requests served by this miner. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields as_of, attribution, confidence, intent, model, reason. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/langwire-sentiment-analysis.
+Registration 4410 (langwire-sentiment-analysis) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: SENTIMENT_ANALYSIS: rank 1, score 0.9977, epoch 102. The node counts 3 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields as_of, attribution, confidence, intent, model, reason. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/langwire-sentiment-analysis.
 
 ## Where the code is
 

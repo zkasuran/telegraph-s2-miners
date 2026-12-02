@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/e35cb00bd554f29297dfd79fe0324a36c969dc73/s2/zk-sky-forecast2.yaml
 version: '1'
 kind: miner
-id: 73156
+id: 6046
 slug: zk-sky-forecast2
 protocol: generic
 name: SkyWire Source Window Forecast

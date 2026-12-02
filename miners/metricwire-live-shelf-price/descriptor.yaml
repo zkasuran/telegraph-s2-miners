@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/388a1a88b7b2f64478349dc73b05e4f884202cf2/s2/metricwire-live-shelf-price.yaml
 version: '1'
 kind: miner
-id: 1900999010
+id: 4986
 slug: metricwire-live-shelf-price
 protocol: generic
 name: MetricWire Live Shelf Price

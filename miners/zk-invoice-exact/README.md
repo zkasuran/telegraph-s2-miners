@@ -1,6 +1,6 @@
 # ZK Exact Invoice Reconciliation
 
-Registration `374612`, slug `zk-invoice-exact`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `5214`, slug `zk-invoice-exact`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Compare supplied invoice and ledger amounts using exact base-10 arithmetic, avai
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-trade.margyn.workers.dev/invoice-reconcile?invoice=Invoice+1001+total+250.00+USD&ledger=Ledger+entry+1001+amount+250.00+USD" 2. Expect HTTP 200 and JSON with fields answered_from, as_of, attribution, checks_passed, comparison_rule, confidence. 3. Through Telegraph the node routes INVOICE_LEDGER_RECONCILE questions to this miner (registration 374612, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-trade.margyn.workers.dev/invoice-reconcile?invoice=Invoice+1001+total+250.00+USD&ledger=Ledger+entry+1001+amount+250.00+USD" 2. Expect HTTP 200 and JSON with fields answered_from, as_of, attribution, checks_passed, comparison_rule, confidence. 3. Through Telegraph the node routes INVOICE_LEDGER_RECONCILE questions to this miner (registration 5214, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
 
 ## Evidence
 
-Registration 374612 (zk-invoice-exact) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: INVOICE_LEDGER_RECONCILE: rank 2, score 0.141, epoch 87. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields answered_from, as_of, attribution, checks_passed, comparison_rule, confidence. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-invoice-exact.
+Registration 5214 (zk-invoice-exact) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: INVOICE_LEDGER_RECONCILE: rank 6, score 0.4065, epoch 102. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields answered_from, as_of, attribution, checks_passed, comparison_rule, confidence. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-invoice-exact.
 
 ## Where the code is
 

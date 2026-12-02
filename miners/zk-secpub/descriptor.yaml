@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/2abce421365d4f19f809a8a4df8ee61b68893038/s2/zk-secpub.yaml
 version: '1'
 kind: miner
-id: 731969
+id: 5060
 slug: zk-secpub
 protocol: generic
 name: CodeWire Published Advisory Review

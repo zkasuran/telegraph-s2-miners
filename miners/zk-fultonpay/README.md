@@ -1,6 +1,6 @@
 # FultonPay Public Invoice Verification
 
-Registration `914731`, slug `zk-fultonpay`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `5229`, slug `zk-fultonpay`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Checks a real public Fulton County vendor invoice against the county's official 
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-s2-fultonpay.margyn.workers.dev/verify?order_id=1001&merchant=Acme+Corporation" 2. Expect HTTP 200 and JSON with fields as_of, as_of_basis, attribution, generated_at, intent, licence. 3. Through Telegraph the node routes COMMERCE_PURCHASE_VERIFY questions to this miner (registration 914731, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-s2-fultonpay.margyn.workers.dev/verify?order_id=1001&merchant=Acme+Corporation" 2. Expect HTTP 200 and JSON with fields as_of, as_of_basis, attribution, generated_at, intent, licence. 3. Through Telegraph the node routes COMMERCE_PURCHASE_VERIFY questions to this miner (registration 5229, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
 
 ## Evidence
 
-Registration 914731 (zk-fultonpay) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: COMMERCE_PURCHASE_VERIFY: rank 5, score 0.1474, epoch 87. The node counts 2 requests served by this miner. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields as_of, as_of_basis, attribution, generated_at, intent, licence. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-fultonpay.
+Registration 5229 (zk-fultonpay) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: COMMERCE_PURCHASE_VERIFY: rank 4, score 0.1174, epoch 102. The node counts 2 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields as_of, as_of_basis, attribution, generated_at, intent, licence. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-fultonpay.
 
 ## Where the code is
 

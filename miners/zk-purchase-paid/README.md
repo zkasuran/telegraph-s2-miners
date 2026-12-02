@@ -1,6 +1,6 @@
 # TradeWire Public Invoice Purchase Verification
 
-Registration `174531`, slug `zk-purchase-paid`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `5103`, slug `zk-purchase-paid`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Checks exact published invoice and vendor identities against City of Chicago Ven
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-trade.margyn.workers.dev/purchase-verify?order_id=1001&merchant=Acme+Corporation" 2. Expect HTTP 200 and JSON with fields amount, answered_from, as_of, attribution, cache_hit, currency. 3. Through Telegraph the node routes COMMERCE_PURCHASE_VERIFY questions to this miner (registration 174531, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-trade.margyn.workers.dev/purchase-verify?order_id=1001&merchant=Acme+Corporation" 2. Expect HTTP 200 and JSON with fields amount, answered_from, as_of, attribution, cache_hit, currency. 3. Through Telegraph the node routes COMMERCE_PURCHASE_VERIFY questions to this miner (registration 5103, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
 
 ## Evidence
 
-Registration 174531 (zk-purchase-paid) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: COMMERCE_PURCHASE_VERIFY: rank 6, score 0.145, epoch 87. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields amount, answered_from, as_of, attribution, cache_hit, currency. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-purchase-paid.
+Registration 5103 (zk-purchase-paid) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: COMMERCE_PURCHASE_VERIFY: rank 7, score 0.0884, epoch 102. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields amount, answered_from, as_of, attribution, cache_hit, currency. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-purchase-paid.
 
 ## Where the code is
 

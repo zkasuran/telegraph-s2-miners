@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/0e3802547e011e85a085b6202aff732e8c708e9a/s2/codewire-code-review.yaml
 version: '1'
 kind: miner
-id: 1900999004
+id: 4980
 slug: codewire-code-review
 protocol: generic
 name: CodeWire Code Review

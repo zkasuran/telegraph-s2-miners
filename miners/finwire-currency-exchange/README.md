@@ -1,6 +1,6 @@
 # FinWire Currency Exchange
 
-Registration `7321`, slug `finwire-currency-exchange`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `5407`, slug `finwire-currency-exchange`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Fiat exchange rate between two currencies, read live at request time from the op
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-fin.margyn.workers.dev/" 2. Expect a JSON answer; the endpoint and parameters are in the descriptor. 3. Through Telegraph the node routes CURRENCY_EXCHANGE_CONVERT questions to this miner (registration 7321, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: from and to are ISO 4217 codes such as USD, EUR, GBP, JPY. A pair like USD-EUR, a whole question or an amount is accepted too. Defaults to USD to EUR when unfilled.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-fin.margyn.workers.dev/" 2. Expect a JSON answer; the endpoint and parameters are in the descriptor. 3. Through Telegraph the node routes CURRENCY_EXCHANGE_CONVERT questions to this miner (registration 5407, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: from and to are ISO 4217 codes such as USD, EUR, GBP, JPY. A pair like USD-EUR, a whole question or an amount is accepted too. Defaults to USD to EUR when unfilled.
 
 ## Evidence
 
-Registration 7321 (finwire-currency-exchange) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CURRENCY_EXCHANGE_CONVERT: rank 2, score 1, epoch 84. The node counts 88 requests served by this miner. Checked on 2026-11-30: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/finwire-currency-exchange.
+Registration 5407 (finwire-currency-exchange) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CURRENCY_EXCHANGE_CONVERT: rank 3, score 1, epoch 101. The node counts 94 requests served by this miner. Checked on 2026-12-02: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/finwire-currency-exchange.
 
 ## Where the code is
 

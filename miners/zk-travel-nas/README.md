@@ -1,6 +1,6 @@
 # FAA Travel Status with Typed Mapping
 
-Registration `710639`, slug `zk-travel-nas`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `5044`, slug `zk-travel-nas`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Current US/NAS airport-level disruption status from the FAA, with explicit sourc
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-travel.margyn.workers.dev/travel-disruption?airport=KJFK" 2. Expect HTTP 200 and JSON with fields airport, airport_statuses, airports_affected, answer, as_of, attribution. 3. Through Telegraph the node routes TRAVEL_DISRUPTION questions to this miner (registration 710639, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-travel.margyn.workers.dev/travel-disruption?airport=KJFK" 2. Expect HTTP 200 and JSON with fields airport, airport_statuses, airports_affected, answer, as_of, attribution. 3. Through Telegraph the node routes TRAVEL_DISRUPTION questions to this miner (registration 5044, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
 
 ## Evidence
 
-Registration 710639 (zk-travel-nas) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: TRAVEL_DISRUPTION: rank 6, score 0.1305, epoch 87. The node counts 7 requests served by this miner. In the 24 hours to 2026-11-30 the node routed 4 calls to it and 0 succeeded. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields airport, airport_statuses, airports_affected, answer, as_of, attribution. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-travel-nas.
+Registration 5044 (zk-travel-nas) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: TRAVEL_DISRUPTION: rank 6, score 0.0883, epoch 102. The node counts 9 requests served by this miner. In the 24 hours to 2026-11-30 the node routed 4 calls to it and 0 succeeded. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields airport, airport_statuses, airports_affected, answer, as_of, attribution. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-travel-nas.
 
 ## Where the code is
 

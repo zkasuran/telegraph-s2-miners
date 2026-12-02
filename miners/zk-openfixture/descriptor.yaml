@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/8959fe9b1e19b8dd1d84afe1066aadff42dd85d7/s2/zk-openfixture.yaml
 version: '1'
 kind: miner
-id: 73186
+id: 6085
 slug: zk-openfixture
 protocol: generic
 name: OpenFixture Historical Football Results

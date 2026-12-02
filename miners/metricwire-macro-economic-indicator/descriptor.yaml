@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/dea34e650353fd3afef84ae9cb603c8c5eda9013/s2/metricwire-macro-economic-indicator.yaml
 version: '1'
 kind: miner
-id: 1900999012
+id: 4991
 slug: metricwire-macro-economic-indicator
 protocol: generic
 name: MetricWire Macro Economic Indicator

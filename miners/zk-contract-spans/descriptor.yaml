@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/3d9c9999d77fa66f8b2f04ab2346482d476cfdde/s2/zk-contract-spans.yaml
 version: '1'
 kind: miner
-id: 731437
+id: 4899
 slug: zk-contract-spans
 protocol: generic
 name: ZK Contract Literal Evidence Index

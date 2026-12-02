@@ -1,6 +1,6 @@
 # SkyWire Sourced Storm Screening
 
-Registration `78306`, slug `zk-sky-storm`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `4912`, slug `zk-sky-storm`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Location-specific weather-disruption screening from MET Norway forecasts and, wi
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-sky.margyn.workers.dev/storm?location=London&window_hours=24" 2. Expect HTTP 200 and JSON with fields as_of, attribution, available_peak_gust_kmh, available_peak_gust_sample_forecast, available_peak_gust_sample_kmh, available_peak_gust_valid_at. 3. Through Telegraph the node routes STORM_ALERT questions to this miner (registration 78306, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-sky.margyn.workers.dev/storm?location=London&window_hours=24" 2. Expect HTTP 200 and JSON with fields as_of, attribution, available_peak_gust_kmh, available_peak_gust_sample_forecast, available_peak_gust_sample_kmh, available_peak_gust_valid_at. 3. Through Telegraph the node routes STORM_ALERT questions to this miner (registration 4912, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
 
 ## Evidence
 
-Registration 78306 (zk-sky-storm) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: STORM_ALERT: rank 6, score 0.1624, epoch 87. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields as_of, attribution, available_peak_gust_kmh, available_peak_gust_sample_forecast, available_peak_gust_sample_kmh, available_peak_gust_valid_at. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-sky-storm.
+Registration 4912 (zk-sky-storm) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: STORM_ALERT: rank 11, score 0.0002, epoch 102. The node counts 1 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields as_of, attribution, available_peak_gust_kmh, available_peak_gust_sample_forecast, available_peak_gust_sample_kmh, available_peak_gust_valid_at. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-sky-storm.
 
 ## Where the code is
 

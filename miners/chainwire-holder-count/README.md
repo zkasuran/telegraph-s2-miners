@@ -1,6 +1,6 @@
 # ChainWire Token Holder Count
 
-Registration `7302`, slug `chainwire-holder-count`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `5375`, slug `chainwire-holder-count`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Distinct holder-address count for an ERC-20 token on a named EVM chain, read liv
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-chain.margyn.workers.dev/holders?chain=ethereum&token=USDC" 2. Expect HTTP 200 and JSON with fields as_of, attribution, chain, chain_id, confidence, contract_address. 3. Through Telegraph the node routes TOKEN_HOLDER_COUNT questions to this miner (registration 7302, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: chain must be one of ethereum, base, arbitrum, polygon (the chains with a public Blockscout instance). Token is a 0x contract address or a known symbol.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-chain.margyn.workers.dev/holders?chain=ethereum&token=USDC" 2. Expect HTTP 200 and JSON with fields as_of, attribution, chain, chain_id, confidence, contract_address. 3. Through Telegraph the node routes TOKEN_HOLDER_COUNT questions to this miner (registration 5375, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: chain must be one of ethereum, base, arbitrum, polygon (the chains with a public Blockscout instance). Token is a 0x contract address or a known symbol.
 
 ## Evidence
 
-Registration 7302 (chainwire-holder-count) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: TOKEN_HOLDER_COUNT: rank 6, score 0.0822, epoch 87. The node counts 347 requests served by this miner. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields as_of, attribution, chain, chain_id, confidence, contract_address. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/chainwire-holder-count.
+Registration 5375 (chainwire-holder-count) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: TOKEN_HOLDER_COUNT: rank 7, score 0.976, epoch 102. The node counts 350 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields as_of, attribution, chain, chain_id, confidence, contract_address. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/chainwire-holder-count.
 
 ## Where the code is
 

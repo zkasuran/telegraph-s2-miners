@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/8f354a3c3b6276af530517786af045746e484580/s2/zk-shiptariff.yaml
 version: '1'
 kind: miner
-id: 7310288
+id: 4898
 slug: zk-shiptariff
 protocol: generic
 name: ZK La Poste Prepaid Shipping Tariffs

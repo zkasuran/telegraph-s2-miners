@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/4a3d82b293d69ea281a28d0404e021c78887bab6/s2/zk-reg-window.yaml
 version: '1'
 kind: miner
-id: 79946
+id: 6064
 slug: zk-reg-window
 protocol: generic
 name: Regulatory Publication Window

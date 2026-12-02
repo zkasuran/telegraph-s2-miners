@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/7b86d7127c340c4bedf9114e622e662b4164a898/s2/zk-routebrief.yaml
 version: '1'
 kind: miner
-id: 78472
+id: 5099
 slug: zk-routebrief
 protocol: generic
 name: RouteBrief Confirmed Ethereum Execution Decision

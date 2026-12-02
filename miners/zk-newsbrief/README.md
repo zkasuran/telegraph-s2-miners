@@ -1,6 +1,6 @@
 # ZK Licensed News Headlines
 
-Registration `730281`, slug `zk-newsbrief`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `4918`, slug `zk-newsbrief`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Dated headlines for a topic or region from licensed Global Voices, NASA, Europea
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-news.margyn.workers.dev/headlines?topic=technology" 2. Expect HTTP 200 and JSON with fields articles, as_of, attribution, confidence, coverage, headline. 3. Through Telegraph the node routes NEWS_HEADLINES questions to this miner (registration 730281, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: Topic or region must be at most 120 characters.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-news.margyn.workers.dev/headlines?topic=technology" 2. Expect HTTP 200 and JSON with fields articles, as_of, attribution, confidence, coverage, headline. 3. Through Telegraph the node routes NEWS_HEADLINES questions to this miner (registration 4918, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: Topic or region must be at most 120 characters.
 
 ## Evidence
 
-Registration 730281 (zk-newsbrief) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: NEWS_HEADLINES: rank 9, score 0.147, epoch 87. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields articles, as_of, attribution, confidence, coverage, headline. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-newsbrief.
+Registration 4918 (zk-newsbrief) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: NEWS_HEADLINES: rank 3, score 0.8533, epoch 102. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields articles, as_of, attribution, confidence, coverage, headline. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-newsbrief.
 
 ## Where the code is
 

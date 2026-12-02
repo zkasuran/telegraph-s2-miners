@@ -1,6 +1,6 @@
 # NetWire IP Geolocation
 
-Registration `7333`, slug `netwire-ip-geolocation`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `5385`, slug `netwire-ip-geolocation`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Geolocation of an IPv4 or IPv6 address, read live at request time from two keyle
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-net.margyn.workers.dev/ip-geolocate?ip=8.8.8.8" 2. Expect HTTP 200 and JSON with fields answer, anycast, anycast_source_url, as_of, asn, attribution. 3. Through Telegraph the node routes IP_GEOLOCATION questions to this miner (registration 7333, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: ip is an IPv4 or IPv6 address such as 8.8.8.8 or 2001:4860:4860::8888. A whole question is accepted too, the address is read from it.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-net.margyn.workers.dev/ip-geolocate?ip=8.8.8.8" 2. Expect HTTP 200 and JSON with fields answer, anycast, anycast_source_url, as_of, asn, attribution. 3. Through Telegraph the node routes IP_GEOLOCATION questions to this miner (registration 5385, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: ip is an IPv4 or IPv6 address such as 8.8.8.8 or 2001:4860:4860::8888. A whole question is accepted too, the address is read from it.
 
 ## Evidence
 
-Registration 7333 (netwire-ip-geolocation) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: IP_GEOLOCATION: rank 3, score 0.1284, epoch 87. The node counts 22 requests served by this miner. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields answer, anycast, anycast_source_url, as_of, asn, attribution. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/netwire-ip-geolocation.
+Registration 5385 (netwire-ip-geolocation) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: IP_GEOLOCATION: rank 1, score 0.9398, epoch 102. The node counts 22 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields answer, anycast, anycast_source_url, as_of, asn, attribution. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/netwire-ip-geolocation.
 
 ## Where the code is
 

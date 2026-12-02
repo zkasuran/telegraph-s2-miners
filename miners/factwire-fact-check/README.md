@@ -1,6 +1,6 @@
 # FactWire Fact Check
 
-Registration `7420`, slug `factwire-fact-check`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `4406`, slug `factwire-fact-check`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Fact checking for a claim, answered by a language model at request time. Send th
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-fact.margyn.workers.dev/" 2. Expect a JSON answer; the endpoint and parameters are in the descriptor. 3. Through Telegraph the node routes FACT_CHECK questions to this miner (registration 7420, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: claim is the statement to check or the whole question. A single claim, not a batch.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-fact.margyn.workers.dev/" 2. Expect a JSON answer; the endpoint and parameters are in the descriptor. 3. Through Telegraph the node routes FACT_CHECK questions to this miner (registration 4406, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: claim is the statement to check or the whole question. A single claim, not a batch.
 
 ## Evidence
 
-Registration 7420 (factwire-fact-check) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: FACT_CHECK: rank 5, score 0.1407, epoch 87. The node counts 142 requests served by this miner. In the 24 hours to 2026-11-30 the node routed 14 calls to it and 14 succeeded. Checked on 2026-11-30: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/factwire-fact-check.
+Registration 4406 (factwire-fact-check) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: FACT_CHECK: rank 3, score 0.0575, epoch 102. The node counts 170 requests served by this miner. In the 24 hours to 2026-11-30 the node routed 14 calls to it and 14 succeeded. Checked on 2026-12-02: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/factwire-fact-check.
 
 ## Where the code is
 

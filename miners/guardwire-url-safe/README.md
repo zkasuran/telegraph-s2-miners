@@ -1,6 +1,6 @@
 # GuardWire URL Safety Check
 
-Registration `7353`, slug `guardwire-url-safe`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `4450`, slug `guardwire-url-safe`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Whether a URL is safe to visit, read live at request time. It makes one manual-r
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-guard.margyn.workers.dev/url-safe?url=https%3A%2F%2Fexample.com" 2. Expect HTTP 200 and JSON with fields answer, as_of, detection_scope_complete, detections, flagged_by, https. 3. Through Telegraph the node routes URL_SAFE questions to this miner (registration 7353, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: url is an absolute http or https URL such as https://example.com. A bare host works too and https is assumed. A whole question is accepted, the URL is read from it.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-guard.margyn.workers.dev/url-safe?url=https%3A%2F%2Fexample.com" 2. Expect HTTP 200 and JSON with fields answer, as_of, detection_scope_complete, detections, flagged_by, https. 3. Through Telegraph the node routes URL_SAFE questions to this miner (registration 4450, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: url is an absolute http or https URL such as https://example.com. A bare host works too and https is assumed. A whole question is accepted, the URL is read from it.
 
 ## Evidence
 
-Registration 7353 (guardwire-url-safe) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: URL_SAFE: rank 2, score 0.1369, epoch 87. The node counts 10 requests served by this miner. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields answer, as_of, detection_scope_complete, detections, flagged_by, https. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/guardwire-url-safe.
+Registration 4450 (guardwire-url-safe) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: URL_SAFE: rank 5, score 0.398, epoch 102. The node counts 25 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields answer, as_of, detection_scope_complete, detections, flagged_by, https. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/guardwire-url-safe.
 
 ## Where the code is
 

@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/0a41285a59e31bc49cf78366e990c786de71ebd5/s2/trustwire-ai-text-detection.yaml
 version: '1'
 kind: miner
-id: 7424
+id: 4989
 slug: trustwire-ai-text-detection
 protocol: generic
 name: TrustWire AI Text Detection

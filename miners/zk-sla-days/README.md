@@ -1,6 +1,6 @@
 # Public Homepage Availability, Bounded Day Windows
 
-Registration `781308`, slug `zk-sla-days`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `5026`, slug `zk-sla-days`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Reports Upptime's ODbL-licensed availability observations for Google homepage, E
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-ship.margyn.workers.dev/sla-compliance?service=Hacker+News+homepage&period=2026-Q3" 2. Expect HTTP 200 and JSON with fields as_of, attribution, calendar_timezone, compliant, daily_records_used, data_license. 3. Through Telegraph the node routes SLA_COMPLIANCE questions to this miner (registration 781308, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-ship.margyn.workers.dev/sla-compliance?service=Hacker+News+homepage&period=2026-Q3" 2. Expect HTTP 200 and JSON with fields as_of, attribution, calendar_timezone, compliant, daily_records_used, data_license. 3. Through Telegraph the node routes SLA_COMPLIANCE questions to this miner (registration 5026, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
 
 ## Evidence
 
-Registration 781308 (zk-sla-days) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: SLA_COMPLIANCE: rank 12, score 0, epoch 59. The node counts 17 requests served by this miner. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields as_of, attribution, calendar_timezone, compliant, daily_records_used, data_license. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-sla-days.
+Registration 5026 (zk-sla-days) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: SLA_COMPLIANCE: rank 7, score 0.4222, epoch 102. The node counts 17 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields as_of, attribution, calendar_timezone, compliant, daily_records_used, data_license. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-sla-days.
 
 ## Where the code is
 

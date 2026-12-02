@@ -1,6 +1,6 @@
 # FinWire TVL Lookup
 
-Registration `7322`, slug `finwire-tvl`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `5410`, slug `finwire-tvl`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Total value locked of a DeFi protocol or a whole chain, read live at request tim
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-fin.margyn.workers.dev/" 2. Expect a JSON answer; the endpoint and parameters are in the descriptor. 3. Through Telegraph the node routes TVL_LOOKUP questions to this miner (registration 7322, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: protocol is a DeFiLlama slug such as aave, uniswap, lido. Pass chain=ethereum for a chain total instead. A whole question is accepted too. Defaults to aave when unfilled.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-fin.margyn.workers.dev/" 2. Expect a JSON answer; the endpoint and parameters are in the descriptor. 3. Through Telegraph the node routes TVL_LOOKUP questions to this miner (registration 5410, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: protocol is a DeFiLlama slug such as aave, uniswap, lido. Pass chain=ethereum for a chain total instead. A whole question is accepted too. Defaults to aave when unfilled.
 
 ## Evidence
 
-Registration 7322 (finwire-tvl) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: TVL_LOOKUP: rank 8, score 0.111, epoch 87. The node counts 16 requests served by this miner. Checked on 2026-11-30: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/finwire-tvl.
+Registration 5410 (finwire-tvl) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: TVL_LOOKUP: rank 10, score 0.0586, epoch 102. The node counts 16 requests served by this miner. Checked on 2026-12-02: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/finwire-tvl.
 
 ## Where the code is
 

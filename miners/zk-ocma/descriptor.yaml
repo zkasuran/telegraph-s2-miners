@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/8aa50ef5dea4c13ff15ecc0d0959fd904d3d7674/s2/zk-ocma.yaml
 version: '1'
 kind: miner
-id: 732271
+id: 5211
 slug: zk-ocma
 protocol: generic
 name: ZK Pinned Ethereum and Arbitrum Account Metrics

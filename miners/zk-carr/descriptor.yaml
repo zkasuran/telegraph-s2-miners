@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/c86c8930fc736c7f59a83ade72726c44b6c1b55d/s2/zk-carr.yaml
 version: '1'
 kind: miner
-id: 732063
+id: 5234
 slug: zk-carr
 protocol: generic
 name: ZK Chunghwa Post Domestic Express Coverage

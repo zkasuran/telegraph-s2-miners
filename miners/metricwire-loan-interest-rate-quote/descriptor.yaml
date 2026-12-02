@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/fe34485422ee89f7981656ef6a23dd4f1b5a1c50/s2/metricwire-loan-interest-rate-quote.yaml
 version: '1'
 kind: miner
-id: 1900999011
+id: 4987
 slug: metricwire-loan-interest-rate-quote
 protocol: generic
 name: MetricWire Loan Interest Rate Quote

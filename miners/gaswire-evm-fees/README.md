@@ -1,6 +1,6 @@
 # GasWire EVM Fee Oracle
 
-Registration `7301`, slug `gaswire-evm-fees`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `5372`, slug `gaswire-evm-fees`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Current transaction fee level on a named EVM network, read live from public RPC 
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-gas.margyn.workers.dev/gas?network=ethereum" 2. Expect HTTP 200 and JSON with fields answer, as_of, attribution, base_fee_gwei, block, chain. 3. Through Telegraph the node routes GAS_PRICE questions to this miner (registration 7301, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: network must be one of ethereum, base, arbitrum, optimism, polygon, base-sepolia, sepolia (aliases eth, op, arb, matic and base sepolia are accepted).
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-gas.margyn.workers.dev/gas?network=ethereum" 2. Expect HTTP 200 and JSON with fields answer, as_of, attribution, base_fee_gwei, block, chain. 3. Through Telegraph the node routes GAS_PRICE questions to this miner (registration 5372, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: network must be one of ethereum, base, arbitrum, optimism, polygon, base-sepolia, sepolia (aliases eth, op, arb, matic and base sepolia are accepted).
 
 ## Evidence
 
-Registration 7301 (gaswire-evm-fees) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: GAS_PRICE: rank 18, score 0, epoch 68. The node counts 20 requests served by this miner. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields answer, as_of, attribution, base_fee_gwei, block, chain. Node rule: a miner that gives no usable answer (any non-2xx reply) for 2 epochs in a row is disqualified for that intent. This pair (GAS_PRICE) was disqualified up to epoch 68 after the miner refused a question with 400. Fix, 2026-12-01: on its declared endpoints the Worker now sends a refusal as HTTP 200 with status unverified or unavailable (header x-original-status keeps the original code) and the owner called requalifyMiner on the Diamond. Node status of this pair on 2026-12-01: online. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/gaswire-evm-fees.
+Registration 5372 (gaswire-evm-fees) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: GAS_PRICE: rank 9, score 0.0778, epoch 102. The node counts 20 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields answer, as_of, attribution, base_fee_gwei, block, chain. Node rule: a miner that gives no usable answer (any non-2xx reply) for 2 epochs in a row is disqualified for that intent. This pair (GAS_PRICE) was disqualified up to epoch 68 after the miner refused a question with 400. Fix, 2026-12-01: on its declared endpoints the Worker now sends a refusal as HTTP 200 with status unverified or unavailable (header x-original-status keeps the original code) and the owner called requalifyMiner on the Diamond. Node status of this pair on 2026-12-02: online. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/gaswire-evm-fees.
 
 ## Where the code is
 

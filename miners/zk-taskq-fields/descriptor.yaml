@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/3236f2d2bd85707ef2304fe5250b5d22ea3c6bb7/s2/zk-taskq-fields.yaml
 version: '1'
 kind: miner
-id: 71074
+id: 4877
 slug: zk-taskq-fields
 protocol: generic
 name: Task Quality Field Preservation

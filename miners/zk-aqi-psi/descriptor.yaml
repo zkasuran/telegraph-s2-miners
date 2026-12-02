@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/689d767ede21f22e87b76bd36ca15372359b01cc/s2/zk-aqi-psi.yaml
 version: '1'
 kind: miner
-id: 740112
+id: 5215
 slug: zk-aqi-psi
 protocol: generic
 name: MetricWire Observed Particulate AQI and Singapore PSI

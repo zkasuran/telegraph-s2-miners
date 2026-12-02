@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/186583da606db6772bb620e04070d6d8f5d9f9dd/s2/zk-ocmp.yaml
 version: '1'
 kind: miner
-id: 732241
+id: 5183
 slug: zk-ocmp
 protocol: generic
 name: ZK Authenticated Pinned Ethereum Balance

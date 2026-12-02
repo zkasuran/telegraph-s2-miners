@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/a3ddc5a98ef57353f056344400cb997005c1b67a/s2/seven-miners/chat-completion.yaml
 version: '1'
 kind: miner
-id: 202611202
+id: 6133
 slug: zkasuran-s2-chat
 protocol: generic
 name: Bounded Chat Answers

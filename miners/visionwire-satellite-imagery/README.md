@@ -1,6 +1,6 @@
 # VisionWire Satellite Imagery Analysis
 
-Registration `7445`, slug `visionwire-satellite-imagery`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `4442`, slug `visionwire-satellite-imagery`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Describe what a satellite or aerial image shows: land use, vegetation, water, bu
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-vision.margyn.workers.dev/satellite?image_url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F47%2FPNG_transparency_demonstration_1.png%2F280px-PNG_transparency_demonstration_1.png" 2. Expect HTTP 200 and JSON with fields as_of, confidence, detail, intent, media_url, summary. 3. Through Telegraph the node routes SATELLITE_IMAGERY_ANALYSIS questions to this miner (registration 7445, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: image_url is a public URL to the satellite or aerial image. A whole question carrying the URL is accepted too.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-vision.margyn.workers.dev/satellite?image_url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F47%2FPNG_transparency_demonstration_1.png%2F280px-PNG_transparency_demonstration_1.png" 2. Expect HTTP 200 and JSON with fields as_of, confidence, detail, intent, media_url, summary. 3. Through Telegraph the node routes SATELLITE_IMAGERY_ANALYSIS questions to this miner (registration 4442, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: image_url is a public URL to the satellite or aerial image. A whole question carrying the URL is accepted too.
 
 ## Evidence
 
-Registration 7445 (visionwire-satellite-imagery) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: SATELLITE_IMAGERY_ANALYSIS: rank 7, score 0.1491, epoch 88. The node counts 1 requests served by this miner. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields as_of, confidence, detail, intent, media_url, summary. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/visionwire-satellite-imagery.
+Registration 4442 (visionwire-satellite-imagery) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: SATELLITE_IMAGERY_ANALYSIS: rank 13, score 0.0168, epoch 102. The node counts 1 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields as_of, confidence, detail, intent, media_url, summary. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/visionwire-satellite-imagery.
 
 ## Where the code is
 

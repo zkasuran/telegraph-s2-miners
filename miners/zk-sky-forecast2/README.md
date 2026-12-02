@@ -1,6 +1,6 @@
 # SkyWire Source Window Forecast
 
-Registration `73156`, slug `zk-sky-forecast2`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `6046`, slug `zk-sky-forecast2`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Exact 1-240-hour point-model forecast windows from MET Norway and NOAA GFS. NWS 
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-sky.margyn.workers.dev/forecast?location=London" 2. Expect HTTP 200 and JSON with fields answer, as_of, attribution, condition, condition_context_periods, condition_periods. 3. Through Telegraph the node routes WEATHER_FORECAST questions to this miner (registration 73156, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-sky.margyn.workers.dev/forecast?location=London" 2. Expect HTTP 200 and JSON with fields answer, as_of, attribution, condition, condition_context_periods, condition_periods. 3. Through Telegraph the node routes WEATHER_FORECAST questions to this miner (registration 6046, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
 
 ## Evidence
 
-Registration 73156 (zk-sky-forecast2) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: WEATHER_FORECAST: rank 11, score 0.1323, epoch 87. The node counts 10 requests served by this miner. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields answer, as_of, attribution, condition, condition_context_periods, condition_periods. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-sky-forecast2.
+Registration 6046 (zk-sky-forecast2) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: WEATHER_FORECAST: rank 8, score 0.0958, epoch 102. The node counts 18 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields answer, as_of, attribution, condition, condition_context_periods, condition_periods. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-sky-forecast2.
 
 ## Where the code is
 

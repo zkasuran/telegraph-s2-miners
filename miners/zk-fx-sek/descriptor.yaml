@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/bfa0a9c6b65413874fea9915efd9de7f526f5e41/s2/zk-fx-sek.yaml
 version: '1'
 kind: miner
-id: 794004
+id: 6059
 slug: zk-fx-sek
 protocol: generic
 name: VerifyWire Typed SEK Reference Rate

@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/77784e718d78f7e3274c0e316daeb31498841e57/s2/zk-gridbounded.yaml
 version: '1'
 kind: miner
-id: 714113
+id: 6110
 slug: zk-gridbounded
 protocol: generic
 name: ZK Bounded CAISO Day-Ahead Prices

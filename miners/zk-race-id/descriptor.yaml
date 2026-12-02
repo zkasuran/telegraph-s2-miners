@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/e2f30580d227dee9ca656acbcf0066ee378268c0/s2/zk-race-id.yaml
 version: '1'
 kind: miner
-id: 752076
+id: 6100
 slug: zk-race-id
 protocol: generic
 name: ZK Source-Checked Race and Fixture Identity

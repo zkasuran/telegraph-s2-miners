@@ -1,6 +1,6 @@
 # RoutePlan Confirmed Ethereum Swap Allocations
 
-Registration `78473`, slug `zk-routeplan`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `5145`, slug `zk-routeplan`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Exactly 1 ETH into mainnet USDC: bounded Uniswap V2/V3/V4, Pancake V3 and Sushi 
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-s2-routeplan.margyn.workers.dev/route?pair=ETH%2FUSDC" 2. Expect HTTP 200 and JSON with fields amount_out, answer, as_of, block_number, confirmed_sources, evidence_path. 3. Through Telegraph the node routes OPTIMAL_EXECUTION_ROUTE questions to this miner (registration 78473, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: Conservative operating cap of 200 node calls per day. Fixed ETH/USDC pair, at most 32 bytes.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-s2-routeplan.margyn.workers.dev/route?pair=ETH%2FUSDC" 2. Expect HTTP 200 and JSON with fields amount_out, answer, as_of, block_number, confirmed_sources, evidence_path. 3. Through Telegraph the node routes OPTIMAL_EXECUTION_ROUTE questions to this miner (registration 5145, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: Conservative operating cap of 200 node calls per day. Fixed ETH/USDC pair, at most 32 bytes.
 
 ## Evidence
 
-Registration 78473 (zk-routeplan) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: OPTIMAL_EXECUTION_ROUTE: rank 8, score 0.1398, epoch 84. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields amount_out, answer, as_of, block_number, confirmed_sources, evidence_path. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-routeplan.
+Registration 5145 (zk-routeplan) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: OPTIMAL_EXECUTION_ROUTE: rank 11, score 0.1477, epoch 90. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields amount_out, answer, as_of, block_number, confirmed_sources, evidence_path. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-routeplan.
 
 ## Where the code is
 

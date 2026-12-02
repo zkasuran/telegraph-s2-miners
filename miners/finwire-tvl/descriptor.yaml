@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://gateway.pinata.cloud/ipfs/QmWme6iT2a2p5ZxXMpDFD97h9oGtPc5gF59bwmpTxcX3Uw
 version: '1'
 kind: miner
-id: 7322
+id: 5410
 slug: finwire-tvl
 protocol: generic
 name: FinWire TVL Lookup

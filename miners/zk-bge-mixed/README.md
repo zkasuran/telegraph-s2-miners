@@ -1,6 +1,6 @@
 # ZK Mixed-Prose BGE Embeddings
 
-Registration `740061`, slug `zk-bge-mixed`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `5080`, slug `zk-bge-mixed`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Generate a real 768-dimensional BAAI bge-base-en-v1.5 CLS embedding for an exact
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-text.margyn.workers.dev/embed?text=The+quick+brown+fox+jumps+over+the+lazy+dog.+It+then+ran+across+the+field+and+rested+under+a+tree." 2. Expect HTTP 200 and JSON with fields as_of, attribution, dimensions, embedding, embedding_model, input_bytes. 3. Through Telegraph the node routes EMBEDDING_GENERATION questions to this miner (registration 740061, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: The worker enforces an 8000 UTF-16-code-unit cap and a conservative 512-token bound; the bound can reject text that would fit the tokenizer.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-text.margyn.workers.dev/embed?text=The+quick+brown+fox+jumps+over+the+lazy+dog.+It+then+ran+across+the+field+and+rested+under+a+tree." 2. Expect HTTP 200 and JSON with fields as_of, attribution, dimensions, embedding, embedding_model, input_bytes. 3. Through Telegraph the node routes EMBEDDING_GENERATION questions to this miner (registration 5080, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: The worker enforces an 8000 UTF-16-code-unit cap and a conservative 512-token bound; the bound can reject text that would fit the tokenizer.
 
 ## Evidence
 
-Registration 740061 (zk-bge-mixed) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: EMBEDDING_GENERATION: rank 5, score 0.1926, epoch 87. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields as_of, attribution, dimensions, embedding, embedding_model, input_bytes. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-bge-mixed.
+Registration 5080 (zk-bge-mixed) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: EMBEDDING_GENERATION: rank 7, score 0.1286, epoch 102. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields as_of, attribution, dimensions, embedding, embedding_model, input_bytes. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-bge-mixed.
 
 ## Where the code is
 

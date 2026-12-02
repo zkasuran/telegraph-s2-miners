@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/3ffc875e6ad7edf1b13bfea5ea9c0b54bae09500/s2/zk-gridresilient.yaml
 version: '1'
 kind: miner
-id: 714115
+id: 6112
 slug: zk-gridresilient
 protocol: generic
 name: ZK Resilient CAISO Day-Ahead Prices

@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/0099490326bf8693629875aed2489b59395e56be/s2/zk-audiotts.yaml
 version: '1'
 kind: miner
-id: 73107449
+id: 4945
 slug: zk-audiotts
 protocol: generic
 name: AudioWire Text to Speech V2

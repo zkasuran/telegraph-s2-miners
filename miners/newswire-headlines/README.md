@@ -1,6 +1,6 @@
 # NewsWire Top Headlines
 
-Registration `7328`, slug `newswire-headlines`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `5398`, slug `newswire-headlines`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Top current news headlines for a topic or category, read live from Google News R
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-news.margyn.workers.dev/headlines?topic=technology" 2. Expect HTTP 200 and JSON with fields articles, as_of, attribution, confidence, coverage, headline. 3. Through Telegraph the node routes NEWS_HEADLINES questions to this miner (registration 7328, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: topic is a subject or category such as bitcoin, technology or "world news". A whole question is accepted too. An empty topic returns top stories.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-news.margyn.workers.dev/headlines?topic=technology" 2. Expect HTTP 200 and JSON with fields articles, as_of, attribution, confidence, coverage, headline. 3. Through Telegraph the node routes NEWS_HEADLINES questions to this miner (registration 5398, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: topic is a subject or category such as bitcoin, technology or "world news". A whole question is accepted too. An empty topic returns top stories.
 
 ## Evidence
 
-Registration 7328 (newswire-headlines) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: NEWS_HEADLINES: rank 10, score 0.1469, epoch 87. The node counts 1 requests served by this miner. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields articles, as_of, attribution, confidence, coverage, headline. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/newswire-headlines.
+Registration 5398 (newswire-headlines) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: NEWS_HEADLINES: rank 2, score 0.8956, epoch 102. The node counts 1 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields articles, as_of, attribution, confidence, coverage, headline. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/newswire-headlines.
 
 ## Where the code is
 

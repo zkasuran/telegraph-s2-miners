@@ -1,20 +1,55 @@
 # Demo walkthrough
 
-Captured live on 2026-12-01 00:38 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
+Captured live on 2026-12-02 15:52 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
 
 This page is the written equivalent of a screen recording: the real input, the real result and how the Telegraph node sees the same miner.
 
 ## How the miners fit together
 
-- 400 miners are registered on the Telegraph devnode (Ethereum Sepolia testnet) from one wallet, `0x8b22...5287`.
-- 396 of them run as Cloudflare Workers (89 Workers). The Worker bundles are in `workers/`. The other four use public beacon APIs or a Vercel app.
+- 413 miners are registered on the Telegraph devnode (Ethereum Sepolia testnet) from one wallet, `0x8b22...5287`. 400 are listed in `miners/` and submitted one by one. The others are tie-break aliases and single-source miners, documented in `aliases/` and `mix/`.
+- 396 of the listed miners run as Cloudflare Workers (89 Workers). The Worker bundles are in `workers/`. The other 4 use public beacon APIs or a Vercel app.
 - The node routes a question to the best-ranked miner for the intent and records its score. Each miner folder in `miners/` carries the descriptor and a short README.
 
 ## Calls
 
+### GasWire EVM Fee Oracle (`gaswire-evm-fees`)
+
+Intent: GAS_PRICE: rank 9, score 0.0778, epoch 102.
+
+Request:
+
+```bash
+curl "https://telegraph-gas.margyn.workers.dev/gas?network=ethereum"
+```
+
+Result: HTTP 200 in 1.0 s.
+
+<!-- voice-gate:off -->
+```json
+{
+ "answer": "Current gas price on Ethereum: 0.17438087 gwei (174380870 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-02T15:52:24.443Z.",
+ "chain": "ethereum",
+ "network": "ethereum",
+ "chain_id": 1,
+ "gas_price_gwei": 0.17438087,
+ "gas_price_wei": "174380870",
+ "as_of": "2026-12-02T15:52:24.443Z",
+ "source": "https://rpc.mevblocker.io",
+ "head_block": 26543451,
+ "head_hash": "0xa4be31248540017db52c32518b7e5951b8a2006f9639dde8b6308c4743ea6f4d",
+ "head_as_of": "2026-12-02T15:52:11.000Z",
+ "head_base_fee_gwei": 0.174377272,
+ "base_fee_gwei": 0.174377272,
+ "next_base_fee_gwei": 0.181183804,
+ "priority_fee_gwei": 0.052303818,
+ "priority_fee_method": "Median of per-block 50th-
+ ... (shortened)
+```
+<!-- voice-gate:on -->
+
 ### Sanctions Name Evidence (`zk-sanctions`)
 
-Intent: SANCTIONS_SCREENING_MATCH: rank 5, score 0.1635, epoch 87.
+Intent: SANCTIONS_SCREENING_MATCH: rank 5, score 0.7209, epoch 102.
 
 Request:
 
@@ -22,7 +57,7 @@ Request:
 curl "https://telegraph-s2-sanctions.margyn.workers.dev/screen?name=Rosneft"
 ```
 
-Result: HTTP 200 in 0.7 s.
+Result: HTTP 200 in 0.6 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -40,9 +75,36 @@ Result: HTTP 200 in 0.7 s.
 ```
 <!-- voice-gate:on -->
 
+### ChainWire Verified Transaction Read (`zk-txread`)
+
+Intent: ONCHAIN_TX_LOOKUP: rank 7, score 0.1164, epoch 102.
+
+Request:
+
+```bash
+curl "https://telegraph-chain.margyn.workers.dev/tx?tx_hash=0xb7e643e097101f2e7364c26f08dd8c5c642e2de47707596de348dd312cf0b1b6&chain=ethereum"
+```
+
+Result: HTTP 200 in 6.9 s.
+
+<!-- voice-gate:off -->
+```json
+{
+ "block_number": 19996160,
+ "status": "confirmed",
+ "tx_hash": "0xb7e643e097101f2e7364c26f08dd8c5c642e2de47707596de348dd312cf0b1b6",
+ "chain": "ethereum",
+ "from": "0x77ad3a15b78101883af36ad4a875e17c86ac65d1",
+ "to": "0x00000000a991c429ee2ec6df19d40fe0c80088b8",
+ "value_eth": 6.466251e-12,
+ "summary": "Ethereum transaction 0xb7e643e097101f2e7364c26f08dd8c5c642e2de47707596de348dd312cf0b1b6 is confirmed in block 19996160; receipt execution succeeded; sender 0x77ad3a15b78101883af36ad4a875e17c86ac65d1; recipient 0x00000000a991c429ee2ec6df19d40fe0c80088b8; top-level native value transferred 0.000000000006466251 ETH, excluding fees and internal transfers; gas used 112598; receipt-accounted fee 0
+ ... (shortened)
+```
+<!-- voice-gate:on -->
+
 ### NewsWire News Search (`newswire-search`)
 
-Intent: NEWS_SEARCH: rank 3, score 0.169, epoch 87.
+Intent: NEWS_SEARCH: rank 9, score 0.2907, epoch 102.
 
 Request:
 
@@ -50,21 +112,21 @@ Request:
 curl "https://telegraph-news.margyn.workers.dev/news?query=climate+change"
 ```
 
-Result: HTTP 200 in 6.7 s.
+Result: HTTP 200 in 2.7 s.
 
 <!-- voice-gate:off -->
 ```json
 {
  "intent": "NEWS_SEARCH_GENERAL",
  "query": "climate change",
- "answer": "Dated reports matching \"climate change\" from the checked publishers:\n[1] European Commission; published 2026-11-22T23:00:00.000Z: \"EU stood firm for ambition and implementation at COP31\". Publisher excerpt: \"European Commission Joint press release Antalya, 23 Nov 2026 Yesterday at the COP31 UN Climate Change Conference in Antalya, the European Union and all 27 Member States in unity showed the world their firm stance to limit global warming through the Paris Agreement and their determination to implement climate commitments already made among global partners.\"\n[2] GOV.UK; published 2026-11-30T17:20:15.000Z: \
+ "answer": "Dated reports matching \"climate change\" from the checked publishers:\n[1] European Commission; published 2026-11-22T23:00:00.000Z: \"EU stood firm for ambition and implementation at COP31\". Publisher excerpt: \"European Commission Joint press release Antalya, 23 Nov 2026 Yesterday at the COP31 UN Climate Change Conference in Antalya, the European Union and all 27 Member States in unity showed the world their firm stance to limit global warming through the Paris Agreement and their determination to implement climate commitments already made among global partners.\"\n[2] Global Voices; published 2026-12-01T13:25:43.
  ... (shortened)
 ```
 <!-- voice-gate:on -->
 
 ### ZK Verbatim QA Proof Candidate (`zk-qa-proof`)
 
-Intent: QUESTION_ANSWERING: rank 12, score 0, epoch 88.
+Intent: QUESTION_ANSWERING: rank 2, score 0.8973, epoch 102.
 
 Request:
 
@@ -72,7 +134,7 @@ Request:
 curl "https://telegraph-text.margyn.workers.dev/answer?question=What+is+the+capital+of+France%3F"
 ```
 
-Result: HTTP 200 in 0.7 s.
+Result: HTTP 200 in 0.3 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -95,7 +157,7 @@ Result: HTTP 200 in 0.7 s.
 
 ### GuardWire Source-Backed URL Safety (`zk-url-guard`)
 
-Intent: URL_SAFE: rank 3, score 0.1368, epoch 87.
+Intent: URL_SAFE: rank 4, score 0.4047, epoch 102.
 
 Request:
 
@@ -103,7 +165,7 @@ Request:
 curl "https://telegraph-guard.margyn.workers.dev/url-safe?url=https%3A%2F%2Fexample.com"
 ```
 
-Result: HTTP 200 in 2.1 s.
+Result: HTTP 200 in 1.0 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -119,7 +181,7 @@ Result: HTTP 200 in 2.1 s.
 
 ### ZK Public Document Provenance V4 (`zk-docref4`)
 
-Intent: DOCUMENT_AUTHENTICITY: rank 6, score 0.1803, epoch 87.
+Intent: DOCUMENT_AUTHENTICITY: rank 3, score 0.8968, epoch 102.
 
 Request:
 
@@ -127,7 +189,7 @@ Request:
 curl "https://telegraph-fact.margyn.workers.dev/document-authenticity?document=Invoice+1001+from+Acme+Ltd+for+250+USD+dated+2026-01-05."
 ```
 
-Result: HTTP 200 in 0.4 s.
+Result: HTTP 200 in 0.3 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -144,7 +206,7 @@ Result: HTTP 200 in 0.4 s.
 
 ### Wikipedia and NASA Public Source Discovery (`zk-sourceatlas`)
 
-Intent: WEB_SEARCH: rank 4, score 0.1706, epoch 87.
+Intent: WEB_SEARCH: rank 21, score 0, epoch 102.
 
 Request:
 
@@ -152,7 +214,7 @@ Request:
 curl "https://telegraph-s2-websources.margyn.workers.dev/web-search?query=climate+change"
 ```
 
-Result: HTTP 200 in 0.7 s.
+Result: HTTP 200 in 0.9 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -166,60 +228,6 @@ Result: HTTP 200 in 0.7 s.
 ```
 <!-- voice-gate:on -->
 
-### ZK Transit Evidence (`zk-transit-evidence`)
-
-Intent: TRAVEL_TRANSIT_LOCK: rank 1, score 0.2004, epoch 87.
-
-Request:
-
-```bash
-curl "https://telegraph-trip.margyn.workers.dev/transit-lock?booking=JFK+to+LAX"
-```
-
-Result: HTTP 200 in 0.6 s.
-
-<!-- voice-gate:off -->
-```json
-{
- "intent": "TRAVEL_TRANSIT_LOCK_GENERAL",
- "route": "JFK to LAX",
- "locked": null,
- "price": null,
- "currency": null,
- "expires_at": null,
- "verdict": "Insufficient information",
- "status": "unverified",
- "confidence": 0,
- "summary": "Insufficient information. This service has no authenticated reservation record for this reference; whether the fare, seat or booking is locked, its price and its expiry remain unverified. Airport METAR observations: KJFK VFR at 2026-11-30T23:51:00.000Z; KLAX VFR at 2026-11-30T23:53:00.000Z. Airport weather does not confirm a booking or guarantee a connection.",
- "reason": "Insufficient information. This service has no authenticated reservation record for this
- ... (shortened)
-```
-<!-- voice-gate:on -->
-
-### Source-Verified US Delivery Windows (`zk-ship-window`)
-
-Intent: DELIVERY_WINDOW_VERIFY: rank 1, score 0.195, epoch 85.
-
-Request:
-
-```bash
-curl "https://telegraph-ship.margyn.workers.dev/delivery-window-verify?carrier=Chunghwa+Post&route=Boston%2C+MA%2C+USA+to+New+York%2C+NY%2C+USA"
-```
-
-Result: HTTP 200 in 0.3 s.
-
-<!-- voice-gate:off -->
-```json
-{
- "answer": "Chunghwa Post delivery window for Boston, MA, USA to New York, NY, USA: Insufficient information. This miner has no independently cross-checked business-day window for the requested carrier/service. A window from FedEx Ground or UPS would describe a different service and cannot verify this request. No route-specific transit time or delivery commitment has been verified. Verification requires an applicable carrier quote for the exact origin/destination postal codes and shipping date, including any supplied qualifications.",
- "intent": "DELIVERY_WINDOW_VERIFY_GENERAL",
- "carrier": "Chunghwa Post",
- "route": "Boston, MA, USA to New York, NY, USA",
- "verdict": "Insufficient informa
- ... (shortened)
-```
-<!-- voice-gate:on -->
-
 ## Repeat it
 
 1. Pick any miner folder in `miners/`. The README there has the sample request.
@@ -229,5 +237,5 @@ Result: HTTP 200 in 0.3 s.
 ## Limits
 
 - Everything is on a testnet. No production or paying-customer claim is made.
-- Nine miners have a known issue, stated in their own README: six sanctions miners wait for a data rebuild, one Vercel deployment is disabled by its host, one route is not mapped yet and one calls NVD without a key.
+- 11 miners have a known issue, stated in their own README and in the status block of the main README. A few miner-intent pairs are offline or disqualified on the node today: the status block names them.
 - The mission each miner serves is matched from the official mission list when the intent is listed. It is marked as a closest fit when it is not.

@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/49c2be4325b46f7d858192dae0b796fe3d79d55e/s2/zk-routenative.yaml
 version: '1'
 kind: miner
-id: 78468
+id: 5006
 slug: zk-routenative
 protocol: generic
 name: RouteNative Verified Ethereum Routing

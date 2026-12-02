@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/989417bf67aed067b307010025414ebe5bce6465/s2/zk-xfer-verified.yaml
 version: '1'
 kind: miner
-id: 70174
+id: 5040
 slug: zk-xfer-verified
 protocol: generic
 name: VerifyWire Corroborated Transfer Verification

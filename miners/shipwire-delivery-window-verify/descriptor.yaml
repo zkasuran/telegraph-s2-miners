@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/master/shipwire-delivery-window-verify.yaml
 version: '1'
 kind: miner
-id: 7605
+id: 4452
 slug: shipwire-delivery-window-verify
 protocol: generic
 name: ShipWire Delivery Window Verify

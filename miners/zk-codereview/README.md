@@ -1,6 +1,6 @@
 # CodeWire Code Review Request Contract
 
-Registration `7310045`, slug `zk-codereview`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `5035`, slug `zk-codereview`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ CodeWire's existing MiniMax-powered review service with an explicit GET request 
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-code.margyn.workers.dev/code-review?code=def+add%28a%2C+b%29%3A%0A++++return+a+%2B+b%0A" 2. Expect HTTP 200 and JSON with fields as_of, attribution, confidence, headline, intent, model. 3. Through Telegraph the node routes CODE_REVIEW questions to this miner (registration 7310045, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: code is the input to work on. A single request, not a batch.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-code.margyn.workers.dev/code-review?code=def+add%28a%2C+b%29%3A%0A++++return+a+%2B+b%0A" 2. Expect HTTP 200 and JSON with fields as_of, attribution, confidence, headline, intent, model. 3. Through Telegraph the node routes CODE_REVIEW questions to this miner (registration 5035, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: code is the input to work on. A single request, not a batch.
 
 ## Evidence
 
-Registration 7310045 (zk-codereview) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CODE_REVIEW: rank 6, score 0.176, epoch 87. The node counts 367 requests served by this miner. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields as_of, attribution, confidence, headline, intent, model. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-codereview.
+Registration 5035 (zk-codereview) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CODE_REVIEW: rank 2, score 0.1765, epoch 101. The node counts 367 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields as_of, attribution, confidence, headline, intent, model. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-codereview.
 
 ## Where the code is
 

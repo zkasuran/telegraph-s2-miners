@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://gateway.pinata.cloud/ipfs/QmQa9ntHyPMPvDac8PVTeXh4wRJHNzwuA1zRap5bmuxAL1
 version: '1'
 kind: miner
-id: 7324
+id: 5408
 slug: finwire-financial-data
 protocol: generic
 name: FinWire Financial Data

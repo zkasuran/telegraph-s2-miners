@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/82e308f8a6616a94bb90e9fb5d6dd2bb83425f22/s2/zk-storm-prose.yaml
 version: '1'
 kind: miner
-id: 79335
+id: 5207
 slug: zk-storm-prose
 protocol: generic
 name: SkyWire Sourced Storm Evidence

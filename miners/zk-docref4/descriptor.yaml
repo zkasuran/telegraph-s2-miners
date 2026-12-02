@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/9ddb1f12045604f65514012cbc321075ec0dd542/s2/zk-docref4.yaml
 version: '1'
 kind: miner
-id: 74353
+id: 5084
 slug: zk-docref4
 protocol: generic
 name: ZK Public Document Provenance V4

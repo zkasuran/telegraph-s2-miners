@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/d516726fa2d1227c9a5b44b292d933b8cec0835b/s2/zk-carr-finite.yaml
 version: '1'
 kind: miner
-id: 732079
+id: 6105
 slug: zk-carr-finite
 protocol: generic
 name: ZK Chunghwa Post Literal Coverage

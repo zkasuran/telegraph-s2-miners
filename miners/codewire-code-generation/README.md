@@ -1,6 +1,6 @@
 # CodeWire Code Generation
 
-Registration `1900999002`, slug `codewire-code-generation`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `6048`, slug `codewire-code-generation`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ CODE_GENERATION answers that write working code for a request, produced by a lan
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-code.margyn.workers.dev/code-gen" 2. Expect HTTP 200 and JSON with fields as_of, confidence, summary. 3. Through Telegraph the node routes CODE_GENERATION questions to this miner (registration 1900999002, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: spec is the input to work on. A single request, not a batch.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-code.margyn.workers.dev/code-gen" 2. Expect HTTP 200 and JSON with fields as_of, confidence, summary. 3. Through Telegraph the node routes CODE_GENERATION questions to this miner (registration 6048, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: spec is the input to work on. A single request, not a batch.
 
 ## Evidence
 
-Registration 1900999002 (codewire-code-generation) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CODE_GENERATION: rank 6, score 0.1162, epoch 87. The node counts 6 requests served by this miner. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields as_of, confidence, summary. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/codewire-code-generation.
+Registration 6048 (codewire-code-generation) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CODE_GENERATION: rank 3, score 0.0968, epoch 102. The node counts 6 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields as_of, confidence, summary. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/codewire-code-generation.
 
 ## Where the code is
 

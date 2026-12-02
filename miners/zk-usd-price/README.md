@@ -1,6 +1,6 @@
 # ZK USD Spot Price
 
-Registration `7710320`, slug `zk-usd-price`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `4914`, slug `zk-usd-price`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Returns one exact, source-attributed USD spot price for the requested asset. The
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-fin.margyn.workers.dev/price?symbol=BTC" 2. Expect HTTP 200 and JSON with fields as_of, attribution, change_24h_percent, circulating_supply, coin_id, confidence. 3. Through Telegraph the node routes CRYPTO_PRICE_USD questions to this miner (registration 7710320, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-fin.margyn.workers.dev/price?symbol=BTC" 2. Expect HTTP 200 and JSON with fields as_of, attribution, change_24h_percent, circulating_supply, coin_id, confidence. 3. Through Telegraph the node routes CRYPTO_PRICE_USD questions to this miner (registration 4914, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
 
 ## Evidence
 
-Registration 7710320 (zk-usd-price) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CRYPTO_PRICE_USD: rank 13, score 0.993333, epoch 87. The node counts 18 requests served by this miner. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields as_of, attribution, change_24h_percent, circulating_supply, coin_id, confidence. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-usd-price.
+Registration 4914 (zk-usd-price) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CRYPTO_PRICE_USD: rank 5, score 0.99, epoch 102. The node counts 18 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields as_of, attribution, change_24h_percent, circulating_supply, coin_id, confidence. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-usd-price.
 
 ## Where the code is
 

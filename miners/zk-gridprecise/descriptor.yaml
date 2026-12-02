@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/9b0174c41535763163604682b0d4fd1f2dbf51b3/s2/zk-gridprecise.yaml
 version: '1'
 kind: miner
-id: 714112
+id: 6108
 slug: zk-gridprecise
 protocol: generic
 name: ZK Precise CAISO Day-Ahead Prices

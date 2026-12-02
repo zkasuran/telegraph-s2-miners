@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/ccf380a66ecfde5f8220e20fd8aa83fe7f618a9c/s2/zk-media-proof.yaml
 version: '1'
 kind: miner
-id: 7312723
+id: 6089
 slug: zk-media-proof
 protocol: generic
 name: Media Provenance Evidence and Integrity

@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/93437a80fb020e66db00b1274eb65395b5db0805/s2/zk-secaudit.yaml
 version: '1'
 kind: miner
-id: 731963
+id: 4876
 slug: zk-secaudit
 protocol: generic
 name: SecAudit exact-version security review

@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/5c38db3b46b9471ca97bd27ed12a8498ff04b3a0/s2/zk-shipatlas.yaml
 version: '1'
 kind: miner
-id: 7310388
+id: 4964
 slug: zk-shipatlas
 protocol: generic
 name: ZK Source-Verified Prepaid Shipping Atlas

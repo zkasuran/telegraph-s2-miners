@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/ddd832776b0c2ef60fd38bc00f1b37cef44074ea/s2/zk-xstate-ledger.yaml
 version: '1'
 kind: miner
-id: 974912
+id: 5167
 slug: zk-xstate-ledger
 protocol: generic
 name: VerifyWire Cross-Chain Ledger Verification

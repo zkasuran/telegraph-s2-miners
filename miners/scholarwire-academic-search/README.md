@@ -1,6 +1,6 @@
 # ScholarWire Academic Search
 
-Registration `7325`, slug `scholarwire-academic-search`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `5388`, slug `scholarwire-academic-search`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Scholarly papers on a topic, read live from the OpenAlex works API at request ti
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-scholar.margyn.workers.dev/papers?topic=technology" 2. Expect HTTP 200 and JSON with fields answer, as_of, attribution, bibliography_format, brief, confidence. 3. Through Telegraph the node routes ACADEMIC_SEARCH questions to this miner (registration 7325, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: topic is a subject or a whole question, for example "CRISPR gene editing" or "papers on large language models". A whole question is accepted too.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-scholar.margyn.workers.dev/papers?topic=technology" 2. Expect HTTP 200 and JSON with fields answer, as_of, attribution, bibliography_format, brief, confidence. 3. Through Telegraph the node routes ACADEMIC_SEARCH questions to this miner (registration 5388, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: topic is a subject or a whole question, for example "CRISPR gene editing" or "papers on large language models". A whole question is accepted too.
 
 ## Evidence
 
-Registration 7325 (scholarwire-academic-search) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: ACADEMIC_SEARCH: rank 4, score 0.157, epoch 87. The node counts 20 requests served by this miner. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields answer, as_of, attribution, bibliography_format, brief, confidence. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/scholarwire-academic-search.
+Registration 5388 (scholarwire-academic-search) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: ACADEMIC_SEARCH: rank 5, score 0.9474, epoch 102. The node counts 22 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields answer, as_of, attribution, bibliography_format, brief, confidence. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/scholarwire-academic-search.
 
 ## Where the code is
 

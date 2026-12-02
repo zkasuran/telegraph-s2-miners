@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/6aa981311a177b98f163385554318d0c881bcf87/s2/zk-taskexec3.yaml
 version: '1'
 kind: miner
-id: 174428
+id: 6027
 slug: zk-taskexec3
 protocol: generic
 name: ZK Source Task Executor

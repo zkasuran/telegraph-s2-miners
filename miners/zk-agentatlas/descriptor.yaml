@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/50e1ebe544d9b90fa4469f3b9f30bdfa384a2854/s2/zk-agentatlas.yaml
 version: '1'
 kind: miner
-id: 7312091
+id: 5198
 slug: zk-agentatlas
 protocol: generic
 name: AgentAtlas First-Party Agent Documentation

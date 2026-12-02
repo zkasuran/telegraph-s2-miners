@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/424f52c4cf0a857059d2079f7e79a8e57a83df1e/s2/zk-byte-forensic.yaml
 version: '1'
 kind: miner
-id: 74073
+id: 5088
 slug: zk-byte-forensic
 protocol: generic
 name: Verified Media Byte Evidence

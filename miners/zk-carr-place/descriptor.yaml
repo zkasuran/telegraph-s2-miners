@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/0046ebce6b659794a65533f5cb201750a73e1e0a/s2/zk-carr-place.yaml
 version: '1'
 kind: miner
-id: 732085
+id: 5278
 slug: zk-carr-place
 protocol: generic
 name: ZK Australia Post Exact Locality Letter Network

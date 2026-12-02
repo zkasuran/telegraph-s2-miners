@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/73172f2c17f7e8a93c5718e2d8c57fdad52ad13a/s2/seven-miners/sku-in-stock.yaml
 version: '1'
 kind: miner
-id: 202611201
+id: 6132
 slug: zkasuran-s2-digital-stock
 protocol: generic
 name: Digital Allocation Stock

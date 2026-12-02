@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/e4004ef33acc7e5324af40b0357c98cee1ffd0ac/s2/zk-wxrecord.yaml
 version: '1'
 kind: miner
-id: 79448
+id: 5213
 slug: zk-wxrecord
 protocol: generic
 name: SkyWire Original Recorded Weather

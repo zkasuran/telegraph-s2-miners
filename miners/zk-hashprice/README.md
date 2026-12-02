@@ -1,6 +1,6 @@
 # Bitcoin Block Hashprice
 
-Registration `71083`, slug `zk-hashprice`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `4859`, slug `zk-hashprice`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Computes Bitcoin gross expected hashprice at an exact block height in sats per P
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-s2-hashprice.margyn.workers.dev/hashprice?block_height=840000" 2. Expect HTTP 200 and JSON with fields as_of, attribution, block_hash, block_height, block_reward_sats, block_time. 3. Through Telegraph the node routes MINING_HASHPRICE_VERIFY questions to this miner (registration 71083, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: Bitcoin block_height must be an integer from 0 to 100000000; the exact block must exist and its result must fit the intent range.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-s2-hashprice.margyn.workers.dev/hashprice?block_height=840000" 2. Expect HTTP 200 and JSON with fields as_of, attribution, block_hash, block_height, block_reward_sats, block_time. 3. Through Telegraph the node routes MINING_HASHPRICE_VERIFY questions to this miner (registration 4859, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: Bitcoin block_height must be an integer from 0 to 100000000; the exact block must exist and its result must fit the intent range.
 
 ## Evidence
 
-Registration 71083 (zk-hashprice) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: MINING_HASHPRICE_VERIFY: rank 11, score 0.1448, epoch 87. The node counts 335 requests served by this miner. In the 24 hours to 2026-11-30 the node routed 7 calls to it and 6 succeeded. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields as_of, attribution, block_hash, block_height, block_reward_sats, block_time. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-hashprice.
+Registration 4859 (zk-hashprice) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: MINING_HASHPRICE_VERIFY: rank 9, score 0.1074, epoch 101. The node counts 344 requests served by this miner. In the 24 hours to 2026-11-30 the node routed 7 calls to it and 6 succeeded. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields as_of, attribution, block_hash, block_height, block_reward_sats, block_time. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-hashprice.
 
 ## Where the code is
 

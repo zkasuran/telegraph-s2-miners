@@ -1,6 +1,6 @@
 # NewsWire News Search
 
-Registration `7329`, slug `newswire-search`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `5399`, slug `newswire-search`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ The most relevant recent article for a search query, read live at request time. 
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-news.margyn.workers.dev/news?query=climate+change" 2. Expect HTTP 200 and JSON with fields answer, articles, as_of, attribution, brief, catalog_fallbacks. 3. Through Telegraph the node routes NEWS_SEARCH questions to this miner (registration 7329, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: query is a search phrase such as "ai regulation" or "opensource funding". A whole question is accepted too. An empty query defaults to technology.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-news.margyn.workers.dev/news?query=climate+change" 2. Expect HTTP 200 and JSON with fields answer, articles, as_of, attribution, brief, catalog_fallbacks. 3. Through Telegraph the node routes NEWS_SEARCH questions to this miner (registration 5399, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: query is a search phrase such as "ai regulation" or "opensource funding". A whole question is accepted too. An empty query defaults to technology.
 
 ## Evidence
 
-Registration 7329 (newswire-search) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: NEWS_SEARCH: rank 3, score 0.169, epoch 87. The node counts 397 requests served by this miner. In the 24 hours to 2026-11-30 the node routed 26 calls to it and 26 succeeded. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields answer, articles, as_of, attribution, brief, catalog_fallbacks. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/newswire-search.
+Registration 5399 (newswire-search) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: NEWS_SEARCH: rank 9, score 0.2907, epoch 102. The node counts 429 requests served by this miner. In the 24 hours to 2026-11-30 the node routed 26 calls to it and 26 succeeded. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields answer, articles, as_of, attribution, brief, catalog_fallbacks. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/newswire-search.
 
 ## Where the code is
 

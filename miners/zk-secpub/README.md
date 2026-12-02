@@ -1,6 +1,6 @@
 # CodeWire Published Advisory Review
 
-Registration `731969`, slug `zk-secpub`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `5060`, slug `zk-secpub`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Source-backed review of one standalone CVE or GHSA publication identifier. Retri
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-code.margyn.workers.dev/security-review?target=CVE-2023-38545" 2. Expect HTTP 200 and JSON with fields as_of, attribution, confidence, coverage, cross_check, finding_validation. 3. Through Telegraph the node routes SECURITY_REVIEW questions to this miner (registration 731969, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-code.margyn.workers.dev/security-review?target=CVE-2023-38545" 2. Expect HTTP 200 and JSON with fields as_of, attribution, confidence, coverage, cross_check, finding_validation. 3. Through Telegraph the node routes SECURITY_REVIEW questions to this miner (registration 5060, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
 
 ## Evidence
 
-Registration 731969 (zk-secpub) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: SECURITY_REVIEW: rank 5, score 0.1435, epoch 86. The node counts 145 requests served by this miner. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields as_of, attribution, confidence, coverage, cross_check, finding_validation. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-secpub.
+Registration 5060 (zk-secpub) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: SECURITY_REVIEW: rank 3, score 0.2537, epoch 100. The node counts 145 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields as_of, attribution, confidence, coverage, cross_check, finding_validation. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-secpub.
 
 ## Where the code is
 

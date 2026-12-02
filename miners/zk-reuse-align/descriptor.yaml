@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/d812c2cfa8f67363ea43d5dc52fe3b1618991ae6/s2/zk-reuse-align.yaml
 version: '1'
 kind: miner
-id: 780139
+id: 5045
 slug: zk-reuse-align
 protocol: generic
 name: ZK Source-Grounded Text Reuse Alignment

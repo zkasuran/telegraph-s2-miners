@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/bd1a7c59954495c98facecf5d16d909a7c4a6fb3/s2/textwire-question-answering.yaml
 version: '1'
 kind: miner
-id: 1900999019
+id: 4998
 slug: textwire-question-answering
 protocol: generic
 name: TextWire Question Answering

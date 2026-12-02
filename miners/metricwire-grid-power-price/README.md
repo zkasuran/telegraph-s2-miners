@@ -1,6 +1,6 @@
 # MetricWire Grid Power Price
 
-Registration `1900999009`, slug `metricwire-grid-power-price`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `6051`, slug `metricwire-grid-power-price`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Day-ahead wholesale electricity price for a European bidding zone, read live fro
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-metric.margyn.workers.dev/power" 2. Expect HTTP 200 and JSON with fields answer, as_of, attribution, currency, data, day_avg_eur_mwh. 3. Through Telegraph the node routes GRID_POWER_PRICE questions to this miner (registration 1900999009, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: zone is a bidding-zone code such as DE-LU, FR, ES, NL or a country name. A whole question is accepted too. Defaults to DE-LU when unfilled. Coverage is the European day-ahead market.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-metric.margyn.workers.dev/power" 2. Expect HTTP 200 and JSON with fields answer, as_of, attribution, currency, data, day_avg_eur_mwh. 3. Through Telegraph the node routes GRID_POWER_PRICE questions to this miner (registration 6051, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: zone is a bidding-zone code such as DE-LU, FR, ES, NL or a country name. A whole question is accepted too. Defaults to DE-LU when unfilled. Coverage is the European day-ahead market.
 
 ## Evidence
 
-Registration 1900999009 (metricwire-grid-power-price) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: GRID_POWER_PRICE: rank 16, score 0, epoch 68. The node counts 2 requests served by this miner. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields answer, as_of, attribution, currency, data, day_avg_eur_mwh. Node rule: a miner that gives no usable answer (any non-2xx reply) for 2 epochs in a row is disqualified for that intent. This pair (GRID_POWER_PRICE) was disqualified up to epoch 68 after the miner refused a question with 422. Fix, 2026-12-01: on its declared endpoints the Worker now sends a refusal as HTTP 200 with status unverified or unavailable (header x-original-status keeps the original code) and the owner called requalifyMiner on the Diamond. Node status of this pair on 2026-12-01: online. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/metricwire-grid-power-price.
+Registration 6051 (metricwire-grid-power-price) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: GRID_POWER_PRICE: rank 3, score 0.8415, epoch 102. The node counts 2 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields answer, as_of, attribution, currency, data, day_avg_eur_mwh. Node rule: a miner that gives no usable answer (any non-2xx reply) for 2 epochs in a row is disqualified for that intent. This pair (GRID_POWER_PRICE) was disqualified up to epoch 68 after the miner refused a question with 422. Fix, 2026-12-01: on its declared endpoints the Worker now sends a refusal as HTTP 200 with status unverified or unavailable (header x-original-status keeps the original code) and the owner called requalifyMiner on the Diamond. Node status of this pair on 2026-12-02: online. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/metricwire-grid-power-price.
 
 ## Where the code is
 

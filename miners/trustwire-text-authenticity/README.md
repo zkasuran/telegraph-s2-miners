@@ -1,6 +1,6 @@
 # TrustWire Text Authenticity Check
 
-Registration `7425`, slug `trustwire-text-authenticity`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
+Registration `4990`, slug `trustwire-text-authenticity`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
@@ -8,11 +8,11 @@ Text authenticity assessment for a passage, answered by a language model at requ
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-trust.margyn.workers.dev/authenticity" 2. Expect HTTP 200 and JSON with fields as_of, assessment_method, attribution, evidence, input_bytes, intent. 3. Through Telegraph the node routes TEXT_AUTHENTICITY_CHECK questions to this miner (registration 7425, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: text is the passage to assess or the whole question. A single passage, not a batch.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-trust.margyn.workers.dev/authenticity" 2. Expect HTTP 200 and JSON with fields as_of, assessment_method, attribution, evidence, input_bytes, intent. 3. Through Telegraph the node routes TEXT_AUTHENTICITY_CHECK questions to this miner (registration 4990, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: text is the passage to assess or the whole question. A single passage, not a batch.
 
 ## Evidence
 
-Registration 7425 (trustwire-text-authenticity) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: TEXT_AUTHENTICITY_CHECK: rank 4, score 0.2084, epoch 87. Checked on 2026-11-30: the access link returns HTTP 200 with JSON fields as_of, assessment_method, attribution, evidence, input_bytes, intent. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/trustwire-text-authenticity.
+Registration 4990 (trustwire-text-authenticity) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: TEXT_AUTHENTICITY_CHECK: rank 4, score 0.1213, epoch 102. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields as_of, assessment_method, attribution, evidence, input_bytes, intent. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/trustwire-text-authenticity.
 
 ## Where the code is
 

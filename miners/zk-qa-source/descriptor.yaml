@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/cc1544684408718d40fd60112f9d9f74e9267e48/s2/zk-qa-source.yaml
 version: '1'
 kind: miner
-id: 780019
+id: 5028
 slug: zk-qa-source
 protocol: generic
 name: ZK Source-Excerpt QA Candidate

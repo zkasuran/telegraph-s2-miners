@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/2044547931aa68cb1b7f71147655c46b3fc33fc9/s2/zk-event-final-g52.yaml
 version: '1'
 kind: miner
-id: 752052
+id: 5181
 slug: zk-event-final-g52
 protocol: generic
 name: ZK Source-Verified Event Outcome

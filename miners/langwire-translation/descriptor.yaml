@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://gateway.pinata.cloud/ipfs/Qmbycq1ufnyTrDsA135Wx85x2Yt726qjA6xu5iKJV66fVL
 version: '1'
 kind: miner
-id: 7337
+id: 5411
 slug: langwire-translation
 protocol: generic
 name: LangWire Translation

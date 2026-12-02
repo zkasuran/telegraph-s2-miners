@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/28962dd4c3aadd31ed23dd3a179146aff992bd8d/s2/zk-corp-reg.yaml
 version: '1'
 kind: miner
-id: 77393
+id: 5058
 slug: zk-corp-reg
 protocol: generic
 name: ZK Corporate Registry — Exact Identity and Status

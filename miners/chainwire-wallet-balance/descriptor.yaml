@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://gateway.pinata.cloud/ipfs/Qmb9cTohJVWBSMCe2WpkJh1gv9mGcqcmvFGRi8r7qrSQF8
 version: '1'
 kind: miner
-id: 7303
+id: 5405
 slug: chainwire-wallet-balance
 protocol: generic
 name: ChainWire Wallet Balance

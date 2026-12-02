@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/3e9e2127e234633284453c1f9e65f343fb32a738/s2/zk-cvsource11.yaml
 version: '1'
 kind: miner
-id: 74011
+id: 5031
 slug: zk-cvsource11
 protocol: generic
 name: TrustWire Public Source Verification

@@ -1,8 +1,8 @@
-# The node's record of this miner, exported on 2026-11-30.
+# The node's record of this miner, exported on 2026-12-02.
 # The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/master/verifywire-validator-performance.yaml
 version: '1'
 kind: miner
-id: 7377
+id: 5938
 slug: verifywire-validator-performance
 protocol: generic
 name: VerifyWire Validator Performance Verify
