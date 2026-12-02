@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 5151 (zk-loan-official-v5) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: LOAN_INTEREST_RATE_QUOTE: rank 1, score 0.4136, epoch 102. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields as_of, attribution, cache_age_seconds, confidence, country_code, feed_excerpt. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-loan-official-v5.
+Registration 5151 (zk-loan-official-v5) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: LOAN_INTEREST_RATE_QUOTE: rank 4, score 0.3139, epoch 103. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields as_of, attribution, cache_age_seconds, confidence, country_code, feed_excerpt. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-loan-official-v5.
 
 ## Where the code is
 

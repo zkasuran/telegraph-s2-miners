@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 4935 (zk-po-public) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: PURCHASE_ORDER_VERIFY: rank 5, score 0.0667, epoch 102. The node counts 1 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields amount, answered_from, as_of, attribution, cache_hit, checks_passed. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-po-public.
+Registration 4935 (zk-po-public) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: PURCHASE_ORDER_VERIFY: rank 5, score 0.0686, epoch 103. The node counts 1 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields amount, answered_from, as_of, attribution, cache_hit, checks_passed. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-po-public.
 
 ## Where the code is
 

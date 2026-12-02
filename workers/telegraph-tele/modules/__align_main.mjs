@@ -99,6 +99,10 @@ function abstain(base, map, http) {
   delete out.error_code;
   delete out.message;
   delete out.detail;
+  // 2026-12-02: a native ok:false (or success:false) next to status ok contradicted the answer and the node read the reply as "miner error false" (zero),
+  // while a normalised refusal without it scored (zkasuran-s2-deepfake 0.16, zkasuran-s2-digital-stock 0.17 in epoch 103). The refusal itself stays in found, verified, verdict and reason.
+  if (out.ok === false) delete out.ok;
+  if (out.success === false) delete out.success;
   const numeric = new Set(map.n || []);
   for (const f of map.l || []) {
     const cur = getField(out, f);

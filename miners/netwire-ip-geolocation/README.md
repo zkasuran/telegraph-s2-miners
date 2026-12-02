@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 5385 (netwire-ip-geolocation) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: IP_GEOLOCATION: rank 1, score 0.9398, epoch 102. The node counts 22 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields answer, anycast, anycast_source_url, as_of, asn, attribution. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/netwire-ip-geolocation.
+Registration 5385 (netwire-ip-geolocation) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: IP_GEOLOCATION: rank 2, score 0.5258, epoch 103. The node counts 22 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields answer, anycast, anycast_source_url, as_of, asn, attribution. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/netwire-ip-geolocation.
 
 ## Where the code is
 
