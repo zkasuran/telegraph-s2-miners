@@ -4,11 +4,11 @@ Registration `5155`, slug `zk-threat-reports`. Telegraph devnode (Ethereum Sepol
 
 ## What it does
 
-Assess whether an exact IP, domain, URL, file hash, CVE or actor is reported as a threat by permitted public sources. Current IP/domain feeds, CISA KEV, MITRE ATT&CK groups and selected dated Microsoft MSTIC malware reports. Report-backed answers cite the exact source record and date. Historical infrastructure alerts and their expiration do not establish current activity. Serves THREAT_INTELLIGENCE_INDICATOR. Mission fit: Model Economy (closest fit, the intent is not in a mission list). Known issue: The node lists THREAT_INTELLIGENCE_INDICATOR as offline on 2026-12-02.
+Assess whether an exact IP, domain, URL, file hash, CVE or actor is reported as a threat by permitted public sources. Current IP/domain feeds, CISA KEV, MITRE ATT&CK groups and selected dated Microsoft MSTIC malware reports. Report-backed answers cite the exact source record and date. Historical infrastructure alerts and their expiration do not establish current activity. Serves THREAT_INTELLIGENCE_INDICATOR. Mission fit: Model Economy (closest fit, the intent is not in a mission list).
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-data.margyn.workers.dev/threat?indicator=8.8.8.8" 2. Expect HTTP 200 and JSON with fields as_of, attribution, confidence, coverage_complete, drop_metadata, evidence. 3. Through Telegraph the node routes THREAT_INTELLIGENCE_INDICATOR questions to this miner (registration 5155, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: The node lists THREAT_INTELLIGENCE_INDICATOR as offline on 2026-12-02.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-data.margyn.workers.dev/threat?indicator=8.8.8.8" 2. Expect HTTP 200 and JSON with fields as_of, attribution, confidence, coverage_complete, drop_metadata, evidence. 3. Through Telegraph the node routes THREAT_INTELLIGENCE_INDICATOR questions to this miner (registration 5155, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
 
 ## Evidence
 

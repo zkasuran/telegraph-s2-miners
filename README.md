@@ -22,27 +22,21 @@ Season II of the Telegraph hackathon, track Miners. One wallet (`0x8b22...5287`)
 All miners are registered on a testnet. No production or paying-customer claim is made.
 
 <!-- ready:stats -->
-Measured 2026-12-02 17:21 UTC from the node (devnode.telegraphprotocol.com: `/api/miners`, `/miner-status`):
+Measured 2026-12-02 17:38 UTC from the node (devnode.telegraphprotocol.com: `/api/miners`, `/miner-status`):
 
 - Registered and active under the wallet: 413 miners. 400 are in the index below and in the Track 1 submission. The other 13 are 7 tie-break aliases ([aliases/](aliases/README.md)) and 6 single-source miners ([mix/](mix/README.md)), documented there and not submitted one by one.
 - Scored by the node: 406 of 413 (393 of the 400 listed).
-- Miner-intent pairs: 434. 427 online, 5 offline, 2 disqualified.
-- Rank 1 on 29 intents in epoch 102 (ties count).
+- Miner-intent pairs: 434. 432 online, 2 disqualified.
+- Rank 1 on 18 intents in epoch 102 (ties count).
 - Registration numbers in the index and in each descriptor are the node's current registration ids.
 
 Pairs that are not online now:
 
-- `zk-threat-reports` on THREAT_INTELLIGENCE_INDICATOR: offline (spot check: empty answer, 2 times in a row)
-- `zk-threat-verdict` on THREAT_INTELLIGENCE_INDICATOR: offline (spot check: empty answer, 2 times in a row)
-- `datawire-threat-intelligence` on THREAT_INTELLIGENCE_INDICATOR: offline (spot check: empty answer, 2 times in a row)
-- `0-verifywire-fx-now` on FX_NOW_SEK: offline (spot check: empty answer, 2 times in a row)
-- `zkasuran-s2-x-search` on TWITTER_SEARCH_GENERAL: offline (spot check: empty answer, 2 times in a row)
 - `zkasuran-s2-chat` on CHAT_COMPLETION_GENERAL: disqualified (unresponsive in 2 consecutive epochs (up to epoch 100))
 - `preflight-ssl-verification` on WEATHER_FORECAST_GENERAL: disqualified (unresponsive in 2 consecutive epochs (up to epoch 69))
 
-Known issues (13 miners, each also in the miner's own README):
+Known issues (9 miners, each also in the miner's own README):
 
-- `datawire-threat-intelligence`: The node lists THREAT_INTELLIGENCE_INDICATOR as offline on 2026-12-02.
 - `preflight-ssl-verification`: The host (Vercel) has disabled this deployment (HTTP 402), so the miner does not answer until it is redeployed. The node lists WEATHER_FORECAST as disqualified on 2026-12-02. The owner calls requalifyMiner to lift a disqualification.
 - `zk-cve-triage`: Calls the NVD API without a key, which allows 5 requests per 30 seconds per address, so a burst of different CVE ids can return 429.
 - `zk-sanction`: The compiled sanctions data is older than the official list, so the miner refuses with source_changed until it is rebuilt. The refusal is sent as an HTTP 200 answer with status unavailable (the original status 503 is kept in the body).
@@ -51,10 +45,7 @@ Known issues (13 miners, each also in the miner's own README):
 - `zk-sanctionsplus`: The compiled sanctions data is older than an official list, so the miner refuses with source_changed until it is rebuilt. The refusal is sent as an HTTP 200 answer with status unavailable (the original status 503 is kept in the body).
 - `zk-sanctionswide`: The compiled sanctions data is older than an official list, so the miner refuses with source_changed until it is rebuilt. The refusal is sent as an HTTP 200 answer with status unavailable (the original status 503 is kept in the body).
 - `zk-sanmatch`: The compiled sanctions data is older than the official list, so the miner refuses with source_changed until it is rebuilt. The refusal is sent as an HTTP 200 answer with status unavailable (the original status 503 is kept in the body).
-- `zk-threat-reports`: The node lists THREAT_INTELLIGENCE_INDICATOR as offline on 2026-12-02.
-- `zk-threat-verdict`: The node lists THREAT_INTELLIGENCE_INDICATOR as offline on 2026-12-02.
 - `zkasuran-s2-chat`: In epochs 98 and 100 the node recorded miner error 502 invalid_model_brief: the chat handler refused a model brief over 80 characters instead of shortening it and it stopped at its daily budget of 20 calls. On 2026-12-02 the Worker was changed to cut an over-long brief at a word boundary, to store replies for 6 hours and to allow 48 calls a day. The node lists CHAT_COMPLETION as disqualified on 2026-12-02. The owner calls requalifyMiner to lift a disqualification.
-- `zkasuran-s2-x-search`: The node lists TWITTER_SEARCH as offline on 2026-12-02.
 <!-- /ready:stats -->
 
 - On 2026-11-30 the node had disqualified 170 of our 402 miner-intent pairs, because any reply that is not HTTP 2xx counts as no answer and our miners refused with HTTP errors. The cause, the fix (an answer shape that sends refusals as HTTP 200, longer RPC timers for the route miners, 169 requalification transactions) and the numbers are in [fix/](fix/README.md).

@@ -7,7 +7,7 @@
 import * as ORIG from "./chat-entry.mjs";
 export * from "./chat-entry.mjs";
 
-const ROUTES = [["GET", "^/answer/?$"], ["GET", "^/chat/?$"], ["GET", "^/embed/?$"], ["GET", "^/embed\\-bge/?$"], ["GET", "^/entities/?$"], ["GET", "^/grammar/?$"], ["GET", "^/keywords/?$"], ["GET", "^/plagiarism/?$"], ["GET", "^/similarity/?$"], ["GET", "^/similarity\\-calibrated/?$"], ["GET", "^/summarize/?$"]];                          // [method, regular expression source] for each declared endpoint of this Worker
+const ROUTES = [["GET", "^/answer/?$"], ["GET", "^/chat/?$"], ["GET", "^/miners/v3/chat/?$"], ["GET", "^/embed/?$"], ["GET", "^/embed\\-bge/?$"], ["GET", "^/entities/?$"], ["GET", "^/grammar/?$"], ["GET", "^/keywords/?$"], ["GET", "^/plagiarism/?$"], ["GET", "^/similarity/?$"], ["GET", "^/similarity\\-calibrated/?$"], ["GET", "^/summarize/?$"]];                          // [method, regular expression source] for each declared endpoint of this Worker
 const RX = ROUTES.map(([m, src]) => [m, new RegExp(src)]);
 const RETRY = /timeout|deadline|timed out|aborted|temporar|econn|fetch failed|network|http 5\d\d|status 5\d\d/i;
 

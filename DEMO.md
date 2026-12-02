@@ -1,6 +1,6 @@
 # Demo walkthrough
 
-Captured live on 2026-12-02 17:21 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
+Captured live on 2026-12-02 17:38 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
 
 This page is the written equivalent of a screen recording: the real input, the real result and how the Telegraph node sees the same miner.
 
@@ -22,27 +22,27 @@ Request:
 curl "https://telegraph-gas.margyn.workers.dev/gas?network=ethereum"
 ```
 
-Result: HTTP 200 in 1.6 s.
+Result: HTTP 200 in 1.0 s.
 
 <!-- voice-gate:off -->
 ```json
 {
- "answer": "Current gas price on Ethereum: 0.231880787 gwei (231880787 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-02T17:21:25.931Z.",
+ "answer": "Current gas price on Ethereum: 0.139121471 gwei (139121471 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-02T17:38:59.445Z.",
  "chain": "ethereum",
  "network": "ethereum",
  "chain_id": 1,
- "gas_price_gwei": 0.231880787,
- "gas_price_wei": "231880787",
- "as_of": "2026-12-02T17:21:25.931Z",
+ "gas_price_gwei": 0.139121471,
+ "gas_price_wei": "139121471",
+ "as_of": "2026-12-02T17:38:59.445Z",
  "source": "https://rpc.mevblocker.io",
- "head_block": 26543893,
- "head_hash": "0x0ba973ab03a7cd815a9cabf42fa620a38e237c08d9c50d45ab4baf87a8c4511b",
- "head_as_of": "2026-12-02T17:21:23.000Z",
- "head_base_fee_gwei": 0.23185701,
- "base_fee_gwei": 0.23185701,
- "next_base_fee_gwei": 0.257476124,
- "priority_fee_gwei": 0.069332861,
- "priority_fee_method": "Median of per-block 50th-
+ "head_block": 26543980,
+ "head_hash": "0xd8610fff7d542fa6c4cc759b89a348179727b38e1c2a19cbcde1666d20d00d03",
+ "head_as_of": "2026-12-02T17:38:47.000Z",
+ "head_base_fee_gwei": 0.13909889,
+ "base_fee_gwei": 0.13909889,
+ "next_base_fee_gwei": 0.134149984,
+ "priority_fee_gwei": 0.05,
+ "priority_fee_method": "Median of per-block 50th-percent
  ... (shortened)
 ```
 <!-- voice-gate:on -->
@@ -57,7 +57,7 @@ Request:
 curl "https://telegraph-s2-sanctions.margyn.workers.dev/screen?name=Rosneft"
 ```
 
-Result: HTTP 200 in 0.9 s.
+Result: HTTP 200 in 0.6 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -85,7 +85,7 @@ Request:
 curl "https://telegraph-chain.margyn.workers.dev/tx?tx_hash=0xb7e643e097101f2e7364c26f08dd8c5c642e2de47707596de348dd312cf0b1b6&chain=ethereum"
 ```
 
-Result: HTTP 200 in 3.3 s.
+Result: HTTP 200 in 4.9 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -112,7 +112,7 @@ Request:
 curl "https://telegraph-news.margyn.workers.dev/news?query=climate+change"
 ```
 
-Result: HTTP 200 in 7.0 s.
+Result: HTTP 200 in 5.8 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -134,7 +134,7 @@ Request:
 curl "https://telegraph-text.margyn.workers.dev/answer?question=What+is+the+capital+of+France%3F"
 ```
 
-Result: HTTP 200 in 0.4 s.
+Result: HTTP 200 in 0.6 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -157,7 +157,7 @@ Result: HTTP 200 in 0.4 s.
 
 ### GuardWire Source-Backed URL Safety (`zk-url-guard`)
 
-Intent: URL_SAFE: rank 4, score 0.4047, epoch 102.
+Intent: URL_SAFE: rank 4, score 0.257, epoch 103.
 
 Request:
 
@@ -165,7 +165,7 @@ Request:
 curl "https://telegraph-guard.margyn.workers.dev/url-safe?url=https%3A%2F%2Fexample.com"
 ```
 
-Result: HTTP 200 in 2.4 s.
+Result: HTTP 200 in 4.3 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -214,7 +214,7 @@ Request:
 curl "https://telegraph-s2-websources.margyn.workers.dev/web-search?query=climate+change"
 ```
 
-Result: HTTP 200 in 1.0 s.
+Result: HTTP 200 in 0.9 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -237,5 +237,5 @@ Result: HTTP 200 in 1.0 s.
 ## Limits
 
 - Everything is on a testnet. No production or paying-customer claim is made.
-- 13 miners have a known issue, stated in their own README and in the status block of the main README. A few miner-intent pairs are offline or disqualified on the node today: the status block names them.
+- 9 miners have a known issue, stated in their own README and in the status block of the main README. A few miner-intent pairs are offline or disqualified on the node today: the status block names them.
 - The mission each miner serves is matched from the official mission list when the intent is listed. It is marked as a closest fit when it is not.

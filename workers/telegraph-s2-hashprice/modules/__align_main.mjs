@@ -11,7 +11,7 @@
 import * as ORIG from "./native-entry.mjs";
 export * from "./native-entry.mjs";
 
-const ROUTES = [["GET", "^/hashprice/?$", {"l": ["summary"], "r": ["summary"], "c": ["confidence"], "n": []}], ["GET", "^/stock/?$", {"l": ["in_stock"], "r": ["provenance"], "c": [], "n": ["in_stock"]}]];   // [method, regular expression source, {l: label fields, r: reason fields, c: confidence fields, n: label fields that are not strings}]
+const ROUTES = [["GET", "^/hashprice/?$", {"l": ["summary"], "r": ["summary"], "c": ["confidence"], "n": []}], ["GET", "^/stock/?$", {"l": ["in_stock"], "r": ["provenance"], "c": [], "n": ["in_stock"]}], ["GET", "^/truth/v2/sku/?$", {"l": ["in_stock"], "r": ["provenance"], "c": [], "n": ["in_stock"]}]];   // [method, regular expression source, {l: label fields, r: reason fields, c: confidence fields, n: label fields that are not strings}]
 const RX = ROUTES.map(([m, src, map]) => [m, new RegExp(src), map || {}]);
 const RETRY = /timeout|deadline|timed out|aborted|temporar|econn|fetch failed|network|http 5\d\d|status 5\d\d/i;
 const TRANSIENT = /(\bbusy\b|time[sd]? ?out|deadline|upstream[_ ](?:error|failure|http|timeout|unavailable|request|returned|status)|upstream_|rate[- ]?limit|temporar|overload|network (?:error|failure|unreachable|timeout)|fetch failed|unreachable|econn|socket|\bhttp 5\d\d\b|\bstatus 5\d\d\b|source[_ ]unavailable|service unavailable|worker_exception)/i;

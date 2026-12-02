@@ -1,6 +1,6 @@
 # Reliability fixes of 2 December 2026
 
-Two miners of this wallet scored well when they answered and scored 0 when they did not. The node's own failure reasons showed why, so the two Worker modules below were changed and deployed on 2 December 2026 at about 17:00 UTC. Nothing else about the miners changed.
+Two miners of this wallet scored well when they answered and scored 0 when they did not. A third finding concerns five miners at once (the paragraph on external paths below). The node's own failure reasons showed why, so the two Worker modules below were changed and deployed on 2 December 2026 at about 17:00 UTC. Nothing else about the miners changed.
 
 ## What the node showed
 
@@ -9,7 +9,7 @@ Read from `GET /scores?miner=SLUG&intent=INTENT` on 2 December 2026 (epochs 91 t
 | Miner | Intent | When it answered | When it scored 0 |
 |---|---|---|---|
 | `zkasuran-s2-x-search` | TWITTER_SEARCH_GENERAL | 0.957 to 0.985, rank 1 or 2 (epochs 96, 98, 100, 101) | epoch 97 `429 daily_source_budget`, epoch 99 `422 invalid_query`, epoch 102 `circuit opened due to repeated failures` (the node's own breaker after earlier failures) |
-| `zkasuran-s2-chat` | CHAT_COMPLETION_GENERAL | 0.87 to 0.999 before epoch 91 (rank 1 to 6), 0.003 to 0.15 after the node changed its judge | epochs 98 and 100 `502 invalid_model_brief`, then disqualified for two epochs in a row |
+| `zkasuran-s2-chat` | CHAT_COMPLETION_GENERAL | 0.81 to 0.999 before epoch 91 (rank 1 to 6), 0.003 to 0.15 after the node changed its judge | epochs 98 and 100 `502 invalid_model_brief`, then disqualified for two epochs in a row |
 
 The causes were in the miners, not in the questions:
 
@@ -30,6 +30,8 @@ The causes were in the miners, not in the questions:
 - A reply wrapped in a code fence or in a sentence is read. Plain text that is not JSON becomes the reply. An unknown verdict word becomes `Uncertain` instead of failing the call.
 - The system prompt asks for a reply of at most about 120 words so a long answer is not cut by the token limit.
 - An identical message is answered from the stored reply for six hours. When the daily budget is used up the stored reply of the same message is served up to 24 hours old. The budget went from 20 to 48 model calls a day. The registered description still says twenty because a registered description cannot be edited without a new registration.
+
+The answer-shape wrapper (`../wrapper-v2/`) matched only the logical path of a descriptor (`/video`). Five miners of this wallet have a descriptor whose `external_path` differs (`/miners/v3/video`). The node calls the external path, so their refusals reached the node as raw HTTP errors and the wrapper never saw them. The node's own failure reasons showed this: `miner error 403: unsupported_media_origin` for 10 epochs in a row on `zkasuran-s2-deepfake` and 9 on `zkasuran-s2-video-check`, `404 sku_not_found` on `zkasuran-s2-digital-stock`, `502` and `429` on the chat and X search miners. The route tables of the wrapper on the Workers `telegraph-vision`, `telegraph-text` and `telegraph-s2-hashprice` now include the external paths listed in `external-paths.json`, with the same signal mapping as the logical path. A refusal on those paths is now an HTTP 200 answer ("Insufficient data" for a coverage refusal, `status: unavailable` for an outage) and the node no longer receives a non-2xx status from these miners. The node's rule disqualifies a pair after two epochs in a row without a usable (2xx) answer. Scores do not change by themselves: an honest refusal still scores 0.
 
 `modules/network.mjs` is the unchanged helper module that `indexed-x.mjs` imports. Only names of secrets appear in the code, never a value.
 
