@@ -22,17 +22,17 @@ Season II of the Telegraph hackathon, track Miners. One wallet (`0x8b22...5287`)
 All miners are registered on a testnet. No production or paying-customer claim is made.
 
 <!-- ready:stats -->
-Measured 2026-12-02 16:09 UTC from the node (devnode.telegraphprotocol.com: `/api/miners`, `/miner-status`):
+Measured 2026-12-02 16:22 UTC from the node (devnode.telegraphprotocol.com: `/api/miners`, `/miner-status`):
 
 - Registered and active under the wallet: 413 miners. 400 are in the index below and in the Track 1 submission. The other 13 are 7 tie-break aliases ([aliases/](aliases/README.md)) and 6 single-source miners ([mix/](mix/README.md)), documented there and not submitted one by one.
 - Scored by the node: 406 of 413 (393 of the 400 listed).
-- Miner-intent pairs: 434. 427 online, 4 offline, 2 disqualified, 1 suspicious.
+- Miner-intent pairs: 434. 427 online, 5 offline, 2 disqualified.
 - Rank 1 on 29 intents in epoch 102 (ties count).
 - Registration numbers in the index and in each descriptor are the node's current registration ids.
 
 Pairs that are not online now:
 
-- `zk-threat-reports` on THREAT_INTELLIGENCE_INDICATOR: suspicious (spot check: empty answer)
+- `zk-threat-reports` on THREAT_INTELLIGENCE_INDICATOR: offline (spot check: empty answer, 2 times in a row)
 - `zk-threat-verdict` on THREAT_INTELLIGENCE_INDICATOR: offline (spot check: empty answer, 2 times in a row)
 - `datawire-threat-intelligence` on THREAT_INTELLIGENCE_INDICATOR: offline (spot check: empty answer, 2 times in a row)
 - `0-verifywire-fx-now` on FX_NOW_SEK: offline (spot check: empty answer, 2 times in a row)
@@ -51,7 +51,7 @@ Known issues (13 miners, each also in the miner's own README):
 - `zk-sanctionsplus`: The compiled sanctions data is older than an official list, so the miner refuses with source_changed until it is rebuilt. The refusal is sent as an HTTP 200 answer with status unavailable (the original status 503 is kept in the body).
 - `zk-sanctionswide`: The compiled sanctions data is older than an official list, so the miner refuses with source_changed until it is rebuilt. The refusal is sent as an HTTP 200 answer with status unavailable (the original status 503 is kept in the body).
 - `zk-sanmatch`: The compiled sanctions data is older than the official list, so the miner refuses with source_changed until it is rebuilt. The refusal is sent as an HTTP 200 answer with status unavailable (the original status 503 is kept in the body).
-- `zk-threat-reports`: The node lists THREAT_INTELLIGENCE_INDICATOR as suspicious on 2026-12-02.
+- `zk-threat-reports`: The node lists THREAT_INTELLIGENCE_INDICATOR as offline on 2026-12-02.
 - `zk-threat-verdict`: The node lists THREAT_INTELLIGENCE_INDICATOR as offline on 2026-12-02.
 - `zkasuran-s2-chat`: Registered path /chat is not routed by the Worker: the chat handler answers only /miners/v3/chat, so the node's calls get a not-found answer. A call on the handler path took 13 seconds on 2026-12-02. The node lists CHAT_COMPLETION as disqualified on 2026-12-02.
 - `zkasuran-s2-x-search`: The node lists TWITTER_SEARCH as offline on 2026-12-02.
