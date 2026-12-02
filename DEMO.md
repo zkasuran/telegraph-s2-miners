@@ -1,6 +1,6 @@
 # Demo walkthrough
 
-Captured live on 2026-12-02 19:01 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
+Captured live on 2026-12-02 19:18 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
 
 This page is the written equivalent of a screen recording: the real input, the real result and how the Telegraph node sees the same miner.
 
@@ -22,27 +22,27 @@ Request:
 curl "https://telegraph-gas.margyn.workers.dev/gas?network=ethereum"
 ```
 
-Result: HTTP 200 in 1.1 s.
+Result: HTTP 200 in 0.9 s.
 
 <!-- voice-gate:off -->
 ```json
 {
- "answer": "Current gas price on Ethereum: 1.092229296 gwei (1092229296 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-02T19:01:06.659Z.",
+ "answer": "Current gas price on Ethereum: 0.373192789 gwei (373192789 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-02T19:18:44.775Z.",
  "chain": "ethereum",
  "network": "ethereum",
  "chain_id": 1,
- "gas_price_gwei": 1.092229296,
- "gas_price_wei": "1092229296",
- "as_of": "2026-12-02T19:01:06.659Z",
+ "gas_price_gwei": 0.373192789,
+ "gas_price_wei": "373192789",
+ "as_of": "2026-12-02T19:18:44.775Z",
  "source": "https://rpc.mevblocker.io",
- "head_block": 26544391,
- "head_hash": "0xa8683688439a286aeb7511e3799751ca7d3d4c79154db1fbf11f9f4308ebc34e",
- "head_as_of": "2026-12-02T19:00:59.000Z",
- "head_base_fee_gwei": 1.09222214,
- "base_fee_gwei": 1.09222214,
- "next_base_fee_gwei": 1.116123004,
- "priority_fee_gwei": 0.15,
- "priority_fee_method": "Median of per-block 50th-perce
+ "head_block": 26544479,
+ "head_hash": "0xcb70ef491c4f7933b1d1100de5e8ac51329f6efda1845900d4a4e9092d48629b",
+ "head_as_of": "2026-12-02T19:18:35.000Z",
+ "head_base_fee_gwei": 0.373185633,
+ "base_fee_gwei": 0.373185633,
+ "next_base_fee_gwei": 0.342543064,
+ "priority_fee_gwei": 0.087309972,
+ "priority_fee_method": "Median of per-block 50t
  ... (shortened)
 ```
 <!-- voice-gate:on -->
@@ -57,7 +57,7 @@ Request:
 curl "https://telegraph-s2-sanctions.margyn.workers.dev/screen?name=Rosneft"
 ```
 
-Result: HTTP 200 in 0.5 s.
+Result: HTTP 200 in 0.7 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -85,7 +85,7 @@ Request:
 curl "https://telegraph-chain.margyn.workers.dev/tx?tx_hash=0xb7e643e097101f2e7364c26f08dd8c5c642e2de47707596de348dd312cf0b1b6&chain=ethereum"
 ```
 
-Result: HTTP 200 in 3.4 s.
+Result: HTTP 200 in 4.8 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -112,7 +112,7 @@ Request:
 curl "https://telegraph-news.margyn.workers.dev/news?query=climate+change"
 ```
 
-Result: HTTP 200 in 2.4 s.
+Result: HTTP 200 in 5.6 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -165,7 +165,7 @@ Request:
 curl "https://telegraph-guard.margyn.workers.dev/url-safe?url=https%3A%2F%2Fexample.com"
 ```
 
-Result: HTTP 200 in 0.6 s.
+Result: HTTP 200 in 6.6 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -189,7 +189,7 @@ Request:
 curl "https://telegraph-fact.margyn.workers.dev/document-authenticity?document=Invoice+1001+from+Acme+Ltd+for+250+USD+dated+2026-01-05."
 ```
 
-Result: HTTP 200 in 0.2 s.
+Result: HTTP 200 in 0.3 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -214,7 +214,7 @@ Request:
 curl "https://telegraph-s2-websources.margyn.workers.dev/web-search?query=climate+change"
 ```
 
-Result: HTTP 200 in 0.8 s.
+Result: HTTP 200 in 1.0 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -237,5 +237,5 @@ Result: HTTP 200 in 0.8 s.
 ## Limits
 
 - Everything is on a testnet. No production or paying-customer claim is made.
-- 10 miners have a known issue, stated in their own README and in the status block of the main README. A few miner-intent pairs are offline or disqualified on the node today: the status block names them.
+- 11 miners have a known issue, stated in their own README and in the status block of the main README. A few miner-intent pairs are offline or disqualified on the node today: the status block names them.
 - The mission each miner serves is matched from the official mission list when the intent is listed. It is marked as a closest fit when it is not.

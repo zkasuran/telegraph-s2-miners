@@ -1,6 +1,6 @@
 # Submission payloads
 
-The exact text for the Anjoman submission form for Telegraph Season II: 400 miners (track 1), 65 scorer items (track 2: 14 from phases 1 and 2 and 51 from phase 3) and 1 app (track 3). Built 2026-12-02 19:01 UTC.
+The exact text for the Anjoman submission form for Telegraph Season II: 400 miners (track 1), 66 scorer items (track 2: 14 from phases 1 and 2 and 52 from phase 3) and 1 app (track 3). Built 2026-12-02 19:19 UTC.
 
 - `submit-bundle.json` holds every field of every item, as the form sends it.
 - `submit-console.js` sends them with the same calls the form makes, after the wallet owner has signed in. It sends nothing until the owner types the command.

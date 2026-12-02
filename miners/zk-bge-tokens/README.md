@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 5069 (zk-bge-tokens) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: EMBEDDING_GENERATION: rank 4, score 0.1288, epoch 102. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields as_of, attribution, dimensions, embedding, embedding_model, input_bytes. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-bge-tokens.
+Registration 5069 (zk-bge-tokens) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: EMBEDDING_GENERATION: rank 6, score 0.1437, epoch 103. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields as_of, attribution, dimensions, embedding, embedding_model, input_bytes. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-bge-tokens.
 
 ## Where the code is
 
