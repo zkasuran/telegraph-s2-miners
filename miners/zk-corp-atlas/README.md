@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 5191 (zk-corp-atlas) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CORPORATE_REGISTRY_LOOKUP: rank 13, score 0.0134, epoch 106. The node counts 95 requests served by this miner. In the 24 hours to 2026-11-30 the node routed 3 calls to it and 1 succeeded. Checked on 2026-12-03: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-corp-atlas.
+Registration 5191 (zk-corp-atlas) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CORPORATE_REGISTRY_LOOKUP: rank 10, score 0.0367, epoch 108. The node counts 96 requests served by this miner. In the 24 hours to 2026-11-30 the node routed 3 calls to it and 1 succeeded. Checked on 2026-12-03: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-corp-atlas.
 
 ## Where the code is
 

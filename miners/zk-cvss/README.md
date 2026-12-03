@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 5021 (zk-cvss) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CVE_LOOKUP_CVSS: rank 10, score 0.129366, epoch 105. The node counts 4 requests served by this miner. Checked on 2026-12-03: the access link returns HTTP 200 with JSON fields as_of, attribution, confidence, cross_check, cve_id, cvss_assessments. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-cvss.
+Registration 5021 (zk-cvss) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CVE_LOOKUP_CVSS: rank 11, score 0.129, epoch 108. The node counts 4 requests served by this miner. Checked on 2026-12-03: the access link returns HTTP 200 with JSON fields as_of, attribution, confidence, cross_check, cve_id, cvss_assessments. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-cvss.
 
 ## Where the code is
 

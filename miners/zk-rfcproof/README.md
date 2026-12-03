@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 5159 (zk-rfcproof) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: TEXT_AUTHENTICITY_CHECK: rank 9, score 0.1107, epoch 106. Checked on 2026-12-03: the access link returns HTTP 200 with JSON fields as_of, checked_at, confidence, confidence_scope, corpus_size, intent. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-rfcproof.
+Registration 5159 (zk-rfcproof) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: TEXT_AUTHENTICITY_CHECK: rank 4, score 0.1343, epoch 108. Checked on 2026-12-03: the access link returns HTTP 200 with JSON fields as_of, checked_at, confidence, confidence_scope, corpus_size, intent. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-rfcproof.
 
 ## Where the code is
 

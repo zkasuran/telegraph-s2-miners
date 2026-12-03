@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 4448 (guardwire-server-uptime-monitor) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: SERVER_UPTIME_MONITOR: rank 4, score 0.1883, epoch 106. The node counts 2 requests served by this miner. Checked on 2026-12-03: the access link returns HTTP 200 with JSON fields answer, as_of, attribution, availability_rule, availability_status, available. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/guardwire-server-uptime-monitor.
+Registration 4448 (guardwire-server-uptime-monitor) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: SERVER_UPTIME_MONITOR: rank 1, score 0.9648, epoch 108. The node counts 2 requests served by this miner. Checked on 2026-12-03: the access link returns HTTP 200 with JSON fields answer, as_of, attribution, availability_rule, availability_status, available. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/guardwire-server-uptime-monitor.
 
 ## Where the code is
 

@@ -8,11 +8,11 @@ Bitcoin hashprice, the daily USD revenue per unit of hashrate. It is derived fro
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-metric.margyn.workers.dev/hashprice" 2. Expect HTTP 200 and JSON with fields as_of, attribution, block_hash, block_height, block_reward_sats, block_time. 3. Through Telegraph the node routes MINING_HASHPRICE_VERIFY questions to this miner (registration 4992, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: No parameter is required. The hashprice is a single network-wide figure for Bitcoin, derived live. A whole question is accepted and ignored beyond confirming it asks about Bitcoin hashprice.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-metric.margyn.workers.dev/" 2. Expect a JSON answer; the endpoint and parameters are in the descriptor. 3. Through Telegraph the node routes MINING_HASHPRICE_VERIFY questions to this miner (registration 4992, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: No parameter is required. The hashprice is a single network-wide figure for Bitcoin, derived live. A whole question is accepted and ignored beyond confirming it asks about Bitcoin hashprice.
 
 ## Evidence
 
-Registration 4992 (metricwire-mining-hashprice-verify) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: MINING_HASHPRICE_VERIFY: rank 4, score 0.0001, epoch 106. The node counts 46 requests served by this miner. Checked on 2026-12-03: the access link returns HTTP 200 with JSON fields as_of, attribution, block_hash, block_height, block_reward_sats, block_time. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/metricwire-mining-hashprice-verify.
+Registration 4992 (metricwire-mining-hashprice-verify) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: MINING_HASHPRICE_VERIFY: rank 6, score 0.0002, epoch 108. The node counts 46 requests served by this miner. Checked on 2026-12-03: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/metricwire-mining-hashprice-verify.
 
 ## Where the code is
 

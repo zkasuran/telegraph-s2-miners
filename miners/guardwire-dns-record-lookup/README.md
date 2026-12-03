@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 4444 (guardwire-dns-record-lookup) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: DNS_RECORD_LOOKUP: rank 1, score 0.1628, epoch 106. The node counts 15 requests served by this miner. In the 24 hours to 2026-11-30 the node routed 6 calls to it and 6 succeeded. Checked on 2026-12-03: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/guardwire-dns-record-lookup.
+Registration 4444 (guardwire-dns-record-lookup) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: DNS_RECORD_LOOKUP: rank 3, score 0.8195, epoch 108. The node counts 15 requests served by this miner. In the 24 hours to 2026-11-30 the node routed 6 calls to it and 6 succeeded. Checked on 2026-12-03: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/guardwire-dns-record-lookup.
 
 ## Where the code is
 
