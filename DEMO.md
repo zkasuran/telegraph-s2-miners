@@ -1,6 +1,6 @@
 # Demo walkthrough
 
-Captured live on 2026-12-03 03:35 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
+Captured live on 2026-12-03 03:42 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
 
 This page is the written equivalent of a screen recording: the real input, the real result and how the Telegraph node sees the same miner.
 
@@ -27,22 +27,22 @@ Result: HTTP 200 in 0.9 s.
 <!-- voice-gate:off -->
 ```json
 {
- "answer": "Current gas price on Ethereum: 0.047343058 gwei (47343058 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-03T03:35:19.703Z.",
+ "answer": "Current gas price on Ethereum: 0.048481555 gwei (48481555 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-03T03:42:38.551Z.",
  "chain": "ethereum",
  "network": "ethereum",
  "chain_id": 1,
- "gas_price_gwei": 0.047343058,
- "gas_price_wei": "47343058",
- "as_of": "2026-12-03T03:35:19.703Z",
+ "gas_price_gwei": 0.048481555,
+ "gas_price_wei": "48481555",
+ "as_of": "2026-12-03T03:42:38.551Z",
  "source": "https://rpc.mevblocker.io",
- "head_block": 26546955,
- "head_hash": "0x4168e9fcaad3ff51cd867e7fcac102cfda6e560fed49c9a35b264dd65d7b5d09",
- "head_as_of": "2026-12-03T03:35:11.000Z",
- "head_base_fee_gwei": 0.047340312,
- "base_fee_gwei": 0.047340312,
- "next_base_fee_gwei": 0.046385101,
- "priority_fee_gwei": 0.01,
- "priority_fee_method": "Median of per-block 50th-percent
+ "head_block": 26546992,
+ "head_hash": "0x4b23bf4bf607d1a54e9034a4ca33fa03c92717d67a0a853a1c06f1c5de0d13eb",
+ "head_as_of": "2026-12-03T03:42:35.000Z",
+ "head_base_fee_gwei": 0.048478809,
+ "base_fee_gwei": 0.048478809,
+ "next_base_fee_gwei": 0.054514799,
+ "priority_fee_gwei": 0.022158377,
+ "priority_fee_method": "Median of per-block 50th-
  ... (shortened)
 ```
 <!-- voice-gate:on -->
@@ -57,7 +57,7 @@ Request:
 curl "https://telegraph-s2-sanctions.margyn.workers.dev/screen?name=Rosneft"
 ```
 
-Result: HTTP 200 in 0.6 s.
+Result: HTTP 200 in 0.9 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -85,7 +85,7 @@ Request:
 curl "https://telegraph-chain.margyn.workers.dev/tx?tx_hash=0xb7e643e097101f2e7364c26f08dd8c5c642e2de47707596de348dd312cf0b1b6&chain=ethereum"
 ```
 
-Result: HTTP 200 in 4.7 s.
+Result: HTTP 200 in 3.3 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -104,7 +104,7 @@ Result: HTTP 200 in 4.7 s.
 
 ### NewsWire News Search (`newswire-search`)
 
-Intent: NEWS_SEARCH: rank 3, score 0.8922, epoch 105.
+Intent: NEWS_SEARCH: rank 2, score 0.927, epoch 106.
 
 Request:
 
@@ -112,7 +112,7 @@ Request:
 curl "https://telegraph-news.margyn.workers.dev/news?query=climate+change"
 ```
 
-Result: HTTP 200 in 6.9 s.
+Result: HTTP 200 in 9.6 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -134,7 +134,7 @@ Request:
 curl "https://telegraph-text.margyn.workers.dev/answer?question=What+is+the+capital+of+France%3F"
 ```
 
-Result: HTTP 200 in 1.0 s.
+Result: HTTP 200 in 0.6 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -165,7 +165,7 @@ Request:
 curl "https://telegraph-guard.margyn.workers.dev/url-safe?url=https%3A%2F%2Fexample.com"
 ```
 
-Result: HTTP 200 in 3.1 s.
+Result: HTTP 200 in 2.2 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -175,31 +175,6 @@ Result: HTTP 200 in 3.1 s.
  "verdict": "Unknown",
  "detections": 0,
  "summary": "Unknown: 0 detections for example.com in 4 responding sources (CERT Polska Warning List; Cloudflare security DNS; Quad9 threat-blocking DNS; PhishDestroy curated Primary phishing list); a manual-redirect GET returned HTTP 200 over HTTPS. Hostname checks cannot prove an unliste
- ... (shortened)
-```
-<!-- voice-gate:on -->
-
-### ZK Public Document Provenance V4 (`zk-docref4`)
-
-Intent: DOCUMENT_AUTHENTICITY: rank 9, score 0.6426, epoch 106.
-
-Request:
-
-```bash
-curl "https://telegraph-fact.margyn.workers.dev/document-authenticity?document=Invoice+1001+from+Acme+Ltd+for+250+USD+dated+2026-01-05."
-```
-
-Result: HTTP 200 in 0.4 s.
-
-<!-- voice-gate:off -->
-```json
-{
- "document": "Invoice 1001 from Acme Ltd for 250 USD dated 2026-01-05.",
- "verdict": "Inconclusive",
- "summary": "Inconclusive. No complete supported source claim was supplied. Provide a DOI or supported HTTPS source link, an explicit JSON metadata/transcription claim, or a complete sentence stating that the article/document at a source URL is titled a quoted title, or that the official document was published on an ISO date or contains a quoted passage. Broader prose, scientific truth and legal compliance have not been verified. Document-byte authenticity has not been established.",
- "evidence": [],
- "intent": "DOCUMENT_AUTHENTICITY_GENERAL",
- "retrieval_version": "document-public-evidence
  ... (shortened)
 ```
 <!-- voice-gate:on -->
@@ -223,7 +198,42 @@ Result: HTTP 200 in 0.8 s.
  "status": "ok",
  "query": "climate change",
  "search_query": "climate change",
- "answer": "[1] Climate change\nPresent-day climate change includes both global warming—the ongoing increase in global average temperature—and its wider effects on Earth's climate system. In a broader sense, climate change also includes previous long-term changes to Earth's climate.\nSource: https://en.wikipedia.org/wiki/Climate_change\nRevision: https://en.wikipedia.org/w/index.php?title=Climate%20change&oldid=1387329611\n\n[2] United Nations Climate Change Conference\nThe United Nations Climate Change Conferences are yearly conferences held as part of the United Nations Framew
+ "answer": "[1] Climate change\nPresent-day climate change includes both global warming—the ongoing increase in global average temperature—and its wider effects on Earth's climate system. In a broader sense, climate change also includes previous long-term changes to Earth's climate.\nSource: https://en.wikipedia.org/wiki/Climate_change\nRevision: https://en.wikipedia.org/w/index.php?title=Climate%20change&oldid=1387329611\n\n[2] Climate change denial\nClimate change denial (also global warming denial) is a form of science denial characterized by rejecting, refusing to acknowledg
+ ... (shortened)
+```
+<!-- voice-gate:on -->
+
+### Media Evidence Image (`zk-media-image`)
+
+Intent: IMAGE_VERIFICATION: rank 1, score 0.7596, epoch 106.
+
+Request:
+
+```bash
+curl "https://telegraph-s2-media.margyn.workers.dev/image?image_url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F47%2FPNG_transparency_demonstration_1.png%2F280px-PNG_transparency_demonstration_1.png"
+```
+
+Result: HTTP 200 in 0.4 s.
+
+<!-- voice-gate:off -->
+```json
+{
+ "verdict": "Inconclusive",
+ "confidence": 0,
+ "summary": "Inconclusive: Source returned HTTP 400; redirects and partial responses are not accepted.",
+ "as_of": "2026-12-03T03:43:16.776Z",
+ "evidence": [
+  {
+   "type": "retrieval",
+   "state": "FAILED",
+   "stage": "HTTP_STATUS",
+   "source_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/PNG_transparency_demonstration_1.png/280px-PNG_transparency_demonstration_1.png",
+   "method": "GET",
+   "upstream_status": 400,
+   "upstream_content_type": "text/html; charset=utf-8",
+   "upstream_declared_content_length": "3267",
+   "reason": "Source returned HTTP 400; redirects and partial responses are not accepted.",
+   "fetched_at":
  ... (shortened)
 ```
 <!-- voice-gate:on -->
