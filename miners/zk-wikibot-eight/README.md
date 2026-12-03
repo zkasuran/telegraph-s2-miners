@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 6030 (zk-wikibot-eight) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: SOCIAL_BOT_DETECTION: rank 3, score 0.2839, epoch 101. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields account, answered_from, as_of, attribution, bot_score, bot_score_status. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-wikibot-eight.
+Registration 6030 (zk-wikibot-eight) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: SOCIAL_BOT_DETECTION: rank 3, score 0.2839, epoch 101. Checked on 2026-12-03: the access link returns HTTP 200 with JSON fields account, answered_from, as_of, attribution, bot_score, bot_score_status. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-wikibot-eight.
 
 ## Where the code is
 

@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 5125 (zk-fxexact) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CURRENCY_EXCHANGE_CONVERT: rank 11, score 1, epoch 105. The node counts 2 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields amount, as_of, attribution, confidence, converted, converted_amount. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-fxexact.
+Registration 5125 (zk-fxexact) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CURRENCY_EXCHANGE_CONVERT: rank 11, score 1, epoch 105. The node counts 2 requests served by this miner. Checked on 2026-12-03: the access link returns HTTP 200 with JSON fields amount, as_of, attribution, confidence, converted, converted_amount. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-fxexact.
 
 ## Where the code is
 

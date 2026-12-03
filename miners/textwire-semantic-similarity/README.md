@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 4999 (textwire-semantic-similarity) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: SEMANTIC_SIMILARITY: rank 7, score 0.1166, epoch 104. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields as_of, confidence, intent, summary. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/textwire-semantic-similarity.
+Registration 4999 (textwire-semantic-similarity) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: SEMANTIC_SIMILARITY: rank 5, score 0.132, epoch 105. Checked on 2026-12-03: the access link returns HTTP 200 with JSON fields as_of, confidence, intent, summary. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/textwire-semantic-similarity.
 
 ## Where the code is
 

@@ -1,6 +1,6 @@
 # Demo walkthrough
 
-Captured live on 2026-12-03 00:15 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
+Captured live on 2026-12-03 01:36 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
 
 This page is the written equivalent of a screen recording: the real input, the real result and how the Telegraph node sees the same miner.
 
@@ -22,25 +22,25 @@ Request:
 curl "https://telegraph-gas.margyn.workers.dev/gas?network=ethereum"
 ```
 
-Result: HTTP 200 in 0.8 s.
+Result: HTTP 200 in 0.9 s.
 
 <!-- voice-gate:off -->
 ```json
 {
- "answer": "Current gas price on Ethereum: 0.077550375 gwei (77550375 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-03T00:15:26.981Z.",
+ "answer": "Current gas price on Ethereum: 0.072705514 gwei (72705514 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-03T01:36:42.556Z.",
  "chain": "ethereum",
  "network": "ethereum",
  "chain_id": 1,
- "gas_price_gwei": 0.077550375,
- "gas_price_wei": "77550375",
- "as_of": "2026-12-03T00:15:26.981Z",
+ "gas_price_gwei": 0.072705514,
+ "gas_price_wei": "72705514",
+ "as_of": "2026-12-03T01:36:42.556Z",
  "source": "https://rpc.mevblocker.io",
- "head_block": 26545958,
- "head_hash": "0x60fd90a8add02e9f6a07931c9eb98ebc4e9086fe38a675508251ebbea84dce5a",
- "head_as_of": "2026-12-03T00:15:23.000Z",
- "head_base_fee_gwei": 0.077545946,
- "base_fee_gwei": 0.077545946,
- "next_base_fee_gwei": 0.076166035,
+ "head_block": 26546364,
+ "head_hash": "0x412e66cf69f02e59363f02561ed47fdbfe718ed2fd7d69d3615871dfeb90c870",
+ "head_as_of": "2026-12-03T01:36:35.000Z",
+ "head_base_fee_gwei": 0.072702414,
+ "base_fee_gwei": 0.072702414,
+ "next_base_fee_gwei": 0.067772029,
  "priority_fee_gwei": 0.01,
  "priority_fee_method": "Median of per-block 50th-percent
  ... (shortened)
@@ -49,7 +49,7 @@ Result: HTTP 200 in 0.8 s.
 
 ### Sanctions Name Evidence (`zk-sanctions`)
 
-Intent: SANCTIONS_SCREENING_MATCH: rank 8, score 0.6815, epoch 104.
+Intent: SANCTIONS_SCREENING_MATCH: rank 7, score 0.5759, epoch 105.
 
 Request:
 
@@ -57,7 +57,7 @@ Request:
 curl "https://telegraph-s2-sanctions.margyn.workers.dev/screen?name=Rosneft"
 ```
 
-Result: HTTP 200 in 0.3 s.
+Result: HTTP 200 in 0.5 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -85,7 +85,7 @@ Request:
 curl "https://telegraph-chain.margyn.workers.dev/tx?tx_hash=0xb7e643e097101f2e7364c26f08dd8c5c642e2de47707596de348dd312cf0b1b6&chain=ethereum"
 ```
 
-Result: HTTP 200 in 3.4 s.
+Result: HTTP 200 in 0.9 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -112,7 +112,7 @@ Request:
 curl "https://telegraph-news.margyn.workers.dev/news?query=climate+change"
 ```
 
-Result: HTTP 200 in 2.1 s.
+Result: HTTP 200 in 2.6 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -134,7 +134,7 @@ Request:
 curl "https://telegraph-text.margyn.workers.dev/answer?question=What+is+the+capital+of+France%3F"
 ```
 
-Result: HTTP 200 in 0.4 s.
+Result: HTTP 200 in 0.3 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -165,7 +165,7 @@ Request:
 curl "https://telegraph-guard.margyn.workers.dev/url-safe?url=https%3A%2F%2Fexample.com"
 ```
 
-Result: HTTP 200 in 0.9 s.
+Result: HTTP 200 in 0.4 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -181,7 +181,7 @@ Result: HTTP 200 in 0.9 s.
 
 ### ZK Public Document Provenance V4 (`zk-docref4`)
 
-Intent: DOCUMENT_AUTHENTICITY: rank 4, score 0.9994, epoch 104.
+Intent: DOCUMENT_AUTHENTICITY: rank 8, score 0.8347, epoch 105.
 
 Request:
 

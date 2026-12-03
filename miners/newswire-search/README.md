@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 5399 (newswire-search) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: NEWS_SEARCH: rank 3, score 0.8922, epoch 105. The node counts 429 requests served by this miner. In the 24 hours to 2026-11-30 the node routed 26 calls to it and 26 succeeded. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields answer, articles, as_of, attribution, brief, catalog_fallbacks. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/newswire-search.
+Registration 5399 (newswire-search) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: NEWS_SEARCH: rank 3, score 0.8922, epoch 105. The node counts 429 requests served by this miner. In the 24 hours to 2026-11-30 the node routed 26 calls to it and 26 succeeded. Checked on 2026-12-03: the access link returns HTTP 200 with JSON fields answer, articles, as_of, attribution, brief, catalog_fallbacks. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/newswire-search.
 
 ## Where the code is
 

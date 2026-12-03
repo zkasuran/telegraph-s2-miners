@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 5075 (zk-eqref) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: STOCK_PRICE_US_EQUITY: rank 8, score 0.717, epoch 67. The node counts 5 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields as_of, attribution, blocker, confidence, covered_symbols, intent. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-eqref.
+Registration 5075 (zk-eqref) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: STOCK_PRICE_US_EQUITY: rank 8, score 0.717, epoch 67. The node counts 5 requests served by this miner. Checked on 2026-12-03: the access link returns HTTP 200 with JSON fields as_of, attribution, blocker, confidence, covered_symbols, intent. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-eqref.
 
 ## Where the code is
 

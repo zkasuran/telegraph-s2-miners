@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 6290 (0-wxmix-metno) is active on the Telegraph devnode since 2026-12-01, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: WEATHER_CHECK_TEMPERATURE: rank 14, score 0.95, epoch 105. The node counts 1 requests served by this miner. Checked on 2026-12-02: the access link returns HTTP 200 with JSON fields confidence, intent, latitude, location, longitude, method. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/0-wxmix-metno.
+Registration 6290 (0-wxmix-metno) is active on the Telegraph devnode since 2026-12-01, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: WEATHER_CHECK_TEMPERATURE: rank 14, score 0.95, epoch 105. The node counts 1 requests served by this miner. Checked on 2026-12-03: the access link returns HTTP 200 with JSON fields confidence, intent, latitude, location, longitude, method. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/0-wxmix-metno.
 
 ## Where the code is
 
