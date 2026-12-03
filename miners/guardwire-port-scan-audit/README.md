@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 4447 (guardwire-port-scan-audit) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: PORT_SCAN_AUDIT: rank 1, score 0.1434, epoch 105. The node counts 4 requests served by this miner. Checked on 2026-12-03: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/guardwire-port-scan-audit.
+Registration 4447 (guardwire-port-scan-audit) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: PORT_SCAN_AUDIT: rank 1, score 0.154, epoch 106. The node counts 4 requests served by this miner. Checked on 2026-12-03: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/guardwire-port-scan-audit.
 
 ## Where the code is
 

@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 4977 (visionwire-media-forensic) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: MEDIA_FORENSIC_VERIFY: rank 6, score 0.9827, epoch 105. The node counts 1 requests served by this miner. Checked on 2026-12-03: the access link returns HTTP 200 with JSON fields analysis_method, as_of, confidence, confidence_basis, findings, intent. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/visionwire-media-forensic.
+Registration 4977 (visionwire-media-forensic) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: MEDIA_FORENSIC_VERIFY: rank 4, score 0.9987, epoch 106. The node counts 1 requests served by this miner. Checked on 2026-12-03: the access link returns HTTP 200 with JSON fields analysis_method, as_of, confidence, confidence_basis, findings, intent. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/visionwire-media-forensic.
 
 ## Where the code is
 

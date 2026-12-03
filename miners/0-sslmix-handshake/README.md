@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 6292 (0-sslmix-handshake) is active on the Telegraph devnode since 2026-12-01, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: SSL_VERIFICATION_CERT: rank 2, score 1, epoch 105. The node counts 1 requests served by this miner. Checked on 2026-12-03: the access link returns HTTP 200 with JSON fields as_of, authorization_error, certificate_valid, confidence, days_remaining, handshake_ms. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/0-sslmix-handshake.
+Registration 6292 (0-sslmix-handshake) is active on the Telegraph devnode since 2026-12-01, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: SSL_VERIFICATION_CERT: rank 2, score 1, epoch 106. The node counts 1 requests served by this miner. Checked on 2026-12-03: the access link returns HTTP 200 with JSON fields as_of, authorization_error, certificate_valid, confidence, days_remaining, handshake_ms. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/0-sslmix-handshake.
 
 ## Where the code is
 

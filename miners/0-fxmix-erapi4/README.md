@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 6287 (0-fxmix-erapi4) is active on the Telegraph devnode since 2026-12-01, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: FX_NOW_SEK: rank 20, score 0.67, epoch 105; FX_NOW_CAD: rank 22, score 0.66, epoch 105; FX_NOW_EUR: rank 22, score 0.77, epoch 105. Checked on 2026-12-03: the access link returns HTTP 200 with JSON fields as_of, base, confidence, currency, intent, method. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/0-fxmix-erapi4.
+Registration 6287 (0-fxmix-erapi4) is active on the Telegraph devnode since 2026-12-01, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: FX_NOW_EUR: rank 4, score 0.99, epoch 106; FX_NOW_SEK: rank 17, score 0.88, epoch 106; FX_NOW_CAD: rank 22, score 0.65, epoch 106. Checked on 2026-12-03: the access link returns HTTP 200 with JSON fields as_of, base, confidence, currency, intent, method. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/0-fxmix-erapi4.
 
 ## Where the code is
 

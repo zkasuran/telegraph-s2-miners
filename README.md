@@ -22,23 +22,21 @@ Season II of the Telegraph hackathon, track Miners. One wallet (`0x8b22...5287`)
 All miners are registered on a testnet. No production or paying-customer claim is made.
 
 <!-- ready:stats -->
-Measured 2026-12-03 01:36 UTC from the node (devnode.telegraphprotocol.com: `/api/miners`, `/miner-status`):
+Measured 2026-12-03 03:35 UTC from the node (devnode.telegraphprotocol.com: `/api/miners`, `/miner-status`):
 
 - Registered and active under the wallet: 413 miners. 413 are in the index below and in the Track 1 submission.
 - 7 of them are tie-break aliases ([aliases/](aliases/README.md)) and 6 are single-source miners ([mix/](mix/README.md)). Their entries say so.
 - Scored by the node: 406 of 413.
-- Miner-intent pairs: 434. 432 online, 1 offline, 1 disqualified.
-- Rank 1 on 23 intents in epoch 105 (ties count).
+- Miner-intent pairs: 434. 433 online, 1 disqualified.
+- Rank 1 on 16 intents in epoch 106 (ties count).
 - Registration numbers in the index and in each descriptor are the node's current registration ids.
 
 Pairs that are not online now:
 
-- `datawire-threat-intelligence` on THREAT_INTELLIGENCE_INDICATOR: offline (spot check: empty answer, 2 times in a row)
 - `preflight-ssl-verification` on WEATHER_FORECAST_GENERAL: disqualified (unresponsive in 2 consecutive epochs (up to epoch 69))
 
-Known issues (10 miners, each also in the miner's own README):
+Known issues (9 miners, each also in the miner's own README):
 
-- `datawire-threat-intelligence`: The node lists THREAT_INTELLIGENCE_INDICATOR as offline on 2026-12-03.
 - `preflight-ssl-verification`: The host (Vercel) has disabled this deployment (HTTP 402), so the miner does not answer until it is redeployed. The node lists WEATHER_FORECAST as disqualified on 2026-12-03. The owner calls requalifyMiner to lift a disqualification.
 - `zk-cve-triage`: Calls the NVD API without a key, which allows 5 requests per 30 seconds per address, so a burst of different CVE ids can return 429.
 - `zk-sanction`: The compiled sanctions data is older than the official list, so the miner refuses with source_changed until it is rebuilt. The refusal is sent as an HTTP 200 answer with status unavailable (the original status 503 is kept in the body).

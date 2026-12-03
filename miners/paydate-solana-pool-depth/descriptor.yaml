@@ -1,5 +1,5 @@
 # The node's record of this miner, exported on 2026-12-03.
-# The descriptor file the node registered: https://paydate.vercel.app/miner/paydate-treasury-multichain.yaml
+# The descriptor file the node registered: https://paydate.vercel.app/miner/paydate-treasury-multichain-v2.yaml
 version: '1'
 kind: miner
 id: 6301
@@ -7,15 +7,17 @@ slug: paydate-solana-pool-depth
 protocol: generic
 name: Paydate Treasury Intelligence
 description: 'Ten answers a DAO treasury needs before it sells tokens or pays a team, each read from chain or from
-  independent indexes, never guessed. Solana: pool liquidity from the pool''s own vaults (Orca, Raydium, Meteora,
-  PumpSwap, Manifest and others), market cap and volume, a token''s DEX liquidity and protocol TVL, USD prices from
-  Jupiter checked against DexScreener. Solana and seven EVM chains (Ethereum, Base, Arbitrum, OP Mainnet, Polygon,
-  Avalanche, BNB Chain): wallet balances of the native coin or any ERC-20 (Solana sums every token account of the
-  mint), transaction status with fee and token transfers, token total supply. EVM only: gas price in gwei with the
-  dollar cost of a transfer, the balance and transaction count of an address at any block, and an Ethereum validator''s
-  effective balance and attestation efficiency from the beacon chain. Anything a miner cannot read gets an answer
-  that says so (verified false, confidence 0 and the reason) instead of a number. No API key and nothing cached
-  for more than a minute.
+  independent indexes, never guessed, each given as one plain sentence first. Solana: pool liquidity from the pool''s
+  own vaults (Orca, Raydium, Meteora, PumpSwap, Manifest and others), a token''s DEX liquidity. Any protocol, chain
+  or category DefiLlama lists: total value locked, with the protocol''s category, main chain and change, a protocol
+  family summed over its versions and a protocol on one chain. Large coins: the USD price as the median of public
+  exchange prices, and market cap, volume and rank from two market indexes. Solana and seven EVM chains (Ethereum,
+  Base, Arbitrum, OP Mainnet, Polygon, Avalanche, BNB Chain): wallet balances of the native coin or any ERC-20,
+  transaction status with fee and token transfers, token total supply. EVM only: gas price in gwei on eighteen chains
+  with the cost of a transfer, a token transfer and a swap, and the base fee, gas limit and burn of a named block;
+  the balance and transaction count of an address at any block; an Ethereum validator''s effective balance and attestation
+  efficiency. Anything a miner cannot read gets an answer that says so (verified false, confidence 0 and the reason)
+  instead of a number. No API key and nothing cached for more than a minute.
 
   '
 base_url: https://paydate.vercel.app
@@ -55,30 +57,38 @@ endpoints:
     '
 - path: /market
   method: GET
-  description: 'FINANCIAL_DATA. Market cap and 24-hour trading volume in US dollars of one Solana token, from Jupiter''s
-    token index checked against DexScreener. Also FDV, DEX liquidity, holders and the organic share of volume in
-    metrics.
+  description: 'FINANCIAL_DATA. Market cap, 24-hour trading volume, price and rank in US dollars of one coin or
+    token (ETH, DOGE, USDT, USDS, JUP), from CoinGecko cross-read on CoinPaprika. A Solana mint address is read
+    from Jupiter''s token index checked against DexScreener, with FDV, DEX liquidity, holders and the organic share
+    of volume in metrics.
 
     '
 - path: /token-liquidity
   method: GET
-  description: 'TVL_LOOKUP. For a Solana token, its own trading liquidity in US dollars summed over its DEX pools,
-    with the deepest pools re-read from chain. For a pool address, the pool''s reserves. For a protocol name such
-    as kamino or for solana, DefiLlama''s total value locked.
+  description: 'TVL_LOOKUP. DefiLlama''s total value locked of a protocol or a protocol family (aave, morpho blue,
+    pendle v2, balancer), of a protocol on one chain (uniswap v3 on arbitrum), of a chain (ethereum, solana, base)
+    or of a category (lending, dexs), with the category, the main chain and the one-day and seven-day change. A
+    name is matched against every protocol DefiLlama lists, so the name as the question writes it is enough. For
+    a Solana token, its own trading liquidity summed over its DEX pools, with the deepest pools re-read from chain.
+    For a Solana pool address, the pool''s reserves.
 
     '
 - path: /price
   method: GET
-  description: 'CRYPTO_PRICE. Current USD price of a token on Solana markets, from Jupiter checked against DexScreener
-    pools. Answers verified false when the two differ by more than 5%. BTC and XRP are priced through their verified
-    bridged tokens and the answer names the token used.
+  description: 'CRYPTO_PRICE. Current USD price of a coin. BTC, ETH, SOL, BNB, XRP and about thirty more large coins:
+    the median of public exchange spot prices (Coinbase, Kraken, Bitstamp, OKX, KuCoin, Gate) and DefiLlama, with
+    a feed more than 2% away from the median left out and named. Any other Solana token: Jupiter''s price checked
+    against DexScreener pools, verified false when the two differ by more than 5%.
 
     '
 - path: /gas
   method: GET
-  description: 'GAS_PRICE. The gas price in gwei of ethereum, base, arbitrum, optimism, polygon, avalanche or bsc,
-    the median of up to three public nodes, with the base fee, the dollar cost of a plain 21,000-gas transfer and
-    the block it was read at. An OP Stack chain also reports the data fee it pays to post to Ethereum.
+  description: 'GAS_PRICE. The gas price in gwei of ethereum, base, arbitrum, optimism, polygon, avalanche, bsc,
+    gnosis, linea, scroll, zksync, mantle, celo, sonic, unichain, mode, taiko or metis, the median of up to three
+    public nodes, with the base fee, the priority tip, how full the block is, what a plain transfer, an ERC-20 transfer
+    and a swap cost in the native coin and in dollars, and the block it was read at. An OP Stack chain also reports
+    the data fee it pays to post to Ethereum. A chain this miner does not read is named in the refusal, never answered
+    with Ethereum.
 
     '
 - path: /onchain-metric
@@ -102,14 +112,15 @@ input_schema:
         an ENS name, for the balance and onchain-metric endpoints.
       type: string
     asset:
-      description: A Solana token symbol or mint address (market endpoint).
+      description: A coin or token such as ETH, DOGE, USDT or JUP, or a Solana mint address (market endpoint).
       type: string
     block:
-      description: EVM block number to read at, or latest (onchain-metric endpoint).
+      description: EVM block number to read at, or latest (onchain-metric endpoint). For the gas endpoint, the block
+        whose base fee and gas limit are wanted.
       type: integer
     chain:
-      description: solana, ethereum, base, arbitrum, optimism, polygon, avalanche or bsc. Pool, market, token-liquidity
-        and price endpoints are solana only.
+      description: solana, ethereum, base, arbitrum, optimism, polygon, avalanche or bsc (gas also gnosis, linea,
+        scroll, zksync, mantle, celo, sonic, unichain, mode, taiko, metis). Pools are solana only.
       type: string
     metric:
       description: balance or tx_count (onchain-metric endpoint). Both are always returned.
@@ -118,10 +129,16 @@ input_schema:
       description: A Solana DEX pool address or a pair such as SOL/USDC (liquidity endpoint).
       type: string
     protocol:
-      description: A Solana token, a pool address or a DeFi protocol name such as kamino (token-liquidity endpoint).
+      description: A DeFi protocol such as aave or morpho blue, a protocol on a chain such as uniswap v3 on arbitrum,
+        a chain, a category such as lending, or a Solana token or pool (token-liquidity endpoint). A whole question
+        works too.
+      type: string
+    question:
+      description: The question as the user wrote it, word for word (gas and token-liquidity endpoints). A chain,
+        a block or an operation named inside the sentence is read from it.
       type: string
     symbol:
-      description: A token symbol such as SOL or a Solana mint address (price endpoint).
+      description: A coin symbol such as BTC, ETH, SOL, BNB or XRP, or a Solana token or mint address (price endpoint).
       type: string
     token:
       description: A token symbol, a Solana mint or an ERC-20 0x address (balance and supply endpoints). Empty for
@@ -137,6 +154,10 @@ input_schema:
   type: object
 output_schema:
   properties:
+    answer:
+      description: The same sentence
+      for readers that look for an answer field.: null
+      type: string
     as_of:
       description: ISO 8601 time of the reading.
       type: string
@@ -151,12 +172,26 @@ output_schema:
     block_number:
       description: Solana slot or EVM block number the transaction landed in.
       type: integer
+    category:
+      description: The category DefiLlama lists a protocol under.
+      type: string
+    change_1d_pct:
+      description: Change of the value locked over one day
+      in percent.: null
+      type: number
     confidence:
       description: 0 to 1.
       type: number
     effective_balance:
       description: Effective balance of an Ethereum validator in gwei (32 ETH = 32000000000).
       type: number
+    fee_level:
+      description: Gas fee level by the dollar cost of a plain transfer (very low
+      high: null
+      low: null
+      moderate: null
+      type: string
+      very high).: null
     gas_price_gwei:
       description: Gas price in gwei
       the median of up to three public nodes.: null
@@ -231,8 +266,9 @@ limitations:
   operator: lte
 - code: CHAINS_SUPPORTED
   message: Solana mainnet, plus ethereum, base, arbitrum, optimism, polygon, avalanche and bsc for balance, tx,
-    supply, gas and onchain-metric. Pools, market data, token liquidity and prices are Solana only. Other chains
-    get an unsupported_chain answer with verified false.
+    supply, gas and onchain-metric. Gas also reads gnosis, linea, scroll, zksync, mantle, celo, sonic, unichain,
+    mode, taiko and metis. Pools and Solana token liquidity are Solana only. Other chains get an unsupported_chain
+    answer that names the chains this miner reads.
 - code: HISTORY
   message: A balance at a past block needs a node that keeps history. Where no public node does, the answer says
     so (status unavailable) instead of guessing.
