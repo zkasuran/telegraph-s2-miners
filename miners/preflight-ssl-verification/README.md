@@ -4,11 +4,11 @@ Registration `5106`, slug `preflight-ssl-verification`. Telegraph devnode (Ether
 
 ## What it does
 
-Intent-scoped evidence excerpt from the fetched leader registration; not a new miner configuration. Serves WEATHER_FORECAST. Mission fit: Resources and Agriculture (closest fit, the intent is not in a mission list). Known issue: The host (Vercel) has disabled this deployment (HTTP 402), so the miner does not answer until it is redeployed. The node lists WEATHER_FORECAST as disqualified on 2026-12-02. The owner calls requalifyMiner to lift a disqualification.
+Intent-scoped evidence excerpt from the fetched leader registration; not a new miner configuration. Serves WEATHER_FORECAST. Mission fit: Resources and Agriculture (closest fit, the intent is not in a mission list). Known issue: The host (Vercel) has disabled this deployment (HTTP 402), so the miner does not answer until it is redeployed. The node lists WEATHER_FORECAST as disqualified on 2026-12-03. The owner calls requalifyMiner to lift a disqualification.
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://preflight-ssl-verification.vercel.app/weather" 2. Expect a JSON answer; the endpoint and parameters are in the descriptor. 3. Through Telegraph the node routes WEATHER_FORECAST questions to this miner (registration 5106, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: The host (Vercel) has disabled this deployment (HTTP 402), so the miner does not answer until it is redeployed. The node lists WEATHER_FORECAST as disqualified on 2026-12-02. The owner calls requalifyMiner to lift a disqualification.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://preflight-ssl-verification.vercel.app/weather" 2. Expect a JSON answer; the endpoint and parameters are in the descriptor. 3. Through Telegraph the node routes WEATHER_FORECAST questions to this miner (registration 5106, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: The host (Vercel) has disabled this deployment (HTTP 402), so the miner does not answer until it is redeployed. The node lists WEATHER_FORECAST as disqualified on 2026-12-03. The owner calls requalifyMiner to lift a disqualification.
 
 ## Evidence
 
