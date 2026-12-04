@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 4870 (zk-media-forensic) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: MEDIA_FORENSIC_VERIFY: rank 11, score 0.1754, epoch 103. The node counts 9 requests served by this miner. Checked on 2026-12-03: the access link returns HTTP 200 with JSON fields as_of, confidence, confidence_basis, findings, scope, source. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-media-forensic.
+Registration 4870 (zk-media-forensic) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: MEDIA_FORENSIC_VERIFY: rank 15, score 0.1581, epoch 115. The node counts 9 requests served by this miner. Checked on 2026-12-04: the access link returns HTTP 200 with JSON fields as_of, confidence, confidence_basis, findings, scope, source. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-media-forensic.
 
 ## Where the code is
 

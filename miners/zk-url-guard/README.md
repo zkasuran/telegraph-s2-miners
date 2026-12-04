@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 4900 (zk-url-guard) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: URL_SAFE: rank 4, score 0.4266, epoch 108. The node counts 61 requests served by this miner. In the 24 hours to 2026-11-30 the node routed 1 calls to it and 1 succeeded. Checked on 2026-12-03: the access link returns HTTP 200 with JSON fields answer, as_of, detection_scope_complete, detections, flagged_by, https. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-url-guard.
+Registration 4900 (zk-url-guard) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: URL_SAFE: rank 4, score 0.4267, epoch 117. The node counts 61 requests served by this miner. In the 24 hours to 2026-11-30 the node routed 1 calls to it and 1 succeeded. Checked on 2026-12-04: the access link returns HTTP 200 with JSON fields answer, as_of, detection_scope_complete, detections, flagged_by, https. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-url-guard.
 
 ## Where the code is
 

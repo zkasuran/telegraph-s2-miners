@@ -1,6 +1,6 @@
 # Submission payloads
 
-The exact text for the Anjoman submission form for Telegraph Season II: 413 miners (track 1), 70 scorer items (track 2: 14 from phases 1 and 2 and 56 from phase 3) and 1 app (track 3). The optional Eval material section holds 101 more items, one per Intent ([eval-material](https://github.com/zkasuran/telegraph-s2-scorers/blob/main/eval-material/README.md)). Those rows were signed with a second wallet of the same owner, so they are sent from a sign-in with that wallet. Built 2026-12-03 10:26 UTC.
+The exact text for the Anjoman submission form for Telegraph Season II: 413 miners (track 1), 71 scorer items (track 2: 14 from phases 1 and 2 and 57 from phase 3) and 1 app (track 3). The optional Eval material section holds 101 more items, one per Intent ([eval-material](https://github.com/zkasuran/telegraph-s2-scorers/blob/main/eval-material/README.md)). Those rows were signed with a second wallet of the same owner, so they are sent from a sign-in with that wallet. Built 2026-12-04 17:23 UTC.
 
 - `submit-bundle.json` holds every field of every item, as the form sends it.
 - `submit-console.js` sends them with the same calls the form makes, after the wallet owner has signed in. It sends nothing until the owner types the command.

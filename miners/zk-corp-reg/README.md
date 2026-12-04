@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 5058 (zk-corp-reg) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CORPORATE_REGISTRY_LOOKUP: rank 19, score 0.0002, epoch 108. The node counts 205 requests served by this miner. Checked on 2026-12-03: the access link returns HTTP 200 with JSON fields active, as_of, attribution, candidates, confidence, found. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-corp-reg.
+Registration 5058 (zk-corp-reg) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CORPORATE_REGISTRY_LOOKUP: rank 15, score 0.0005, epoch 116. The node counts 205 requests served by this miner. Checked on 2026-12-04: the access link returns HTTP 200 with JSON fields active, as_of, attribution, candidates, confidence, found. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-corp-reg.
 
 ## Where the code is
 

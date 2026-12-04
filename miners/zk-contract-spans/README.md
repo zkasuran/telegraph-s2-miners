@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 4899 (zk-contract-spans) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CONTRACT_OBLIGATION_AUDIT: rank 3, score 0.9954, epoch 105. The node counts 10 requests served by this miner. Checked on 2026-12-03: the access link returns HTTP 200 with JSON fields as_of, clauses, confidence, extraction, input_sha256, intent. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-contract-spans.
+Registration 4899 (zk-contract-spans) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CONTRACT_OBLIGATION_AUDIT: rank 10, score 0.3473, epoch 114. The node counts 10 requests served by this miner. Checked on 2026-12-04: the access link returns HTTP 200 with JSON fields as_of, clauses, confidence, extraction, input_sha256, intent. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-contract-spans.
 
 ## Where the code is
 

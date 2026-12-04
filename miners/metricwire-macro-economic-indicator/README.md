@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 4991 (metricwire-macro-economic-indicator) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: MACRO_ECONOMIC_INDICATOR: rank 6, score 0.0339, epoch 108. The node counts 11 requests served by this miner. Checked on 2026-12-03: the access link returns HTTP 200 with JSON fields answer, as_of, confidence, country, country_code, frequency. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/metricwire-macro-economic-indicator.
+Registration 4991 (metricwire-macro-economic-indicator) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: MACRO_ECONOMIC_INDICATOR: rank 1, score 0.1425, epoch 117. The node counts 11 requests served by this miner. Checked on 2026-12-04: the access link returns HTTP 200 with JSON fields answer, as_of, confidence, country, country_code, frequency. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/metricwire-macro-economic-indicator.
 
 ## Where the code is
 

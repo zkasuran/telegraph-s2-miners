@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 4451 (flightwire-flight-availability) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: FLIGHT_AVAILABILITY: rank 1, score 0.1026, epoch 108. The node counts 2 requests served by this miner. Checked on 2026-12-03: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/flightwire-flight-availability.
+Registration 4451 (flightwire-flight-availability) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: FLIGHT_AVAILABILITY: rank 1, score 0.1521, epoch 117. The node counts 2 requests served by this miner. Checked on 2026-12-04: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/flightwire-flight-availability.
 
 ## Where the code is
 

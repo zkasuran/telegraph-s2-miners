@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 4461 (tripwire-return-policy-verify) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: RETURN_POLICY_VERIFY: rank 4, score 0.1795, epoch 108. The node counts 13 requests served by this miner. In the 24 hours to 2026-11-30 the node routed 4 calls to it and 4 succeeded. Checked on 2026-12-03: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/tripwire-return-policy-verify.
+Registration 4461 (tripwire-return-policy-verify) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: RETURN_POLICY_VERIFY: rank 4, score 0.1944, epoch 117. The node counts 13 requests served by this miner. In the 24 hours to 2026-11-30 the node routed 4 calls to it and 4 succeeded. Checked on 2026-12-04: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/tripwire-return-policy-verify.
 
 ## Where the code is
 

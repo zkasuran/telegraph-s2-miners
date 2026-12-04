@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 4871 (zk-drafttext) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: TEXT_GENERATION: rank 6, score 0.092, epoch 108. Checked on 2026-12-03: the access link returns HTTP 200 with JSON fields as_of, attribution, brief, confidence, confidence_basis, intent. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-drafttext.
+Registration 4871 (zk-drafttext) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: TEXT_GENERATION: rank 7, score 0.0928, epoch 117. Checked on 2026-12-04: the access link returns HTTP 200 with JSON fields as_of, attribution, brief, confidence, confidence_basis, intent. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-drafttext.
 
 ## Where the code is
 

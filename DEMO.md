@@ -1,6 +1,6 @@
 # Demo walkthrough
 
-Captured live on 2026-12-03 10:25 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
+Captured live on 2026-12-04 17:23 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
 
 This page is the written equivalent of a screen recording: the real input, the real result and how the Telegraph node sees the same miner.
 
@@ -14,7 +14,7 @@ This page is the written equivalent of a screen recording: the real input, the r
 
 ### GasWire EVM Fee Oracle (`gaswire-evm-fees`)
 
-Intent: GAS_PRICE: rank 8, score 0.1656, epoch 108.
+Intent: GAS_PRICE: rank 3, score 0.7789, epoch 117.
 
 Request:
 
@@ -27,29 +27,29 @@ Result: HTTP 200 in 0.8 s.
 <!-- voice-gate:off -->
 ```json
 {
- "answer": "Current gas price on Ethereum: 11.202784175 gwei (11202784175 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-03T10:25:53.705Z.",
+ "answer": "Current gas price on Ethereum: 0.524987172 gwei (524987172 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-04T17:23:38.347Z.",
  "chain": "ethereum",
  "network": "ethereum",
  "chain_id": 1,
- "gas_price_gwei": 11.202784175,
- "gas_price_wei": "11202784175",
- "as_of": "2026-12-03T10:25:53.705Z",
+ "gas_price_gwei": 0.524987172,
+ "gas_price_wei": "524987172",
+ "as_of": "2026-12-04T17:23:38.347Z",
  "source": "https://rpc.mevblocker.io",
- "head_block": 26549002,
- "head_hash": "0x4e40efdba2136d994fe4e9038e189aacecc5e9fa3110a473b503fb28d1ef0e9e",
- "head_as_of": "2026-12-03T10:25:47.000Z",
- "head_base_fee_gwei": 11.202634175,
- "base_fee_gwei": 11.202634175,
- "next_base_fee_gwei": 11.107343822,
- "priority_fee_gwei": 1.326949865,
- "priority_fee_method": "Median of per-
+ "head_block": 26558261,
+ "head_hash": "0x76106c89fc67e70329187ffe585159f1043d7d56938e6326e7d2a67924395779",
+ "head_as_of": "2026-12-04T17:23:35.000Z",
+ "head_base_fee_gwei": 0.524985822,
+ "base_fee_gwei": 0.524985822,
+ "next_base_fee_gwei": 0.53318309,
+ "priority_fee_gwei": 0.15,
+ "priority_fee_method": "Median of per-block 50th-percen
  ... (shortened)
 ```
 <!-- voice-gate:on -->
 
 ### Sanctions Name Evidence (`zk-sanctions`)
 
-Intent: SANCTIONS_SCREENING_MATCH: rank 9, score 0.4437, epoch 108.
+Intent: SANCTIONS_SCREENING_MATCH: rank 24, score 0, epoch 117.
 
 Request:
 
@@ -57,7 +57,7 @@ Request:
 curl "https://telegraph-s2-sanctions.margyn.workers.dev/screen?name=Rosneft"
 ```
 
-Result: HTTP 200 in 0.7 s.
+Result: HTTP 200 in 0.6 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -77,7 +77,7 @@ Result: HTTP 200 in 0.7 s.
 
 ### ChainWire Verified Transaction Read (`zk-txread`)
 
-Intent: ONCHAIN_TX_LOOKUP: rank 5, score 0.1118, epoch 108.
+Intent: ONCHAIN_TX_LOOKUP: rank 8, score 0.1196, epoch 117.
 
 Request:
 
@@ -85,7 +85,7 @@ Request:
 curl "https://telegraph-chain.margyn.workers.dev/tx?tx_hash=0xb7e643e097101f2e7364c26f08dd8c5c642e2de47707596de348dd312cf0b1b6&chain=ethereum"
 ```
 
-Result: HTTP 200 in 3.3 s.
+Result: HTTP 200 in 5.0 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -104,7 +104,7 @@ Result: HTTP 200 in 3.3 s.
 
 ### NewsWire News Search (`newswire-search`)
 
-Intent: NEWS_SEARCH: rank 14, score 0.0004, epoch 108.
+Intent: NEWS_SEARCH: rank 3, score 0.9157, epoch 117.
 
 Request:
 
@@ -112,21 +112,21 @@ Request:
 curl "https://telegraph-news.margyn.workers.dev/news?query=climate+change"
 ```
 
-Result: HTTP 200 in 2.6 s.
+Result: HTTP 200 in 6.7 s.
 
 <!-- voice-gate:off -->
 ```json
 {
  "intent": "NEWS_SEARCH_GENERAL",
  "query": "climate change",
- "answer": "Dated reports matching \"climate change\" from the checked publishers:\n[1] Global Voices; published 2026-12-01T13:25:43.000Z: \"COP 31 was a flop — so where do Small Island Developing States go from here?\". Background mention. Publisher excerpt: \"With these words, uttered at 7:33 p.m. on November 22, 2026, in Antalya, Murat Kurum — Turkey’s minister of environment, urbanisation and climate change, and president of the 2026 United Nations Climate Change Conference — closed the final session of the longest-running Conference of Parties (COP 31) .\"\n[2] GOV.UK; published 2026-11-30T17:20:00.000Z: \"Education Secreta
+ "answer": "Dated reports matching \"climate change\" from the checked publishers:\n[1] GOV.UK; published 2026-12-04T16:59:06.000Z: \"Joint Statement: UK and African Union Commission High-Level Dialogue 2026\". Background mention. Publisher excerpt: \"They reaffirmed their shared commitment to working together to address climate change and nature loss, strengthen climate resilience and adaptation, support sustainable agriculture, and improve access to climate finance.\"\n[2] Global Voices; published 2026-12-01T13:25:43.000Z: \"COP 31 was a flop — so where do Small Island Developing States go from here?\". Background mention. Pub
  ... (shortened)
 ```
 <!-- voice-gate:on -->
 
 ### ZK Verbatim QA Proof Candidate (`zk-qa-proof`)
 
-Intent: QUESTION_ANSWERING: rank 14, score 0.0006, epoch 108.
+Intent: QUESTION_ANSWERING: rank 13, score 0.0008, epoch 117.
 
 Request:
 
@@ -157,7 +157,7 @@ Result: HTTP 200 in 0.5 s.
 
 ### GuardWire Source-Backed URL Safety (`zk-url-guard`)
 
-Intent: URL_SAFE: rank 4, score 0.4266, epoch 108.
+Intent: URL_SAFE: rank 4, score 0.4267, epoch 117.
 
 Request:
 
@@ -165,7 +165,7 @@ Request:
 curl "https://telegraph-guard.margyn.workers.dev/url-safe?url=https%3A%2F%2Fexample.com"
 ```
 
-Result: HTTP 200 in 0.7 s.
+Result: HTTP 200 in 2.3 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -181,7 +181,7 @@ Result: HTTP 200 in 0.7 s.
 
 ### ZK Public Document Provenance V4 (`zk-docref4`)
 
-Intent: DOCUMENT_AUTHENTICITY: rank 6, score 0.2815, epoch 108.
+Intent: DOCUMENT_AUTHENTICITY: rank 4, score 0.2568, epoch 117.
 
 Request:
 
@@ -189,7 +189,7 @@ Request:
 curl "https://telegraph-fact.margyn.workers.dev/document-authenticity?document=Invoice+1001+from+Acme+Ltd+for+250+USD+dated+2026-01-05."
 ```
 
-Result: HTTP 200 in 0.4 s.
+Result: HTTP 200 in 0.3 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -206,7 +206,7 @@ Result: HTTP 200 in 0.4 s.
 
 ### Wikipedia and NASA Public Source Discovery (`zk-sourceatlas`)
 
-Intent: WEB_SEARCH: rank 5, score 0.6693, epoch 108.
+Intent: WEB_SEARCH: rank 12, score 0, epoch 117.
 
 Request:
 
@@ -214,7 +214,7 @@ Request:
 curl "https://telegraph-s2-websources.margyn.workers.dev/web-search?query=climate+change"
 ```
 
-Result: HTTP 200 in 0.9 s.
+Result: HTTP 200 in 0.7 s.
 
 <!-- voice-gate:off -->
 ```json

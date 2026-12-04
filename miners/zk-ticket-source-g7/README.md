@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 5063 (zk-ticket-source-g7) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CUSTOMER_TICKET_RESOLUTION: rank 3, score 0.3731, epoch 108. Checked on 2026-12-03: the access link returns HTTP 200 with JSON fields as_of, attribution, confidence, headline, intent, model. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-ticket-source-g7.
+Registration 5063 (zk-ticket-source-g7) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CUSTOMER_TICKET_RESOLUTION: rank 1, score 0.4184, epoch 117. Checked on 2026-12-04: the access link returns HTTP 200 with JSON fields as_of, attribution, confidence, headline, intent, model. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-ticket-source-g7.
 
 ## Where the code is
 

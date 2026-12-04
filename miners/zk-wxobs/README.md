@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 4929 (zk-wxobs) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: WEATHER_FORECAST_VERIFY: rank 16, score 0, epoch 108. The node counts 13 requests served by this miner. In the 24 hours to 2026-11-30 the node routed 5 calls to it and 2 succeeded. Checked on 2026-12-03: the access link returns HTTP 200 with JSON fields as_of, attribution, condition, coordinate_source, cross_check, date. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-wxobs.
+Registration 4929 (zk-wxobs) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: WEATHER_FORECAST_VERIFY: rank 16, score 0.0002, epoch 117. The node counts 16 requests served by this miner. In the 24 hours to 2026-11-30 the node routed 5 calls to it and 2 succeeded. Checked on 2026-12-04: the access link returns HTTP 200 with JSON fields as_of, attribution, condition, coordinate_source, cross_check, date. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-wxobs.
 
 ## Where the code is
 

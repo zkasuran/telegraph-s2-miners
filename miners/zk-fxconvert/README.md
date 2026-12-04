@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 5033 (zk-fxconvert) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CURRENCY_EXCHANGE_CONVERT: rank 6, score 1, epoch 108. The node counts 10 requests served by this miner. Checked on 2026-12-03: the access link returns HTTP 200 with JSON fields amount, as_of, converted_amount, data_notice, derivation, fetched_at. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-fxconvert.
+Registration 5033 (zk-fxconvert) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CURRENCY_EXCHANGE_CONVERT: rank 9, score 1, epoch 117. The node counts 10 requests served by this miner. Checked on 2026-12-04: the access link returns HTTP 200 with JSON fields amount, as_of, converted_amount, data_notice, derivation, fetched_at. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-fxconvert.
 
 ## Where the code is
 
