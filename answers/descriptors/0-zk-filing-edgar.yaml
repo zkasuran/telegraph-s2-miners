@@ -1,0 +1,95 @@
+version: '1'
+kind: miner
+slug: 0-zk-filing-edgar
+protocol: generic
+name: SEC EDGAR filings by company, form and date
+description: 'SEC EDGAR filings read from the EDGAR submissions API: the items reported by an 8-K filed on a given date, the
+  fiscal year and filing date of the latest 10-K as of a date and the latest 10-Q or 8-K of a company. Companies are matched
+  by ticker or name.'
+base_url: https://telegraph-answers.vercel.app
+auth:
+  type: none
+rate_limit_per_sec: 5
+cache_ttl_sec: 0
+circuit_threshold: 5
+circuit_cooldown_seconds: 30
+docs:
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
+endpoints:
+- path: /filing
+  external_path: /filing
+  method: GET
+  description: Looks up an SEC filing. Send the whole question as question, for example 'What did the 2026-09-17 Form 8-K
+    from ANALOG DEVICES INC (ADI) disclose?'. Returns the form, filing date, accession number, the 8-K items with their titles
+    or the fiscal period of a 10-K.
+  intents:
+  - REGULATORY_FILING_MONITOR_GENERAL
+  params:
+    query:
+      optional:
+      - name: question
+        type: string
+        intents:
+        - '*'
+        description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the
+          other parameters are filled.
+      - name: query
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: prompt
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: company
+        type: string
+        intents:
+        - '*'
+        description: Company name or ticker as named in the question.
+input_schema:
+  type: object
+  properties:
+    question:
+      type: string
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the other
+        parameters are filled.
+    query:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    prompt:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    company:
+      type: string
+      description: Company name or ticker as named in the question.
+output_schema:
+  type: object
+  properties:
+    form:
+      type: string
+    filing_date:
+      type: string
+    accession:
+      type: string
+    items:
+      type: array
+    fiscal_period_end:
+      type: string
+    company:
+      type: string
+    answer:
+      type: string
+    summary:
+      type: string
+    confidence:
+      type: number
+semantics:
+  signal_mapping:
+    label_field: answer
+    reason_field: summary
+    confidence_field: confidence
+  supported_intents:
+  - REGULATORY_FILING_MONITOR_GENERAL

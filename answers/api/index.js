@@ -8,11 +8,13 @@ import * as finance from "../lib/finance.mjs";
 import * as research from "../lib/research.mjs";
 import * as knowledge from "../lib/knowledge.mjs";
 import * as code from "../lib/code.mjs";
+import * as filing from "../lib/filing.mjs";
+import * as audit from "../lib/audit.mjs";
 import { abstain } from "../lib/util.mjs";
 
 export const config = { maxDuration: 40 };
 
-const ROUTES = { hashprice, payment, macro, validator, cve, yield: yieldMod, finance, research, knowledge, code };
+const ROUTES = { hashprice, payment, macro, validator, cve, yield: yieldMod, finance, research, knowledge, code, filing, audit };
 const INFO = {
   service: "telegraph-answers",
   routes: Object.keys(ROUTES).map((r) => `/${r}`),

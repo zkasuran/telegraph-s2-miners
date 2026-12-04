@@ -16,6 +16,8 @@ CASES = [
  ("finance", "What is the all-time high price of Litecoin in USD?"),
  ("research", "Summarize what the two WDI longevity series show for Turkey between 2000 and 2020, including the change in their sex gap."),
  ("knowledge", "What is the difference between a prefix and an intent in Telegraph?"),
+ ("filing", "As of 2026-12-02, which fiscal year does the latest 10-K of Intel Corp cover, and what is its filing date?"),
+ ("audit", "Assess an authorization check written as `require(tx.origin == admin, 'no');` inside a fee withdrawal function."),
  ("code", "Write a function to reverse the words in a sentence. Python 3.11 interface: def rev_words(s). Example: assert rev_words('a b c')=='c b a'"),
 ]
 for route, q in CASES:

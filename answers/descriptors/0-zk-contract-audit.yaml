@@ -1,0 +1,79 @@
+version: '1'
+kind: miner
+slug: 0-zk-contract-audit
+protocol: generic
+name: Smart contract security review with fetched source
+description: Security review of Solidity code. It fetches the pinned GitHub source or the verified source of a contract address
+  first and then reviews it with a language model. Names the vulnerability class with its SWC id and the exact function. It
+  quotes only code that exists in the fetched source.
+base_url: https://telegraph-answers.vercel.app
+auth:
+  type: none
+rate_limit_per_sec: 5
+cache_ttl_sec: 0
+circuit_threshold: 5
+circuit_cooldown_seconds: 30
+docs:
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
+endpoints:
+- path: /audit
+  external_path: /audit
+  method: GET
+  description: Audits Solidity code, a pinned source file or a contract address. Send the whole task text as question, including
+    any pinned source URL and target function. Returns the finding with its fix and a risk level. When the question asks for
+    JSON it returns that JSON.
+  intents:
+  - SMART_CONTRACT_AUDIT_GENERAL
+  params:
+    query:
+      optional:
+      - name: question
+        type: string
+        intents:
+        - '*'
+        description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the
+          other parameters are filled.
+      - name: query
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: prompt
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+input_schema:
+  type: object
+  properties:
+    question:
+      type: string
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the other
+        parameters are filled.
+    query:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    prompt:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+output_schema:
+  type: object
+  properties:
+    answer:
+      type: string
+    risk_level:
+      type: string
+    sources:
+      type: array
+    summary:
+      type: string
+    confidence:
+      type: number
+semantics:
+  signal_mapping:
+    label_field: answer
+    reason_field: summary
+    confidence_field: confidence
+  supported_intents:
+  - SMART_CONTRACT_AUDIT_GENERAL

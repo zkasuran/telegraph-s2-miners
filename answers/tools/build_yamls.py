@@ -65,6 +65,17 @@ MINERS = [
       ep="Writes code for a programming task. Send the whole task text as question, including any 'interface' line and example assert. Returns a fenced code block.",
       params=[Q] + Q2,
       out={"answer": "string", "code": "string", "language": "string"}),
+ dict(slug="0-zk-filing-edgar", route="filing", name="SEC EDGAR filings by company, form and date", intents=["REGULATORY_FILING_MONITOR_GENERAL"],
+      desc="SEC EDGAR filings read from the EDGAR submissions API: the items reported by an 8-K filed on a given date, the fiscal year and filing date of the latest 10-K as of a date and the latest 10-Q or 8-K of a company. Companies are matched by ticker or name.",
+      ep="Looks up an SEC filing. Send the whole question as question, for example 'What did the 2026-09-17 Form 8-K from ANALOG DEVICES INC (ADI) disclose?'. Returns the form, filing date, accession number, the 8-K items with their titles or the fiscal period of a 10-K.",
+      params=[Q] + Q2 + [P("company", "string", "Company name or ticker as named in the question.")],
+      out={"form": "string", "filing_date": "string", "accession": "string", "items": "array", "fiscal_period_end": "string", "company": "string"}),
+ dict(slug="0-zk-contract-audit", route="audit", name="Smart contract security review with fetched source", intents=["SMART_CONTRACT_AUDIT_GENERAL"],
+      desc="Security review of Solidity code. It fetches the pinned GitHub source or the verified source of a contract address first and then reviews it with a language model. Names the vulnerability class with its SWC id and the exact function. It quotes only code that exists in the fetched source.",
+      ep="Audits Solidity code, a pinned source file or a contract address. Send the whole task text as question, including any pinned source URL and target function. Returns the finding with its fix and a risk level. When the question asks for JSON it returns that JSON.",
+      params=[Q] + Q2,
+      out={"answer": "string", "risk_level": "string", "sources": "array"}),
+
 ]
 
 def params_block(params):
