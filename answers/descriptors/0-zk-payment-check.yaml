@@ -1,0 +1,95 @@
+version: '1'
+kind: miner
+slug: 0-zk-payment-check
+protocol: generic
+name: IBAN, ABA, card and BIN validity checks
+description: 'Structural checks of payment identifiers by their published algorithms: IBAN (ISO 13616 mod-97 and country length),
+  US ABA routing numbers (3-7-1 checksum), card numbers (Luhn and network length) and BIN lookups (network, issuer, country,
+  type). Answers yes or no first when asked.'
+base_url: https://telegraph-answers.vercel.app
+auth:
+  type: none
+rate_limit_per_sec: 5
+cache_ttl_sec: 0
+circuit_threshold: 5
+circuit_cooldown_seconds: 30
+docs:
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
+endpoints:
+- path: /payment
+  external_path: /payment
+  method: GET
+  description: 'Checks one payment identifier named in the question: an IBAN, an ABA routing number, a card number or a BIN.
+    Send the whole question as question. Returns whether it is valid. A BIN lookup adds network, issuer and country. An IBAN
+    check adds the country.'
+  intents:
+  - PAYMENT_METHOD_VERIFY_GENERAL
+  params:
+    query:
+      optional:
+      - name: question
+        type: string
+        intents:
+        - '*'
+        description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the
+          other parameters are filled.
+      - name: query
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: prompt
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: bin
+        type: string
+        intents:
+        - '*'
+        description: The first 6 to 8 digits of a card number, when the question asks for a BIN lookup.
+input_schema:
+  type: object
+  properties:
+    question:
+      type: string
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the other
+        parameters are filled.
+    query:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    prompt:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    bin:
+      type: string
+      description: The first 6 to 8 digits of a card number, when the question asks for a BIN lookup.
+output_schema:
+  type: object
+  properties:
+    valid:
+      type: boolean
+    network:
+      type: string
+    issuing_bank:
+      type: string
+    issuing_country:
+      type: string
+    card_type:
+      type: string
+    country_code:
+      type: string
+    answer:
+      type: string
+    summary:
+      type: string
+    confidence:
+      type: number
+semantics:
+  signal_mapping:
+    label_field: answer
+    reason_field: summary
+    confidence_field: confidence
+  supported_intents:
+  - PAYMENT_METHOD_VERIFY_GENERAL

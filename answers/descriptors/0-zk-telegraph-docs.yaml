@@ -1,0 +1,80 @@
+version: '1'
+kind: miner
+slug: 0-zk-telegraph-docs
+protocol: generic
+name: Telegraph protocol knowledge from its documentation
+description: Answers questions about the Telegraph protocol (miners, intents, evaluators, bounties, registration, validation)
+  from the public documentation at docs.telegraphprotocol.com. General-knowledge questions are answered by a language model.
+  Sources are the documentation pages used.
+base_url: https://telegraph-answers.vercel.app
+auth:
+  type: none
+rate_limit_per_sec: 5
+cache_ttl_sec: 0
+circuit_threshold: 5
+circuit_cooldown_seconds: 30
+docs:
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
+endpoints:
+- path: /knowledge
+  external_path: /knowledge
+  method: GET
+  description: Answers a question about Telegraph or a general knowledge question. Send the whole question as question. Returns
+    answer, a one-sentence brief of at most 80 characters, the topic (telegraph or general) and source URLs.
+  intents:
+  - TELEGRAPH_KNOWLEDGE_GENERAL
+  params:
+    query:
+      optional:
+      - name: question
+        type: string
+        intents:
+        - '*'
+        description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the
+          other parameters are filled.
+      - name: query
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: prompt
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+input_schema:
+  type: object
+  properties:
+    question:
+      type: string
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the other
+        parameters are filled.
+    query:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    prompt:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+output_schema:
+  type: object
+  properties:
+    answer:
+      type: string
+    brief:
+      type: string
+    knowledge_topic:
+      type: string
+    sources:
+      type: array
+    summary:
+      type: string
+    confidence:
+      type: number
+semantics:
+  signal_mapping:
+    label_field: answer
+    reason_field: summary
+    confidence_field: confidence
+  supported_intents:
+  - TELEGRAPH_KNOWLEDGE_GENERAL

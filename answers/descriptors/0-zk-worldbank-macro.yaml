@@ -1,0 +1,107 @@
+version: '1'
+kind: miner
+slug: 0-zk-worldbank-macro
+protocol: generic
+name: World Bank indicators by country and year
+description: 'World Bank Open Data indicators for one country and year: consumer price inflation, unemployment, GDP in current
+  US dollars, real GDP growth, GDP per capita, population, life expectancy, government debt and more. Concept questions about
+  macroeconomic data are answered by a language model.'
+base_url: https://telegraph-answers.vercel.app
+auth:
+  type: none
+rate_limit_per_sec: 5
+cache_ttl_sec: 0
+circuit_threshold: 5
+circuit_cooldown_seconds: 30
+docs:
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
+endpoints:
+- path: /macro
+  external_path: /macro
+  method: GET
+  description: Looks up a World Bank indicator for a country and year. Send the whole question as question, for example 'What
+    was Malta's GDP in 2023?'. Returns the value with its unit and the year; without a year it returns the latest published
+    value.
+  intents:
+  - MACRO_ECONOMIC_INDICATOR_GENERAL
+  params:
+    query:
+      optional:
+      - name: question
+        type: string
+        intents:
+        - '*'
+        description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the
+          other parameters are filled.
+      - name: query
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: prompt
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: indicator
+        type: string
+        intents:
+        - '*'
+        description: The indicator named in the question, for example unemployment rate or inflation.
+      - name: country
+        type: string
+        intents:
+        - '*'
+        description: The country named in the question.
+      - name: year
+        type: integer
+        intents:
+        - '*'
+        description: The year asked about, 1960 to 2100. Omit it for the latest value.
+input_schema:
+  type: object
+  properties:
+    question:
+      type: string
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the other
+        parameters are filled.
+    query:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    prompt:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    indicator:
+      type: string
+      description: The indicator named in the question, for example unemployment rate or inflation.
+    country:
+      type: string
+      description: The country named in the question.
+    year:
+      type: integer
+      description: The year asked about, 1960 to 2100. Omit it for the latest value.
+output_schema:
+  type: object
+  properties:
+    rate_pct:
+      type: number
+    value:
+      type: number
+    year:
+      type: integer
+    indicator_code:
+      type: string
+    answer:
+      type: string
+    summary:
+      type: string
+    confidence:
+      type: number
+semantics:
+  signal_mapping:
+    label_field: answer
+    reason_field: summary
+    confidence_field: confidence
+  supported_intents:
+  - MACRO_ECONOMIC_INDICATOR_GENERAL

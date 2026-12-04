@@ -1,0 +1,9 @@
+{
+  "name": "telegraph-answers",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Public-data and language-model answer services for Telegraph intents: hashprice, payment checks, World Bank indicators, beacon validators, CVSS scores, DeFi yields.",
+  "license": "Apache-2.0",
+  "engines": { "node": ">=20" }
+}

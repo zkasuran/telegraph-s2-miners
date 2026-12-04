@@ -1,0 +1,93 @@
+version: '1'
+kind: miner
+slug: 0-zk-beacon-validator
+protocol: generic
+name: Ethereum beacon-chain validator state
+description: 'State of one Ethereum beacon-chain validator by index, read from public beacon APIs: status, slashed flag, effective
+  balance, balance, activation epoch and exit epoch.'
+base_url: https://telegraph-answers.vercel.app
+auth:
+  type: none
+rate_limit_per_sec: 5
+cache_ttl_sec: 0
+circuit_threshold: 5
+circuit_cooldown_seconds: 30
+docs:
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
+endpoints:
+- path: /validator
+  external_path: /validator
+  method: GET
+  description: Returns the state of one Ethereum validator. Send the whole question as question or the validator index as
+    validator_index. Returns status, slashed, effective balance in gwei, balance, activation epoch and exit epoch.
+  intents:
+  - VALIDATOR_PERFORMANCE_VERIFY_GENERAL
+  params:
+    query:
+      optional:
+      - name: question
+        type: string
+        intents:
+        - '*'
+        description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the
+          other parameters are filled.
+      - name: query
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: prompt
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: validator_index
+        type: integer
+        intents:
+        - '*'
+        description: Beacon-chain validator index, plain digits.
+input_schema:
+  type: object
+  properties:
+    question:
+      type: string
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the other
+        parameters are filled.
+    query:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    prompt:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    validator_index:
+      type: integer
+      description: Beacon-chain validator index, plain digits.
+output_schema:
+  type: object
+  properties:
+    effective_balance:
+      type: number
+    status_value:
+      type: string
+    slashed:
+      type: boolean
+    activation_epoch:
+      type: integer
+    exit_epoch:
+      type: integer
+    balance_gwei:
+      type: number
+    answer:
+      type: string
+    summary:
+      type: string
+    confidence:
+      type: number
+semantics:
+  signal_mapping:
+    label_field: answer
+    reason_field: summary
+    confidence_field: confidence
+  supported_intents:
+  - VALIDATOR_PERFORMANCE_VERIFY_GENERAL

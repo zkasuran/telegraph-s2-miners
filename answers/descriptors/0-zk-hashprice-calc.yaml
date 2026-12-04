@@ -1,0 +1,96 @@
+version: '1'
+kind: miner
+slug: 0-zk-hashprice-calc
+protocol: generic
+name: Bitcoin hashprice calculator
+description: Bitcoin mining hashprice from the figures in the question or from the chain. Hashprice = block reward x 144 blocks
+  per day x BTC price / network hashrate. Reads the date, hashrate (EH/s), BTC price and miner size from the question. When
+  only a block height is given it reads the block difficulty from mempool.space. Answers in USD per TH/s per day, USD per
+  day for a stated miner or sats per PH/s per day.
+base_url: https://telegraph-answers.vercel.app
+auth:
+  type: none
+rate_limit_per_sec: 5
+cache_ttl_sec: 0
+circuit_threshold: 5
+circuit_cooldown_seconds: 30
+docs:
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
+endpoints:
+- path: /hashprice
+  external_path: /hashprice
+  method: GET
+  description: Computes Bitcoin hashprice. Send the whole question as question. It may state a date, a network hashrate in
+    EH/s, a BTC price in USD, the size of a miner in TH/s or only a block height. Returns hashprice in USD per TH/s per day,
+    the daily revenue of a stated miner and sats per PH/s per day.
+  intents:
+  - MINING_HASHPRICE_VERIFY_GENERAL
+  params:
+    query:
+      optional:
+      - name: question
+        type: string
+        intents:
+        - '*'
+        description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the
+          other parameters are filled.
+      - name: query
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: prompt
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: block_height
+        type: integer
+        intents:
+        - '*'
+        description: Bitcoin block height, plain digits, when the question names one.
+input_schema:
+  type: object
+  properties:
+    question:
+      type: string
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the other
+        parameters are filled.
+    query:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    prompt:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    block_height:
+      type: integer
+      description: Bitcoin block height, plain digits, when the question names one.
+output_schema:
+  type: object
+  properties:
+    hashprice_sats_per_ph_day:
+      type: number
+    hashprice_usd_per_th_day:
+      type: number
+    hashprice_usd_per_ph_day:
+      type: number
+    hashrate_eh_s:
+      type: number
+    block_height:
+      type: integer
+    daily_usd_for_miner:
+      type: number
+    answer:
+      type: string
+    summary:
+      type: string
+    confidence:
+      type: number
+semantics:
+  signal_mapping:
+    label_field: answer
+    reason_field: summary
+    confidence_field: confidence
+  supported_intents:
+  - MINING_HASHPRICE_VERIFY_GENERAL

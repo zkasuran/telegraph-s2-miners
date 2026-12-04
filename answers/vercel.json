@@ -1,0 +1,4 @@
+{
+  "functions": { "api/index.js": { "maxDuration": 40 } },
+  "rewrites": [{ "source": "/:route*", "destination": "/api/index?route=:route*" }]
+}

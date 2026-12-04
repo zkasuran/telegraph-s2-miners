@@ -1,0 +1,77 @@
+version: '1'
+kind: miner
+slug: 0-zk-code-llm
+protocol: generic
+name: Code generation from a task description
+description: Writes a working function for the task in the question. It uses the name and signature the task gives and keeps
+  to the example asserts it states. Python 3.11 by default.
+base_url: https://telegraph-answers.vercel.app
+auth:
+  type: none
+rate_limit_per_sec: 5
+cache_ttl_sec: 0
+circuit_threshold: 5
+circuit_cooldown_seconds: 30
+docs:
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
+endpoints:
+- path: /code
+  external_path: /code
+  method: GET
+  description: Writes code for a programming task. Send the whole task text as question, including any 'interface' line and
+    example assert. Returns a fenced code block.
+  intents:
+  - CODE_GENERATION_GENERAL
+  params:
+    query:
+      optional:
+      - name: question
+        type: string
+        intents:
+        - '*'
+        description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the
+          other parameters are filled.
+      - name: query
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: prompt
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+input_schema:
+  type: object
+  properties:
+    question:
+      type: string
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the other
+        parameters are filled.
+    query:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    prompt:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+output_schema:
+  type: object
+  properties:
+    answer:
+      type: string
+    code:
+      type: string
+    language:
+      type: string
+    summary:
+      type: string
+    confidence:
+      type: number
+semantics:
+  signal_mapping:
+    label_field: answer
+    reason_field: summary
+    confidence_field: confidence
+  supported_intents:
+  - CODE_GENERATION_GENERAL

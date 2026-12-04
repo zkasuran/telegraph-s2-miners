@@ -1,0 +1,111 @@
+version: '1'
+kind: miner
+slug: 0-zk-yield-llama
+protocol: generic
+name: DeFi pool APY from DefiLlama
+description: 'Current APY and TVL of a DeFi pool named by project, asset and chain, from the DefiLlama yields index (15,000
+  pools: lending, staking, liquidity). Matches the highest-TVL pool when several share the name. Mechanism questions are answered
+  by a language model.'
+base_url: https://telegraph-answers.vercel.app
+auth:
+  type: none
+rate_limit_per_sec: 5
+cache_ttl_sec: 0
+circuit_threshold: 5
+circuit_cooldown_seconds: 30
+docs:
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
+endpoints:
+- path: /yield
+  external_path: /yield
+  method: GET
+  description: Returns the APY of one DeFi pool. Send the whole question as question (for example 'Current yield for USDC
+    on aave-v3 on Ethereum?') or fill project, symbol and chain. Returns apy percent, supply_apy in basis points, TVL in USD
+    and the pool id.
+  intents:
+  - CRYPTO_YIELD_RATE_GENERAL
+  params:
+    query:
+      optional:
+      - name: question
+        type: string
+        intents:
+        - '*'
+        description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the
+          other parameters are filled.
+      - name: query
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: prompt
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: project
+        type: string
+        intents:
+        - '*'
+        description: DefiLlama project slug, for example aave-v3, lido, morpho-blue, curve-dex.
+      - name: symbol
+        type: string
+        intents:
+        - '*'
+        description: Asset or pool symbol, for example USDC or STETH.
+      - name: chain
+        type: string
+        intents:
+        - '*'
+        description: Chain name, for example Ethereum, Base, Solana, Arbitrum.
+input_schema:
+  type: object
+  properties:
+    question:
+      type: string
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the other
+        parameters are filled.
+    query:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    prompt:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    project:
+      type: string
+      description: DefiLlama project slug, for example aave-v3, lido, morpho-blue, curve-dex.
+    symbol:
+      type: string
+      description: Asset or pool symbol, for example USDC or STETH.
+    chain:
+      type: string
+      description: Chain name, for example Ethereum, Base, Solana, Arbitrum.
+output_schema:
+  type: object
+  properties:
+    supply_apy:
+      type: number
+    apy_percent:
+      type: number
+    tvl_usd:
+      type: number
+    project:
+      type: string
+    symbol:
+      type: string
+    chain:
+      type: string
+    answer:
+      type: string
+    summary:
+      type: string
+    confidence:
+      type: number
+semantics:
+  signal_mapping:
+    label_field: answer
+    reason_field: summary
+    confidence_field: confidence
+  supported_intents:
+  - CRYPTO_YIELD_RATE_GENERAL
