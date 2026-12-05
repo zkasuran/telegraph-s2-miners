@@ -72,8 +72,12 @@ export function plainNumber(v) {
 export function readInput(searchParams) {
   const params = {};
   for (const [k, v] of searchParams.entries()) if (!(k in params)) params[k] = plainNumber(v);
-  const question = ["question", "query", "prompt", "q", "text", "message", "input"].map((k) => params[k]).find((v) => typeof v === "string" && v.trim()) || "";
-  return { question: question.trim(), params };
+  const raw = ["question", "query", "prompt", "q", "text", "message", "input"].map((k) => params[k]).find((v) => typeof v === "string" && v.trim()) || "";
+  // Scoring requests end with "Also supply these requested response fields for the same subject and scope: a, b. ..." Keep the question itself.
+  const m = /\n?\s*Also supply these requested response fields[^:]*:\s*([^.\n]*)\.?[\s\S]*$/i.exec(raw);
+  const question = (m ? raw.slice(0, m.index) : raw).trim();
+  const requested = m ? m[1].split(",").map((x) => x.trim()).filter(Boolean) : [];
+  return { question, params, requested };
 }
 
 export const fmtInt = (n) => Number(n).toLocaleString("en-US", { maximumFractionDigits: 0 });

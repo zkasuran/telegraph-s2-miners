@@ -57,13 +57,16 @@ export async function handle(url, ctx = {}) {
   const effTxt = wants.gwei ? `${v.effective_balance_gwei} gwei (${eth(v.effective_balance_gwei)})` : eth(v.effective_balance_gwei);
   const balTxt = wants.gwei ? `${v.balance_gwei} gwei (${eth(v.balance_gwei)})` : eth(v.balance_gwei);
   const lead = [];
-  if (wants.act && !wants.slashed && !wants.exit && !wants.eff) lead.push(`${activeLike ? "Active" : "Not active"} (${v.status}); activated at epoch ${v.activation_epoch}.`);
-  else if (wants.exit && !wants.slashed && !wants.eff) lead.push(`Exit epoch: ${epochText(v.exit_epoch)}. Status: ${v.status}.`);
+  const aspects = [wants.act, wants.exit, wants.slashed, wants.eff, wants.bal, wants.cred].filter(Boolean).length;
+  if (aspects === 1 && wants.act) lead.push(`${activeLike ? "Active" : "Not active"} (${v.status}); activated at epoch ${v.activation_epoch}.`);
+  else if (aspects === 1 && wants.exit) lead.push(`Exit epoch: ${epochText(v.exit_epoch)}. Status: ${v.status}.`);
   else {
-    const bits = [`status ${v.status}`, `slashed ${v.slashed ? "yes" : "no"}`, `effective balance ${effTxt}`];
+    const bits = [`status ${v.status}`, `slashed ${v.slashed ? "yes" : "no"}`];
+    if (wants.act) bits.push(`activation epoch ${v.activation_epoch}`);
+    if (wants.exit) bits.push(`exit epoch ${epochText(v.exit_epoch)}`);
+    bits.push(`effective balance ${effTxt}`);
     if (wants.bal) bits.push(`balance ${balTxt}`);
     if (wants.cred) bits.push(`withdrawal credentials type ${credType}`);
-    if (wants.exit) bits.push(`exit epoch ${epochText(v.exit_epoch)}`);
     lead.push(`Validator ${idx}: ${bits.join(", ")}.`);
   }
   const answer = lead[0];

@@ -133,6 +133,15 @@ async function periodFiling(cik, form, per) {
 }
 
 
+
+// The intent's response fields: entity, filing_count, filings (titles, newest first) and urls in the same order.
+const edgarUrl = (cik, f) => `https://www.sec.gov/Archives/edgar/data/${Number(cik)}/${String(f.accession).replace(/-/g, "")}/${f.doc || ""}`;
+const filingTitle = (name, f) => `${name} ${f.form} filed ${f.filed}${f.period ? ` for the period ending ${f.period}` : ""} (accession ${f.accession}${f.items?.length ? `; items ${f.items.join(", ")}` : ""})`;
+function fieldsOf(name, cik, list) {
+  const sorted = list.slice().sort((a, b) => (a.filed < b.filed ? 1 : -1));
+  return { entity: name, filing_count: sorted.length, filings: sorted.map((f) => filingTitle(name, f)), urls: sorted.map((f) => edgarUrl(cik, f)) };
+}
+
 const FACT_TAGS = [["ResearchAndDevelopmentExpense", "research and development expense"], ["SellingGeneralAndAdministrativeExpense", "selling, general and administrative expense"], ["GrossProfit", "gross profit"], ["CostOfRevenue", "cost of revenue"], ["OperatingIncomeLoss", "operating income"], ["NetCashProvidedByUsedInOperatingActivities", "operating cash flow"], ["Assets", "total assets"], ["Liabilities", "total liabilities"], ["AdvertisingExpense", "advertising expense"], ["RevenueFromContractWithCustomerExcludingAssessedTax", "revenue"], ["Revenues", "revenue"], ["NetIncomeLoss", "net income"]];
 export async function accessionFacts(cik, accn, periodEnd) {
   const rows = await Promise.all(FACT_TAGS.map(async ([tag, label]) => {
@@ -185,7 +194,7 @@ export async function handle(url, ctx = {}) {
     const fr = /federal register/i.test(text) ? await federalRegister(name.replace(/\b(INC|CORP|CO)\b\.?$/i, "").trim(), rng) : null;
     const frText = fr ? ` The Federal Register lists ${fr.count} document${fr.count === 1 ? "" : "s"} naming ${name} in the period${fr.titles.length ? `, for example ${fr.titles.join("; ")}` : ""}.` : "";
     const answer = hits.length ? `${name} (CIK ${base.cik}) filed ${hits.length} ${forms.length ? forms.join("/") + " " : ""}filing${hits.length === 1 ? "" : "s"} on EDGAR in ${rng.label}: ${lines.join("; ")}.${frText}` : `EDGAR lists no ${forms.length ? forms.join("/") + " " : ""}filings from ${name} (CIK ${base.cik}) in ${rng.label}.${frText}`;
-    return ok({ answer, summary: `${answer} Source: SEC EDGAR submissions API.`, confidence: 0.93, filing_count: hits.length, filings: hits.slice(0, 12).map((f) => ({ form: f.form, filed: f.filed, accession: f.accession, items: f.items })), period: rng.label, ...base });
+    return ok({ answer, summary: `${answer} Source: SEC EDGAR submissions API.`, confidence: 0.93, ...fieldsOf(name, co.cik, hits.slice(0, 50)), filing_count: hits.length, period: rng.label, ...base });
   }
   // A named fiscal period of a periodic report: "Q3 2023 10-Q".
   if (per && /^(10-Q|10-K)/.test(form || "")) {
@@ -208,7 +217,8 @@ export async function handle(url, ctx = {}) {
     } else {
       answer = `EDGAR facts list no ${form.slice(0, 4) === "10-K" ? "10-K" : "10-Q"} for ${label} from ${name}.`;
     }
-    return ok({ answer, summary: `${answer} Source: SEC EDGAR XBRL filing index.`, confidence: e ? 0.93 : 0.6, found: !!e, ...extra, ...base });
+    const pf = e ? all.filter((f) => f.accession === e.accn) : [];
+    return ok({ answer, summary: `${answer} Source: SEC EDGAR XBRL filing index.`, confidence: e ? 0.93 : 0.6, found: !!e, ...extra, ...fieldsOf(name, co.cik, pf), ...base });
   }
 
   // A specific filing date: what did that filing report?
@@ -218,7 +228,7 @@ export async function handle(url, ctx = {}) {
     if (!hits.length) return abstain(`EDGAR lists no ${form} from ${name} filed on ${day}.`, "filing_not_found");
     const parts = hits.map((f) => (form.startsWith("8-K") ? `The ${form} filed by ${name} on ${f.filed} (accession ${f.accession}) reports ${f.items.length ? joinItems(f.items) : "no item numbers"}${f.items.length === 1 ? " only" : ""}.` : `The ${form} filed by ${name} on ${f.filed} (accession ${f.accession}) covers the period ending ${f.period || "n/a"}.`));
     const answer = parts.join(" ");
-    return ok({ answer, summary: `${answer} Source: SEC EDGAR.`, confidence: 0.97, form, filing_date: day, items: hits.flatMap((f) => f.items), accession: hits[0].accession, ...base });
+    return ok({ answer, summary: `${answer} Source: SEC EDGAR.`, confidence: 0.97, form, filing_date: day, items: hits.flatMap((f) => f.items), accession: hits[0].accession, ...fieldsOf(name, co.cik, hits), ...base });
   }
   // Latest filing of a form, optionally as of a date.
   const cutoff = asOf || (dates.length ? dates[dates.length - 1] : null);
@@ -228,12 +238,12 @@ export async function handle(url, ctx = {}) {
   const lead = cutoff ? `As of ${cutoff}, the latest` : "The latest";
   if (form === "10-K" || form === "10-K/A") {
     const answer = `${lead} annual report from ${name} on EDGAR is its ${form} for the fiscal year ended ${f.period || "n/a"}, filed ${f.filed}.`;
-    return ok({ answer, summary: `${answer} Accession ${f.accession}.`, confidence: 0.97, form, filing_date: f.filed, fiscal_period_end: f.period, accession: f.accession, ...base });
+    return ok({ answer, summary: `${answer} Accession ${f.accession}.`, confidence: 0.97, form, filing_date: f.filed, fiscal_period_end: f.period, accession: f.accession, ...fieldsOf(name, co.cik, [f]), ...base });
   }
   if (form.startsWith("8-K")) {
     const answer = `${lead} ${form} from ${name} was filed on ${f.filed} (accession ${f.accession}) and reports ${f.items.length ? joinItems(f.items) : "no item numbers"}.`;
-    return ok({ answer, summary: answer, confidence: 0.95, form, filing_date: f.filed, items: f.items, accession: f.accession, ...base });
+    return ok({ answer, summary: answer, confidence: 0.95, form, filing_date: f.filed, items: f.items, accession: f.accession, ...fieldsOf(name, co.cik, [f]), ...base });
   }
   const answer = `${lead} ${form} from ${name} on EDGAR covers the period ending ${f.period || "n/a"} and was filed ${f.filed} (accession ${f.accession}).`;
-  return ok({ answer, summary: answer, confidence: 0.95, form, filing_date: f.filed, fiscal_period_end: f.period, accession: f.accession, ...base });
+  return ok({ answer, summary: answer, confidence: 0.95, form, filing_date: f.filed, fiscal_period_end: f.period, accession: f.accession, ...fieldsOf(name, co.cik, [f]), ...base });
 }
