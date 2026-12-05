@@ -1,5 +1,6 @@
 // PAYMENT_METHOD_VERIFY_GENERAL: IBAN, ABA routing number, card number and BIN checks by the published algorithms.
 import { getJson, readInput, ok, abstain } from "./util.mjs";
+import { compose, composed } from "./compose.mjs";
 
 // IBAN length by country (SWIFT IBAN registry).
 const IBAN_LEN = { AD: 24, AE: 23, AL: 28, AT: 20, AZ: 28, BA: 20, BE: 16, BG: 22, BH: 22, BI: 27, BR: 29, BY: 28, CH: 21, CR: 22, CY: 28, CZ: 24, DE: 22, DJ: 27, DK: 18, DO: 28, EE: 20, EG: 29, ES: 24, FI: 18, FK: 18, FO: 18, FR: 27, GB: 22, GE: 22, GI: 23, GL: 18, GR: 27, GT: 28, HR: 21, HU: 28, IE: 22, IL: 23, IQ: 23, IS: 26, IT: 27, JO: 30, KW: 30, KZ: 20, LB: 28, LC: 32, LI: 21, LT: 20, LU: 20, LV: 21, LY: 25, MC: 27, MD: 24, ME: 22, MK: 19, MN: 20, MR: 27, MT: 31, MU: 30, NI: 28, NL: 18, NO: 15, OM: 23, PK: 24, PL: 28, PS: 29, PT: 25, QA: 29, RO: 24, RS: 22, RU: 33, SA: 24, SC: 31, SD: 18, SE: 24, SI: 19, SK: 24, SM: 27, SO: 23, ST: 25, SV: 28, TL: 23, TN: 24, TR: 26, UA: 29, VA: 22, VG: 24, XK: 20, YE: 30 };
@@ -134,13 +135,24 @@ function findTarget(text) {
   return { kind: "bin", value: nums[0] };
 }
 
-export async function handle(url) {
+export async function handle(url, ctx = {}) {
   const { question, params } = readInput(url.searchParams);
   let text = question;
   for (const k of ["iban", "routing_number", "aba", "card_number", "bin", "number"]) if (params[k]) text += ` ${k === "bin" ? "BIN" : k.replace(/_/g, " ")} ${params[k]}`;
   if (!text.trim()) return abstain("No IBAN, routing number, card number or BIN was given.", "no_input");
   const target = findTarget(text);
-  if (!target) return abstain("The question names no IBAN, routing number, card number or BIN to check.", "no_target");
+  const EXTRA = /\b(x402|eip-?\d+|erc-?\d+|approve|allowance|authori[sz]ation|guarantee|merchant|chargeback|refund|settle|settlement|available|funds|risk|fraud|3-?d ?secure|sca|psd2|tokeni[sz]|wallet|stablecoin|usdc|issuer category|active ach|ach route|same-day|nacha|return code|why|how|can a|should|what happens)\b/i;
+  if (!target || (EXTRA.test(question) && question.length > 90)) {
+    // facts from every identifier the question contains, then the model answers the rest
+    const facts = [];
+    const iban = findIban(text); if (iban) { const r = ibanCheck(iban); facts.push(`IBAN ${r.iban}: ${r.valid ? "valid (mod-97 and length pass)" : "invalid (" + r.reasons.join("; ") + ")"}${r.country ? `, country ${r.country}` : ""}`); }
+    for (const m of text.matchAll(/\b(\d{9})\b/g)) if (/routing|aba|ach|transit/i.test(text)) { const r = abaCheck(m[1]); facts.push(`ABA routing number ${r.routing_number}: ${r.valid ? "passes the 3-7-1 checksum" : "fails (" + r.reasons.join("; ") + ")"}`); }
+    for (const m of text.matchAll(/\b(\d{13,19})\b/g)) { const r = cardCheck(m[1]); facts.push(`Card number ${r.card_number}: ${r.valid ? "passes Luhn" : "invalid (" + r.reasons.join("; ") + ")"}, network ${r.network || "unknown"}`); }
+    for (const m of text.matchAll(/\bBIN\s*:?\s*(\d{6,8})\b|\b(?:cards? )?starting (\d{6,8})\b/gi)) { const b = (m[1] || m[2]); const net = networkOf(b); const info = await binLookup(b); facts.push(`BIN ${b}: network ${(info && !info.none ? String(info.scheme).toUpperCase() : net?.name) || "unknown"}${info && !info.none ? `, issuer ${info.bank || "unknown"}, country ${info.country || "unknown"}, type ${String(info.type || "").toLowerCase() || "unknown"}` : ""}`); }
+    const t = await compose({ domain: "payments: card networks, ACH and bank routing, IBAN, authorization and settlement, HTTP 402 x402 and EIP-3009 stablecoin payments, and ERC-20 approvals", question, facts, ctx });
+    if (t) return composed(t, { valid: null, kind: "payments_question", facts });
+    if (!target) return abstain("The question names no IBAN, routing number, card number or BIN to check.", "no_target");
+  }
   const yes = (v) => (v ? "Yes" : "No");
   const wantsFirst = /yes or no|yes\/no/i.test(question);
   if (target.kind === "iban") {

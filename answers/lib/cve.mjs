@@ -1,5 +1,6 @@
 // CVE_LOOKUP_CVSS: CVSS base score of a CVE from NVD, with CVE.org (CNA and CISA-ADP records) as the fallback.
 import { getJson, cached, readInput, ok, abstain, clip } from "./util.mjs";
+import { compose, composed } from "./compose.mjs";
 
 export function parseCve(text) {
   const m = /\bCVE[-\u2010-\u2015 ](\d{4})[-\u2010-\u2015 ](\d{4,7})\b/i.exec(text);
@@ -59,10 +60,14 @@ async function fromCveOrg(id, version) {
   return { id, best, wanted: version, description: desc, published: (d.cveMetadata?.datePublished || "").slice(0, 10), references: refs, source: "CVE.org record" };
 }
 
-export async function handle(url) {
+export async function handle(url, ctx = {}) {
   const { question, params } = readInput(url.searchParams);
   const id = parseCve(params.cve_id || params.cve || "") || parseCve(question);
-  if (!id) return abstain("The question names no CVE identifier.", "no_cve_id");
+  if (!id) {
+    const t = await compose({ domain: "software vulnerabilities: CVE, CVSS scoring, NVD, exploitability and remediation", question, facts: [], ctx });
+    if (t) return composed(t, { source: "a language model, no CVE identifier in the question" });
+    return abstain("The question names no CVE identifier.", "no_cve_id");
+  }
   const version = wantedVersion(question || "");
   let rec = null, err = null;
   try { rec = await fromNvd(id, version); } catch (e) { err = e; }

@@ -61,9 +61,17 @@ export async function cached(key, ttlMs, fn) {
 }
 
 // The question text and the parameters of one call. The node may send the question under several names.
+// The node sends whole numbers of a million or more in exponent form (1.988512e+06). Turn them back into plain digits.
+export function plainNumber(v) {
+  const s = String(v).trim();
+  if (!/^[+-]?\d+(\.\d+)?[eE][+-]?\d+$/.test(s)) return s;
+  const n = Number(s);
+  return Number.isFinite(n) && Math.abs(n) < 1e15 && Number.isInteger(n) ? String(n) : s;
+}
+
 export function readInput(searchParams) {
   const params = {};
-  for (const [k, v] of searchParams.entries()) if (!(k in params)) params[k] = v;
+  for (const [k, v] of searchParams.entries()) if (!(k in params)) params[k] = plainNumber(v);
   const question = ["question", "query", "prompt", "q", "text", "message", "input"].map((k) => params[k]).find((v) => typeof v === "string" && v.trim()) || "";
   return { question: question.trim(), params };
 }

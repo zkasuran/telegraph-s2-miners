@@ -1,5 +1,9 @@
 // FINANCIAL_DATA_GENERAL: price, market cap, volume, all-time high and similar figures for a crypto asset, from CoinGecko.
-import { getJson, cached, readInput, ok, abstain, fmtNum } from "./util.mjs";
+import { getJson, cached, readInput, ok, abstain, fmtNum, fmtInt } from "./util.mjs";
+import { WDI_CODE, WDI_NAMES, wdiValue } from "./wdi.mjs";
+import { findCountry } from "./macro.mjs";
+import { findCompany, companyMetrics, metricsSentence } from "./filing.mjs";
+import { compose, composed } from "./compose.mjs";
 
 async function cgPage(p) { return getJson(`https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&order=market_cap_desc&per_page=250&page=${p}&sparkline=false`, { timeout: 10000, retries: 1 }); }
 
@@ -32,14 +36,50 @@ export function findAsset(text, rows, hint) {
 const fmtPrice = (v) => (Math.abs(v) >= 1 ? fmtNum(v, 2) : v === 0 ? "0" : Number(v).toFixed(6).replace(/0+$/, "").replace(/\.$/, ".0"));
 const fmtBig = (v) => fmtNum(v, 2);
 
-export async function handle(url) {
+export async function handle(url, ctx = {}) {
   const { question, params } = readInput(url.searchParams);
   const text = question || [params.asset, params.metric].filter(Boolean).join(" ");
   if (!text.trim()) return abstain("No asset was named.", "no_input");
+  // 1. A World Bank series named by code or by its title, for a country and year
+  const code = WDI_CODE.exec(question)?.[1] || WDI_NAMES.find((n) => n.re.test(question))?.code;
+  if (code) {
+    const country = await findCountry(question).catch(() => null);
+    if (country) {
+      const noVersion = question.replace(/\b20\d{2}\s+(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\b/gi, " ").replace(/\b20\d{4}\b/g, " ").replace(/\b(?:vintage|release|edition|snapshot)[^.]{0,40}?\b20\d{2}\b/gi, " ");
+      const ym = [...noVersion.matchAll(/\b(19[6-9]\d|20[0-4]\d)\b/g)].map((m) => Number(m[1]));
+      const year = ym.length ? ym[0] : null;
+      const ver = /(?:version(?: ID)?|archive(?: version| edition)?)\s*(?:to|is|=|:)?\s*(?:20\d{2}\s*\w+\s*\()?\s*(?:ID\s*)?(20\d{4})\b/i.exec(question)?.[1] || /\b(20\d{2}(?:0[1-9]|1[0-2]))\b/.exec(question)?.[1] || null;
+      try {
+        const r = await wdiValue(country.iso3, code, year, { version: ver });
+        if (r) {
+          const big = Math.abs(r.value) >= 1e9;
+          const shown = /\(current US\$\)|\(US\$\)|US dollars/i.test(r.name) || code.endsWith(".CD") ? (big ? `$${fmtNum(r.value / 1e9, 2)} billion (US$ ${fmtInt(r.value)})` : `$${fmtInt(r.value)}`) : /%|ZS\b|ZG\b/.test(r.name + code) ? `${fmtNum(r.value, 2)}%` : fmtNum(r.value, 2);
+          const answer = `${country.name.replace(/^the /, "The ")} recorded ${shown} for ${r.name.replace(/\s*\(current US\$\)/, " in current US dollars")} in ${r.year}.`.replace(/^the /, "The ");
+          return ok({ answer, summary: `${answer} Source: World Bank WDI series ${code}, ${r.edition}, exact value ${r.value}.`, confidence: 0.95, asset: country.name, market_cap_usd: code === "CM.MKT.LCAP.CD" ? r.value : null, value: r.value, indicator_code: code, year: Number(r.year), metrics: `${r.name}: ${r.value} (${r.year})`, as_of: r.year, source: `World Bank ${r.edition}` });
+        }
+      } catch { /* continue with the other sources */ }
+    }
+  }
+  // 2. A listed company's reported figures from SEC EDGAR
+  if (/\b(sec|edgar|10-k|10-q|revenue|eps|earnings per share|net income|filing metrics|annual report|quarterly report)\b/i.test(question) && !/\b(unlisted|private entity|without sec)\b/i.test(question)) {
+    try {
+      const co = await findCompany(question);
+      if (co) {
+        const m = await companyMetrics(co.cik);
+        const sentence = metricsSentence(co.title, m);
+        if (sentence) return ok({ answer: sentence, summary: `${sentence} Source: SEC EDGAR XBRL company facts.`, confidence: 0.92, asset: co.title, ticker: co.ticker, metrics: sentence, revenue_usd: m.revenue?.quarter?.val ?? m.revenue?.annual?.val ?? null, source: "SEC EDGAR XBRL" });
+      }
+    } catch { /* continue */ }
+  }
   let rows, c;
   try { rows = await markets(); c = findAsset(question, rows, params.asset); if (!c) { rows = await markets(true); c = findAsset(question, rows, params.asset); } }
   catch (e) { return abstain("The market data sources did not answer.", "source_unavailable", { http_status_original: e.status || 0 }); }
-  if (!c) return abstain("The question names no crypto asset in the CoinGecko top 500 by market cap.", "unknown_asset");
+  if (!c) {
+    const facts = [];
+    const t = await compose({ domain: "company financials, market data and financial statistics: SEC filings, listed and unlisted companies, valuation metrics and macro finance series", question, facts, ctx });
+    if (t) return composed(t, { source: "a language model, no live data matched" });
+    return abstain("The question names no crypto asset in the CoinGecko top 500 by market cap.", "unknown_asset");
+  }
   const q = (question + " " + (params.metric || "")).toLowerCase();
   const name = c.name;
   const parts = [];
@@ -59,7 +99,7 @@ export async function handle(url) {
   if (wants.fdv) add("fdv", `The fully diluted valuation of ${name} is $${fmtBig(c.fully_diluted_valuation ?? 0)} USD.`);
   if (wants.high24) add("high24", `The 24h high of ${name} is $${fmtPrice(c.high_24h)} USD.`);
   if (wants.low24) add("low24", `The 24h low of ${name} is $${fmtPrice(c.low_24h)} USD.`);
-  if (wants.circ) add("circ", `The circulating supply of ${name} is ${fmtNum(c.circulating_supply, 0)} ${c.symbol.toUpperCase()}.`);
+  if (wants.circ) if (c.circulating_supply) add("circ", `The circulating supply of ${name} is ${fmtNum(c.circulating_supply, 0)} ${c.symbol.toUpperCase()}.`);
   if (wants.total) add("total", `The total supply of ${name} is ${fmtNum(c.total_supply ?? 0, 0)} ${c.symbol.toUpperCase()}.`);
   if (wants.max) add("max", c.max_supply ? `The maximum supply of ${name} is ${fmtNum(c.max_supply, 0)} ${c.symbol.toUpperCase()}.` : `${name} has no maximum supply.`);
   if (wants.rank) add("rank", `${name} ranks number ${c.market_cap_rank} by market capitalization.`);

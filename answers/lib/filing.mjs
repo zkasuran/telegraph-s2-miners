@@ -1,5 +1,7 @@
 // REGULATORY_FILING_MONITOR_GENERAL: SEC EDGAR filings by company, form and date, from the EDGAR submissions API.
-import { getJson, cached, readInput, ok, abstain } from "./util.mjs";
+import { getJson, cached, readInput, ok, abstain, fmtNum, fmtInt, clip } from "./util.mjs";
+import { chat, llmReady, allow, MODEL } from "./llm.mjs";
+import { compose } from "./compose.mjs";
 
 const SEC_UA = { "user-agent": "telegraph-answers zkasuran@gmail.com", accept: "application/json" };
 
@@ -54,13 +56,111 @@ function filings(sub) {
 const itemText = (codes) => codes.map((c) => `Item ${c} (${ITEMS[c] || "see the filing"})`).join(", ");
 const joinItems = (codes) => { const t = codes.map((c) => `Item ${c} (${ITEMS[c] || "see the filing"})`); return t.length <= 1 ? t[0] || "no items" : `${t.slice(0, -1).join(", ")} and ${t[t.length - 1]}`; };
 
-export async function handle(url) {
+
+const MONTHS = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"];
+export function parseRange(text) {
+  let m = /\bbetween\s+(\d{4}-\d{2}-\d{2})\s+and\s+(\d{4}-\d{2}-\d{2})/i.exec(text);
+  if (m) return { from: m[1], to: m[2], label: `${m[1]} to ${m[2]}` };
+  m = new RegExp(`\\b(?:over|in|during|for|within)\\s+(?:the\\s+(?:month|period)\\s+of\\s+)?(${MONTHS.join("|")})\\s+(20\\d{2})`, "i").exec(text);
+  if (m) { const mo = MONTHS.indexOf(m[1].toLowerCase()) + 1; const y = Number(m[2]); const last = new Date(Date.UTC(y, mo, 0)).getUTCDate(); const pad = (n) => String(n).padStart(2, "0"); return { from: `${y}-${pad(mo)}-01`, to: `${y}-${pad(mo)}-${pad(last)}`, label: `${m[1][0].toUpperCase()}${m[1].slice(1).toLowerCase()} ${y}` }; }
+  return null;
+}
+export function parseFiscalPeriod(text) {
+  let m = /\bQ([1-4])\s*(?:of\s*)?(?:FY\s*)?(20\d{2})\b/i.exec(text);
+  if (m) return { fp: `Q${m[1]}`, fy: Number(m[2]) };
+  m = /\b(first|second|third|fourth)\s+quarter(?:\s+of)?\s+(?:fiscal\s+)?(20\d{2})/i.exec(text);
+  if (m) return { fp: `Q${["first", "second", "third", "fourth"].indexOf(m[1].toLowerCase()) + 1}`, fy: Number(m[2]) };
+  m = /\b(?:fiscal\s+year|fiscal|FY)\s*(20\d{2})\b/i.exec(text);
+  if (m) return { fp: "FY", fy: Number(m[1]) };
+  return null;
+}
+
+export async function concept(cik, taxonomy, tag) {
+  const id = String(cik).padStart(10, "0");
+  try { return await cached(`sec-c:${id}:${tag}`, 6 * 3600e3, () => getJson(`https://data.sec.gov/api/xbrl/companyconcept/CIK${id}/${taxonomy}/${tag}.json`, { timeout: 12000, headers: SEC_UA, retries: 1 })); }
+  catch (e) { if (e.status === 404) return null; throw e; }
+}
+
+const days = (a, b) => (Date.parse(b) - Date.parse(a)) / 86400000;
+function pickLatest(entries, { quarterly }) {
+  const ok = entries.filter((e) => /^10-[KQ]/.test(e.form || "") && e.start && e.end && (quarterly ? days(e.start, e.end) > 70 && days(e.start, e.end) < 110 : days(e.start, e.end) > 340 && days(e.start, e.end) < 380));
+  if (!ok.length) return null;
+  const latestEnd = ok.map((e) => e.end).sort().pop();
+  return ok.filter((e) => e.end === latestEnd).sort((a, b) => (a.filed < b.filed ? 1 : -1))[0];
+}
+// Latest quarterly and annual revenue, net income and diluted EPS from the XBRL facts of the company's filings.
+export async function companyMetrics(cik) {
+  const defs = { revenue: [["us-gaap", ["RevenueFromContractWithCustomerExcludingAssessedTax", "Revenues", "SalesRevenueNet", "RevenueFromContractWithCustomerIncludingAssessedTax"]], "USD"], income: [["us-gaap", ["NetIncomeLoss", "ProfitLoss"]], "USD"], eps: [["us-gaap", ["EarningsPerShareDiluted", "EarningsPerShareBasic"]], "USD/shares"] };
+  const out = {};
+  await Promise.all(Object.entries(defs).map(async ([k, [[tax, tags], unit]]) => {
+    for (const tag of tags) {
+      const c = await concept(cik, tax, tag).catch(() => null);
+      const entries = c?.units?.[unit] || [];
+      const q = pickLatest(entries, { quarterly: true }), a = pickLatest(entries, { quarterly: false });
+      if (q || a) { out[k] = { tag, quarter: q, annual: a }; return; }
+    }
+  }));
+  return out;
+}
+const money = (v) => { const a = Math.abs(v); return a >= 1e9 ? `$${fmtNum(v / 1e9, 2)} billion` : a >= 1e6 ? `$${fmtNum(v / 1e6, 2)} million` : `$${fmtInt(v)}`; };
+export function metricsSentence(name, m) {
+  const parts = [];
+  const one = (label, e, isEps) => `${label} ${isEps ? "$" + fmtNum(e.val, 2) : money(e.val)} (${e.fp || ""} period ended ${e.end}, ${e.form} filed ${e.filed})`;
+  for (const [key, label, eps] of [["revenue", "revenue", false], ["income", "net income", false], ["eps", "diluted EPS", true]]) {
+    const x = m[key]; if (!x) continue;
+    const bits = [];
+    if (x.quarter) bits.push(one("latest quarter", x.quarter, eps));
+    if (x.annual) bits.push(one("latest fiscal year", x.annual, eps));
+    parts.push(`${label}: ${bits.join("; ")}`);
+  }
+  return parts.length ? `${name} reported ${parts.join(". ")}.` : null;
+}
+
+async function federalRegister(term, range) {
+  try {
+    const u = `https://www.federalregister.gov/api/v1/documents.json?per_page=5&order=newest&conditions[term]=${encodeURIComponent('"' + term + '"')}&conditions[publication_date][gte]=${range.from}&conditions[publication_date][lte]=${range.to}`;
+    const d = await getJson(u, { timeout: 8000, retries: 0 });
+    return { count: d.count ?? 0, titles: (d.results || []).slice(0, 3).map((r) => `${r.title} (${r.publication_date})`) };
+  } catch { return null; }
+}
+
+async function periodFiling(cik, form, per) {
+  const c = await concept(cik, "dei", "EntityCommonStockSharesOutstanding").catch(() => null);
+  let entries = c?.units?.shares || [];
+  if (!entries.length) { const c2 = await concept(cik, "dei", "EntityPublicFloat").catch(() => null); entries = c2?.units?.USD || []; }
+  const hits = entries.filter((e) => e.form === form && e.fy === per.fy && e.fp === per.fp).sort((a, b) => (a.filed > b.filed ? 1 : -1));
+  return hits[0] || null;
+}
+
+
+const FACT_TAGS = [["ResearchAndDevelopmentExpense", "research and development expense"], ["SellingGeneralAndAdministrativeExpense", "selling, general and administrative expense"], ["GrossProfit", "gross profit"], ["CostOfRevenue", "cost of revenue"], ["OperatingIncomeLoss", "operating income"], ["NetCashProvidedByUsedInOperatingActivities", "operating cash flow"], ["Assets", "total assets"], ["Liabilities", "total liabilities"], ["AdvertisingExpense", "advertising expense"], ["RevenueFromContractWithCustomerExcludingAssessedTax", "revenue"], ["Revenues", "revenue"], ["NetIncomeLoss", "net income"]];
+export async function accessionFacts(cik, accn, periodEnd) {
+  const rows = await Promise.all(FACT_TAGS.map(async ([tag, label]) => {
+    const c = await concept(cik, "us-gaap", tag).catch(() => null);
+    const es = (c?.units?.USD || []).filter((e) => e.accn === accn && (!periodEnd || e.end === periodEnd));
+    if (!es.length) return null;
+    const dur = (e) => (e.start ? days(e.start, e.end) : 0);
+    const sorted = es.slice().sort((a, b) => dur(a) - dur(b));
+    const q = sorted.find((e) => dur(e) > 70 && dur(e) < 110) || sorted[0];
+    const ytd = sorted.filter((e) => dur(e) > 110).sort((a, b) => dur(b) - dur(a))[0];
+    return `${label}: ${money(q.val)}${q.start ? ` for ${q.start} to ${q.end}` : ` at ${q.end}`}${ytd ? `; ${money(ytd.val)} for ${ytd.start} to ${ytd.end}` : ""}`;
+  }));
+  return [...new Set(rows.filter(Boolean))];
+}
+
+const FILING_SYSTEM = "You answer the content part of a question about one SEC filing. The filing date is already stated, so do not repeat it. Use only the facts given. If the question asks for a line item that the facts do not contain, say that the filing does not report it as a separate figure in the facts you have and name where it would appear (income statement, segment note or MD&A). Never invent figures. Start directly with the figure or statement and never say that the filing was filed. Two sentences at most.";
+
+export async function handle(url, ctx = {}) {
   const { question, params } = readInput(url.searchParams);
   const text = question || [params.company, params.form, params.date].filter(Boolean).join(" ");
   if (!text.trim()) return abstain("No filing question was given.", "no_input");
   let co;
   try { co = await findCompany(params.company ? `${params.company} ${text}` : text); } catch (e) { return abstain("The SEC company list did not answer.", "source_unavailable", { http_status_original: e.status || 0 }); }
-  if (!co) return abstain("The question names no company that is in the SEC ticker list.", "unknown_company");
+  if (!co) {
+    const t = await compose({ domain: "SEC EDGAR filings and US regulatory disclosure: forms 10-K, 10-Q, 8-K, 13F, S-1, Federal Register notices and how to find them", question: text, facts: [], ctx });
+    if (t) return ok({ answer: t, summary: t, confidence: 0.7, ai_generated: true, model: MODEL, source: "a language model, no company matched the SEC list" });
+    return abstain("The question names no company that is in the SEC ticker list.", "unknown_company");
+  }
   let sub;
   try { sub = await submissions(co.cik); } catch (e) { return abstain("The SEC submissions API did not answer.", "source_unavailable", { http_status_original: e.status || 0 }); }
   const name = sub.name || co.title;
@@ -73,6 +173,43 @@ export async function handle(url) {
   const base = { company: name, cik: String(co.cik).padStart(10, "0"), ticker: co.ticker, source: "SEC EDGAR submissions API" };
   if (!form) return abstain("The question names no SEC form type.", "no_form");
   const sameForm = all.filter((f) => f.form === form);
+
+
+  const rng = parseRange(text);
+  const per = parseFiscalPeriod(text);
+  // Filings of a company over a month or a date range.
+  if (rng && /\b(monitor|identify|recent|list|which|what)\b/i.test(text) && !/\bQ[1-4]\b/i.test(text)) {
+    const forms = [...new Set([...text.matchAll(/\b(10-K|10-Q|8-K|20-F|6-K|S-1|DEF 14A|4)\b/gi)].map((m) => m[1].toUpperCase()))];
+    const hits = all.filter((f) => f.filed >= rng.from && f.filed <= rng.to && (!forms.length || forms.includes(f.form))).sort((a, b) => (a.filed < b.filed ? 1 : -1));
+    const lines = hits.slice(0, 12).map((f) => `${f.form} filed ${f.filed} (accession ${f.accession}${f.items.length ? `; items ${f.items.join(", ")}` : ""})`);
+    const fr = /federal register/i.test(text) ? await federalRegister(name.replace(/\b(INC|CORP|CO)\b\.?$/i, "").trim(), rng) : null;
+    const frText = fr ? ` The Federal Register lists ${fr.count} document${fr.count === 1 ? "" : "s"} naming ${name} in the period${fr.titles.length ? `, for example ${fr.titles.join("; ")}` : ""}.` : "";
+    const answer = hits.length ? `${name} (CIK ${base.cik}) filed ${hits.length} ${forms.length ? forms.join("/") + " " : ""}filing${hits.length === 1 ? "" : "s"} on EDGAR in ${rng.label}: ${lines.join("; ")}.${frText}` : `EDGAR lists no ${forms.length ? forms.join("/") + " " : ""}filings from ${name} (CIK ${base.cik}) in ${rng.label}.${frText}`;
+    return ok({ answer, summary: `${answer} Source: SEC EDGAR submissions API.`, confidence: 0.93, filing_count: hits.length, filings: hits.slice(0, 12).map((f) => ({ form: f.form, filed: f.filed, accession: f.accession, items: f.items })), period: rng.label, ...base });
+  }
+  // A named fiscal period of a periodic report: "Q3 2023 10-Q".
+  if (per && /^(10-Q|10-K)/.test(form || "")) {
+    const e = await periodFiling(co.cik, form.slice(0, 4) === "10-K" ? "10-K" : "10-Q", form.startsWith("10-K") ? { fp: "FY", fy: per.fy } : per).catch(() => null);
+    const label = per.fp === "FY" ? `fiscal ${per.fy}` : `fiscal ${per.fp} ${per.fy}`;
+    let answer, extra = {};
+    if (e) {
+      const periodEnd = all.find((f) => f.accession === e.accn)?.period || e.end;
+      answer = `Yes. ${name} filed its ${form.slice(0, 4) === "10-K" ? "10-K" : "10-Q"} for ${label} (period ended ${periodEnd}) on ${e.filed} (accession ${e.accn}).`;
+      extra = { filing_date: e.filed, accession: e.accn, fiscal_period_end: periodEnd, form: form.slice(0, 4) === "10-K" ? "10-K" : "10-Q" };
+      if (/\b(say|says|disclose|discloses|report|reports|revenue|expense|expenses|income|margin|r&d|research|advertising|segment|guidance)\b/i.test(text.replace(/filing date/gi, "")) && llmReady() && allow(ctx.ip || "x")) {
+        try {
+          const lines = await accessionFacts(co.cik, e.accn, extra.fiscal_period_end).catch(() => []);
+          const facts = `${name} ${extra.form} for ${label}, period ended ${extra.fiscal_period_end || e.end}, filed ${e.filed}, accession ${e.accn}. Reported facts (US dollars): ${lines.join("; ") || "none retrieved"}.`;
+          const r = await chat({ system: FILING_SYSTEM, user: `Question: ${question}\n\nFacts: ${facts}`, maxTokens: 220, temperature: 0.1 });
+          const content = r.text.trim().split(/(?<=[.!?])\s+/).filter((x) => !/\bfiled\b|^yes\b/i.test(x) || /\$/.test(x)).join(" ");
+          answer += " " + content; extra.ai_generated = true; extra.model = MODEL;
+        } catch { /* the filing date is still a complete answer */ }
+      }
+    } else {
+      answer = `EDGAR facts list no ${form.slice(0, 4) === "10-K" ? "10-K" : "10-Q"} for ${label} from ${name}.`;
+    }
+    return ok({ answer, summary: `${answer} Source: SEC EDGAR XBRL filing index.`, confidence: e ? 0.93 : 0.6, found: !!e, ...extra, ...base });
+  }
 
   // A specific filing date: what did that filing report?
   const day = !asOf && dates.length ? dates[0] : null;

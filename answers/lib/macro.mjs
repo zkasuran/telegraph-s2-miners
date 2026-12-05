@@ -2,12 +2,13 @@
 import { getJson, getJsonHedged, cached, readInput, ok, abstain, fmtNum, fmtInt } from "./util.mjs";
 import { chat, llmReady, allow, MODEL } from "./llm.mjs";
 import { COUNTRIES } from "./countries.mjs";
+import { fredAnswer, matchSeries, usContext } from "./fred.mjs";
 
 const INDICATORS = [
   { code: "NY.GDP.PCAP.CD", re: /gdp per capita|per[- ]capita gdp|income per capita/i, label: "GDP per capita in current US dollars", fmt: "usd0" },
   { code: "NY.GDP.MKTP.KD.ZG", re: /(real|annual)\s+gdp\s+growth|gdp\s+growth|economic growth|growth rate of (the )?(real )?(gdp|economy)|grow(th)? of the economy/i, label: "real GDP growth rate", fmt: "pct" },
-  { code: "FP.CPI.TOTL.ZG", re: /consumer price inflation|inflation|\bcpi\b/i, label: "annual consumer price inflation", fmt: "pct" },
-  { code: "SL.UEM.TOTL.ZS", re: /unemployment/i, label: "unemployment rate", fmt: "pct" },
+  { code: "FP.CPI.TOTL.ZG", re: /consumer price inflation|inflation|\bcpi\b|cost of living|price level (?:change|growth)|rate of price (?:rise|increase)/i, label: "annual consumer price inflation", fmt: "pct" },
+  { code: "SL.UEM.TOTL.ZS", re: /unemploy|jobless|out of work|without (?:a )?job/i, label: "unemployment rate", fmt: "pct" },
   { code: "SP.POP.TOTL", re: /population|inhabitants|how many people live/i, label: "population", fmt: "count" },
   { code: "SP.DYN.LE00.IN", re: /life expectancy/i, label: "life expectancy at birth in years", fmt: "years" },
   { code: "BN.CAB.XOKA.GD.ZS", re: /current account (balance|deficit|surplus)/i, label: "current account balance as a share of GDP", fmt: "pct" },
@@ -39,7 +40,7 @@ function countryTable() {
 }
 
 export async function findCountry(text) {
-  const cleaned = String(text).replace(/world bank(?:'s|\u2019s)?|world development indicators|world economic outlook|world factbook|world health organi[sz]ation/gi, " ");
+  const cleaned = String(text).replace(/world bank(?:'s|\u2019s)?|world development indicators|world economic outlook|world factbook|world health organi[sz]ation/gi, " ").replace(/\bWorld\s+(?=[A-Z][a-z])/g, " ");
   const t = " " + norm(cleaned) + " ";
   let best = null;
   for (const [k, iso3] of countryTable()) if (t.includes(" " + k + " ") && (!best || k.length > best.key.length)) best = { key: k, iso3 };
@@ -66,6 +67,18 @@ export async function handle(url, ctx = {}) {
   const { question, params } = readInput(url.searchParams);
   const text = [question, params.country, params.indicator, params.year].filter(Boolean).join(" ");
   if (!text.trim()) return abstain("No question was given.", "no_input");
+  // United States series that the World Bank does not carry: policy rate, Treasury yields, federal debt, monthly CPI and unemployment.
+  {
+    const fs = matchSeries(text);
+    const us = usContext(text);
+    const other = fs && ["cpi", "unrate"].includes(fs.key) ? !us : false;
+    if (fs && !other && (us || !["cpi", "unrate"].includes(fs.key))) {
+      try {
+        const f = await fredAnswer(text);
+        if (f) return ok({ answer: f.answer, summary: `${f.answer} Source: FRED (Federal Reserve Bank of St. Louis), series ${f.series}.`, confidence: 0.95, rate_pct: f.value, value: f.value, series: f.series, source: "FRED" });
+      } catch { /* the World Bank path or the model follows */ }
+    }
+  }
   const ind = findIndicator(params.indicator ? `${params.indicator} ${question}` : question);
   const country = ind ? await findCountry(params.country ? `${params.country} ${question}` : question).catch(() => null) : null;
   if (!ind || !country) return conceptAnswer(question || text, ctx);

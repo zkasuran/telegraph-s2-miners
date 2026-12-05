@@ -1,6 +1,6 @@
 // RESEARCH_SYNTHESIS_GENERAL and RESEARCH_QUERY_GENERAL: World Bank series synthesis computed in code, other questions answered by the language model.
 import { getJson, getJsonHedged, readInput, ok, abstain, fmtNum, clip } from "./util.mjs";
-import { chat, llmReady, allow, MODEL } from "./llm.mjs";
+import { chat, llmReady, allow, MODEL, parseJsonLoose } from "./llm.mjs";
 import { findCountry } from "./macro.mjs";
 
 const FE = "SP.DYN.LE00.FE.IN", MA = "SP.DYN.LE00.MA.IN";
@@ -56,6 +56,30 @@ async function lifeExpectancyGap(question, ys) {
   });
 }
 
+
+// Scholarly retrieval: OpenAlex works with abstracts. Only papers actually retrieved can be cited.
+function rebuildAbstract(inv) {
+  if (!inv) return "";
+  const out = [];
+  for (const [w, pos] of Object.entries(inv)) for (const p of pos) out[p] = w;
+  return out.filter(Boolean).join(" ");
+}
+export function topicQuery(q) {
+  return String(q).replace(/\([^)]*\)/g, " ").replace(/\b(please|summari[sz]e|synthesi[sz]e|the|a|an|what|which|how|why|does|do|did|is|are|was|were|can|could|should|would|key|main|major|current|recent|findings|evidence|consensus|literature|research|studies|study|peer-reviewed|across|between|based|on|of|in|to|for|and|or|that|this|these|those|with|about|its|their|noting|limitations|empirical)\b/gi, " ").replace(/[^A-Za-z0-9\- ]+/g, " ").replace(/\s+/g, " ").trim().split(" ").slice(0, 12).join(" ");
+}
+async function papers(query) {
+  const u = `https://api.openalex.org/works?search=${encodeURIComponent(query)}&per-page=10&select=id,title,publication_year,doi,cited_by_count,authorships,abstract_inverted_index&mailto=zkasuran@gmail.com`;
+  const d = await getJsonHedged(u, { hedgeMs: 3500, timeout: 9000 });
+  const rows = (d.results || []).map((w) => {
+    const a = (w.authorships || []).map((x) => x.author?.display_name).filter(Boolean);
+    const surname = (n) => String(n).trim().split(/\s+/).pop();
+    return { title: w.title, year: w.publication_year, url: w.doi || w.id, cites: w.cited_by_count || 0, author: a.length ? (a.length > 2 ? `${surname(a[0])} et al.` : a.length === 2 ? `${surname(a[0])} and ${surname(a[1])}` : surname(a[0])) : "Unknown", abstract: rebuildAbstract(w.abstract_inverted_index) };
+  }).filter((w) => w.title && w.abstract.length > 150);
+  const strong = rows.filter((w) => w.cites >= 10);
+  return (strong.length >= 3 ? strong : rows).slice(0, 5);
+}
+const GROUNDED = `You write research syntheses. Answer the question completely and accurately from established knowledge of the field in four to six sentences. Where one of the numbered sources supports a sentence, cite it as (Author Year) using the source's own label, and cite only what its abstract actually says. Leave sentences that come from general knowledge uncited. If the sources cover only a narrow side of the question, answer the whole question from general knowledge and cite a source only for the sentence it supports. Never describe the source list or say what the sources do or do not cover. Never cite anything that is not in the list and never invent a number. Return a JSON object only: {"answer":"...","brief":"the answer in one plain sentence of at most 80 characters","cited":[numbers of the sources you cited]}`;
+
 const SYSTEM = "You are a careful research analyst. Write a concise synthesis of the question in three to six factual sentences. Name the main findings and the kinds of evidence behind them. Never invent citations, numbers or URLs: if a figure is uncertain, say so. Plain text only.";
 
 export async function handle(url, ctx = {}) {
@@ -67,9 +91,25 @@ export async function handle(url, ctx = {}) {
     if (ys.length >= 2) { const r = await lifeExpectancyGap(text, ys); if (r) return r; }
   }
   if (!llmReady() || !allow(ctx.ip || "x")) return abstain("The question needs a language model answer and none is available right now.", "llm_unavailable");
+  // 1. retrieve papers and write a cited synthesis
+  try {
+    const list = await papers(topicQuery(text));
+    if (list.length >= 2) {
+      const ctxText = list.map((p, i) => `[${i + 1}] ${p.author} ${p.year}. ${p.title}. Abstract: ${clip(p.abstract, 700)}`).join("\n\n");
+      const r = await chat({ system: GROUNDED, user: `Question: ${text}\n\nSources:\n${ctxText}`, maxTokens: 520, temperature: 0.2, json: true, timeout: 20000 });
+      const j = parseJsonLoose(r.text);
+      if (j?.answer) {
+        const idx = [...new Set((Array.isArray(j.cited) ? j.cited : []).map(Number).filter((n) => n >= 1 && n <= list.length))];
+        const used = (idx.length ? idx : list.map((_, i) => i + 1)).map((n) => list[n - 1]);
+        const sources = used.map((p) => `${p.author} (${p.year}). ${p.title}. ${p.url}`);
+        return ok({ answer: String(j.answer).trim(), summary: String(j.answer).trim(), brief: clip(String(j.brief || String(j.answer).split(/(?<=[.!?])\s/)[0]).replace(/\s+/g, " "), 80), confidence: 0.8, source_count: used.length, sources, papers: used.map((p) => ({ title: p.title, year: p.year, url: p.url })), ai_generated: true, model: MODEL, source: "OpenAlex papers and a language model" });
+      }
+    }
+  } catch { /* fall back to the plain model answer */ }
+  // 2. no usable papers: the model answers alone
   try {
     const r = await chat({ system: SYSTEM, user: text, maxTokens: 450 });
     const brief = clip(r.text.split(/(?<=[.!?])\s/)[0], 80);
-    return ok({ answer: r.text, summary: r.text, brief, confidence: 0.7, source_count: 0, sources: [], ai_generated: true, model: MODEL, source: "language model synthesis, no live retrieval" });
+    return ok({ answer: r.text, summary: r.text, brief, confidence: 0.7, source_count: 0, sources: [], ai_generated: true, model: MODEL, source: "language model synthesis, no retrieval" });
   } catch { return abstain("The language model did not answer.", "llm_unavailable"); }
 }

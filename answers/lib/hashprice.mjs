@@ -1,5 +1,6 @@
 // MINING_HASHPRICE_VERIFY_GENERAL: Bitcoin hashprice from the figures in the question. When only a block height is given it reads the chain.
 import { getJson, cached, readInput, ok, abstain, usd, fmtInt, fmtNum, sig } from "./util.mjs";
+import { compose, composed } from "./compose.mjs";
 
 const BLOCKS_PER_DAY = 144;
 const HALVINGS = [["2012-11-28", 25], ["2016-07-09", 12.5], ["2020-05-11", 6.25], ["2024-04-20", 3.125], ["2028-04-17", 1.5625], ["2032-04-17", 0.78125]];
@@ -122,7 +123,7 @@ function lines(c, kind, q) {
   return { answer: parts.join(" ") };
 }
 
-export async function handle(url) {
+export async function handle(url, ctx = {}) {
   const { question, params } = readInput(url.searchParams);
   const text = question || "";
   const q = parseQuestion(text);
@@ -140,6 +141,23 @@ export async function handle(url) {
   else if (q.date) subsidy = subsidyAtDate(q.date);
   else subsidy = subsidyAtDate(new Date().toISOString().slice(0, 10));
 
+  const hasFigures = !!(q.networkEh && (q.price || q.height != null));
+  if (!networkEh && q.height == null && !/\b(current|latest|now|today|right now)\b/i.test(text)) {
+    // A conceptual hashprice question: give the model the live figures and the formula.
+    const facts = ["Hashprice = block reward in BTC x 144 blocks per day x BTC price / network hashrate. In sats per PH/s per day it is block reward x 144 x 1e8 / hashrate in PH/s.", "Block subsidy is 3.125 BTC since the April 2024 halving, and it halves again near April 2028."];
+    try {
+      const tip = Number(await cached("tip", 60e3, async () => (await (await fetch("https://mempool.space/api/blocks/tip/height", { signal: AbortSignal.timeout(8000) })).text()).trim()));
+      const { blk } = await blockInfo(tip);
+      const eh = (blk.difficulty * 2 ** 32) / 600 / 1e18;
+      let px = null; try { px = await btcPriceAt(blk.timestamp); } catch { /* the sats figures do not need a price */ }
+      const sats = (3.125 * 144 * 1e8) / (eh * 1e3);
+      facts.push(`Latest block ${tip}: difficulty-implied hashrate ${sig(eh, 4)} EH/s, subsidy-only hashprice ${fmtInt(sats)} sats per PH/s per day${px ? `, BTC price about ${usd(px, 0)}, so ${usd(sats * px / 1e8, 2)} per PH/s per day (${usd(sats * px / 1e11, 4)} per TH/s per day)` : ""}.`);
+      const pct = /([\d.]+)\s*%/.exec(text);
+      if (pct) { const d = Number(pct[1]) / 100; facts.push(`If hashrate falls by ${pct[1]}% with reward and price unchanged, hashprice rises by a factor of 1/(1-${d}) = ${sig(1 / (1 - d), 4)}, a change of ${sig((1 / (1 - d) - 1) * 100, 4)}%. If hashrate rises by ${pct[1]}%, hashprice falls by a factor of 1/(1+${d}) = ${sig(1 / (1 + d), 4)}, a change of ${sig((1 / (1 + d) - 1) * 100, 4)}%.`); }
+    } catch { /* the formula alone still answers */ }
+    const t = await compose({ domain: "Bitcoin mining economics, hashprice, difficulty and miner revenue", question: text, facts, ctx });
+    if (t) return composed(t, { source: "hashprice formula, live chain figures and a language model" });
+  }
   if (!networkEh) {
     // Only a block height (or nothing) was given: read the chain.
     try {
@@ -158,12 +176,19 @@ export async function handle(url) {
   if (!networkEh || !(networkEh > 0)) return abstain("No network hashrate could be read from the question.", "no_hashrate");
 
   const c = compute({ subsidy, fees: feesBtc, networkEh, price });
+  // The unit the question asks for. A unit named after "not" is excluded ("in satoshis, not BTC or dollars").
+  const neg = /\bnot\b[^.?!]{0,30}\b(usd|dollars?|\$)\b/i.test(text);
+  const askSats = /\b(in|as)\s+(sats|satoshis?)\b|\bsats?\s+per\b|\bsatoshis?\s+per\b|number in sat/i.test(text);
+  const askUsd = !neg && /\b(in|as)\s+(usd|dollars?)\b|usd\s*\/\s*th|\$\s*\/\s*th|per th\/s per day/i.test(text);
   let kind = "usd_th";
   if (q.minerEh && price && q.wantsDaily) kind = "daily";
-  else if ((q.wantsSats || !price || implied) && !/usd|\$|dollar/i.test(text)) kind = "sats";
+  else if (askSats || (neg && !askUsd)) kind = "sats";
+  else if (askUsd) kind = "usd_th";
+  else if (!price || (implied && !/usd|\$|dollar/i.test(text))) kind = "sats";
   if (kind === "sats" && !c.hashprice_sats_per_ph_day) return abstain("Hashprice needs a hashrate.", "no_hashrate");
   if (kind !== "sats" && !price) kind = "sats";
-  const { answer, day } = lines(c, kind, q);
+  let { answer, day } = lines(c, kind, q);
+  if (!implied && price) answer = answer.replace(/\.$/, "") + `: ${sig(subsidy + feesBtc, 6)} BTC x ${BLOCKS_PER_DAY} blocks x ${usd(price, 0)} / ${sig(networkEh, 5)} EH/s.`;
 
   const basis = `${q.subsidyOnly || !feesBtc ? "subsidy-only" : "subsidy plus fees"} reward of ${sig(subsidy + feesBtc, 6)} BTC per block, ${BLOCKS_PER_DAY} blocks per day, network hashrate ${sig(networkEh, 5)} EH/s${implied ? " (implied by the block difficulty)" : ""}`;
   const detail = [
