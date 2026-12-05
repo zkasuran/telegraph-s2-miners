@@ -1,5 +1,5 @@
 // MACRO_ECONOMIC_INDICATOR_GENERAL: World Bank indicators by country and year. Concept questions go to the language model.
-import { getJson, cached, readInput, ok, abstain, fmtNum, fmtInt } from "./util.mjs";
+import { getJson, getJsonHedged, cached, readInput, ok, abstain, fmtNum, fmtInt } from "./util.mjs";
 import { chat, llmReady, allow, MODEL } from "./llm.mjs";
 import { COUNTRIES } from "./countries.mjs";
 
@@ -74,14 +74,14 @@ export async function handle(url, ctx = {}) {
   const base = `https://api.worldbank.org/v2/country/${country.iso3}/indicator/${ind.code}?format=json`;
   let rows;
   try {
-    const d = await getJson(year ? `${base}&date=${year}` : `${base}&mrnev=1`, { timeout: 12000, retries: 2 });
+    const d = await getJsonHedged(year ? `${base}&date=${year}` : `${base}&mrnev=1`, { hedgeMs: 3000, timeout: 9000 });
     rows = d[1] || [];
   } catch (e) { return abstain("The World Bank API did not answer.", "source_unavailable", { http_status_original: e.status || 0 }); }
   let row = rows.find((r) => r.value !== null && r.value !== undefined);
   if (!row && year) {
     // The year may not be published yet: name the latest value instead of guessing.
     try {
-      const d = await getJson(`${base}&mrnev=1`, { timeout: 9000 });
+      const d = await getJsonHedged(`${base}&mrnev=1`, { hedgeMs: 3000, timeout: 9000 });
       const last = (d[1] || []).find((r) => r.value != null);
       return ok({ answer: `The World Bank has no published value for ${country.name}'s ${ind.label} in ${year}.`, summary: `The World Bank has no published value for ${country.name}'s ${ind.label} in ${year}.${last ? ` The latest published value is ${fmtValue(last.value, ind.fmt)} for ${last.date}.` : ""}`, confidence: 0.6, found: false, indicator_code: ind.code, source: "World Bank Open Data" });
     } catch { return abstain("No value is published for that year.", "no_value"); }

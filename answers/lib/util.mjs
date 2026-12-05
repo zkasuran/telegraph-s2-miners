@@ -24,6 +24,18 @@ export async function getJson(url, { timeout = 8000, headers = {}, retries = 1, 
   throw last;
 }
 
+// Starts the request again when the first one is slow and returns whichever answers first. Cuts the tail latency of APIs that are fast most of the time.
+export async function getJsonHedged(url, { hedgeMs = 3000, timeout = 10000, headers = {} } = {}) {
+  const attempt = () => getJson(url, { timeout, headers, retries: 0 });
+  return new Promise((resolve, reject) => {
+    let failed = 0, done = false, started = 1;
+    const fail = (e) => { failed++; if (failed >= started && (started >= 2 || done === "late")) { if (!done) reject(e); } };
+    const win = (v) => { if (!done) { done = true; resolve(v); } };
+    attempt().then(win, (e) => { if (started === 1 && !done) { started = 2; attempt().then(win, (e2) => { if (!done) reject(e2); }); } else fail(e); });
+    setTimeout(() => { if (!done && started === 1) { started = 2; attempt().then(win, (e) => { failed++; if (!done && failed >= 2) reject(e); }); } }, hedgeMs);
+  });
+}
+
 export async function postJson(url, body, { timeout = 8000, headers = {} } = {}) {
   const ctl = new AbortController();
   const timer = setTimeout(() => ctl.abort(), timeout);

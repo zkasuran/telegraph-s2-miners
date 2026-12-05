@@ -1,5 +1,5 @@
 // RESEARCH_SYNTHESIS_GENERAL and RESEARCH_QUERY_GENERAL: World Bank series synthesis computed in code, other questions answered by the language model.
-import { getJson, readInput, ok, abstain, fmtNum, clip } from "./util.mjs";
+import { getJson, getJsonHedged, readInput, ok, abstain, fmtNum, clip } from "./util.mjs";
 import { chat, llmReady, allow, MODEL } from "./llm.mjs";
 import { findCountry } from "./macro.mjs";
 
@@ -22,7 +22,7 @@ export function parseCaptured(text) {
 }
 
 async function series(iso3, code, y0, y1) {
-  const d = await getJson(`https://api.worldbank.org/v2/country/${iso3}/indicator/${code}?format=json&date=${y0}:${y1}&per_page=100`, { timeout: 12000, retries: 2 });
+  const d = await getJsonHedged(`https://api.worldbank.org/v2/country/${iso3}/indicator/${code}?format=json&date=${y0}:${y1}&per_page=100`, { hedgeMs: 3000, timeout: 9000 });
   const rows = d[1] || [];
   const byYear = {};
   for (const r of rows) if (r.value != null) byYear[r.date] = Number(r.value);
