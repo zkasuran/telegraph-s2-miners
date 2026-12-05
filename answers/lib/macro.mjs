@@ -3,6 +3,7 @@ import { getJson, getJsonHedged, cached, readInput, ok, abstain, fmtNum, fmtInt 
 import { chat, llmReady, allow, MODEL } from "./llm.mjs";
 import { COUNTRIES } from "./countries.mjs";
 import { fredAnswer, matchSeries, usContext } from "./fred.mjs";
+import { searchIndicator, wdiValue } from "./wdi.mjs";
 
 const INDICATORS = [
   { code: "NY.GDP.PCAP.CD", re: /gdp per capita|per[- ]capita gdp|income per capita/i, label: "GDP per capita in current US dollars", fmt: "usd0" },
@@ -63,6 +64,28 @@ function fmtValue(v, fmt) {
   return fmtNum(v, 1);
 }
 
+
+const NEEDS_CATALOG = /\b(share of|% of|percent of|per capita|per 1,?000|per 100,?000|expenditure|spending|emissions?|access to|users|enrol|literacy|mortality|fertility|electricity|forest|renewable|poverty|tourism|remittances?|research|patent|military|school|energy|water|sanitation|vaccin|immuni[sz]ation|labou?r force|trade|reserves|tax|credit|broadband|mobile|internet|carbon|co2|land area|agricultur|births?|deaths?|migrants?|urban|rural)\b/i;
+
+// Any World Development Indicators series, found by the words of the question.
+async function catalogAnswer(question, params, country) {
+  const hit = searchIndicator(question, [country.name, ...String(country.name).split(/\s+/)]);
+  if (!hit) return null;
+  const ym2 = /\b(19[6-9]\d|20[0-4]\d)\b/.exec(params.year ? `${params.year} ${question}` : question);
+  try {
+    let r = await wdiValue(country.iso3, hit.code, ym2 ? Number(ym2[1]) : null);
+    let missing = null;
+    if (!r && ym2) { missing = ym2[1]; r = await wdiValue(country.iso3, hit.code, null); }
+    if (!r) return null;
+    const nm = r.name;
+    const pct = /%|percent/i.test(nm), usd = /US\$/i.test(nm);
+    const shown = usd ? (Math.abs(r.value) >= 1e9 ? `$${fmtNum(r.value / 1e9, 2)} billion` : `$${fmtNum(r.value, 2)}`) : pct ? `${fmtNum(r.value, 1)}%` : Math.abs(r.value) >= 1e6 ? fmtInt(r.value) : fmtNum(r.value, 2);
+    const label = nm.replace(/\s*\((current |constant )?US\$[^)]*\)/i, "").replace(/^./, (c) => c.toLowerCase());
+    const answer = (missing ? `The World Bank has no value for ${label} in ${country.name} for ${missing}. The latest published value is ${shown} for ${r.year}.` : `${country.name} recorded ${shown} for ${label} in ${r.year}.`).replace(/^the /, "The ");
+    return ok({ answer, summary: `${answer} Source: World Bank WDI series ${hit.code}, ${r.edition}, exact value ${r.value}.`, confidence: missing ? 0.7 : 0.85, rate_pct: pct ? r.value : null, value: r.value, indicator_code: hit.code, country_iso3: country.iso3, year: Number(r.year), source: "World Bank Open Data" });
+  } catch { return null; }
+}
+
 export async function handle(url, ctx = {}) {
   const { question, params } = readInput(url.searchParams);
   const text = [question, params.country, params.indicator, params.year].filter(Boolean).join(" ");
@@ -80,7 +103,8 @@ export async function handle(url, ctx = {}) {
     }
   }
   const ind = findIndicator(params.indicator ? `${params.indicator} ${question}` : question);
-  const country = ind ? await findCountry(params.country ? `${params.country} ${question}` : question).catch(() => null) : null;
+  const country = await findCountry(params.country ? `${params.country} ${question}` : question).catch(() => null);
+  if (country && (!ind || NEEDS_CATALOG.test(question))) { const c = await catalogAnswer(question, params, country); if (c) return c; }
   if (!ind || !country) return conceptAnswer(question || text, ctx);
   const ym = /\b(19[6-9]\d|20[0-4]\d)\b/.exec(params.year ? `${params.year} ${question}` : question);
   const year = ym ? Number(ym[1]) : null;
