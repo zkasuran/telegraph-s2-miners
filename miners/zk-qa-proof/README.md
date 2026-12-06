@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 5039 (zk-qa-proof) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: QUESTION_ANSWERING: rank 2, score 0.9969, epoch 131. The node counts 5 requests served by this miner. Checked on 2026-12-06: the access link returns HTTP 200 with JSON fields answer, as_of, attribution, country, country_id, evidence. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-qa-proof.
+Registration 5039 (zk-qa-proof) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: QUESTION_ANSWERING: rank 13, score 0.0013, epoch 132. The node counts 5 requests served by this miner. Checked on 2026-12-06: the access link returns HTTP 200 with JSON fields answer, as_of, attribution, country, country_id, evidence. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-qa-proof.
 
 ## Where the code is
 
