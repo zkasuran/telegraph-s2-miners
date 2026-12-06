@@ -1,6 +1,6 @@
 # Demo walkthrough
 
-Captured live on 2026-12-06 07:24 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
+Captured live on 2026-12-06 11:01 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
 
 This page is the written equivalent of a screen recording: the real input, the real result and how the Telegraph node sees the same miner.
 
@@ -14,7 +14,7 @@ This page is the written equivalent of a screen recording: the real input, the r
 
 ### GasWire EVM Fee Oracle (`gaswire-evm-fees`)
 
-Intent: GAS_PRICE: rank 2, score 0.0115, epoch 129.
+Intent: GAS_PRICE: rank 4, score 0.0039, epoch 130.
 
 Request:
 
@@ -22,34 +22,34 @@ Request:
 curl "https://telegraph-gas.margyn.workers.dev/gas?network=ethereum"
 ```
 
-Result: HTTP 200 in 2.6 s.
+Result: HTTP 200 in 1.0 s.
 
 <!-- voice-gate:off -->
 ```json
 {
- "answer": "Current gas price on Ethereum: 0.107391042 gwei (107391042 wei per gas). Source: https://eth.drpc.org; observed 2026-12-06T07:24:31.394Z.",
+ "answer": "Current gas price on Ethereum: 0.160266914 gwei (160266914 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-06T11:01:53.805Z.",
  "chain": "ethereum",
  "network": "ethereum",
  "chain_id": 1,
- "gas_price_gwei": 0.107391042,
- "gas_price_wei": "107391042",
- "as_of": "2026-12-06T07:24:31.394Z",
- "source": "https://eth.drpc.org",
- "head_block": 26569642,
- "head_hash": "0x15b4236f732202df7b3bb52e4c28a3dd4b68c768400affc45ae67bde15cc137c",
- "head_as_of": "2026-12-06T07:24:23.000Z",
- "head_base_fee_gwei": 0.107384168,
- "base_fee_gwei": 0.107384168,
- "next_base_fee_gwei": 0.105229953,
- "priority_fee_gwei": 0.003322276,
- "priority_fee_method": "Median of per-block 50th-percenti
+ "gas_price_gwei": 0.160266914,
+ "gas_price_wei": "160266914",
+ "as_of": "2026-12-06T11:01:53.805Z",
+ "source": "https://rpc.mevblocker.io",
+ "head_block": 26570725,
+ "head_hash": "0x7d5fba11c606c6dbabe76b30718a93513c05d2dbfcbeed9a89dae3a643c78b80",
+ "head_as_of": "2026-12-06T11:01:47.000Z",
+ "head_base_fee_gwei": 0.160261622,
+ "base_fee_gwei": 0.160261622,
+ "next_base_fee_gwei": 0.155883823,
+ "priority_fee_gwei": 0.03550084,
+ "priority_fee_method": "Median of per-block 50th
  ... (shortened)
 ```
 <!-- voice-gate:on -->
 
 ### Sanctions Name Evidence (`zk-sanctions`)
 
-Intent: SANCTIONS_SCREENING_MATCH: rank 3, score 0.9635, epoch 129.
+Intent: SANCTIONS_SCREENING_MATCH: rank 2, score 0.9636, epoch 130.
 
 Request:
 
@@ -77,7 +77,7 @@ Result: HTTP 200 in 0.6 s.
 
 ### ChainWire Verified Transaction Read (`zk-txread`)
 
-Intent: ONCHAIN_TX_LOOKUP: rank 11, score 0.0019, epoch 129.
+Intent: ONCHAIN_TX_LOOKUP: rank 10, score 0.0753, epoch 130.
 
 Request:
 
@@ -85,7 +85,7 @@ Request:
 curl "https://telegraph-chain.margyn.workers.dev/tx?tx_hash=0xb7e643e097101f2e7364c26f08dd8c5c642e2de47707596de348dd312cf0b1b6&chain=ethereum"
 ```
 
-Result: HTTP 200 in 5.4 s.
+Result: HTTP 200 in 0.9 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -104,7 +104,7 @@ Result: HTTP 200 in 5.4 s.
 
 ### NewsWire News Search (`newswire-search`)
 
-Intent: NEWS_SEARCH: rank 9, score 0.0044, epoch 129.
+Intent: NEWS_SEARCH: rank 10, score 0.0064, epoch 130.
 
 Request:
 
@@ -112,7 +112,7 @@ Request:
 curl "https://telegraph-news.margyn.workers.dev/news?query=climate+change"
 ```
 
-Result: HTTP 200 in 6.9 s.
+Result: HTTP 200 in 4.0 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -126,7 +126,7 @@ Result: HTTP 200 in 6.9 s.
 
 ### ZK Verbatim QA Proof Candidate (`zk-qa-proof`)
 
-Intent: QUESTION_ANSWERING: rank 4, score 0.4791, epoch 129.
+Intent: QUESTION_ANSWERING: rank 11, score 0.0012, epoch 130.
 
 Request:
 
@@ -134,7 +134,7 @@ Request:
 curl "https://telegraph-text.margyn.workers.dev/answer?question=What+is+the+capital+of+France%3F"
 ```
 
-Result: HTTP 200 in 0.5 s.
+Result: HTTP 200 in 0.3 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -157,7 +157,7 @@ Result: HTTP 200 in 0.5 s.
 
 ### GuardWire Source-Backed URL Safety (`zk-url-guard`)
 
-Intent: URL_SAFE: rank 8, score 0.0724, epoch 129.
+Intent: URL_SAFE: rank 7, score 0.9609, epoch 130.
 
 Request:
 
@@ -165,7 +165,7 @@ Request:
 curl "https://telegraph-guard.margyn.workers.dev/url-safe?url=https%3A%2F%2Fexample.com"
 ```
 
-Result: HTTP 200 in 2.1 s.
+Result: HTTP 200 in 0.4 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -181,7 +181,7 @@ Result: HTTP 200 in 2.1 s.
 
 ### ZK Public Document Provenance V4 (`zk-docref4`)
 
-Intent: DOCUMENT_AUTHENTICITY: rank 6, score 0.0016, epoch 129.
+Intent: DOCUMENT_AUTHENTICITY: rank 7, score 0.0017, epoch 130.
 
 Request:
 
@@ -189,7 +189,7 @@ Request:
 curl "https://telegraph-fact.margyn.workers.dev/document-authenticity?document=Invoice+1001+from+Acme+Ltd+for+250+USD+dated+2026-01-05."
 ```
 
-Result: HTTP 200 in 0.4 s.
+Result: HTTP 200 in 0.2 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -206,7 +206,7 @@ Result: HTTP 200 in 0.4 s.
 
 ### Wikipedia and NASA Public Source Discovery (`zk-sourceatlas`)
 
-Intent: WEB_SEARCH: rank 14, score 0.0032, epoch 129.
+Intent: WEB_SEARCH: rank 8, score 0.9923, epoch 130.
 
 Request:
 
@@ -214,7 +214,7 @@ Request:
 curl "https://telegraph-s2-websources.margyn.workers.dev/web-search?query=climate+change"
 ```
 
-Result: HTTP 200 in 0.8 s.
+Result: HTTP 200 in 0.7 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -223,7 +223,7 @@ Result: HTTP 200 in 0.8 s.
  "status": "ok",
  "query": "climate change",
  "search_query": "climate change",
- "answer": "[1] Climate change\nPresent-day climate change includes both global warming—the ongoing increase in global average temperature—and its wider effects on Earth's climate system. In a broader sense, climate change also includes previous long-term changes to Earth's climate.\nSource: https://en.wikipedia.org/wiki/Climate_change\nRevision: https://en.wikipedia.org/w/index.php?title=Climate%20change&oldid=1387329611\n\n[2] United Nations Climate Change Conference\nThe United Nations Climate Change Conferences are yearly conferences held as part of the United Nations Framew
+ "answer": "[1] Climate change\nPresent-day climate change includes both global warming—the ongoing increase in global average temperature—and its wider effects on Earth's climate system. In a broader sense, climate change also includes previous long-term changes to Earth's climate.\nSource: https://en.wikipedia.org/wiki/Climate_change\nRevision: https://en.wikipedia.org/w/index.php?title=Climate%20change&oldid=1387329611\n\n[2] Climate change denial\nClimate change denial (also global warming denial) is a form of science denial characterized by rejecting, refusing to acknowledg
  ... (shortened)
 ```
 <!-- voice-gate:on -->

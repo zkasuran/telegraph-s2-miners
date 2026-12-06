@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 4873 (zk-media-auth) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: MEDIA_AUTHENTICITY_CHECK: rank 9, score 0.0016, epoch 129. The node counts 6 requests served by this miner. Checked on 2026-12-06: the access link returns HTTP 200 with JSON fields as_of, confidence, confidence_basis, evidence, scope, source. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-media-auth.
+Registration 4873 (zk-media-auth) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: MEDIA_AUTHENTICITY_CHECK: rank 8, score 0.0023, epoch 130. The node counts 6 requests served by this miner. Checked on 2026-12-06: the access link returns HTTP 200 with JSON fields as_of, confidence, confidence_basis, evidence, scope, source. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-media-auth.
 
 ## Where the code is
 
