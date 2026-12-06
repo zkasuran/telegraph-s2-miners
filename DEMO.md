@@ -1,6 +1,6 @@
 # Demo walkthrough
 
-Captured live on 2026-12-06 15:16 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
+Captured live on 2026-12-06 17:16 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
 
 This page is the written equivalent of a screen recording: the real input, the real result and how the Telegraph node sees the same miner.
 
@@ -14,7 +14,7 @@ This page is the written equivalent of a screen recording: the real input, the r
 
 ### GasWire EVM Fee Oracle (`gaswire-evm-fees`)
 
-Intent: GAS_PRICE: rank 3, score 0.0035, epoch 131.
+Intent: GAS_PRICE: rank 16, score 0.0015, epoch 132.
 
 Request:
 
@@ -22,34 +22,34 @@ Request:
 curl "https://telegraph-gas.margyn.workers.dev/gas?network=ethereum"
 ```
 
-Result: HTTP 200 in 1.0 s.
+Result: HTTP 200 in 0.8 s.
 
 <!-- voice-gate:off -->
 ```json
 {
- "answer": "Current gas price on Ethereum: 0.25032666 gwei (250326660 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-06T15:16:41.595Z.",
+ "answer": "Current gas price on Ethereum: 0.318810114 gwei (318810114 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-06T17:16:55.075Z.",
  "chain": "ethereum",
  "network": "ethereum",
  "chain_id": 1,
- "gas_price_gwei": 0.25032666,
- "gas_price_wei": "250326660",
- "as_of": "2026-12-06T15:16:41.595Z",
+ "gas_price_gwei": 0.318810114,
+ "gas_price_wei": "318810114",
+ "as_of": "2026-12-06T17:16:55.075Z",
  "source": "https://rpc.mevblocker.io",
- "head_block": 26571994,
- "head_hash": "0x9ffe1a0c89393431da6c0d372a7e0f319bc5060cb416d6f0b1defa35e3215983",
- "head_as_of": "2026-12-06T15:16:35.000Z",
- "head_base_fee_gwei": 0.25030394,
- "base_fee_gwei": 0.25030394,
- "next_base_fee_gwei": 0.255896085,
- "priority_fee_gwei": 0.104619764,
- "priority_fee_method": "Median of per-block 50th-pe
+ "head_block": 26572594,
+ "head_hash": "0x75596a3239b235e6b3ee7338bfd2d24a2bfd085c42f4c663e51854ecc3ae53b1",
+ "head_as_of": "2026-12-06T17:16:47.000Z",
+ "head_base_fee_gwei": 0.318780912,
+ "base_fee_gwei": 0.318780912,
+ "next_base_fee_gwei": 0.313470611,
+ "priority_fee_gwei": 0.1,
+ "priority_fee_method": "Median of per-block 50th-percen
  ... (shortened)
 ```
 <!-- voice-gate:on -->
 
 ### Sanctions Name Evidence (`zk-sanctions`)
 
-Intent: SANCTIONS_SCREENING_MATCH: rank 10, score 0.9546, epoch 131.
+Intent: SANCTIONS_SCREENING_MATCH: rank 11, score 0.9799, epoch 132.
 
 Request:
 
@@ -57,7 +57,7 @@ Request:
 curl "https://telegraph-s2-sanctions.margyn.workers.dev/screen?name=Rosneft"
 ```
 
-Result: HTTP 200 in 0.6 s.
+Result: HTTP 200 in 0.5 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -112,7 +112,7 @@ Request:
 curl "https://telegraph-news.margyn.workers.dev/news?query=climate+change"
 ```
 
-Result: HTTP 200 in 7.8 s.
+Result: HTTP 200 in 11.0 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -134,7 +134,7 @@ Request:
 curl "https://telegraph-text.margyn.workers.dev/answer?question=What+is+the+capital+of+France%3F"
 ```
 
-Result: HTTP 200 in 0.6 s.
+Result: HTTP 200 in 0.9 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -165,7 +165,7 @@ Request:
 curl "https://telegraph-guard.margyn.workers.dev/url-safe?url=https%3A%2F%2Fexample.com"
 ```
 
-Result: HTTP 200 in 4.1 s.
+Result: HTTP 200 in 4.3 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -189,7 +189,7 @@ Request:
 curl "https://telegraph-fact.margyn.workers.dev/document-authenticity?document=Invoice+1001+from+Acme+Ltd+for+250+USD+dated+2026-01-05."
 ```
 
-Result: HTTP 200 in 0.4 s.
+Result: HTTP 200 in 0.2 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -206,7 +206,7 @@ Result: HTTP 200 in 0.4 s.
 
 ### Wikipedia and NASA Public Source Discovery (`zk-sourceatlas`)
 
-Intent: WEB_SEARCH: rank 17, score 0.0014, epoch 131.
+Intent: WEB_SEARCH: rank 9, score 0.0849, epoch 132.
 
 Request:
 
@@ -214,7 +214,7 @@ Request:
 curl "https://telegraph-s2-websources.margyn.workers.dev/web-search?query=climate+change"
 ```
 
-Result: HTTP 200 in 1.1 s.
+Result: HTTP 200 in 0.8 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -223,7 +223,7 @@ Result: HTTP 200 in 1.1 s.
  "status": "ok",
  "query": "climate change",
  "search_query": "climate change",
- "answer": "[1] Climate change\nPresent-day climate change includes both global warming—the ongoing increase in global average temperature—and its wider effects on Earth's climate system. In a broader sense, climate change also includes previous long-term changes to Earth's climate.\nSource: https://en.wikipedia.org/wiki/Climate_change\nRevision: https://en.wikipedia.org/w/index.php?title=Climate%20change&oldid=1387329611\n\n[2] United Nations Climate Change Conference\nThe United Nations Climate Change Conferences are yearly conferences held as part of the United Nations Framew
+ "answer": "[1] Climate change\nPresent-day climate change includes both global warming—the ongoing increase in global average temperature—and its wider effects on Earth's climate system. In a broader sense, climate change also includes previous long-term changes to Earth's climate.\nSource: https://en.wikipedia.org/wiki/Climate_change\nRevision: https://en.wikipedia.org/w/index.php?title=Climate%20change&oldid=1387329611\n\n[2] Climate change denial\nClimate change denial (also global warming denial) is a form of science denial characterized by rejecting, refusing to acknowledg
  ... (shortened)
 ```
 <!-- voice-gate:on -->
