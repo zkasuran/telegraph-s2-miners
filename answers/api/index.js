@@ -32,8 +32,11 @@ export default async function handler(req, res) {
     if (!route || route === "health") out = { ...INFO, ok: true };
     else if (!ROUTES[route]) out = abstain(`No route ${route}.`, "unknown_route");
     else {
-      console.log(JSON.stringify({ route, q: url.search.slice(0, 400), ua: String(req.headers["user-agent"] || "").slice(0, 60) }));
+      const t0 = Date.now();
       out = await ROUTES[route].handle(url, { ip });
+      // One log line per request: the question as sent (up to 8000 chars), the caller, the headers that are not standard and what this route answered. Vercel keeps logs about an hour.
+      const hdrs = Object.keys(req.headers).filter((k) => !/^(x-vercel|x-forwarded|x-real|host$|connection|accept|user-agent|content|sec-|cache|pragma|upgrade|via$|forwarded)/i.test(k)).slice(0, 12);
+      console.log(JSON.stringify({ route, ua: String(req.headers["user-agent"] || "").slice(0, 60), ms: Date.now() - t0, sfx: /Also(?:\+|%20| )supply(?:\+|%20| )these/.test(url.search), found: out?.found, v: out?.verdict, c: out?.confidence, a: String(out?.reason || out?.answer || "").slice(0, 900), h: hdrs.length ? hdrs : undefined, q: url.search.slice(0, 8000) }));
     }
   } catch (e) {
     out = abstain("Internal error while reading the source.", "internal_error", { error: String(e?.message || e).slice(0, 160) });

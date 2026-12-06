@@ -199,7 +199,7 @@ function researchSpec(intent) {
     skipLlm: ["answer", "source_count", "sources"],
     async run(input, ctx) {
       const text = input.text;
-      if (/life[- ]expectancy|longevity/i.test(text) && /\b(male|female|men|women|sex|sexes|gender)\b/i.test(text) && research.parseYears(text).length >= 2) {
+      if (research.LIFE_RX.test(text) && /\b(male|female|men|women|sex|sexes|gender)\b/i.test(text) && research.parseYears(text).length >= 2) {
         const u = new URL("https://x.test/research"); u.searchParams.set("question", text);
         let last;
         for (let i = 0; i < 2; i++) {

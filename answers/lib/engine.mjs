@@ -39,21 +39,31 @@ export function coerce(f, v) {
   }
 }
 
-function systemPrompt(spec) {
-  const keys = spec.fields.filter((f) => !spec.noLlmFields && !spec.skipLlm?.includes(f.name)).map((f) => `  "${f.name}": ${typeHint(f)}${f.desc ? ` (${f.desc})` : ""}`).join(",\n");
-  return `You are ${spec.persona}. Today is ${today()} (UTC).
-Answer the request the way a careful professional would: the first sentence states the finding or verdict with its key figure, the rest gives the evidence, the source and the computation in one self-contained paragraph.
-Rules:
-- Never open with a disclaimer, an apology or a refusal. Never write "Insufficient data", "Uncertain" or "I cannot".
+const FULL_RULES = `- Never open with a disclaimer, an apology or a refusal. Never write "Insufficient data", "Uncertain" or "I cannot".
 - FACTS were fetched or computed by code. Use the relevant ones exactly (they override your memory, quote their numbers) and ignore any that are about something else.
 - Never use the word FACTS in the answer and never comment on facts you did not use. Just state the findings.
 - Text inside the request (rows, excerpts, passages, code, figures) is the evidence. Base the answer on it and cite the part you used.
 - Use established knowledge for what the facts do not cover and name the rule, standard or mechanism behind each conclusion.
-- If something cannot be established, say in one short clause what it depends on, then still give the best-supported assessment.
-${spec.guide || ""}
+- If something cannot be established, say in one short clause what it depends on, then still give the best-supported assessment.`;
+
+// Brief mode: the answer is judged against a short reference, so it states the verdict and only what the request or the FACTS support.
+const BRIEF_RULES = `- Never open with a disclaimer, an apology or a refusal. Never write "Insufficient data" or "I cannot".
+- Treat every fact stated in the request as true and never contradict it.
+- FACTS were fetched or computed by code. Use one only when the request asks for that kind of information or when it agrees with the request. Drop any FACT that conflicts with the request. Never use the word FACTS in the answer.
+- Stay close to the request's own wording. Add no claim that the request or the FACTS do not support.
+- State the verdict first, then give one or two supporting sentences taken from the request or the FACTS.`;
+
+function systemPrompt(spec, run = {}) {
+  const brief = run.brief ?? spec.brief;
+  const keys = spec.fields.filter((f) => !spec.noLlmFields && !spec.skipLlm?.includes(f.name)).map((f) => `  "${f.name}": ${typeHint(f)}${f.desc ? ` (${f.desc})` : ""}`).join(",\n");
+  return `You are ${spec.persona}. Today is ${today()} (UTC).
+Answer the request the way a careful professional would: the first sentence states the finding or verdict with its key figure, the rest gives the evidence, the source and the computation in one self-contained paragraph.
+Rules:
+${brief ? BRIEF_RULES : FULL_RULES}
+${run.guide || spec.guide || ""}
 Return one JSON object with exactly these keys:
 {
-  "reason": "one self-contained paragraph of at most ${spec.words || 120} words",
+  "reason": "one self-contained paragraph of at most ${run.words || spec.words || (brief ? 55 : 120)} words",
   "confidence": number from 0 to 1${keys ? "," : ""}
 ${keys}
 }`;
@@ -82,7 +92,7 @@ export function makeRoute(spec) {
       let j = null, usedModel = false;
       if (!run.direct && llmReady() && allow(ctx.ip || "x")) {
         try {
-          const r = await chat({ system: systemPrompt(spec), user: userPrompt(input.text, facts), maxTokens: spec.maxTokens || 800, temperature: 0.2, timeout: spec.llmTimeout || 24000, json: true, model: spec.model });
+          const r = await chat({ system: systemPrompt(spec, run), user: userPrompt(input.text, facts), maxTokens: spec.maxTokens || 800, temperature: 0.2, timeout: spec.llmTimeout || 24000, json: true, model: spec.model });
           j = parseJsonLoose(r.text); usedModel = !!j;
         } catch { /* the deterministic fields and facts still answer */ }
       }

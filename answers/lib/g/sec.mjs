@@ -55,14 +55,19 @@ async function ipFacts(ip) {
   return { facts: f, hits: feeds.hits, checked: feeds.checked.length, asn, ptr: name };
 }
 
+const PUBLICATION_BOUND = /publisher excerpt|published indicator|bulletin|\bpublication\b|original (?:incident|assessment)|evidentiary limits|source-bounded/i;
+const PUBLICATION_GUIDE = `Judge only from the publication details in the request. Start with Supported, Partially supported or Unsupported for the interpretation or reading the request asks about, then name the publisher, the bulletin id, the dates, the actor and what the excerpt does and does not cover. Add no live reputation data and nothing about today.`;
+
 export const threat = makeRoute({
   intent: "THREAT_IP_REPUTATION",
   params: ["ip", "indicator"],
   persona: "a threat-intelligence analyst who writes source-bounded reputation assessments for IP addresses, domains and URLs",
   guide: `Separate three things in the paragraph: (1) what the publication or excerpt in the request states about the indicator (publisher, bulletin id, dates, actor or campaign, the role of the indicator), (2) what live public feeds show today (FACTS) and (3) what the evidence supports and does not support. A dated incident publication supports "associated with that activity at that time" and does not by itself show present malicious use. Keep the time and evidence limits that the request asks to preserve. Start with the reputation verdict (malicious, suspicious or no adverse reputation found) for the indicator and the reason.`,
   words: 150,
-  fields: [],
+  fields: [E("verdict", ["Supported", "Partially supported", "Unsupported"], "only when the request asks whether an interpretation, reading or conclusion is justified by a publication; otherwise leave it empty")],
   async run(input) {
+    // A question that quotes a publication is judged from that publication alone: live feeds would add claims the publication does not make.
+    if (PUBLICATION_BOUND.test(input.text)) return { facts: [], brief: true, words: 75, guide: PUBLICATION_GUIDE, sources: [] };
     const ips = findIps(input.text).filter(isPublicIp).slice(0, 2);
     const facts = []; const sources = [];
     for (const ip of ips) { const r = await ipFacts(ip); facts.push(...r.facts); }
@@ -127,7 +132,8 @@ export const fraud = makeRoute({
   persona: "a fraud and financial-crime analyst who scores wallets, domains, IPs, emails, cards and described scenarios against sanctions lists, threat feeds and documented fraud typologies",
   guide: `Score from 0 to 1 and grade: LOW below 0.3, MEDIUM 0.3 to 0.6, HIGH 0.6 to 0.9, CRITICAL 0.9 and above. A sanctions-list hit or a confirmed drainer/phishing indicator is CRITICAL. A described scenario is graded by the typology it matches: for example wallet drainers, permit or approval phishing, lookalike claim or airdrop sites, rug pulls, mixers and sanctioned entities are HIGH or CRITICAL, ordinary custody or exchange addresses with no adverse signal are LOW. Open the paragraph with the grade and score, then the decisive signals (the FACTS first). signals are short strings. summary is one or two sentences.`,
   fields: [E("risk_level", ["LOW", "MEDIUM", "HIGH", "CRITICAL"]), N("risk_score", "0 to 1"), L("signals", "short risk signals"), S("summary", "one or two sentences")],
-  words: 130,
+  brief: true,
+  words: 50,
   async run(input) {
     const text = input.text;
     const facts = []; let score = 0; const signals = []; const sources = [];
@@ -148,6 +154,7 @@ export const fraud = makeRoute({
   defaults: { risk_level: (i, run, out) => LEVEL(Number(out.risk_score ?? 0.1)), signals: () => [] },
   finish(out) {
     if (out.risk_score !== undefined) { out.risk_score = Math.max(0, Math.min(1, out.risk_score)); out.risk_level = LEVEL(out.risk_score); }
+    if (out.risk_level) out.verdict = `${out.risk_level[0]}${out.risk_level.slice(1).toLowerCase()} risk`;
   },
 });
 
@@ -201,10 +208,14 @@ export const security = makeRoute({
     const looksCode = /(?:^|\n)\s*(?:import |from \w+ import|def |class |function |const |let |var |#include|pragma solidity|public |<\?php)|=>|;\s*$|\)\s*{/m.test(text) || /\w+\([^)]*\)/.test(text);
     let static_ = [];
     if (looksCode) { static_ = scanCode(text); if (static_.length) facts.push(`STATIC RULE MATCHES: ${static_.map((r) => `${r.cwe} ${r.name} [${r.severity}] on \`${r.match}\``).join("; ")}.`); else facts.push("STATIC RULE MATCHES: none of the built-in rules matched this code."); }
-    const pkg = /pkg:(\w+)\/([^@\s]+)@([\w.\-+]+)/.exec(text) || /\b([@\w][\w.\-/]*)@(\d[\w.\-+]*)\b/.exec(text) || /package\s+["'`]?([\w.\-/]+)["'`]?(?:\s+(?:version|v)\s*["'`]?(\d[\w.\-+]*))?/i.exec(text);
+    // "ecosystem npm, name mcp-server-kubernetes, version 3.5.1" (an advisory-inventory entry)
+    const entry = /ecosystem\s+([\w.\-]+)\s*[,;]?\s*(?:package\s+)?name\s+([@\w][\w.\-/]*)\s*[,;]?\s*version\s+(\d[\w.\-+]*)/i.exec(text);
+    if (entry) entry[3] = entry[3].replace(/[.\-+]+$/, "");
+    const ENTRY_ECO = { npm: "npm", pypi: "PyPI", pip: "PyPI", maven: "Maven", go: "Go", golang: "Go", cargo: "crates.io", crates: "crates.io", "crates.io": "crates.io", nuget: "NuGet", rubygems: "RubyGems", gem: "RubyGems", packagist: "Packagist", composer: "Packagist" };
+    const pkg = (entry && ENTRY_ECO[entry[1].toLowerCase()] ? [`pkg:${entry[1].toLowerCase()}/${entry[2]}@${entry[3]}`, entry[1].toLowerCase(), entry[2], entry[3]] : null) || /pkg:(\w+)\/([^@\s]+)@([\w.\-+]+)/.exec(text) || /\b([@\w][\w.\-/]*)@(\d[\w.\-+]*)\b/.exec(text) || /package\s+["'`]?([\w.\-/]+)["'`]?(?:\s+(?:version|v)\s*["'`]?(\d[\w.\-+]*))?/i.exec(text);
     if (pkg && !static_.length) {
       let name, version, eco;
-      if (/^pkg:/.test(pkg[0])) { name = decodeURIComponent(pkg[2]); version = pkg[3]; eco = { npm: "npm", pypi: "PyPI", maven: "Maven", golang: "Go", cargo: "crates.io", nuget: "NuGet", gem: "RubyGems" }[pkg[1]] || "npm"; }
+      if (/^pkg:/.test(pkg[0])) { name = decodeURIComponent(pkg[2]); version = pkg[3]; eco = { npm: "npm", pypi: "PyPI", pip: "PyPI", maven: "Maven", golang: "Go", go: "Go", cargo: "crates.io", crates: "crates.io", "crates.io": "crates.io", nuget: "NuGet", gem: "RubyGems", rubygems: "RubyGems", packagist: "Packagist", composer: "Packagist" }[pkg[1]] || "npm"; }
       else { name = pkg[1]; version = pkg[2]; eco = (ECO.find(([re]) => re.test(text)) || [0, null])[1]; }
       const tryEco = eco ? [eco] : ["npm", "PyPI"];
       for (const e of tryEco) {

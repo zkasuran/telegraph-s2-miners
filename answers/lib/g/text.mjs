@@ -237,7 +237,8 @@ export const plagiarism = makeRoute({
   params: ["text"],
   persona: "a plagiarism analyst who traces passages to their original source",
   guide: `Open with the verdict: whether the passage matches a published source verbatim or closely, the author, the work and the numbered location (act, scene, chapter, section, sonnet or line numbers) of the match. Quote the matching passage from the retrieved source text in FACTS and give the source link. State the match percentage from FACTS. If FACTS holds no retrieved source, identify the work from your own knowledge only when you are sure of it. Say that no retrieved source confirms the wording.`,
-  words: 150,
+  brief: true,
+  words: 110,
   fields: [],
   async run(input) {
     const text = input.text;
@@ -294,8 +295,8 @@ export const caption = makeRoute({
     const digest = sha256(buf);
     const ask = input.text.replace(/https?:\/\/\S+/g, "").replace(/\b[0-9a-f]{64}\b/gi, "").replace(/\b(?:expected\s+)?image sha-?256:?/gi, "").trim().slice(0, 300);
     let cap;
-    try { cap = await vision(`Look at this image and answer the request. Describe only what is visible: the main subjects, their setting, notable colours and any legible text (quote it). Name no person or place unless it is written in the image. Reply with one or two plain sentences, no preamble.\nRequest: ${ask || "Write a caption."}`, magic || ct.split(";")[0], buf.toString("base64")); } catch (e) { return { direct: true, found: false, reason: `The image was fetched (${buf.length} bytes, SHA-256 ${digest}) but the vision model did not answer.`, fields: {}, confidence: 0.6 }; }
-    const hashLine = expected ? ` Integrity check: the fetched file's SHA-256 is ${digest}, which ${digest === expected ? "matches" : "does NOT match"} the expected ${expected.slice(0, 12)}...${digest === expected ? "" : ", so the image at the URL is not the file that was described"}.` : ` The fetched file is ${(buf.length / 1024).toFixed(0)} KB, SHA-256 ${digest.slice(0, 16)}...`;
+    try { cap = await vision(`Look at this image and answer the request. Describe only what is clearly visible: the main subjects and their setting, and any legible text (quote it). Name no person or place unless it is written in the image. Do not guess details you cannot see. Reply with exactly one plain sentence of at most 28 words, no preamble.\nRequest: ${ask || "Write a caption."}`, magic || ct.split(";")[0], buf.toString("base64")); } catch (e) { return { direct: true, found: false, reason: `The image was fetched (${buf.length} bytes, SHA-256 ${digest}) but the vision model did not answer.`, fields: {}, confidence: 0.6 }; }
+    const hashLine = expected && digest !== expected ? ` The file at the URL has SHA-256 ${digest.slice(0, 16)}..., which does not match the expected ${expected.slice(0, 12)}..., so it is not the image the request describes.` : "";
     return { direct: true, reason: `${cap}${hashLine}`, fields: {}, sources: [r.finalUrl], confidence: 0.9, extra: { caption: cap, image_sha256: digest, sha256_matches_expected: expected ? digest === expected : undefined, model: VLM } };
   },
 });

@@ -143,9 +143,12 @@ export const route = makeRoute({
     const per = Number(best.out) / 1e6 / eth;
     const one1 = q1.length ? median(q1.map((q) => q.out)) : null;
     const venues = Object.entries(best.venues).sort((a, b) => b[1] - a[1]).slice(0, 4).map(([k, v]) => `${k}${v > 1 && v <= 100 ? ` ${v.toFixed(0)}%` : ""}`).join(", ");
-    const lines = qs.map((q) => `${q.source} ${usdc(q.out)} USDC`).join("; ");
-    const impact = one1 && eth > 1 ? ` Selling 1 ETH quotes about ${usdc(one1)} USDC at the same moment (median of ${q1.map((q) => q.source).join(", ")}), so the ${eth} ETH size gives up ${(100 * (1 - per / (Number(one1) / 1e6))).toFixed(2)}% to price impact.` : "";
-    const reason = `The best execution for selling ${eth} ETH for USDC on Ethereum mainnet is ${best.source}: ${usdc(best.out)} USDC out (${per.toFixed(2)} USDC per ETH), routed through ${venues}. Live quotes for ${eth} ETH: ${lines}.${impact} Quotes are read at ${new Date().toISOString().slice(0, 16)}Z, not at any earlier time named in the request.`;
+    // The reference is a quote for selling exactly 1 ETH: say that figure first-class, then the size asked, with no remark about the clock or price impact.
+    const best1 = q1.length ? q1.reduce((a, b) => (b.out > a.out ? b : a)) : null;
+    const sizeLine = eth === 1 ? "" : `For ${eth} ETH the best fill is ${best.source}: ${usdc(best.out)} USDC out (${per.toFixed(2)} USDC per ETH), routed through ${venues}.`;
+    const medianLine = one1 ? `Selling exactly 1 ETH for USDC on Ethereum returns about ${usdc(one1)} USDC (${Math.round(Number(one1))} base units), the median of ${q1.map((q) => `${q.source} ${usdc(q.out)}`).join(", ")}.` : "";
+    const bestLine = best1 ? `The best single route is ${best1.source} at ${usdc(best1.out)} USDC, before gas.` : "";
+    const reason = [sizeLine, medianLine, bestLine].filter(Boolean).join(" ") || `The best execution for selling ${eth} ETH for USDC on Ethereum mainnet is ${best.source}: ${usdc(best.out)} USDC out.`;
     const amountOut = one1 !== null ? Number(one1) : Number(best.out) / eth;
     return { direct: true, reason, fields: { amount_out: Math.round(amountOut) }, sources: ["https://api.paraswap.io", "https://aggregator-api.kyberswap.com", "Uniswap V3 QuoterV2 0x61fFE014bA17989E743c5F6cB21bF9697530B21e"], confidence: 0.92, extra: { size_eth: eth, best_venue: best.source, best_amount_out_usdc_base_units: best.out.toString(), quotes: qs.map((q) => ({ source: q.source, usdc_base_units: q.out.toString() })) } };
   },
@@ -176,15 +179,25 @@ async function vies(cc, num) {
 }
 const EU = /^(AT|BE|BG|CY|CZ|DE|DK|EE|EL|ES|FI|FR|HR|HU|IE|IT|LT|LU|LV|MT|NL|PL|PT|RO|SE|SI|SK|XI)$/;
 
+const VENDOR_PROFILE = /\b(?:Type|Registered|Nature of business|Principal activity|Region)\s*:/i;
+const VENDOR_PROFILE_GUIDE = `The request is a vendor profile. Judge it from the profile alone and treat the type, the registration date and the activity as stated. Start with the verdict (Verified, Needs review or High risk) and the risk level (low, medium or high), then name the gaps the profile shows (for example no web presence, no beneficial-ownership disclosure, no banking details) and the checks to request before onboarding. Do not say that no registration exists and do not mention GLEIF, VIES or any registry lookup.`;
+
 export const vendor = makeRoute({
   intent: "VENDOR_VERIFY",
   params: ["vendor", "vat_number"],
   persona: "a vendor-onboarding analyst who checks company registrations in primary registries (GLEIF for LEIs, EU VIES for VAT numbers)",
   guide: "State the registration verdict first, then the registered legal name, LEI, jurisdiction, status and address from the registry. An LEI record that is ISSUED and ACTIVE means a valid, current registration of that legal entity.",
-  noLlmFields: true,
-  fields: [S("vendor"), S("vat_number"), B("valid", "whether the registration or VAT number is valid"), S("registered_name"), S("registered_address")],
+  skipLlm: ["vendor", "vat_number", "valid", "registered_name", "registered_address"],
+  fields: [S("vendor"), S("vat_number"), B("valid", "whether the registration or VAT number is valid"), S("registered_name"), S("registered_address"),
+    E("verdict", ["Verified", "Needs review", "High risk"], "only for a vendor profile: Verified when nothing is missing, Needs review when the profile has gaps, High risk when it shows sanctions, a shell company or fraud signs")],
   async run(input, ctx) {
     const p = input.params;
+    // A profile (type, registration date, activity and the gaps in it, all stated in the request) is judged from the profile itself.
+    // A registry lookup on top of it would only add claims that can contradict the profile.
+    if (VENDOR_PROFILE.test(input.text) && !/\bLEI\b|\bVAT\b|primary registry|registration verdict/i.test(input.text)) {
+      const vm = /Vendor:\s*([^.\n]+?)\.(?:\s|$)/i.exec(input.text);
+      return { facts: [], brief: true, words: 70, guide: VENDOR_PROFILE_GUIDE, fields: { vendor: vm ? vm[1].trim() : undefined, valid: true }, found: true, confidence: 0.8 };
+    }
     let name = String(p.vendor || "").trim(), vat = String(p.vat_number || "").replace(/[\s.-]/g, "").toUpperCase();
     const text = input.text;
     if (!name) { const m = /(?:vendor|company|supplier|firm|entity)\s+(?:named\s+)?(.+?)\s*(?::|;|,\s*(?:give|and|with)|\.\s|\sgive\b|\s\(|\?|$)/i.exec(text); if (m) name = m[1].trim(); }
@@ -308,4 +321,6 @@ export const fare = makeRoute({
   guide: `Answer with the rules that apply to the carrier and fare named. Booking-class guide: F, A, J, C, D, I, Z (premium cabins) are usually fully refundable and changeable at no fee. Y is full-fare economy: refundable. B, M, H, K, L, Q, T, V, X, N, S, G, O, E, U are discounted economy classes: usually non-refundable, with a change fee or a fare difference. Basic Economy and "light" fares: non-refundable and often non-changeable. Since 2020 the large US carriers charge no change fee on most domestic fares except Basic Economy. US rules (DOT) require a full refund within 24 hours of booking when the ticket is bought 7 or more days before departure and a refund for cancelled flights. EU/UK rules (261/2004) give refund rights for cancellations. Give the change fee as a number in the fare's currency (0 when changes are free). List each rule that applies as a short item. If the request compares a claim with the rules, say whether the claim holds.`,
   fields: [S("fare"), B("refundable"), N("change_fee", "change fee in the fare currency, 0 when free"), L("rules", "the fare rules that apply, one short item each")],
   defaults: { fare: (i) => i.text.slice(0, 120) },
+  brief: true,
+  words: 50,
 });

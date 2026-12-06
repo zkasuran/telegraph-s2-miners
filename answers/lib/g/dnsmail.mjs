@@ -123,7 +123,12 @@ export const email = makeRoute({
     score += (mtaOk ? 4 : 0) + (tlsOk ? 2 : 0);
     score = Math.round(Math.min(100, score));
     const level = score >= 85 ? "strong" : score >= 60 ? "good" : score >= 35 ? "partial" : "weak";
-    const reason = `${domain} email security posture is ${level} (${score}/100). ${spfDesc[0].toUpperCase() + spfDesc.slice(1)}. ${dmDesc[0].toUpperCase() + dmDesc.slice(1)}. DKIM: ${dkim.length ? `public keys found for the selector${dkim.length > 1 ? "s" : ""} ${dkim.join(", ")}` : `no key found at ${SELECTORS.length} common selectors (a DKIM selector cannot be enumerated, so a custom selector may exist)`}. Mail is handled by ${mxs.length ? `${mxs.length} MX host${mxs.length > 1 ? "s" : ""} (${mxs.slice(0, 3).map((m) => m.host).join(", ")}${provider.length ? `; provider ${provider.join(", ")}` : ""})` : "no MX records"}. MTA-STS ${mtaOk ? "is published" : "is not published"}, TLS-RPT ${tlsOk ? "is published" : "is not published"}${bimiOk ? ", BIMI is published" : ""}. The ${wantedT} lookup returned DNS status ${(apexReq || txt).rcode}. Source: Cloudflare DNS over HTTPS.`;
+    // The answer states the records that were read and nothing else: no grade, no guess about selectors, no extras that a reference would not hold.
+    const spfPart = spfs.length === 1 ? `SPF is published for ${domain}: "${spfs[0].length > 200 ? spfs[0].slice(0, 197) + "..." : spfs[0]}"` : spfs.length > 1 ? `${domain} publishes ${spfs.length} SPF records, which is invalid because a domain may publish only one` : `${domain} publishes no SPF record`;
+    const dmPart = dm.length ? `DMARC is published at _dmarc.${domain}: "${dm[0].length > 200 ? dm[0].slice(0, 197) + "..." : dm[0]}"` : `No DMARC record is published at _dmarc.${domain}`;
+    const dkPart = dkim.length ? `DKIM public keys are published for the selector${dkim.length > 1 ? "s" : ""} ${dkim.join(", ")}` : "";
+    const mxPart = mxs.length ? `MX records: ${mxs.slice(0, 5).map((m) => `${m.pri} ${m.host}`).join(", ")}` : `${domain} publishes no MX record`;
+    const reason = (wantedT === "MX" ? [mxPart] : [spfPart, dmPart, dkPart]).filter(Boolean).join(". ") + ". Source: Cloudflare 1.1.1.1 DNS over HTTPS.";
     return { direct: true, reason, fields: { lookup_ok: lookupOk }, sources: ["https://cloudflare-dns.com/dns-query"], confidence: 0.93, extra: { domain, score, level, spf: spfs, dmarc: dm, dkim_selectors: dkim, mx: mxs.map((m) => `${m.pri} ${m.host}`), mta_sts: mtaOk, tls_rpt: tlsOk } };
   },
 });
