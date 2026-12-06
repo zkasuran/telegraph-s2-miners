@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 5097 (zk-email-dns) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: EMAIL_SECURITY: rank 11, score 0.8997, epoch 131. Checked on 2026-12-06: the access link returns HTTP 200 with JSON fields Status, answer, as_of, attribution, authority, cache_hit. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-email-dns.
+Registration 5097 (zk-email-dns) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: EMAIL_SECURITY: rank 5, score 0.8122, epoch 133. Checked on 2026-12-06: the access link returns HTTP 200 with JSON fields Status, answer, as_of, attribution, authority, cache_hit. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-email-dns.
 
 ## Where the code is
 
