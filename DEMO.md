@@ -1,6 +1,6 @@
 # Demo walkthrough
 
-Captured live on 2026-12-06 13:16 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
+Captured live on 2026-12-06 14:18 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
 
 This page is the written equivalent of a screen recording: the real input, the real result and how the Telegraph node sees the same miner.
 
@@ -22,27 +22,27 @@ Request:
 curl "https://telegraph-gas.margyn.workers.dev/gas?network=ethereum"
 ```
 
-Result: HTTP 200 in 0.8 s.
+Result: HTTP 200 in 1.2 s.
 
 <!-- voice-gate:off -->
 ```json
 {
- "answer": "Current gas price on Ethereum: 0.704619971 gwei (704619971 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-06T13:16:45.060Z.",
+ "answer": "Current gas price on Ethereum: 0.263567286 gwei (263567286 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-06T14:18:09.257Z.",
  "chain": "ethereum",
  "network": "ethereum",
  "chain_id": 1,
- "gas_price_gwei": 0.704619971,
- "gas_price_wei": "704619971",
- "as_of": "2026-12-06T13:16:45.060Z",
+ "gas_price_gwei": 0.263567286,
+ "gas_price_wei": "263567286",
+ "as_of": "2026-12-06T14:18:09.257Z",
  "source": "https://rpc.mevblocker.io",
- "head_block": 26571395,
- "head_hash": "0x7ca958c6e21cfcde7356a21088d8db4acce9e76510e154a31274dffb4965fc9b",
- "head_as_of": "2026-12-06T13:16:35.000Z",
- "head_base_fee_gwei": 0.704569786,
- "base_fee_gwei": 0.704569786,
- "next_base_fee_gwei": 0.658175481,
- "priority_fee_gwei": 0.201056015,
- "priority_fee_method": "Median of per-block 50t
+ "head_block": 26571702,
+ "head_hash": "0x39713531ad282260b644a516831dae04ad653ce550d58209143bba0906aaf8c8",
+ "head_as_of": "2026-12-06T14:17:59.000Z",
+ "head_base_fee_gwei": 0.263545437,
+ "base_fee_gwei": 0.263545437,
+ "next_base_fee_gwei": 0.262922531,
+ "priority_fee_gwei": 0.1,
+ "priority_fee_method": "Median of per-block 50th-percen
  ... (shortened)
 ```
 <!-- voice-gate:on -->
@@ -57,7 +57,7 @@ Request:
 curl "https://telegraph-s2-sanctions.margyn.workers.dev/screen?name=Rosneft"
 ```
 
-Result: HTTP 200 in 0.5 s.
+Result: HTTP 200 in 0.9 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -85,7 +85,7 @@ Request:
 curl "https://telegraph-chain.margyn.workers.dev/tx?tx_hash=0xb7e643e097101f2e7364c26f08dd8c5c642e2de47707596de348dd312cf0b1b6&chain=ethereum"
 ```
 
-Result: HTTP 200 in 4.7 s.
+Result: HTTP 200 in 6.2 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -112,7 +112,7 @@ Request:
 curl "https://telegraph-news.margyn.workers.dev/news?query=climate+change"
 ```
 
-Result: HTTP 200 in 7.3 s.
+Result: HTTP 200 in 5.7 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -134,7 +134,7 @@ Request:
 curl "https://telegraph-text.margyn.workers.dev/answer?question=What+is+the+capital+of+France%3F"
 ```
 
-Result: HTTP 200 in 0.6 s.
+Result: HTTP 200 in 0.3 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -165,7 +165,7 @@ Request:
 curl "https://telegraph-guard.margyn.workers.dev/url-safe?url=https%3A%2F%2Fexample.com"
 ```
 
-Result: HTTP 200 in 4.3 s.
+Result: HTTP 200 in 2.5 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -189,7 +189,7 @@ Request:
 curl "https://telegraph-fact.margyn.workers.dev/document-authenticity?document=Invoice+1001+from+Acme+Ltd+for+250+USD+dated+2026-01-05."
 ```
 
-Result: HTTP 200 in 0.4 s.
+Result: HTTP 200 in 0.3 s.
 
 <!-- voice-gate:off -->
 ```json
