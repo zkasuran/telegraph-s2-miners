@@ -1,69 +1,61 @@
-# The node's record of this miner, exported on 2026-12-04.
-# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/a3ddc5a98ef57353f056344400cb997005c1b67a/s2/seven-miners/chat-completion.yaml
+# The node's record of this miner, exported on 2026-12-06.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-s2-miners/b9f8a5c0a94996cefc03024fbded297b5965a556/answers/descriptors/zkasuran-s2-chat.yaml
 version: '1'
 kind: miner
 id: 6133
 slug: zkasuran-s2-chat
 protocol: generic
-name: Bounded Chat Answers
-description: Generated chat answers with canonical reply, verdict and brief fields. A persistent twenty-call daily
-  budget bounds the shared subscription. Answers are not independently verified facts or calibrated forecasts.
-base_url: https://telegraph-text.margyn.workers.dev
+name: General assistant replies
+description: Answers general questions and requests directly with concrete steps, examples and numbers. A will-it-happen
+  question opens with Likely, Unlikely or Uncertain.
+base_url: https://telegraph-answers.vercel.app
 endpoints:
 - path: /chat
   method: GET
-  description: Answer the supplied message. One required message string, normalized Unicode, at most 256 UTF-8 bytes.
-    Returns reply, verdict and an at-most-80-character brief. No web search is performed.
+  description: Replies to a message. Send the whole message as question. Returns reply, a verdict for will-it-happen
+    questions and a one-sentence brief.
 input_schema:
-  additionalProperties: false
   properties:
     message:
-      maxLength: 256
-      minLength: 1
+      description: The message or question.
       type: string
-  required:
-  - message
+    prompt:
+      description: 'Alias of question: the complete request, verbatim.'
+      type: string
+    query:
+      description: 'Alias of question: the complete request, verbatim.'
+      type: string
+    question:
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even
+        when the other parameters are filled.
+      type: string
   type: object
 output_schema:
   properties:
-    ai_generated:
-      type: boolean
+    answer:
+      type: string
     brief:
-      maxLength: 80
+      type: string
+    confidence:
+      type: number
+    reason:
       type: string
     reply:
       type: string
-    verdict:
-      enum:
-      - Likely
-      - Unlikely
-      - Uncertain
+    summary:
       type: string
-  required:
-  - reply
-  - verdict
-  - brief
-  - ai_generated
+    verdict:
+      type: string
   type: object
 signal_mapping:
-  label_field: brief
-  reason_field: reply
+  confidence_field: confidence
+  label_field: verdict
+  reason_field: reason
 supported_intents:
 - CHAT_COMPLETION_GENERAL
-limitations:
-- code: MAX_PARAM_SIZE
-  message: Message is at most 256 UTF-8 bytes.
-  param: message
-  property: size_bytes
-  value_bytes: 256
-  operator: lte
-- code: ACCOUNT_QUOTA
-  message: At most twenty attempts per UTC day, shared by all callers.
-  property: rate
-  value_num: 20
-  window_seconds: 86400
 docs:
-  repository: https://github.com/zkasuran/telegraph-catalog-miners
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
 min_price_usdc: 10000
 wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
 fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

@@ -1,83 +1,54 @@
-# The node's record of this miner, exported on 2026-12-04.
-# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-riskwire-miner/main/riskwire-credit-score-verify.yaml
+# The node's record of this miner, exported on 2026-12-06.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-s2-miners/b9f8a5c0a94996cefc03024fbded297b5965a556/answers/descriptors/riskwire-credit-score-verify.yaml
 version: '1'
 kind: miner
 id: 4418
 slug: riskwire-credit-score-verify
 protocol: generic
-name: RiskWire Credit Score Verify
-description: 'Consistency check for a stated credit score or creditworthiness claim, produced by a language model
-  at request time. A credit score cannot be pulled from a bureau through a prompt, so the miner judges whether the
-  claim is internally consistent with the facts described and returns a verdict (consistent, inconsistent, partially
-  consistent or insufficient information) with one or two sentences naming the supporting or contradicting facts,
-  then states plainly that this is a consistency check rather than a bureau confirmation. The answer is produced
-  with MiniMax under a commercial plan held by the operator, so this miner is not keyless. Serves the CREDIT_SCORE_VERIFY
-  intent.
-
-  '
-base_url: https://telegraph-risk.margyn.workers.dev
+name: Credit profile grading
+description: Grades a credit profile against published FICO and VantageScore bands, debt-to-income, utilization,
+  payment history and inquiry benchmarks and checks the 300 to 850 range.
+base_url: https://telegraph-answers.vercel.app
 endpoints:
-- path: /credit-verify
+- path: /credit
   method: GET
-  description: 'Consistency check for one credit claim, the claim or question as a query parameter (?question=...).
-    Also accepts ?claim=, ?subject=, ?query= or ?text=.
-
-    '
+  description: Grades a credit profile. Send the whole request as question. Returns the band, the factor grades
+    and the lending reading.
 input_schema:
   properties:
-    claim:
-      description: The credit score or creditworthiness claim to check.
+    prompt:
+      description: 'Alias of question: the complete request, verbatim.'
       type: string
     query:
-      description: The credit claim or borrower profile to check.
+      description: 'Alias of question: the complete request, verbatim.'
       type: string
     question:
-      description: 'The full natural-language credit question, verbatim, for example ''A borrower claims a 780 FICO
-        but has three defaults in the last year and 95 percent utilisation. Does the claim hold''. The miner reads
-        the claim from it, so passing the whole question works as well as passing the claim on its own.
-
-        '
-      type: string
-    subject:
-      description: The borrower profile or claim to check.
-      type: string
-    text:
-      description: The subject text to check for credit consistency.
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even
+        when the other parameters are filled.
       type: string
   type: object
 output_schema:
   properties:
-    as_of:
-      description: Timestamp the answer was produced.
+    answer:
       type: string
     confidence:
-      description: 0.9 for a direct model check, lower when the answer is degraded.
       type: number
+    reason:
+      type: string
     summary:
-      description: The verdict followed by one or two sentences of the supporting or contradicting facts, with a
-        note that this is a consistency check rather than a bureau confirmation.
       type: string
     verdict:
-      description: The consistency verdict, one of Consistent, Inconsistent, Partially consistent or Insufficient
-        information.
       type: string
   type: object
 signal_mapping:
   confidence_field: confidence
-  label_field: summary
-  reason_field: summary
+  label_field: verdict
+  reason_field: reason
 supported_intents:
 - CREDIT_SCORE_VERIFY_GENERAL
-limitations:
-- code: MAX_PARAM_VALUE
-  message: question is the credit claim or borrower profile to check. Passing the whole question verbatim works
-    too. A single claim, not a batch.
-  param: question
-  property: length
-  value_num: 8000
-  operator: lte
 docs:
-  documentation: https://telegraph-risk.margyn.workers.dev/
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
 min_price_usdc: 10000
 wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
 fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

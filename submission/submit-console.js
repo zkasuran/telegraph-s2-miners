@@ -8,7 +8,7 @@
  *   or paste this whole file. The packet loads from the same repository; if that fails a file picker opens: choose submit-bundle.json.
  *
  * Steps
- *   1. The dry run prints what would be sent and checks every item against /api/registrations/me.
+ *   1. The dry run prints what would be sent and checks every item against /api/registrations/me. The consent choices saved in the packet are shown in ONE dialog when the entry is first saved.
  *   2. Type  go({dry:false, only:1, tracks:['WASM']})  to send ONE scorer first (track 2, the main track). Check it under "Your submissions".
  *   3. Type  go({dry:false})  to send the rest: the scorers, then the app, then the miners in batches of 20. It stops at the first failure and prints the server's message.
  *      Items the site already holds are skipped, so go() can be run again after any stop.
@@ -123,7 +123,14 @@
       const have = cur.ok ? await cur.json().catch(() => null) : null;
       let entry = { ...packet.entry };
       if (!have) {
-        Object.assign(entry, askConsent());
+        // The owner's saved choices travel in the packet. One dialog shows them all: OK uses them, Cancel asks one by one.
+        const sc = packet.entry && packet.entry.showcase;
+        const saved = sc && typeof packet.entry.buyerIntros === "boolean" ? { showcase: sc, buyerIntros: packet.entry.buyerIntros } : null;
+        const yn = (v) => (v ? "yes" : "no");
+        const text = saved && ["Showcase text", sc.text, "Showcase images", sc.images, "Showcase recordings", sc.recordings, "Showcase tutorials", sc.tutorials, "Anjoman experiences", sc.anjoman]
+          .reduce((a, x, i, arr) => (i % 2 ? a : a + x + ": " + yn(arr[i + 1]) + "\n"), "") + "Buyer introductions: " + yn(packet.entry.buyerIntros);
+        if (saved && confirm("Use the consent choices saved in the packet?\n\n" + text + "\n\nOK = use them. Cancel = answer one by one.")) Object.assign(entry, saved);
+        else Object.assign(entry, askConsent());
       } else {
         entry.showcase = have.showcase; entry.buyerIntros = have.buyerIntros;
         say("keeping the entry you already saved (showcase and buyer introductions unchanged)");

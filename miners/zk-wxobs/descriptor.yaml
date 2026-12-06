@@ -1,74 +1,73 @@
-# The node's record of this miner, exported on 2026-12-04.
-# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/44c924787684169f38d3d4a043412c2932535a70/s2/zk-wxobs.yaml
+# The node's record of this miner, exported on 2026-12-06.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-s2-miners/b9f8a5c0a94996cefc03024fbded297b5965a556/answers/descriptors/zk-wxobs.yaml
 version: '1'
 kind: miner
 id: 4929
 slug: zk-wxobs
 protocol: generic
-name: SkyWire Recorded Weather Verification
-description: Recorded daily station observations for a named place or caller coordinates and exact past date. NOAA
-  GHCN-Daily primary with a bounded original ECCC daily-observation fallback when Canadian NOAA records are absent
-  or unavailable; official ECCC CSV corroboration, IEM/NWS distribution checks, 50 km station limit, quality flags
-  and provenance. Missing values and unresolved identities are withheld. No current forecast is substituted for
-  a past observation.
-base_url: https://telegraph-sky.margyn.workers.dev
+name: Recorded weather and forecast verification
+description: Recorded high and low temperature, precipitation and conditions for a place and date from the Open-Meteo
+  ERA5 archive and NOAA NCEI GHCN-Daily stations, with the forecast error when a forecast value is given. Future
+  dates return the climatological normal for that day.
+base_url: https://telegraph-answers.vercel.app
 endpoints:
-- path: /forecast-verify
+- path: /weather
   method: GET
-  description: Copy canonical location and exact past date as query parameters; returns recorded station high/low
-    in Celsius and precipitation in mm with source provenance.
+  description: Returns recorded weather for a place and date and checks forecasts against it. Send the whole request
+    as question. Returns location, date, temp_max_c, temp_min_c, precipitation_mm and condition.
 input_schema:
   properties:
     date:
-      description: Valid past calendar date in YYYY-MM-DD.
-      format: date
-      pattern: ^\d{4}-\d{2}-\d{2}$
+      description: Date in YYYY-MM-DD form.
       type: string
     location:
-      description: City/place with state/country, or latitude,longitude.
-      maxLength: 256
-      minLength: 1
+      description: City, place or GHCN station id.
       type: string
-  required:
-  - location
-  - date
+    prompt:
+      description: 'Alias of question: the complete request, verbatim.'
+      type: string
+    query:
+      description: 'Alias of question: the complete request, verbatim.'
+      type: string
+    question:
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even
+        when the other parameters are filled.
+      type: string
   type: object
 output_schema:
   properties:
+    answer:
+      type: string
     condition:
-      type:
-      - string
-      - 'null'
+      type: string
+    confidence:
+      type: number
     date:
-      format: date
       type: string
     location:
       type: string
     precipitation_mm:
-      type:
-      - number
-      - 'null'
-    status:
+      type: number
+    reason:
       type: string
     summary:
       type: string
     temp_max_c:
-      type:
-      - number
-      - 'null'
+      type: number
     temp_min_c:
-      type:
-      - number
-      - 'null'
+      type: number
+    verdict:
+      type: string
   type: object
 signal_mapping:
-  label_field: summary
-  reason_field: summary
+  confidence_field: confidence
+  label_field: verdict
+  reason_field: reason
 supported_intents:
 - WEATHER_FORECAST_VERIFY_GENERAL
 docs:
-  website: https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily
-  documentation: https://telegraph-sky.margyn.workers.dev/
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
 min_price_usdc: 10000
 wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
 fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

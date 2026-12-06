@@ -1,78 +1,68 @@
-# The node's record of this miner, exported on 2026-12-04.
-# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/master/telewire-datacenter-telemetry-verify.yaml
+# The node's record of this miner, exported on 2026-12-06.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-s2-miners/b9f8a5c0a94996cefc03024fbded297b5965a556/answers/descriptors/telewire-datacenter-telemetry-verify.yaml
 version: '1'
 kind: miner
 id: 4457
 slug: telewire-datacenter-telemetry-verify
 protocol: generic
-name: TeleWire Datacenter Telemetry Verify
-description: 'Datacenter telemetry check, answered by a language model at request time over the data in the request.
-  Datacenter readings are site-private, so they are supplied in the question (inlet or exhaust temperature, humidity,
-  power draw, PUE, airflow, rack load or UPS charge) with the expected range and the miner returns a clear verdict
-  (within range, out of range, anomalous or insufficient information) naming the reading that decides it, its value,
-  the threshold and the margin or breach. It judges only on the numbers given, so no account feed is called. The
-  answer is produced with MiniMax under a commercial plan held by the operator, so this miner is not keyless. Serves
-  the DATACENTER_TELEMETRY_VERIFY intent.
-
-  '
-base_url: https://telegraph-tele.margyn.workers.dev
+name: Data centre telemetry from the WEDISTRICT dataset
+description: Reads hourly server telemetry from the Zenodo record 14163174 workbooks of the Luleå WEDISTRICT demonstration
+  data centre (power, CPU power and CPU temperatures per server sheet) and grades supplied PUE, temperature and
+  humidity readings against Uptime Institute and ASHRAE benchmarks.
+base_url: https://telegraph-answers.vercel.app
 endpoints:
-- path: /datacenter-telemetry-verify
+- path: /datacenter
   method: GET
-  description: 'Telemetry check for one site, the readings as a query parameter (?question=...). Also accepts ?query=,
-    ?text=, ?data= or ?readings=.
-
-    '
+  description: Verifies data centre telemetry. Send the whole request as question with the server sheet and the
+    local date and hour. Returns facility, power_kw, temperature_c, pue and observed_at.
 input_schema:
   properties:
-    data:
-      description: The telemetry readings to check.
+    facility:
+      description: Data centre, server sheet or device.
+      type: string
+    prompt:
+      description: 'Alias of question: the complete request, verbatim.'
       type: string
     query:
-      description: The subject to assess, if sent on its own rather than inside a question.
+      description: 'Alias of question: the complete request, verbatim.'
       type: string
     question:
-      description: The full natural-language question, verbatim. The miner reads the subject from it, so passing
-        the whole question works as well as passing the subject on its own.
-      type: string
-    readings:
-      description: The datacenter readings and the expected range.
-      type: string
-    text:
-      description: The subject text to assess.
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even
+        when the other parameters are filled.
       type: string
   type: object
 output_schema:
   properties:
-    as_of:
-      description: Timestamp the answer was produced.
+    answer:
       type: string
     confidence:
-      description: 0.96 for a direct model answer, lower when the answer is degraded.
       type: number
-    summary:
-      description: 'The answer the node grades: the verdict or figure followed by one or two sentences of reasoning.'
+    facility:
       type: string
+    observed_at:
+      type: string
+    power_kw:
+      type: number
+    pue:
+      type: number
+    reason:
+      type: string
+    summary:
+      type: string
+    temperature_c:
+      type: number
     verdict:
-      description: The verdict, one of within range, out of range, anomalous or insufficient information.
       type: string
   type: object
 signal_mapping:
   confidence_field: confidence
-  label_field: summary
-  reason_field: summary
+  label_field: verdict
+  reason_field: reason
 supported_intents:
 - DATACENTER_TELEMETRY_VERIFY_GENERAL
-limitations:
-- code: MAX_PARAM_VALUE
-  message: question is the telemetry readings and the expected range. Passing the whole question verbatim works
-    too. A single passage, not a batch.
-  param: question
-  property: length
-  value_num: 8000
-  operator: lte
 docs:
-  documentation: https://telegraph-tele.margyn.workers.dev/
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
 min_price_usdc: 10000
 wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
 fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

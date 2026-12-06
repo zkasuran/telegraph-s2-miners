@@ -1,78 +1,65 @@
-# The node's record of this miner, exported on 2026-12-04.
-# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/master/tripwire-fare-rule-verify.yaml
+# The node's record of this miner, exported on 2026-12-06.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-s2-miners/b9f8a5c0a94996cefc03024fbded297b5965a556/answers/descriptors/tripwire-fare-rule-verify.yaml
 version: '1'
 kind: miner
 id: 4460
 slug: tripwire-fare-rule-verify
 protocol: generic
-name: TripWire Fare Rule Verify
-description: 'Airline fare-rule check, answered by a language model at request time. Send the fare conditions and
-  the action to check such as a change, a cancellation, a refund, a no-show or a baggage allowance and the miner
-  returns a clear verdict (permitted, not permitted, permitted with a fee, conditional or insufficient information)
-  naming the rule that decides it and any fee, deadline or condition. This reads the stated rules, so no GDS or
-  airline inventory feed is used. The answer is produced with MiniMax under a commercial plan held by the operator,
-  so this miner is not keyless. Serves the FARE_RULE_VERIFY intent.
-
-  '
-base_url: https://telegraph-trip.margyn.workers.dev
+name: Airline fare rules
+description: Change, cancellation and refund rules of an airline fare by carrier, fare brand, fare basis or booking
+  class, including US DOT and EU refund rules.
+base_url: https://telegraph-answers.vercel.app
 endpoints:
-- path: /fare-rule-verify
+- path: /fare
   method: GET
-  description: 'Fare-rule check for one ticket, the rules and the action as a query parameter (?question=...). Also
-    accepts ?query=, ?text=, ?rules= or ?scenario=.
-
-    '
+  description: Verifies fare rules. Send the whole request as question. Returns refundable, change_fee, the rules
+    that apply and a paragraph.
 input_schema:
   properties:
+    fare:
+      description: Fare, fare basis or ticket.
+      type: string
+    prompt:
+      description: 'Alias of question: the complete request, verbatim.'
+      type: string
     query:
-      description: The subject to assess, if sent on its own rather than inside a question.
+      description: 'Alias of question: the complete request, verbatim.'
       type: string
     question:
-      description: The full natural-language question, verbatim. The miner reads the subject from it, so passing
-        the whole question works as well as passing the subject on its own.
-      type: string
-    rules:
-      description: The fare conditions or ticket rules to apply.
-      type: string
-    scenario:
-      description: The fare rules and the action to check against them.
-      type: string
-    text:
-      description: The subject text to assess.
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even
+        when the other parameters are filled.
       type: string
   type: object
 output_schema:
   properties:
-    as_of:
-      description: Timestamp the answer was produced.
+    answer:
       type: string
-    confidence:
-      description: 0.96 for a direct model answer, lower when the answer is degraded.
+    change_fee:
       type: number
+    confidence:
+      type: number
+    fare:
+      type: string
+    reason:
+      type: string
+    refundable:
+      type: boolean
+    rules:
+      type: array
     summary:
-      description: 'The answer the node grades: the verdict or figure followed by one or two sentences of reasoning.'
       type: string
     verdict:
-      description: The verdict, one of permitted, not permitted, permitted with a fee, conditional or insufficient
-        information.
       type: string
   type: object
 signal_mapping:
   confidence_field: confidence
-  label_field: summary
-  reason_field: summary
+  label_field: verdict
+  reason_field: reason
 supported_intents:
 - FARE_RULE_VERIFY_GENERAL
-limitations:
-- code: MAX_PARAM_VALUE
-  message: question is the fare rules and the action to check. Passing the whole question verbatim works too. A
-    single passage, not a batch.
-  param: question
-  property: length
-  value_num: 8000
-  operator: lte
 docs:
-  documentation: https://telegraph-trip.margyn.workers.dev/
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
 min_price_usdc: 10000
 wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
 fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

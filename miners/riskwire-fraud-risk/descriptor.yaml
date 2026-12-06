@@ -1,84 +1,64 @@
-# The node's record of this miner, exported on 2026-12-04.
-# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-riskwire-miner/main/riskwire-fraud-risk.yaml
+# The node's record of this miner, exported on 2026-12-06.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-s2-miners/b9f8a5c0a94996cefc03024fbded297b5965a556/answers/descriptors/riskwire-fraud-risk.yaml
 version: '1'
 kind: miner
 id: 4416
 slug: riskwire-fraud-risk
 protocol: generic
-name: RiskWire Fraud Risk
-description: 'Fraud risk rating for a described scenario, account, transaction or behaviour, produced by a language
-  model at request time. Send the subject or the whole question and the miner returns a risk level (high fraud risk,
-  elevated fraud risk, low fraud risk or insufficient information) with one or two sentences naming the decisive
-  signals and the fraud pattern they match. The answer is produced with MiniMax under a commercial plan held by
-  the operator, so this miner is not keyless. Serves the FRAUD_RISK intent.
-
-  '
-base_url: https://telegraph-risk.margyn.workers.dev
+name: Fraud risk scoring
+description: Scores wallets, domains, IPs, emails, cards and described scenarios from 0 to 1. It checks the OFAC
+  SDN address lists, the ScamSniffer scam lists, OpenPhish, threat feeds, domain registration age, disposable email
+  lists, card checksums and on-chain state.
+base_url: https://telegraph-answers.vercel.app
 endpoints:
-- path: /fraud-risk
+- path: /fraud
   method: GET
-  description: 'Fraud risk level for one described subject, the scenario or question as a query parameter (?question=...).
-    Also accepts ?query=, ?text=, ?transaction=, ?address= or ?description=.
-
-    '
+  description: Scores fraud risk. Send the whole request as question. Returns risk_level (LOW, MEDIUM, HIGH or CRITICAL),
+    risk_score, signals and a summary.
 input_schema:
   properties:
-    address:
-      description: An address or account whose behaviour should be rated for fraud risk.
-      type: string
-    description:
-      description: A described scenario to rate for fraud risk.
+    prompt:
+      description: 'Alias of question: the complete request, verbatim.'
       type: string
     query:
-      description: The scenario, account, transaction or behaviour to rate for fraud risk.
+      description: 'Alias of question: the complete request, verbatim.'
       type: string
     question:
-      description: 'The full natural-language fraud risk question, verbatim, for example ''Rate the fraud risk:
-        a one-day-old account made 14 small declined charges in 20 minutes then one approval''. The miner reads
-        the subject from it, so passing the whole question works as well as passing the scenario on its own.
-
-        '
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even
+        when the other parameters are filled.
       type: string
-    text:
-      description: The subject text to rate for fraud risk.
-      type: string
-    transaction:
-      description: A described transaction to rate for fraud risk.
+    subject:
+      description: Entity, payment or account to assess.
       type: string
   type: object
 output_schema:
   properties:
-    as_of:
-      description: Timestamp the answer was produced.
+    answer:
       type: string
     confidence:
-      description: 0.92 for a direct model rating, lower when the answer is degraded.
       type: number
+    reason:
+      type: string
+    risk_level:
+      type: string
+    risk_score:
+      type: number
+    signals:
+      type: array
     summary:
-      description: The risk level followed by one or two sentences naming the decisive signals and the fraud pattern
-        they match.
       type: string
     verdict:
-      description: The fraud risk level, one of High fraud risk, Elevated fraud risk, Low fraud risk or Insufficient
-        information.
       type: string
   type: object
 signal_mapping:
   confidence_field: confidence
-  label_field: summary
-  reason_field: summary
+  label_field: verdict
+  reason_field: reason
 supported_intents:
 - FRAUD_RISK_GENERAL
-limitations:
-- code: MAX_PARAM_VALUE
-  message: question is the scenario, account or transaction to rate for fraud risk. Passing the whole question verbatim
-    works too. A single subject, not a batch.
-  param: question
-  property: length
-  value_num: 8000
-  operator: lte
 docs:
-  documentation: https://telegraph-risk.margyn.workers.dev/
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
 min_price_usdc: 10000
 wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
 fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

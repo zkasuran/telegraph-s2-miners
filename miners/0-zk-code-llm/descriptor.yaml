@@ -1,0 +1,54 @@
+# The node's record of this miner, exported on 2026-12-06.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-s2-miners/f7c3770f9df7b15838776a3633519e9513eb8b40/answers/descriptors/0-zk-code-llm.yaml
+version: '1'
+kind: miner
+id: 6336
+slug: 0-zk-code-llm
+protocol: generic
+name: Code generation from a task description
+description: Writes a working function for the task in the question. It uses the name and signature the task gives
+  and keeps to the example asserts it states. Python 3.11 by default.
+base_url: https://telegraph-answers.vercel.app
+endpoints:
+- path: /code
+  method: GET
+  description: Writes code for a programming task. Send the whole task text as question, including any 'interface'
+    line and example assert. Returns a fenced code block.
+input_schema:
+  properties:
+    prompt:
+      description: 'Alias of question: the complete request, verbatim.'
+      type: string
+    query:
+      description: 'Alias of question: the complete request, verbatim.'
+      type: string
+    question:
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even
+        when the other parameters are filled.
+      type: string
+  type: object
+output_schema:
+  properties:
+    answer:
+      type: string
+    code:
+      type: string
+    confidence:
+      type: number
+    language:
+      type: string
+    summary:
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: answer
+  reason_field: summary
+supported_intents:
+- CODE_GENERATION_GENERAL
+docs:
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

@@ -1,53 +1,60 @@
-# The node's record of this miner, exported on 2026-12-04.
-# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/b696b9f5000b82c8b54ab2f8a8dddca47d10f62f/s2/zk-scholar-bound.yaml
+# The node's record of this miner, exported on 2026-12-06.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-s2-miners/b9f8a5c0a94996cefc03024fbded297b5965a556/answers/descriptors/zk-scholar-bound.yaml
 version: '1'
 kind: miner
 id: 5126
 slug: zk-scholar-bound
 protocol: generic
-name: ZK Scholar Identity-Bound Research
-description: Source-grounded research with exact DOI and supplied-title identity checks, separate Crossref/OpenAlex
-  bibliographic records and index scopes, bounded discovery, and licensed intact excerpts. Multi-work title bindings
-  are verified individually; missing or conflicting evidence is disclosed.
-base_url: https://telegraph-scholar.margyn.workers.dev
+name: Research answers with sources
+description: Answers research questions in one sourced paragraph from OpenAlex abstracts, OpenCitations Meta and
+  Crossref records and World Bank series.
+base_url: https://telegraph-answers.vercel.app
 endpoints:
-- path: /research
+- path: /query
   method: GET
-  description: Send the complete canonical question verbatim; return source-backed research.
+  description: Answers a research question. Send the whole request as question. Returns answer, source_count, sources
+    and a brief.
 input_schema:
   properties:
-    question:
-      maxLength: 2048
-      minLength: 1
+    prompt:
+      description: 'Alias of question: the complete request, verbatim.'
       type: string
-  required:
-  - question
+    query:
+      description: 'Alias of question: the complete request, verbatim.'
+      type: string
+    question:
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even
+        when the other parameters are filled.
+      type: string
   type: object
 output_schema:
   properties:
     answer:
       type: string
     brief:
-      maxLength: 80
+      type: string
+    confidence:
+      type: number
+    reason:
       type: string
     source_count:
-      minimum: 0
       type: integer
     sources:
-      items:
-        type: string
       type: array
-  required:
-  - answer
-  - brief
-  - source_count
-  - sources
+    summary:
+      type: string
+    verdict:
+      type: string
   type: object
 signal_mapping:
-  label_field: answer
-  reason_field: answer
+  confidence_field: confidence
+  label_field: verdict
+  reason_field: reason
 supported_intents:
 - RESEARCH_QUERY_GENERAL
+docs:
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
 min_price_usdc: 10000
 wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
 fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

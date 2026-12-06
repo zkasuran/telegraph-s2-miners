@@ -1,0 +1,73 @@
+# The node's record of this miner, exported on 2026-12-06.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-s2-miners/f7c3770f9df7b15838776a3633519e9513eb8b40/answers/descriptors/0-zk-yield-llama.yaml
+version: '1'
+kind: miner
+id: 6342
+slug: 0-zk-yield-llama
+protocol: generic
+name: DeFi pool APY from DefiLlama
+description: 'Current APY and TVL of a DeFi pool named by project, asset and chain, from the DefiLlama yields index
+  (15,000 pools: lending, staking, liquidity). Matches the highest-TVL pool when several share the name. Mechanism
+  questions are answered by a language model.'
+base_url: https://telegraph-answers.vercel.app
+endpoints:
+- path: /yield
+  method: GET
+  description: Returns the APY of one DeFi pool. Send the whole question as question (for example 'Current yield
+    for USDC on aave-v3 on Ethereum?') or fill project, symbol and chain. Returns apy percent, supply_apy in basis
+    points, TVL in USD and the pool id.
+input_schema:
+  properties:
+    chain:
+      description: Chain name, for example Ethereum, Base, Solana, Arbitrum.
+      type: string
+    project:
+      description: DefiLlama project slug, for example aave-v3, lido, morpho-blue, curve-dex.
+      type: string
+    prompt:
+      description: 'Alias of question: the complete request, verbatim.'
+      type: string
+    query:
+      description: 'Alias of question: the complete request, verbatim.'
+      type: string
+    question:
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even
+        when the other parameters are filled.
+      type: string
+    symbol:
+      description: Asset or pool symbol, for example USDC or STETH.
+      type: string
+  type: object
+output_schema:
+  properties:
+    answer:
+      type: string
+    apy_percent:
+      type: number
+    chain:
+      type: string
+    confidence:
+      type: number
+    project:
+      type: string
+    summary:
+      type: string
+    supply_apy:
+      type: number
+    symbol:
+      type: string
+    tvl_usd:
+      type: number
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: answer
+  reason_field: summary
+supported_intents:
+- CRYPTO_YIELD_RATE_GENERAL
+docs:
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

@@ -1,83 +1,61 @@
-# The node's record of this miner, exported on 2026-12-04.
-# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/master/visionwire-image-captioning.yaml
+# The node's record of this miner, exported on 2026-12-06.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-s2-miners/b9f8a5c0a94996cefc03024fbded297b5965a556/answers/descriptors/visionwire-image-captioning.yaml
 version: '1'
 kind: miner
 id: 4439
 slug: visionwire-image-captioning
 protocol: generic
-name: VisionWire Image Captioning
-description: 'Generate a concise descriptive alt-text caption of the primary subjects and the scene in an attached
-  image. Send the image URL or the whole question. The answer is produced with MiniMax (MiniMax-M3.1-Flash-Preview),
-  a multimodal model, under a commercial plan held by the operator, so this miner is not keyless. It reads the attached
-  media and returns a genuine analysis with a calibrated confidence and an honest hedge. When the media cannot be
-  read it says so plainly rather than guessing. Serves the IMAGE_CAPTIONING intent.
-
-  '
-base_url: https://telegraph-vision.margyn.workers.dev
+name: Image captions and alt text
+description: Writes captions and alt text from the pixels of an image URL with a vision model. It verifies the file
+  against an expected SHA-256 when one is given.
+base_url: https://telegraph-answers.vercel.app
 endpoints:
 - path: /caption
   method: GET
-  description: 'Caption for one image, the image as ?image_url=. Also accepts a whole question carrying the URL
-    in ?question=.
-
-    '
+  description: Captions an image. Send the whole request as question with the image URL. Returns the caption and
+    the SHA-256 check.
 input_schema:
   properties:
     image_url:
-      description: 'A public URL to the image to analyse.
-
-        '
+      description: Image URL.
+      type: string
+    prompt:
+      description: 'Alias of question: the complete request, verbatim.'
+      type: string
+    query:
+      description: 'Alias of question: the complete request, verbatim.'
       type: string
     question:
-      description: 'The full natural-language question, verbatim. The miner reads the media URL from it, so passing
-        the whole question works as well as the structured field.
-
-        '
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even
+        when the other parameters are filled.
       type: string
   type: object
 output_schema:
   properties:
-    as_of:
-      description: 'ISO 8601 timestamp the answer was produced.
-
-        '
+    answer:
+      type: string
+    caption:
       type: string
     confidence:
-      description: '0.9 for a completed analysis, lower when the media could not be read.
-
-        '
       type: number
-    media_url:
-      description: 'The media URL that was read.
-
-        '
+    image_sha256:
       type: string
-    model:
-      description: 'The multimodal model that produced the reading.
-
-        '
+    reason:
       type: string
     summary:
-      description: 'The model''s analysis of the media. This is the graded field.
-
-        '
+      type: string
+    verdict:
       type: string
   type: object
 signal_mapping:
   confidence_field: confidence
-  label_field: summary
-  reason_field: summary
+  label_field: verdict
+  reason_field: reason
 supported_intents:
 - IMAGE_CAPTIONING_GENERAL
-limitations:
-- code: MAX_PARAM_VALUE
-  message: image_url is a public URL to the image. A whole question carrying the URL is accepted too.
-  param: image_url
-  property: length
-  value_num: 2000
-  operator: lte
 docs:
-  documentation: https://telegraph-vision.margyn.workers.dev/
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
 min_price_usdc: 10000
 wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
 fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

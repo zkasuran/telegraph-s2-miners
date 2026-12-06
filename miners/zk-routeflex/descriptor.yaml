@@ -1,118 +1,61 @@
-# The node's record of this miner, exported on 2026-12-04.
-# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/7ab93e997178f5fbc4e1f7a6db2f9238160eae32/s2/zk-routeflex.yaml
+# The node's record of this miner, exported on 2026-12-06.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-s2-miners/b9f8a5c0a94996cefc03024fbded297b5965a556/answers/descriptors/zk-routeflex.yaml
 version: '1'
 kind: miner
 id: 5227
 slug: zk-routeflex
 protocol: generic
-name: RouteFlex Joint Cross-Venue Execution Routes
-description: Independently confirmed 484-result Ethereum quote engine with joint disjoint Sushi/V2/V3/V4/hub allocation,
-  exact gross output and conditional execution-cost budgets. Native canonical trade is exactly 1 ETH to USDC; exact-size
-  ETH/WETH/WBTC API extensions are explicitly labelled.
-base_url: https://telegraph-s2-routeflex.margyn.workers.dev
+name: ETH to USDC execution route
+description: Prices selling ETH for USDC on Ethereum mainnet at the requested size from ParaSwap, KyberSwap and
+  the Uniswap V3 QuoterV2, names the best venue and reports the amount out and the price impact.
+base_url: https://telegraph-answers.vercel.app
 endpoints:
 - path: /route
   method: GET
-  description: 'Sell exactly 1 ETH into Ethereum USDC for the canonical intent. Send pair=ETH/USDC; amount_out is
-    integer USDC base units (1000000 per USDC), pool fees included, before actual gas. Joint disjoint cross-venue
-    allocations retain lower-swap alternatives and exact extra-cost ceilings. /decision exposes full legs. Header
-    X-Telegraph-Evidence: inline adds original two-operator evidence. Bare /route or literal {pair} uses the same
-    fixed canonical trade. Optional exact decimal amount (up to 100 ETH or 10 WBTC) and WETH/USDC or WBTC/USDC are
-    API extensions; BTC/USDC explicitly denotes WBTC held on Ethereum, never native Bitcoin execution.'
+  description: Finds the best ETH to USDC route. Send the whole request as question. Returns amount_out in USDC
+    base units for selling 1 ETH plus the best venue and size quote.
 input_schema:
-  additionalProperties: false
   properties:
-    amount:
-      pattern: ^(0|[1-9][0-9]{0,2})(\.[0-9]+)?$
-      type: string
     pair:
-      enum:
-      - ETH/USDC
-      - WETH/USDC
-      - WBTC/USDC
-      - BTC/USDC
-      maxLength: 9
+      description: Swap pair, ETH/USDC.
       type: string
-  required:
-  - pair
+    prompt:
+      description: 'Alias of question: the complete request, verbatim.'
+      type: string
+    query:
+      description: 'Alias of question: the complete request, verbatim.'
+      type: string
+    question:
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even
+        when the other parameters are filled.
+      type: string
   type: object
 output_schema:
-  allOf:
-  - else:
-      not:
-        required:
-        - amount_out
-    if:
-      properties:
-        status:
-          const: ok
-    then:
-      required:
-      - amount_out
-      - answer
-      - block_number
-      - block_hash
-      - confirmed_sources
-      - evidence_path
   properties:
     amount_out:
-      maximum: 9007199254740991
-      minimum: 1
-      type: integer
+      type: number
     answer:
       type: string
-    as_of:
-      type:
-      - string
-      - 'null'
-    block_hash:
-      pattern: ^0x[0-9a-fA-F]{64}$
+    best_venue:
       type: string
-    block_number:
-      type: integer
-    confirmed_sources:
-      items:
-        type: string
-      maxItems: 2
-      minItems: 2
-      type: array
-      uniqueItems: true
-    decision:
-      type: object
-    error:
-      type: object
-    evidence_path:
-      type: string
-    source:
-      type:
-      - string
-      - 'null'
-    source_evidence:
-      type: object
-    status:
-      enum:
-      - ok
-      - unavailable
+    confidence:
+      type: number
+    reason:
       type: string
     summary:
       type: string
-  required:
-  - status
-  - summary
-  - source
-  - as_of
+    verdict:
+      type: string
   type: object
 signal_mapping:
-  label_field: answer
-  reason_field: summary
+  confidence_field: confidence
+  label_field: verdict
+  reason_field: reason
 supported_intents:
 - OPTIMAL_EXECUTION_ROUTE_GENERAL
-limitations:
-- code: ACCOUNT_QUOTA
-  message: Conservative cap of 200 node calls per day; free public RPC capacity is best-effort.
-  property: rate
-  value_num: 200
-  window_seconds: 86400
+docs:
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
 min_price_usdc: 10000
 wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
 fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

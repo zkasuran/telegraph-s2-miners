@@ -1,0 +1,67 @@
+# The node's record of this miner, exported on 2026-12-06.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-s2-miners/f7c3770f9df7b15838776a3633519e9513eb8b40/answers/descriptors/0-zk-payment-check.yaml
+version: '1'
+kind: miner
+id: 6340
+slug: 0-zk-payment-check
+protocol: generic
+name: IBAN, ABA, card and BIN validity checks
+description: 'Structural checks of payment identifiers by their published algorithms: IBAN (ISO 13616 mod-97 and
+  country length), US ABA routing numbers (3-7-1 checksum), card numbers (Luhn and network length) and BIN lookups
+  (network, issuer, country, type). Answers yes or no first when asked.'
+base_url: https://telegraph-answers.vercel.app
+endpoints:
+- path: /payment
+  method: GET
+  description: 'Checks one payment identifier named in the question: an IBAN, an ABA routing number, a card number
+    or a BIN. Send the whole question as question. Returns whether it is valid. A BIN lookup adds network, issuer
+    and country. An IBAN check adds the country.'
+input_schema:
+  properties:
+    bin:
+      description: The first 6 to 8 digits of a card number, when the question asks for a BIN lookup.
+      type: string
+    prompt:
+      description: 'Alias of question: the complete request, verbatim.'
+      type: string
+    query:
+      description: 'Alias of question: the complete request, verbatim.'
+      type: string
+    question:
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even
+        when the other parameters are filled.
+      type: string
+  type: object
+output_schema:
+  properties:
+    answer:
+      type: string
+    card_type:
+      type: string
+    confidence:
+      type: number
+    country_code:
+      type: string
+    issuing_bank:
+      type: string
+    issuing_country:
+      type: string
+    network:
+      type: string
+    summary:
+      type: string
+    valid:
+      type: boolean
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: answer
+  reason_field: summary
+supported_intents:
+- PAYMENT_METHOD_VERIFY_GENERAL
+docs:
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

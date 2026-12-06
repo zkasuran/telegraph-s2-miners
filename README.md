@@ -22,24 +22,26 @@ Season II of the Telegraph hackathon, track Miners. One wallet (`0x8b22...5287`)
 All miners are registered on a testnet. No production or paying-customer claim is made.
 
 <!-- ready:stats -->
-Measured 2026-12-04 17:23 UTC from the node (devnode.telegraphprotocol.com: `/api/miners`, `/miner-status`):
+Measured 2026-12-06 07:24 UTC from the node (devnode.telegraphprotocol.com: `/api/miners`, `/miner-status`):
 
-- Registered and active under the wallet: 413 miners. 413 are in the index below and in the Track 1 submission.
+- Registered and active under the wallet: 419 miners. 419 are in the index below and in the Track 1 submission.
 - 7 of them are tie-break aliases ([aliases/](aliases/README.md)) and 6 are single-source miners ([mix/](mix/README.md)). Their entries say so.
-- Scored by the node: 406 of 413.
-- Miner-intent pairs: 434. 432 online, 1 offline, 1 disqualified.
-- Rank 1 on 27 intents in epoch 117 (ties count).
+- Scored by the node: 411 of 419.
+- Miner-intent pairs: 439. 435 online, 2 offline, 1 suspicious, 1 disqualified.
+- Rank 1 on 28 intents in epoch 129 (ties count).
 - Registration numbers in the index and in each descriptor are the node's current registration ids.
 
 Pairs that are not online now:
 
-- `datawire-threat-intelligence` on THREAT_INTELLIGENCE_INDICATOR: offline (spot check: empty answer, 2 times in a row)
+- `0-zk-airtemp` on WEATHER_CHECK_TEMPERATURE: suspicious (spot check: empty answer)
+- `zk-shipclock` on SHIP_RATE_ETA_GENERAL: offline (spot check: empty answer, 2 times in a row)
+- `zk-shipatlas` on SHIP_RATE_ETA_GENERAL: offline (spot check: empty answer, 2 times in a row)
 - `preflight-ssl-verification` on WEATHER_FORECAST_GENERAL: disqualified (unresponsive in 2 consecutive epochs (up to epoch 69))
 
-Known issues (10 miners, each also in the miner's own README):
+Known issues (12 miners, each also in the miner's own README):
 
-- `datawire-threat-intelligence`: The node lists THREAT_INTELLIGENCE_INDICATOR as offline on 2026-12-04.
-- `preflight-ssl-verification`: The host (Vercel) has disabled this deployment (HTTP 402), so the miner does not answer until it is redeployed. The node lists WEATHER_FORECAST as disqualified on 2026-12-04. The owner calls requalifyMiner to lift a disqualification.
+- `0-zk-airtemp`: The node lists WEATHER_CHECK_TEMPERATURE as suspicious on 2026-12-06.
+- `preflight-ssl-verification`: The host (Vercel) has disabled this deployment (HTTP 402), so the miner does not answer until it is redeployed. The node lists WEATHER_FORECAST as disqualified on 2026-12-06. The owner calls requalifyMiner to lift a disqualification.
 - `zk-cve-triage`: Calls the NVD API without a key, which allows 5 requests per 30 seconds per address, so a burst of different CVE ids can return 429.
 - `zk-sanction`: The compiled sanctions data is older than the official list, so the miner refuses with source_changed until it is rebuilt. The refusal is sent as an HTTP 200 answer with status unavailable (the original status 503 is kept in the body).
 - `zk-sanctionsglobal`: The compiled sanctions data is older than an official list, so the miner refuses with source_changed until it is rebuilt. The refusal is sent as an HTTP 200 answer with status unavailable (the original status 503 is kept in the body).
@@ -47,6 +49,8 @@ Known issues (10 miners, each also in the miner's own README):
 - `zk-sanctionsplus`: The compiled sanctions data is older than an official list, so the miner refuses with source_changed until it is rebuilt. The refusal is sent as an HTTP 200 answer with status unavailable (the original status 503 is kept in the body).
 - `zk-sanctionswide`: The compiled sanctions data is older than an official list, so the miner refuses with source_changed until it is rebuilt. The refusal is sent as an HTTP 200 answer with status unavailable (the original status 503 is kept in the body).
 - `zk-sanmatch`: The compiled sanctions data is older than the official list, so the miner refuses with source_changed until it is rebuilt. The refusal is sent as an HTTP 200 answer with status unavailable (the original status 503 is kept in the body).
+- `zk-shipatlas`: The node lists SHIP_RATE_ETA as offline on 2026-12-06.
+- `zk-shipclock`: The node lists SHIP_RATE_ETA as offline on 2026-12-06.
 - `zkasuran-s2-chat`: In epochs 98 and 100 the node recorded miner error 502 invalid_model_brief: the chat handler refused a model brief over 80 characters instead of shortening it and it stopped at its daily budget of 20 calls. On 2026-12-02 the Worker was changed to cut an over-long brief at a word boundary, to store replies for 6 hours and to allow 48 calls a day.
 <!-- /ready:stats -->
 
@@ -69,15 +73,21 @@ Known issues (10 miners, each also in the miner's own README):
 | [`0-verifywire-fx-now`](miners/0-verifywire-fx-now) | 6280 | VerifyWire FX Now (alias) | Stablecoin | `telegraph-verify` |
 | [`0-wxmix-metno`](miners/0-wxmix-metno) | 6290 | Air temperature from MET Norway | Resources and Agriculture | `telegraph-mix` |
 | [`0-zk-airtemp`](miners/0-zk-airtemp) | 6295 | SkyWire Observed Air Temperature (alias) | Resources and Agriculture | `telegraph-sky` |
+| [`0-zk-beacon-validator`](miners/0-zk-beacon-validator) | 6330 | Ethereum beacon-chain validator state | Asset Management, Mining and Power | `telegraph-answers` |
+| [`0-zk-code-llm`](miners/0-zk-code-llm) | 6336 | Code generation from a task description | Autonomous Systems, Model Economy | `telegraph-answers` |
+| [`0-zk-contract-audit`](miners/0-zk-contract-audit) | 6338 | Smart contract security review with fetched source | Exchange, Web3 Native and DeFi | `telegraph-answers` |
+| [`0-zk-cve-nvd`](miners/0-zk-cve-nvd) | 6331 | CVSS base score of a CVE from NVD | Model Economy | `telegraph-answers` |
 | [`0-zk-holders-fresh`](miners/0-zk-holders-fresh) | 6284 | ChainWire Dated Holder Observations (alias) | Web3 Native and DeFi | `telegraph-chain` |
+| [`0-zk-payment-check`](miners/0-zk-payment-check) | 6340 | IBAN, ABA, card and BIN validity checks | Stablecoin | `telegraph-answers` |
 | [`0-zk-usd-price`](miners/0-zk-usd-price) | 6282 | ZK USD Spot Price (alias) | Web3 Native and DeFi | `telegraph-fin` |
+| [`0-zk-yield-llama`](miners/0-zk-yield-llama) | 6342 | DeFi pool APY from DefiLlama | Asset Management, Stablecoin | `telegraph-answers` |
 | [`aiwire-language-generation`](miners/aiwire-language-generation) | 2952 | AIWire Language Generation | Personal Agent | `telegraph-ai` |
 | [`aiwire-sentiment-analysis`](miners/aiwire-sentiment-analysis) | 2950 | AIWire Sentiment Analysis | Conflict Intelligence, Legal | `telegraph-ai` |
 | [`aiwire-text-classification`](miners/aiwire-text-classification) | 2951 | AIWire Text Classification | Autonomous Systems, Consumer Platform | `telegraph-ai` |
 | [`assistwire-chatbot-conversation`](miners/assistwire-chatbot-conversation) | 4422 | AssistWire Chatbot Conversation | Model Economy | `telegraph-assist` |
 | [`assistwire-customer-ticket-resolution`](miners/assistwire-customer-ticket-resolution) | 4423 | AssistWire Customer Ticket Resolution | Consumer Automation | `telegraph-assist` |
 | [`assistwire-llm-output-evaluation`](miners/assistwire-llm-output-evaluation) | 4424 | AssistWire LLM Output Evaluation | Consumer Platform, Model Economy | `telegraph-assist` |
-| [`assistwire-task-execution-quality`](miners/assistwire-task-execution-quality) | 4425 | AssistWire Task Execution Quality | Autonomous Systems, Mining and Power | `telegraph-assist` |
+| [`assistwire-task-execution-quality`](miners/assistwire-task-execution-quality) | 4425 | Task result quality check | Autonomous Systems, Mining and Power | `telegraph-answers` |
 | [`assistwire-telegraph-knowledge`](miners/assistwire-telegraph-knowledge) | 4426 | AssistWire Telegraph Knowledge | Personal Agent | `telegraph-assist` |
 | [`audiowire-speech-to-text`](miners/audiowire-speech-to-text) | 5934 | AudioWire Speech to Text | Personal Agent | `telegraph-audio` |
 | [`audiowire-text-to-speech`](miners/audiowire-text-to-speech) | 5935 | AudioWire Text to Speech | Personal Agent | `telegraph-audio` |
@@ -87,22 +97,22 @@ Known issues (10 miners, each also in the miner's own README):
 | [`codewire-code-generation`](miners/codewire-code-generation) | 6048 | CodeWire Code Generation | Autonomous Systems, Model Economy | `telegraph-code` |
 | [`codewire-code-patch-verify`](miners/codewire-code-patch-verify) | 6049 | CodeWire Patch Verify | Model Economy, Web3 Native and DeFi | `telegraph-code` |
 | [`codewire-code-review`](miners/codewire-code-review) | 4980 | CodeWire Code Review | Exchange, Model Economy | `telegraph-code` |
-| [`codewire-regression-verify`](miners/codewire-regression-verify) | 6050 | CodeWire Regression Verify | Model Economy | `telegraph-code` |
+| [`codewire-regression-verify`](miners/codewire-regression-verify) | 6050 | Test regression comparison | Model Economy | `telegraph-answers` |
 | [`codewire-security-review`](miners/codewire-security-review) | 4982 | CodeWire Security Review | Exchange, Model Economy | `telegraph-code` |
-| [`codewire-smart-contract-audit`](miners/codewire-smart-contract-audit) | 4983 | CodeWire Smart Contract Audit | Exchange, Web3 Native and DeFi | `telegraph-code` |
+| [`codewire-smart-contract-audit`](miners/codewire-smart-contract-audit) | 4983 | Smart contract security review | Exchange, Web3 Native and DeFi | `telegraph-answers` |
 | [`codewire-vulnerability-triage`](miners/codewire-vulnerability-triage) | 4470 | CodeWire Vulnerability Triage | Model Economy, Web3 Native and DeFi | `telegraph-code` |
 | [`datawire-b2b-identity-enrichment`](miners/datawire-b2b-identity-enrichment) | 4495 | DataWire B2B Identity Enrichment | Institutional Markets, Personal Agent | `telegraph-data` |
 | [`datawire-corporate-registry-lookup`](miners/datawire-corporate-registry-lookup) | 4471 | DataWire Corporate Registry Lookup | Asset Management, Commodities | `telegraph-data` |
 | [`datawire-macro-economic-indicator`](miners/datawire-macro-economic-indicator) | 4472 | DataWire Macro Economic Indicator | Asset Management, Commodities | `telegraph-data` |
 | [`datawire-threat-intelligence`](miners/datawire-threat-intelligence) | 4473 | DataWire Threat Intelligence | Model Economy | `telegraph-data` |
-| [`datawire-vendor-verify`](miners/datawire-vendor-verify) | 4474 | DataWire Vendor Verify | Personal Agent | `telegraph-data` |
+| [`datawire-vendor-verify`](miners/datawire-vendor-verify) | 4474 | Vendor registration check | Personal Agent | `telegraph-answers` |
 | [`factwire-ai-text-detection`](miners/factwire-ai-text-detection) | 4409 | FactWire AI Text Detection | Personal Agent | `telegraph-fact` |
 | [`factwire-content-verification`](miners/factwire-content-verification) | 4408 | FactWire Content Verification | Consumer Platform | `telegraph-fact` |
 | [`factwire-contract-obligation-audit`](miners/factwire-contract-obligation-audit) | 4421 | FactWire Contract Obligation Audit | Asset Management, Consumer Automation | `telegraph-fact` |
 | [`factwire-document-authenticity`](miners/factwire-document-authenticity) | 4419 | FactWire Document Authenticity | Autonomous Systems, Commodities | `telegraph-fact` |
 | [`factwire-fact-check`](miners/factwire-fact-check) | 4406 | FactWire Fact Check | Asset Management, Conflict Intelligence | `telegraph-fact` |
-| [`factwire-product-authenticity`](miners/factwire-product-authenticity) | 4420 | FactWire Product Authenticity | Consumer Automation, Consumer Platform | `telegraph-fact` |
-| [`factwire-text-authenticity`](miners/factwire-text-authenticity) | 4407 | FactWire Text Authenticity Check | Consumer Platform | `telegraph-fact` |
+| [`factwire-product-authenticity`](miners/factwire-product-authenticity) | 4420 | Product authenticity assessment | Consumer Automation, Consumer Platform | `telegraph-answers` |
+| [`factwire-text-authenticity`](miners/factwire-text-authenticity) | 4407 | Quote and text authenticity check | Consumer Platform | `telegraph-answers` |
 | [`finwire-crypto-price`](miners/finwire-crypto-price) | 5406 | FinWire Crypto Price | Web3 Native and DeFi | `telegraph-fin` |
 | [`finwire-currency-exchange`](miners/finwire-currency-exchange) | 5407 | FinWire Currency Exchange | Stablecoin | `telegraph-fin` |
 | [`finwire-financial-data`](miners/finwire-financial-data) | 5408 | FinWire Financial Data | Institutional Markets, Mining and Power | `telegraph-fin` |
@@ -111,17 +121,17 @@ Known issues (10 miners, each also in the miner's own README):
 | [`flightwire-flight-availability`](miners/flightwire-flight-availability) | 4451 | FlightWire Flight Availability | Consumer Automation | `telegraph-flight` |
 | [`gaswire-evm-fees`](miners/gaswire-evm-fees) | 5372 | GasWire EVM Fee Oracle | Stablecoin | `telegraph-gas` |
 | [`guardwire-api-health-check`](miners/guardwire-api-health-check) | 4443 | GuardWire API Health Check | Model Economy | `telegraph-guard` |
-| [`guardwire-dns-record-lookup`](miners/guardwire-dns-record-lookup) | 4444 | GuardWire DNS Record Lookup | Model Economy | `telegraph-guard` |
-| [`guardwire-email-security`](miners/guardwire-email-security) | 4445 | GuardWire Email Security Check | Model Economy | `telegraph-guard` |
+| [`guardwire-dns-record-lookup`](miners/guardwire-dns-record-lookup) | 4444 | DNS record lookup | Model Economy | `telegraph-answers` |
+| [`guardwire-email-security`](miners/guardwire-email-security) | 4445 | Email security posture | Model Economy | `telegraph-answers` |
 | [`guardwire-malware-detection`](miners/guardwire-malware-detection) | 4446 | GuardWire Malware Detection | Model Economy | `telegraph-guard` |
 | [`guardwire-port-scan-audit`](miners/guardwire-port-scan-audit) | 4447 | GuardWire Port Scan Audit | Commodities | `telegraph-guard` |
 | [`guardwire-server-uptime-monitor`](miners/guardwire-server-uptime-monitor) | 4448 | GuardWire Server Uptime Monitor | Consumer Automation, Mining and Power | `telegraph-guard` |
-| [`guardwire-threat-ip-reputation`](miners/guardwire-threat-ip-reputation) | 4449 | GuardWire Threat IP Reputation | Model Economy | `telegraph-guard` |
+| [`guardwire-threat-ip-reputation`](miners/guardwire-threat-ip-reputation) | 4449 | IP and domain threat reputation | Model Economy | `telegraph-answers` |
 | [`guardwire-url-safe`](miners/guardwire-url-safe) | 4450 | GuardWire URL Safety Check | Consumer Automation, Consumer Platform | `telegraph-guard` |
 | [`langwire-sentiment-analysis`](miners/langwire-sentiment-analysis) | 4410 | LangWire Sentiment Analysis | Conflict Intelligence, Legal | `telegraph-lang` |
 | [`langwire-text-classification`](miners/langwire-text-classification) | 4411 | LangWire Text Classification | Autonomous Systems, Consumer Platform | `telegraph-lang` |
 | [`langwire-translation`](miners/langwire-translation) | 5411 | LangWire Translation | Consumer Platform, Legal | `telegraph-lang` |
-| [`metricwire-air-quality-index`](miners/metricwire-air-quality-index) | 4984 | MetricWire Air Quality Index | Resources and Agriculture | `telegraph-metric` |
+| [`metricwire-air-quality-index`](miners/metricwire-air-quality-index) | 4984 | Air quality index by county, date and city | Resources and Agriculture | `telegraph-answers` |
 | [`metricwire-grid-power-price`](miners/metricwire-grid-power-price) | 6051 | MetricWire Grid Power Price | Autonomous Systems, Conflict Intelligence | `telegraph-metric` |
 | [`metricwire-live-shelf-price`](miners/metricwire-live-shelf-price) | 4986 | MetricWire Live Shelf Price | Consumer Automation, Consumer Platform | `telegraph-metric` |
 | [`metricwire-loan-interest-rate-quote`](miners/metricwire-loan-interest-rate-quote) | 4987 | MetricWire Loan Interest Rate Quote | Conflict Intelligence, Institutional Markets | `telegraph-metric` |
@@ -135,44 +145,44 @@ Known issues (10 miners, each also in the miner's own README):
 | [`newswire-search`](miners/newswire-search) | 5399 | NewsWire News Search | Personal Agent | `telegraph-news` |
 | [`paydate-solana-pool-depth`](miners/paydate-solana-pool-depth) | 6301 | Paydate Treasury Intelligence | Asset Management, Exchange | `paydate` |
 | [`preflight-ssl-verification`](miners/preflight-ssl-verification) | 5106 | PREFLIGHT Infrastructure Signals | Resources and Agriculture | `preflight-ssl-verification` |
-| [`riskwire-credit-score-verify`](miners/riskwire-credit-score-verify) | 4418 | RiskWire Credit Score Verify | Personal Agent | `telegraph-risk` |
+| [`riskwire-credit-score-verify`](miners/riskwire-credit-score-verify) | 4418 | Credit profile grading | Personal Agent | `telegraph-answers` |
 | [`riskwire-fraud-detection`](miners/riskwire-fraud-detection) | 4415 | RiskWire Fraud Detection | Stablecoin | `telegraph-risk` |
-| [`riskwire-fraud-risk`](miners/riskwire-fraud-risk) | 4416 | RiskWire Fraud Risk | Consumer Platform, Stablecoin | `telegraph-risk` |
+| [`riskwire-fraud-risk`](miners/riskwire-fraud-risk) | 4416 | Fraud risk scoring | Consumer Platform, Stablecoin | `telegraph-answers` |
 | [`riskwire-transaction-risk`](miners/riskwire-transaction-risk) | 4417 | RiskWire Transaction Risk | Mining and Power, Stablecoin | `telegraph-risk` |
-| [`scholarwire-academic-search`](miners/scholarwire-academic-search) | 5388 | ScholarWire Academic Search | Personal Agent | `telegraph-scholar` |
+| [`scholarwire-academic-search`](miners/scholarwire-academic-search) | 5388 | Peer-reviewed paper search | Personal Agent | `telegraph-answers` |
 | [`scholarwire-research-query`](miners/scholarwire-research-query) | 5389 | ScholarWire Research Query | Model Economy | `telegraph-scholar` |
-| [`scholarwire-research-synthesis`](miners/scholarwire-research-synthesis) | 5390 | ScholarWire Research Synthesis | Personal Agent | `telegraph-scholar` |
+| [`scholarwire-research-synthesis`](miners/scholarwire-research-synthesis) | 5390 | Research synthesis from scholarly records | Personal Agent | `telegraph-answers` |
 | [`secwire-cve-lookup`](miners/secwire-cve-lookup) | 5400 | SecWire CVE Lookup | Model Economy | `telegraph-sec` |
 | [`shipwire-delivery-window-verify`](miners/shipwire-delivery-window-verify) | 4452 | ShipWire Delivery Window Verify | Consumer Automation, Consumer Platform | `telegraph-ship` |
-| [`shipwire-shipment-delay-risk`](miners/shipwire-shipment-delay-risk) | 4453 | ShipWire Shipment Delay Risk | Resources and Agriculture | `telegraph-ship` |
+| [`shipwire-shipment-delay-risk`](miners/shipwire-shipment-delay-risk) | 4453 | Shipment delay risk | Resources and Agriculture | `telegraph-answers` |
 | [`shipwire-sla-compliance`](miners/shipwire-sla-compliance) | 4454 | ShipWire SLA Compliance | Consumer Automation, Mining and Power | `telegraph-ship` |
 | [`skywire-forecast`](miners/skywire-forecast) | 5366 | SkyWire Weather Forecast | Resources and Agriculture | `telegraph-sky` |
 | [`skywire-forecast-verify`](miners/skywire-forecast-verify) | 4455 | SkyWire Forecast Verify | Autonomous Systems, Commodities | `telegraph-sky` |
-| [`skywire-storm-alert`](miners/skywire-storm-alert) | 5403 | SkyWire Storm Alert | Resources and Agriculture | `telegraph-sky` |
+| [`skywire-storm-alert`](miners/skywire-storm-alert) | 5403 | Storm risk grade | Resources and Agriculture | `telegraph-answers` |
 | [`skywire-weather-check`](miners/skywire-weather-check) | 5370 | SkyWire Current Weather | Resources and Agriculture | `telegraph-sky` |
-| [`sportwire-game-result`](miners/sportwire-game-result) | 5392 | SportWire Game Result | Web3 Native and DeFi | `telegraph-sport` |
+| [`sportwire-game-result`](miners/sportwire-game-result) | 5392 | Final game scores | Web3 Native and DeFi | `telegraph-answers` |
 | [`sportwire-score`](miners/sportwire-score) | 5391 | SportWire Live Score | Web3 Native and DeFi | `telegraph-sport` |
 | [`taskwire-agent-task`](miners/taskwire-agent-task) | 4412 | TaskWire Agent Task | Personal Agent | `telegraph-task` |
 | [`taskwire-task-completion`](miners/taskwire-task-completion) | 4413 | TaskWire Task Completion | Personal Agent | `telegraph-task` |
 | [`telewire-cloud-resource-usage`](miners/telewire-cloud-resource-usage) | 4456 | TeleWire Cloud Resource Usage | Mining and Power, Personal Agent | `telegraph-tele` |
-| [`telewire-datacenter-telemetry-verify`](miners/telewire-datacenter-telemetry-verify) | 4457 | TeleWire Datacenter Telemetry Verify | Autonomous Systems, Mining and Power | `telegraph-tele` |
+| [`telewire-datacenter-telemetry-verify`](miners/telewire-datacenter-telemetry-verify) | 4457 | Data centre telemetry from the WEDISTRICT dataset | Autonomous Systems, Mining and Power | `telegraph-answers` |
 | [`telewire-sensor-telemetry-verify`](miners/telewire-sensor-telemetry-verify) | 4458 | TeleWire Sensor Telemetry Verify | Autonomous Systems, Consumer Platform | `telegraph-tele` |
 | [`textwire-embedding-generation`](miners/textwire-embedding-generation) | 4993 | TextWire Embedding Generation | Personal Agent | `telegraph-text` |
 | [`textwire-entity-extraction`](miners/textwire-entity-extraction) | 4994 | TextWire Entity Extraction | Asset Management | `telegraph-text` |
 | [`textwire-grammar-spell-check`](miners/textwire-grammar-spell-check) | 4995 | TextWire Grammar and Spell Check | Personal Agent | `telegraph-text` |
 | [`textwire-keyword-extraction`](miners/textwire-keyword-extraction) | 4996 | TextWire Keyword Extraction | Personal Agent | `telegraph-text` |
-| [`textwire-plagiarism-detection`](miners/textwire-plagiarism-detection) | 4997 | TextWire Plagiarism Detection | Consumer Platform | `telegraph-text` |
+| [`textwire-plagiarism-detection`](miners/textwire-plagiarism-detection) | 4997 | Passage source tracing | Consumer Platform | `telegraph-answers` |
 | [`textwire-question-answering`](miners/textwire-question-answering) | 4998 | TextWire Question Answering | Autonomous Systems, Consumer Platform | `telegraph-text` |
 | [`textwire-semantic-similarity`](miners/textwire-semantic-similarity) | 4999 | TextWire Semantic Similarity | Legal | `telegraph-text` |
-| [`textwire-text-summarization`](miners/textwire-text-summarization) | 5000 | TextWire Summarization | Conflict Intelligence, Legal | `telegraph-text` |
+| [`textwire-text-summarization`](miners/textwire-text-summarization) | 5000 | Faithful text and topic summaries | Conflict Intelligence, Legal | `telegraph-answers` |
 | [`tradewire-commerce-purchase-verify`](miners/tradewire-commerce-purchase-verify) | 4489 | TradeWire Commerce Purchase Verify | Consumer Automation | `telegraph-trade` |
-| [`tradewire-event-outcome-resolution`](miners/tradewire-event-outcome-resolution) | 4490 | TradeWire Event Outcome Resolution | Asset Management, Conflict Intelligence | `telegraph-trade` |
+| [`tradewire-event-outcome-resolution`](miners/tradewire-event-outcome-resolution) | 4490 | Event outcome resolution | Asset Management, Conflict Intelligence | `telegraph-answers` |
 | [`tradewire-invoice-ledger-reconcile`](miners/tradewire-invoice-ledger-reconcile) | 4491 | TradeWire Invoice Ledger Reconcile | Stablecoin | `telegraph-trade` |
 | [`tradewire-payment-method-verify`](miners/tradewire-payment-method-verify) | 4492 | TradeWire Payment Method Verify | Stablecoin | `telegraph-trade` |
-| [`tradewire-purchase-order-verify`](miners/tradewire-purchase-order-verify) | 4493 | TradeWire Purchase Order Verify | Personal Agent | `telegraph-trade` |
+| [`tradewire-purchase-order-verify`](miners/tradewire-purchase-order-verify) | 4493 | Purchase order and supplier match | Personal Agent | `telegraph-answers` |
 | [`tradewire-social-bot-detection`](miners/tradewire-social-bot-detection) | 4494 | TradeWire Social Bot Detection | Conflict Intelligence, Consumer Platform | `telegraph-trade` |
 | [`travelwire-travel-disruption`](miners/travelwire-travel-disruption) | 4459 | TravelWire Travel Disruption | Consumer Automation, Resources and Agriculture | `telegraph-travel` |
-| [`tripwire-fare-rule-verify`](miners/tripwire-fare-rule-verify) | 4460 | TripWire Fare Rule Verify | Consumer Automation | `telegraph-trip` |
+| [`tripwire-fare-rule-verify`](miners/tripwire-fare-rule-verify) | 4460 | Airline fare rules | Consumer Automation | `telegraph-answers` |
 | [`tripwire-return-policy-verify`](miners/tripwire-return-policy-verify) | 4461 | TripWire Return Policy Verify | Consumer Automation | `telegraph-trip` |
 | [`tripwire-transit-lock`](miners/tripwire-transit-lock) | 4462 | TripWire Transit Lock Verify | Consumer Automation | `telegraph-trip` |
 | [`trustwire-ai-text-detection`](miners/trustwire-ai-text-detection) | 4989 | TrustWire AI Text Detection | Personal Agent | `telegraph-trust` |
@@ -191,8 +201,8 @@ Known issues (10 miners, each also in the miner's own README):
 | [`verifywire-token-total-supply`](miners/verifywire-token-total-supply) | 5937 | VerifyWire Token Total Supply | Asset Management, Exchange | `telegraph-verify` |
 | [`verifywire-validator-performance`](miners/verifywire-validator-performance) | 5938 | VerifyWire Validator Performance Verify | Asset Management, Mining and Power | `telegraph-verify` |
 | [`verifywire-wash-trading`](miners/verifywire-wash-trading) | 4438 | VerifyWire Wash Trading Detection | Asset Management, Exchange | `telegraph-verify` |
-| [`vesselwire-vessel-telemetry-verify`](miners/vesselwire-vessel-telemetry-verify) | 4463 | VesselWire Vessel Telemetry Verify | Commodities, Conflict Intelligence | `telegraph-vessel` |
-| [`visionwire-image-captioning`](miners/visionwire-image-captioning) | 4439 | VisionWire Image Captioning | Autonomous Systems, Conflict Intelligence | `telegraph-vision` |
+| [`vesselwire-vessel-telemetry-verify`](miners/vesselwire-vessel-telemetry-verify) | 4463 | Vessel identity and AIS position | Commodities, Conflict Intelligence | `telegraph-answers` |
+| [`visionwire-image-captioning`](miners/visionwire-image-captioning) | 4439 | Image captions and alt text | Autonomous Systems, Conflict Intelligence | `telegraph-answers` |
 | [`visionwire-kyc-liveness`](miners/visionwire-kyc-liveness) | 4440 | VisionWire KYC Biometric Liveness | Personal Agent | `telegraph-vision` |
 | [`visionwire-media-forensic`](miners/visionwire-media-forensic) | 4977 | VisionWire Media Forensic Verify | Conflict Intelligence, Consumer Platform | `telegraph-vision` |
 | [`visionwire-satellite-imagery`](miners/visionwire-satellite-imagery) | 4442 | VisionWire Satellite Imagery Analysis | Autonomous Systems, Conflict Intelligence | `telegraph-vision` |
@@ -266,7 +276,7 @@ Known issues (10 miners, each also in the miner's own README):
 | [`zk-event-oracle`](miners/zk-event-oracle) | 4916 | ZK Event Outcome Oracle | Asset Management, Conflict Intelligence | `telegraph-trade` |
 | [`zk-event-sets-g53`](miners/zk-event-sets-g53) | 5182 | ZK Source-Verified Event and Set Outcomes | Asset Management, Conflict Intelligence | `telegraph-trade` |
 | [`zk-execroute`](miners/zk-execroute) | 5012 | ZK Ethereum Execution Route | Web3 Native and DeFi | `telegraph-s2-execroute` |
-| [`zk-extract-g4`](miners/zk-extract-g4) | 4960 | ZK Literal Document Extraction | Legal, Personal Agent | `telegraph-net` |
+| [`zk-extract-g4`](miners/zk-extract-g4) | 4960 | Content and citation field extraction | Legal, Personal Agent | `telegraph-answers` |
 | [`zk-extract-sum`](miners/zk-extract-sum) | 5030 | Source-Extractive Summarization | Conflict Intelligence, Legal | `telegraph-text` |
 | [`zk-fare-clause`](miners/zk-fare-clause) | 6069 | ZK Fare Clause Verification | Consumer Automation | `telegraph-trip` |
 | [`zk-fare-context`](miners/zk-fare-context) | 6067 | ZK Scoped Fare Verification | Consumer Automation | `telegraph-trip` |
@@ -284,7 +294,7 @@ Known issues (10 miners, each also in the miner's own README):
 | [`zk-gameproof`](miners/zk-gameproof) | 5050 | SportWire Verified Historical Game Result | Web3 Native and DeFi | `telegraph-sport` |
 | [`zk-gasfees`](miners/zk-gasfees) | 4902 | ZK GasWire Canonical Fee Snapshot | Stablecoin | `telegraph-gas` |
 | [`zk-gh-uptime`](miners/zk-gh-uptime) | 6032 | GitHub Component Uptime Research Candidate | Consumer Automation, Mining and Power | `telegraph-ship` |
-| [`zk-ghsapub`](miners/zk-ghsapub) | 5066 | CodeWire Reviewed Advisory Publication Lookup | Exchange, Model Economy | `telegraph-code` |
+| [`zk-ghsapub`](miners/zk-ghsapub) | 5066 | Code and package security review | Exchange, Model Economy | `telegraph-answers` |
 | [`zk-gridbounded`](miners/zk-gridbounded) | 6110 | ZK Bounded CAISO Day-Ahead Prices | Autonomous Systems, Conflict Intelligence | `telegraph-s2-caisodam` |
 | [`zk-gridexact`](miners/zk-gridexact) | 6098 | ZK Exact CAISO Day-Ahead Prices | Autonomous Systems, Conflict Intelligence | `telegraph-s2-caisodam` |
 | [`zk-gridprecise`](miners/zk-gridprecise) | 6108 | ZK Precise CAISO Day-Ahead Prices | Autonomous Systems, Conflict Intelligence | `telegraph-s2-caisodam` |
@@ -309,7 +319,7 @@ Known issues (10 miners, each also in the miner's own README):
 | [`zk-liq-verified`](miners/zk-liq-verified) | 5059 | VerifyWire Exact Pool Liquidity | Asset Management, Exchange | `telegraph-verify` |
 | [`zk-llm-general`](miners/zk-llm-general) | 4880 | AssistWire General LLM Evaluation | Consumer Platform, Model Economy | `telegraph-assist` |
 | [`zk-loan-official-v5`](miners/zk-loan-official-v5) | 5151 | ZK Official Published Loan Benchmarks | Conflict Intelligence, Institutional Markets | `telegraph-metric` |
-| [`zk-loan-published`](miners/zk-loan-published) | 5041 | ZK Published Loan Reference Rates | Conflict Intelligence, Institutional Markets | `telegraph-metric` |
+| [`zk-loan-published`](miners/zk-loan-published) | 5041 | Published loan and benchmark interest rates | Conflict Intelligence, Institutional Markets | `telegraph-answers` |
 | [`zk-loan-rates-v12`](miners/zk-loan-rates-v12) | 5219 | MetricWire Published Rate Instruments | Conflict Intelligence, Institutional Markets | `telegraph-metric` |
 | [`zk-macro-wdi-v2`](miners/zk-macro-wdi-v2) | 5094 | ZK Macro WDI Observations | Asset Management, Commodities | `telegraph-metric` |
 | [`zk-macro-year`](miners/zk-macro-year) | 5016 | ZK Macro Year, World Bank unemployment | Asset Management, Commodities | `telegraph-data` |
@@ -362,7 +372,7 @@ Known issues (10 miners, each also in the miner's own README):
 | [`zk-routeclear`](miners/zk-routeclear) | 5228 | RouteClear Confirmed Execution Decisions | Web3 Native and DeFi | `telegraph-s2-routeclear` |
 | [`zk-routecost`](miners/zk-routecost) | 5009 | RouteCost Verified Ethereum Execution Economics | Web3 Native and DeFi | `telegraph-s2-routecost` |
 | [`zk-routefine`](miners/zk-routefine) | 5003 | RouteFine Verified Ethereum Routing | Web3 Native and DeFi | `telegraph-s2-routefine` |
-| [`zk-routeflex`](miners/zk-routeflex) | 5227 | RouteFlex Joint Cross-Venue Execution Routes | Web3 Native and DeFi | `telegraph-s2-routeflex` |
+| [`zk-routeflex`](miners/zk-routeflex) | 5227 | ETH to USDC execution route | Web3 Native and DeFi | `telegraph-answers` |
 | [`zk-routegrid`](miners/zk-routegrid) | 5014 | RouteGrid Verified Ethereum Routing | Web3 Native and DeFi | `telegraph-s2-routegrid` |
 | [`zk-routeguard`](miners/zk-routeguard) | 5004 | RouteGuard Verified Ethereum Routing | Web3 Native and DeFi | `telegraph-s2-routeguard` |
 | [`zk-routehub`](miners/zk-routehub) | 5008 | RouteHub Verified Ethereum Routing | Web3 Native and DeFi | `telegraph-s2-routehub` |
@@ -381,7 +391,7 @@ Known issues (10 miners, each also in the miner's own README):
 | [`zk-sanctionswide`](miners/zk-sanctionswide) | 5256 | ZK Official Sanctions Match | Commodities, Conflict Intelligence | `telegraph-s2-sanctionsplus` |
 | [`zk-sanmatch`](miners/zk-sanmatch) | 5244 | ZK Official Sanctions Match | Commodities, Conflict Intelligence | `telegraph-s2-sanmatch` |
 | [`zk-scholar`](miners/zk-scholar) | 4922 | ScholarWire Verified Academic Search | Personal Agent | `telegraph-scholar` |
-| [`zk-scholar-bound`](miners/zk-scholar-bound) | 5126 | ZK Scholar Identity-Bound Research | Model Economy | `telegraph-scholar` |
+| [`zk-scholar-bound`](miners/zk-scholar-bound) | 5126 | Research answers with sources | Model Economy | `telegraph-answers` |
 | [`zk-scholar-counts`](miners/zk-scholar-counts) | 5116 | ZK Scholar Source-Scoped Research | Model Economy | `telegraph-scholar` |
 | [`zk-scholar-links`](miners/zk-scholar-links) | 5127 | ZK Scholar Source-Scoped Research Links | Model Economy | `telegraph-scholar` |
 | [`zk-scholar-metrics`](miners/zk-scholar-metrics) | 5117 | ScholarWire Source-Scoped Research | Model Economy | `telegraph-scholar` |
@@ -435,7 +445,7 @@ Known issues (10 miners, each also in the miner's own README):
 | [`zk-txread`](miners/zk-txread) | 5190 | ChainWire Verified Transaction Read | Web3 Native and DeFi | `telegraph-chain` |
 | [`zk-uk-filings`](miners/zk-uk-filings) | 6076 | UK-enabled Regulatory Filing Window | Asset Management, Institutional Markets | `telegraph-s2-filing` |
 | [`zk-upptime`](miners/zk-upptime) | 4951 | Upptime Public HTTP Availability | Consumer Automation, Mining and Power | `telegraph-ship` |
-| [`zk-uptime-evidence`](miners/zk-uptime-evidence) | 5270 | GuardWire Uptime Evidence | Consumer Automation, Mining and Power | `telegraph-guard` |
+| [`zk-uptime-evidence`](miners/zk-uptime-evidence) | 5270 | HTTP availability probe | Consumer Automation, Mining and Power | `telegraph-answers` |
 | [`zk-url-guard`](miners/zk-url-guard) | 4900 | GuardWire Source-Backed URL Safety | Consumer Automation, Consumer Platform | `telegraph-guard` |
 | [`zk-url-proof`](miners/zk-url-proof) | 5032 | ZK Source-Grounded URL Verdict | Model Economy | `telegraph-net` |
 | [`zk-usd-price`](miners/zk-usd-price) | 4914 | ZK USD Spot Price | Web3 Native and DeFi | `telegraph-fin` |
@@ -456,7 +466,7 @@ Known issues (10 miners, each also in the miner's own README):
 | [`zk-wikibot-global`](miners/zk-wikibot-global) | 6055 | ZK Wiki Local and Linked Global Bot Declarations | Conflict Intelligence, Consumer Platform | `telegraph-trade` |
 | [`zk-window-intl`](miners/zk-window-intl) | 5074 | Cross-Checked Domestic and International Delivery Windows | Consumer Automation, Consumer Platform | `telegraph-ship` |
 | [`zk-window-saver`](miners/zk-window-saver) | 5107 | ZK Source-Checked Delivery Service Windows | Consumer Automation, Consumer Platform | `telegraph-ship` |
-| [`zk-wxobs`](miners/zk-wxobs) | 4929 | SkyWire Recorded Weather Verification | Autonomous Systems, Commodities | `telegraph-sky` |
+| [`zk-wxobs`](miners/zk-wxobs) | 4929 | Recorded weather and forecast verification | Autonomous Systems, Commodities | `telegraph-answers` |
 | [`zk-wxrecord`](miners/zk-wxrecord) | 5213 | SkyWire Original Recorded Weather | Autonomous Systems, Commodities | `telegraph-sky` |
 | [`zk-xfer-bnb`](miners/zk-xfer-bnb) | 5077 | VerifyWire Named BNB Smart Chain Transfer Verification | Asset Management, Consumer Automation | `telegraph-verify` |
 | [`zk-xfer-verified`](miners/zk-xfer-verified) | 5040 | VerifyWire Corroborated Transfer Verification | Asset Management, Consumer Automation | `telegraph-verify` |
@@ -465,7 +475,7 @@ Known issues (10 miners, each also in the miner's own README):
 | [`zk-yield-core`](miners/zk-yield-core) | 5055 | VerifyWire Verified Lending Yield | Asset Management, Stablecoin | `telegraph-verify` |
 | [`zk-yield-six`](miners/zk-yield-six) | 5169 | VerifyWire Six-Network Contract Yield | Asset Management, Stablecoin | `telegraph-verify` |
 | [`zkasuran-s2-baltic-port-anchorage`](miners/zkasuran-s2-baltic-port-anchorage) | 6189 | Baltic Port Anchorage Watch | Commodities, Conflict Intelligence | `telegraph-vessel` |
-| [`zkasuran-s2-chat`](miners/zkasuran-s2-chat) | 6133 | Bounded Chat Answers | Personal Agent | `telegraph-text` |
+| [`zkasuran-s2-chat`](miners/zkasuran-s2-chat) | 6133 | General assistant replies | Personal Agent | `telegraph-answers` |
 | [`zkasuran-s2-deepfake`](miners/zkasuran-s2-deepfake) | 6138 | Media Visual Assessment | Consumer Platform | `telegraph-vision` |
 | [`zkasuran-s2-digital-stock`](miners/zkasuran-s2-digital-stock) | 6132 | Digital Allocation Stock | Consumer Automation, Consumer Platform | `telegraph-s2-hashprice` |
 | [`zkasuran-s2-parcel-status`](miners/zkasuran-s2-parcel-status) | 6190 | Carrier Parcel Status | Asset Management, Stablecoin | `telegraph-vessel` |

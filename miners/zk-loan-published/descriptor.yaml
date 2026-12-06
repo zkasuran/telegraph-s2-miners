@@ -1,53 +1,60 @@
-# The node's record of this miner, exported on 2026-12-04.
-# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/a88ed8e8ae79c5800e4965eaef1167a835c9b8c5/s2/zk-loan-published.yaml
+# The node's record of this miner, exported on 2026-12-06.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-s2-miners/b9f8a5c0a94996cefc03024fbded297b5965a556/answers/descriptors/zk-loan-published.yaml
 version: '1'
 kind: miner
 id: 5041
 slug: zk-loan-published
 protocol: generic
-name: ZK Published Loan Reference Rates
-description: Published US bank prime, effective federal funds and primary-credit rates from Federal Reserve H.15;
-  Freddie Mac 30-year PMMS from its permitted official RSS; SOFR from the New York Fed; annual bank lending indicators
-  from World Bank. Preserves the requested series, observation period and published percentage. Returns unavailable
-  for unsupported series and historical or personalized quotes.
-base_url: https://telegraph-metric.margyn.workers.dev
+name: Published loan and benchmark interest rates
+description: 'Published interest rates in percent from their publishers: average interest rates on US Treasury securities
+  (Fiscal Data), SOFR, the effective federal funds rate, prime, 15 and 30 year mortgage averages, auto, personal
+  and credit card rates (Federal Reserve G.19), Treasury yields, the discount rate and the ECB and SONIA rates.'
+base_url: https://telegraph-answers.vercel.app
 endpoints:
 - path: /loan
   method: GET
-  description: Read the named published rate in percent with source and observation date.
+  description: Quotes a published rate. Send the whole request as question with the rate and the date. Returns rate_pct
+    and a paragraph naming the series, the publisher and the observation date.
 input_schema:
   properties:
-    rate:
-      description: Which published rate; retain the full series, country and mortgage term.
-      maxLength: 256
+    prompt:
+      description: 'Alias of question: the complete request, verbatim.'
       type: string
-  required:
-  - rate
+    query:
+      description: 'Alias of question: the complete request, verbatim.'
+      type: string
+    question:
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even
+        when the other parameters are filled.
+      type: string
+    rate:
+      description: Which published rate.
+      type: string
   type: object
 output_schema:
   properties:
-    observation_date:
+    answer:
       type: string
-    rate_name:
-      type: string
+    confidence:
+      type: number
     rate_pct:
-      description: Published annual percent; null when unavailable.
-      type:
-      - number
-      - 'null'
-    source:
-      type: string
-    status:
+      type: number
+    reason:
       type: string
     summary:
+      type: string
+    verdict:
       type: string
   type: object
 signal_mapping:
   confidence_field: confidence
-  label_field: summary
-  reason_field: source
+  label_field: verdict
+  reason_field: reason
 supported_intents:
 - LOAN_INTEREST_RATE_QUOTE_GENERAL
+docs:
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
 min_price_usdc: 10000
 wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
 fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

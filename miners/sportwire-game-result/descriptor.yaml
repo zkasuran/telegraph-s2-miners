@@ -1,105 +1,69 @@
-# The node's record of this miner, exported on 2026-12-04.
-# The descriptor file the node registered: https://gateway.pinata.cloud/ipfs/Qmc8Bx5cVDKBvDfr4KXpBsMstKsstRDYUSSCFx31d57EEh
+# The node's record of this miner, exported on 2026-12-06.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-s2-miners/b9f8a5c0a94996cefc03024fbded297b5965a556/answers/descriptors/sportwire-game-result.yaml
 version: '1'
 kind: miner
 id: 5392
 slug: sportwire-game-result
 protocol: generic
-name: SportWire Game Result
-description: 'Final result and winner of a team''s most recent game, read live from ESPN''s public scoreboard API
-  at request time and returned as one natural sentence in an "X beat Y 110-104 (final)" shape. Answers the GAME_RESULT
-  intent for the NBA, NFL, MLB, NHL, the Premier League, LaLiga and MLS. Name a team or pass a whole question. No
-  API key, nothing cached that can go stale.
-
-  '
-base_url: https://telegraph-sport.margyn.workers.dev
+name: Final game scores
+description: Final scores of games between two named teams on a date, read from the ESPN scoreboards of the NFL,
+  NBA, MLB, NHL, WNBA, college leagues and the major soccer leagues and cups.
+base_url: https://telegraph-answers.vercel.app
 endpoints:
 - path: /game
   method: GET
-  description: 'Most recent final for one team, team and league as query parameters (?team=knicks&league=nba). Also
-    accepts a whole question in ?question=.
-
-    '
-- path: /game/{team}
-  method: GET
-  description: 'Same answer with the team in the path. An unsubstituted template resolves to the latest final NBA
-    game rather than erroring.
-
-    '
+  description: Returns the final score of a game. Send the whole request as question with the two teams and the
+    date. Returns winner, home and away team, both scores, the date and a one-paragraph result.
 input_schema:
   properties:
-    league:
-      description: League to look in, one of nba, nfl, mlb, nhl, epl, laliga, mls. Optional; inferred from the team
-        when left out.
+    game:
+      description: 'The finished game: teams and date.'
+      type: string
+    prompt:
+      description: 'Alias of question: the complete request, verbatim.'
+      type: string
+    query:
+      description: 'Alias of question: the complete request, verbatim.'
       type: string
     question:
-      description: 'The full natural-language question, verbatim, for example "Who won the Knicks game?". The miner
-        reads the team and the league from it, so passing the whole question works as well as naming the team.
-
-        '
-      type: string
-    team:
-      description: Club or franchise name whose most recent final is wanted, for example Lakers, Yankees or Liverpool.
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even
+        when the other parameters are filled.
       type: string
   type: object
 output_schema:
   properties:
-    as_of:
-      description: ISO 8601 timestamp of the read.
+    answer:
       type: string
     away_score:
-      description: Away team final score as an exact integer.
-      type: integer
+      type: number
     away_team:
-      description: Away team display name.
       type: string
     confidence:
-      description: 0.97 for a direct ESPN read of a completed game.
       type: number
     date:
-      description: ISO 8601 date of the game.
       type: string
-    final:
-      description: True, this intent only reports completed games.
-      type: boolean
     home_score:
-      description: Home team final score as an exact integer.
-      type: integer
+      type: number
     home_team:
-      description: Home team display name.
       type: string
-    league:
-      description: Canonical league key the answer refers to.
-      type: string
-    league_name:
-      description: Human league name, for example NBA or Premier League.
-      type: string
-    status:
-      description: Game status in words, normally Final or Full Time.
+    reason:
       type: string
     summary:
-      description: One sentence naming the winner, the loser and the final score, then a Readings block.
+      type: string
+    verdict:
       type: string
     winner:
-      description: Winning team name or "draw" when the game ended level.
       type: string
   type: object
 signal_mapping:
   confidence_field: confidence
-  label_field: summary
-  reason_field: summary
+  label_field: verdict
+  reason_field: reason
 supported_intents:
 - GAME_RESULT_GENERAL
-limitations:
-- code: MAX_PARAM_VALUE
-  message: team is a club or franchise name such as Lakers, Yankees or Liverpool. A whole question is accepted too.
-    League is one of nba, nfl, mlb, nhl, epl, laliga, mls.
-  param: team
-  property: length
-  value_num: 80
-  operator: lte
 docs:
-  documentation: https://telegraph-sport.margyn.workers.dev/
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
 min_price_usdc: 10000
 wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
 fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

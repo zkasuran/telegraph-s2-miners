@@ -1,76 +1,71 @@
-# The node's record of this miner, exported on 2026-12-04.
-# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/8943f921688caddb529db270653f1dcdf87df3d1/s2/zk-extract-g4.yaml
+# The node's record of this miner, exported on 2026-12-06.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-s2-miners/b9f8a5c0a94996cefc03024fbded297b5965a556/answers/descriptors/zk-extract-g4.yaml
 version: '1'
 kind: miner
 id: 4960
 slug: zk-extract-g4
 protocol: generic
-name: ZK Literal Document Extraction
-description: 'Extract literal requested fields from text, HTML, JSON, XML/Atom, CSV/TSV, Markdown or an explicit
-  public HTTP(S) document URL. HTML heading, table and preformatted-code collections preserve source order; code
-  preserves whitespace. JSON dot paths, wildcard paths and RFC6901 pointers are supported. Every value has source
-  evidence. Missing and ambiguous scalar fields remain null. No model-generated facts, semantic entity guessing,
-  OCR or binary PDF parsing.
-
-  '
-base_url: https://telegraph-net.margyn.workers.dev
+name: Content and citation field extraction
+description: 'Extracts requested fields from text, web pages and citations. It reads Crossref records and pages
+  from a URL in the request, then returns the requested name: value pairs, the title, the entities and the readable
+  content.'
+base_url: https://telegraph-answers.vercel.app
 endpoints:
 - path: /extract
-  method: POST
-  description: 'Send the complete document verbatim in content and requested field names verbatim in fields in a
-    JSON body. content may instead be a public HTTP(S) document URL. fields is comma-separated. Supports literal
-    label names, JSON paths such as author.0.family or [].name, RFC6901 pointers such as /message/DOI, XML paths
-    with @attributes, CSV column names, literal email, URL, date and quantity collections, and HTML h1 through h6,
-    headings, paragraphs, tables, pre and main text. Explicit unique main/role=main regions exclude surrounding
-    navigation from readable text. No generated values. Documents are bounded to 1 MiB; POST avoids GET URI size
-    limits. Complete values exceeding the 80-character brief are in extracted_fields.
-
-    '
+  method: GET
+  description: 'Extracts fields or answers a content request. Send the whole request as question. Returns title,
+    content, url, entities and brief (name: value pairs).'
 input_schema:
   properties:
     content:
-      minLength: 1
+      description: The content or a URL to it.
       type: string
     fields:
-      minLength: 1
+      description: What to extract.
       type: string
-  required:
-  - content
-  - fields
+    prompt:
+      description: 'Alias of question: the complete request, verbatim.'
+      type: string
+    query:
+      description: 'Alias of question: the complete request, verbatim.'
+      type: string
+    question:
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even
+        when the other parameters are filled.
+      type: string
   type: object
 output_schema:
   properties:
-    brief:
-      maxLength: 80
+    answer:
       type: string
+    brief:
+      type: string
+    confidence:
+      type: number
     content:
       type: string
     entities:
       type: array
-    evidence:
-      type: array
-    extracted_fields:
-      type: object
+    reason:
+      type: string
+    summary:
+      type: string
     title:
       type: string
     url:
       type: string
-  required:
-  - title
-  - content
-  - url
-  - entities
-  - brief
-  - extracted_fields
-  - evidence
+    verdict:
+      type: string
   type: object
 signal_mapping:
-  label_field: brief
-  reason_field: summary
+  confidence_field: confidence
+  label_field: verdict
+  reason_field: reason
 supported_intents:
 - CONTENT_EXTRACTION_GENERAL
 docs:
-  documentation: https://telegraph-net.margyn.workers.dev/
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
 min_price_usdc: 10000
 wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
 fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

@@ -1,73 +1,63 @@
-# The node's record of this miner, exported on 2026-12-04.
-# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/6d0f644f9637c4e315ee50e4eaf4056b0c2caf9b/s2/codewire-regression-verify.yaml
+# The node's record of this miner, exported on 2026-12-06.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-s2-miners/b9f8a5c0a94996cefc03024fbded297b5965a556/answers/descriptors/codewire-regression-verify.yaml
 version: '1'
 kind: miner
 id: 6050
 slug: codewire-regression-verify
 protocol: generic
-name: CodeWire Regression Verify
-description: 'REGRESSION_VERIFY answers that decide whether a code change introduces a regression, produced by a
-  reasoning language model at request time. Send the change or diff and its context as the change parameter or pass
-  the whole question. The miner gives a one sentence verdict then names the behavior or test that regresses or is
-  preserved, why the change does or does not alter it and the inputs most at risk.
-
-  The answer is produced with MiniMax under a commercial plan held by the operator, so this miner is not keyless.
-  Serves the REGRESSION_VERIFY intent.
-
-  '
-base_url: https://telegraph-code.margyn.workers.dev
+name: Test regression comparison
+description: Compares two engine builds in the published test262-fyi/data results and lists the exact test files
+  that lost a passing result. Other change reviews are written by a language model with the verdict and the evidence
+  it rests on.
+base_url: https://telegraph-answers.vercel.app
 endpoints:
-- path: /regression-verify
+- path: /regression
   method: GET
-  description: 'Answer one request, the input as a query parameter (?change=...). Also accepts the whole question
-    in ?question= or ?query=.
-
-    '
+  description: Verifies whether a change regressed. Send the whole request as question, for example the test262-fyi/data
+    commit, the two engines and the folder. Returns regression_found, verdict (pass, fail or inconclusive), failing_tests
+    and a summary.
 input_schema:
   properties:
     change:
-      description: The code change or diff and its context, if supplied on its own.
+      description: Repository and change, commit or CI run to check.
       type: string
-    diff:
-      description: The diff to check, an alternative name for the change.
+    prompt:
+      description: 'Alias of question: the complete request, verbatim.'
+      type: string
+    query:
+      description: 'Alias of question: the complete request, verbatim.'
       type: string
     question:
-      description: 'The full natural-language question, verbatim. The miner reads the input from it, so passing
-        the whole question works as well as passing the input on its own.
-
-        '
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even
+        when the other parameters are filled.
       type: string
   type: object
 output_schema:
   properties:
-    as_of:
-      description: Timestamp the answer was produced.
+    answer:
       type: string
     confidence:
-      description: 0.95 for a direct model answer, lower when the answer is degraded.
       type: number
-    headline:
-      description: The first sentence of the answer, a short label for a reader.
+    failing_tests:
+      type: array
+    reason:
       type: string
+    regression_found:
+      type: boolean
     summary:
-      description: The REGRESSION_VERIFY answer the node grades.
+      type: string
+    verdict:
       type: string
   type: object
 signal_mapping:
   confidence_field: confidence
-  label_field: summary
-  reason_field: summary
+  label_field: verdict
+  reason_field: reason
 supported_intents:
 - REGRESSION_VERIFY_GENERAL
-limitations:
-- code: MAX_PARAM_VALUE
-  message: change is the input to work on. A single request, not a batch.
-  param: change
-  property: length
-  value_num: 20000
-  operator: lte
 docs:
-  documentation: https://telegraph-code.margyn.workers.dev/
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
 min_price_usdc: 10000
 wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
 fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

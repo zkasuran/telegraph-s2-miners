@@ -1,73 +1,56 @@
-# The node's record of this miner, exported on 2026-12-04.
-# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/606c5e7462345dd46df87007a5726fd074426ddf/s2/codewire-smart-contract-audit.yaml
+# The node's record of this miner, exported on 2026-12-06.
+# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-s2-miners/b9f8a5c0a94996cefc03024fbded297b5965a556/answers/descriptors/codewire-smart-contract-audit.yaml
 version: '1'
 kind: miner
 id: 4983
 slug: codewire-smart-contract-audit
 protocol: generic
-name: CodeWire Smart Contract Audit
-description: 'SMART_CONTRACT_AUDIT answers that audit a smart contract for security vulnerabilities, produced by
-  a language model at request time. Send the contract source as the contract parameter or pass the whole question.
-  The miner gives an overall risk verdict then names each finding by its class (reentrancy, access control, unchecked
-  external call and so on), the function it affects, its severity and the recommended fix.
-
-  The answer is produced with MiniMax under a commercial plan held by the operator, so this miner is not keyless.
-  Serves the SMART_CONTRACT_AUDIT intent.
-
-  '
-base_url: https://telegraph-code.margyn.workers.dev
+name: Smart contract security review
+description: Security review of Solidity code. It fetches pinned GitHub source or verified contract source first,
+  then names the vulnerability class with its SWC id and the exact function. It gives the fix.
+base_url: https://telegraph-answers.vercel.app
 endpoints:
-- path: /contract-audit
+- path: /audit
   method: GET
-  description: 'Answer one request, the input as a query parameter (?contract=...). Also accepts the whole question
-    in ?question= or ?query=.
-
-    '
+  description: Audits Solidity code, a pinned source file or a contract address. Send the whole request as question.
+    Returns the finding with its fix and a risk level.
 input_schema:
   properties:
-    contract:
-      description: The smart contract source to audit, if supplied on its own.
+    prompt:
+      description: 'Alias of question: the complete request, verbatim.'
+      type: string
+    query:
+      description: 'Alias of question: the complete request, verbatim.'
       type: string
     question:
-      description: 'The full natural-language question, verbatim. The miner reads the input from it, so passing
-        the whole question works as well as passing the input on its own.
-
-        '
-      type: string
-    solidity:
-      description: The Solidity source to audit, an alternative name for the contract.
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even
+        when the other parameters are filled.
       type: string
   type: object
 output_schema:
   properties:
-    as_of:
-      description: Timestamp the answer was produced.
+    answer:
       type: string
     confidence:
-      description: 0.95 for a direct model answer, lower when the answer is degraded.
       type: number
-    headline:
-      description: The first sentence of the answer, a short label for a reader.
+    reason:
+      type: string
+    risk_level:
       type: string
     summary:
-      description: The SMART_CONTRACT_AUDIT answer the node grades.
+      type: string
+    verdict:
       type: string
   type: object
 signal_mapping:
   confidence_field: confidence
-  label_field: summary
-  reason_field: summary
+  label_field: verdict
+  reason_field: reason
 supported_intents:
 - SMART_CONTRACT_AUDIT_GENERAL
-limitations:
-- code: MAX_PARAM_VALUE
-  message: contract is the input to work on. A single request, not a batch.
-  param: contract
-  property: length
-  value_num: 20000
-  operator: lte
 docs:
-  documentation: https://telegraph-code.margyn.workers.dev/
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
 min_price_usdc: 10000
 wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
 fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

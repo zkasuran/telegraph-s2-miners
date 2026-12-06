@@ -1,20 +1,20 @@
-# GuardWire Uptime Evidence
+# HTTP availability probe
 
 Registration `5270`, slug `zk-uptime-evidence`. Telegraph devnode (Ethereum Sepolia testnet). Wallet `0x8b22...5287`.
 
 ## What it does
 
-One public HTTP(S) endpoint observation plus attributable official provider status and incident evidence when supported. Accepts the caller's full question and optional explicit URL; never substitutes an unrelated provider for a target. Reports immediate HTTP status, time to response headers, redirect scope and worker vantage. Serves SERVER_UPTIME_MONITOR. Mission fit: Consumer Automation, Mining and Power (listed intent).
+Probes an HTTP or HTTPS URL twice and reports is_up, the HTTP status, the time to first byte, DNS, TCP and TLS timings, the TLS version, the certificate issuer and expiry and the redirect chain. Serves SERVER_UPTIME_MONITOR. Mission fit: Consumer Automation, Mining and Power (listed intent).
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-guard.margyn.workers.dev/" 2. Expect a JSON answer; the endpoint and parameters are in the descriptor. 3. Through Telegraph the node routes SERVER_UPTIME_MONITOR questions to this miner (registration 5270, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-answers.vercel.app/uptime?question=What+is+the+capital+of+France%3F" 2. Expect a JSON answer; the endpoint and parameters are in the descriptor. 3. Through Telegraph the node routes SERVER_UPTIME_MONITOR questions to this miner (registration 5270, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
 
 ## Evidence
 
-Registration 5270 (zk-uptime-evidence) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: SERVER_UPTIME_MONITOR: rank 2, score 0.8871, epoch 117. The node counts 5 requests served by this miner. Checked on 2026-12-04: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-uptime-evidence.
+Registration 5270 (zk-uptime-evidence) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: SERVER_UPTIME_MONITOR: rank 7, score 0.9837, epoch 129. The node counts 5 requests served by this miner. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-uptime-evidence.
 
 ## Where the code is
 
-The Worker that serves this miner is `telegraph-guard`. Its bundled modules are in `../../workers/telegraph-guard/`.
-`descriptor.yaml` in this folder is the node's record of the miner. The descriptor file the node registered is https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/3def443d904707c9e8b970dd1986e5851ae00f85/s2/zk-uptime-evidence.yaml.
+This miner is served by the shared answer service `telegraph-answers` (a Vercel function with one route per Intent). Its source is in `../../answers/`.
+`descriptor.yaml` in this folder is the node's record of the miner. The descriptor file the node registered is https://raw.githubusercontent.com/zkasuran/telegraph-s2-miners/b9f8a5c0a94996cefc03024fbded297b5965a556/answers/descriptors/zk-uptime-evidence.yaml.
