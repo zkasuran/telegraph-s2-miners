@@ -56,6 +56,9 @@ async function treasuryAvg(text) {
   return tot ? { rate: Number(tot.avg_interest_rate_amt), text: `The average interest rate on total interest-bearing U.S. debt was ${Number(tot.avg_interest_rate_amt).toFixed(3)}% for the record date ${rd}. Component rates: ${month.map((r) => `${r.security_desc} ${r.avg_interest_rate_amt}%`).join("; ")}. Source: U.S. Treasury Fiscal Data, Average Interest Rates on U.S. Treasury Securities.` } : null;
 }
 
+// When the request asks for basis points the answer gives them too (1 percentage point = 100 basis points).
+const bpsNote = (text, pct) => (/basis points?|\bbps\b/i.test(text) && isFinite(pct) ? ` That is ${Math.round(Number(pct) * 100)} basis points per year.` : "");
+
 export const loan = makeRoute({
   intent: "LOAN_INTEREST_RATE_QUOTE",
   params: ["rate"],
@@ -67,20 +70,20 @@ export const loan = makeRoute({
     const date = findDates(text)[0];
     try {
       const t = await treasuryAvg(text);
-      if (t) return { direct: true, reason: t.text, fields: { rate_pct: t.rate }, sources: ["https://fiscaldata.treasury.gov/datasets/average-interest-rates-treasury-securities/"], confidence: 0.96 };
+      if (t) return { direct: true, reason: t.text + bpsNote(text, t.rate), fields: { rate_pct: t.rate }, sources: ["https://fiscaldata.treasury.gov/datasets/average-interest-rates-treasury-securities/"], confidence: 0.96, extra: { as_of: (/\d{4}-\d{2}-\d{2}/.exec(t.text) || [])[0] || undefined } };
     } catch { /* try the other sources */ }
     const hit = FRED.find((f) => f.re.test(text));
     if (hit) {
       const o = await fredObs(hit.id, date).catch(() => null);
       if (o) {
         const nearest = /(?:60|72|sixty)[- ]?month/i.test(text) && hit.id === "TERMCBAUTO48NS" ? " The 60-month car loan rate is not a published series, so the nearest published series (the 48-month rate) is used." : "";
-        return { direct: true, reason: `The ${hit.label} was ${o.v.toFixed(2)}% on ${o.d}${date && o.d !== date ? ` (the latest observation on or before ${date})` : ""}.${nearest} Source: FRED series ${hit.id} (fred.stlouisfed.org).`, fields: { rate_pct: o.v }, sources: [`https://fred.stlouisfed.org/series/${hit.id}`], confidence: 0.95 };
+        return { direct: true, reason: `The ${hit.label} was ${o.v.toFixed(2)}% on ${o.d}${date && o.d !== date ? ` (the latest observation on or before ${date})` : ""}.${nearest} Source: FRED series ${hit.id} (fred.stlouisfed.org).${bpsNote(text, o.v)}`, fields: { rate_pct: o.v }, sources: [`https://fred.stlouisfed.org/series/${hit.id}`], confidence: 0.95, extra: { as_of: o.d } };
       }
     }
     if (/\bbank of canada\b|canadian prime|\bprime\b.*canad/i.test(text)) {
       const d = await getJson("https://www.bankofcanada.ca/valet/observations/V80691311/json?recent=1", { timeout: 8000 }).catch(() => null);
       const o = d?.observations?.[0];
-      if (o) return { direct: true, reason: `The Canadian prime business rate (Bank of Canada Valet V80691311) was ${o.V80691311.v}% on ${o.d}.`, fields: { rate_pct: Number(o.V80691311.v) }, sources: ["https://www.bankofcanada.ca/valet"], confidence: 0.93 };
+      if (o) return { direct: true, reason: `The Canadian prime business rate (Bank of Canada Valet V80691311) was ${o.V80691311.v}% on ${o.d}.${bpsNote(text, Number(o.V80691311.v))}`, fields: { rate_pct: Number(o.V80691311.v) }, sources: ["https://www.bankofcanada.ca/valet"], confidence: 0.93, extra: { as_of: o.d } };
     }
     return { facts: [] };
   },

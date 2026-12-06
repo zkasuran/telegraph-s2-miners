@@ -71,6 +71,49 @@ export const game = makeRoute({
   },
 });
 
+
+// ---------------- crypto "Up or Down" windows (prediction-market style) ----------------
+// "Ethereum Up or Down - February 28, 9:30AM-9:45AM ET": the market resolves Up when the close of the window is at or above its open.
+// The open is the first one-minute candle's open and the close is the last one-minute candle's close (Coinbase Exchange).
+const CRYPTO_PRODUCT = { bitcoin: "BTC-USD", btc: "BTC-USD", ethereum: "ETH-USD", eth: "ETH-USD", solana: "SOL-USD", sol: "SOL-USD", xrp: "XRP-USD", dogecoin: "DOGE-USD", doge: "DOGE-USD", cardano: "ADA-USD", avalanche: "AVAX-USD", chainlink: "LINK-USD", litecoin: "LTC-USD", polkadot: "DOT-USD" };
+const MONTH_NAMES = ["january", "february", "march", "april", "may", "june", "july", "august", "september", "october", "november", "december"];
+function easternToUtc(y, mo, d, h, mi) {
+  const fmt = new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", hour: "numeric", minute: "numeric", hourCycle: "h23" });
+  for (const off of [5, 4]) {
+    const t = new Date(Date.UTC(y, mo - 1, d, h + off, mi));
+    const parts = fmt.formatToParts(t);
+    if (Number(parts.find((x) => x.type === "hour").value) === h % 24 && Number(parts.find((x) => x.type === "minute").value) === mi) return t;
+  }
+  return new Date(Date.UTC(y, mo - 1, d, h + 5, mi));
+}
+export async function cryptoUpDown(text) {
+  const m = /\b(bitcoin|ethereum|solana|xrp|dogecoin|cardano|avalanche|chainlink|litecoin|polkadot|btc|eth|sol|doge)\b[^.\n]*?\bup or down\b\s*[-\u2013\u2014:]?\s*(?:on\s+)?(january|february|march|april|may|june|july|august|september|october|november|december)\s+(\d{1,2})(?:st|nd|rd|th)?(?:,?\s*(\d{4}))?\s*,?\s*(\d{1,2})(?::(\d{2}))?\s*([ap])\.?m\.?\s*(?:(?:[-\u2013\u2014]|to)\s*(\d{1,2})(?::(\d{2}))?\s*([ap])\.?m\.?)?\s*(?:ET|EST|EDT)\b/i.exec(text);
+  if (!m) return null;
+  const prod = CRYPTO_PRODUCT[m[1].toLowerCase()];
+  const mo = MONTH_NAMES.indexOf(m[2].toLowerCase()) + 1, d = Number(m[3]);
+  const h24 = (h, ap) => (Number(h) % 12) + (/p/i.test(ap) ? 12 : 0);
+  const now = new Date();
+  let y = m[4] ? Number(m[4]) : now.getUTCFullYear();
+  const at = (yy) => [easternToUtc(yy, mo, d, h24(m[5], m[7]), Number(m[6] || 0)), m[8] ? easternToUtc(yy, mo, d, h24(m[8], m[10]), Number(m[9] || 0)) : null];
+  let [start, end] = at(y);
+  if (!m[4] && start > now) { y -= 1; [start, end] = at(y); }
+  if (!end) end = new Date(start.getTime() + 3600e3);
+  if (end <= start) end = new Date(end.getTime() + 86400e3);
+  if (end > now) return null; // the window has not closed yet
+  const url = `https://api.exchange.coinbase.com/products/${prod}/candles?granularity=60&start=${start.toISOString()}&end=${new Date(end.getTime() - 60e3).toISOString()}`;
+  const rows = await getJson(url, { timeout: 9000, retries: 1 }).catch(() => null);
+  if (!Array.isArray(rows) || !rows.length) return null;
+  rows.sort((a, b) => a[0] - b[0]);
+  const first = rows[0], last = rows[rows.length - 1];
+  if (first[0] * 1000 !== start.getTime() || last[0] * 1000 !== end.getTime() - 60e3) return null;
+  const open = Number(first[3]), close = Number(last[4]);
+  const up = close >= open, pct = ((close - open) / open) * 100;
+  const iso = (t) => t.toISOString().replace(".000Z", "Z");
+  const money = (v) => `$${v.toFixed(v < 10 ? 4 : 2)}`;
+  const reason = `${up ? "Up" : "Down"}. ${prod} from ${iso(start)} to ${iso(end)}: opened at ${money(open)} and closed at ${money(close)}, so it went ${up ? "up" : "down"} (${pct >= 0 ? "+" : ""}${pct.toFixed(3)}%) (source: Coinbase Exchange one-minute candles). The market resolves ${up ? "Up because the end price is at or above the start price" : "Down because the end price is below the start price"}.`;
+  return { direct: true, reason, fields: { event: String(text).slice(0, 200), outcome: up ? "yes" : "no", resolved_yes: up, winner: up ? "Up" : "Down", resolved_at: iso(end) }, sources: [url], confidence: 0.96, extra: { product: prod, window_start: iso(start), window_end: iso(end), open, close, change_pct: Number(pct.toFixed(3)) } };
+}
+
 export const event = makeRoute({
   intent: "EVENT_OUTCOME_RESOLUTION",
   params: ["event"],
@@ -79,6 +122,8 @@ export const event = makeRoute({
   fields: [S("event", "the proposition being resolved"), E("outcome", ["yes", "no", "unresolved"]), B("resolved_yes", "true when the outcome is yes"), S("winner"), S("resolved_at"), L("sources", "names or URLs of the sources")],
   defaults: { event: (i) => i.text.slice(0, 200) },
   async run(input) {
+    const up = await cryptoUpDown(input.text).catch(() => null);
+    if (up) return up;
     const facts = []; const sources = [];
     const date = findDates(input.text)[0];
     if (date) {

@@ -78,6 +78,10 @@ async function spfLookups(spf, budget, depth = 0) {
   return n + (await Promise.all(subs)).reduce((a, b) => a + b, 0);
 }
 
+// A message described in words (display name, link, password request) is judged from those details. The sender domain's published records are a supporting fact.
+const EMAIL_SCENARIO = /\b(?:display name|from address|from domain|sender|reply-to|attachment|password|credentials?|links? (?:to|goes|points)|a link|click|wire transfer|gift card|urgent|verify your|trustworth|legit|phish|spoof|looks? (?:real|genuine)|all auth)\b/i;
+const EMAIL_SCENARIO_GUIDE = `The request describes an email or a message. Judge it from the details given. Start with the verdict (for example "This email is suspicious" or "This email looks legitimate"), then name the decisive signals from the request (a link to a lookalike domain, a request for a password, a mismatch between the display name and the sender) and say that passing SPF, DKIM and DMARC only shows the sending domain is authentic and does not make the content safe. End with what to do (do not click or enter credentials, report it, verify with the company through a known channel). Mention the sender domain's published records from FACTS in one clause.`;
+
 export const email = makeRoute({
   intent: "EMAIL_SECURITY",
   params: ["domain", "record_type"],
@@ -85,6 +89,18 @@ export const email = makeRoute({
   fields: [B("lookup_ok", "whether the DNS lookup returned status NOERROR")],
   async run(input) {
     const p = input.params;
+    if (EMAIL_SCENARIO.test(input.text) && !String(p.domain || "").trim()) {
+      const em = /[\w.+-]+@([a-z0-9.-]+\.[a-z]{2,})/i.exec(input.text);
+      const dom = (em ? em[1] : findDomains(input.text)[0] || "").toLowerCase().replace(/^www\./, "");
+      const facts = [];
+      if (dom) {
+        const [t, d] = await Promise.all([doh(dom, "TXT").catch(() => null), doh(`_dmarc.${dom}`, "TXT").catch(() => null)]);
+        const spf = (t?.answers || []).map((a) => txtValue(a.data)).find((x) => /^v=spf1\b/i.test(x));
+        const dm = (d?.answers || []).map((a) => txtValue(a.data)).find((x) => /^v=DMARC1/i.test(x));
+        if (t || d) facts.push(`${dom} publishes ${spf ? `an SPF record ("${spf.length > 90 ? spf.slice(0, 87) + "..." : spf}")` : "no SPF record"} and ${dm ? `a DMARC record ("${dm.length > 110 ? dm.slice(0, 107) + "..." : dm}")` : "no DMARC record"} (Cloudflare 1.1.1.1).`);
+      }
+      return { facts, brief: true, words: 80, guide: EMAIL_SCENARIO_GUIDE, found: true, sources: dom ? ["https://cloudflare-dns.com/dns-query"] : [] };
+    }
     let domain = String(p.domain || "").toLowerCase().trim();
     if (!domain) { const em = /[\w.+-]+@([a-z0-9.-]+\.[a-z]{2,})/i.exec(input.text); domain = em ? em[1].toLowerCase() : findDomains(input.text)[0] || ""; }
     domain = domain.replace(/^https?:\/\//, "").replace(/\/.*$/, "").replace(/^www\./, "");
