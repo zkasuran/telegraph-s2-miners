@@ -172,6 +172,13 @@ async function gleifByName(name) {
     if (rec) rec._fuzzy = true;
   }
   if (!rec) return null;
+  // A fuzzy completion can return a different company. Keep it only when the registered name is the name that was asked for.
+  if (rec._fuzzy) {
+    const toks = (x) => new Set(String(x || "").toUpperCase().replace(/[^A-Z0-9 ]+/g, " ").split(/\s+/).filter((t) => t && !/^(SLU|SL|SA|SAU|LTD|LIMITED|LLC|INC|GMBH|AG|BV|NV|SRL|SPA|OY|AB|AS|PLC|CO|CORP|CORPORATION|COMPANY|PRIVATE|PVT|THE)$/.test(t)));
+    const A = toks(name), B = toks(rec.attributes?.entity?.legalName?.name);
+    const inter = [...A].filter((t) => B.has(t)).length, uni = new Set([...A, ...B]).size || 1;
+    if (inter / uni < 0.75) return null;
+  }
   const a = rec.attributes, e = a.entity || {}, reg = a.registration || {};
   const adr = e.legalAddress || {};
   return { lei: a.lei, name: e.legalName?.name, status: e.status, regStatus: reg.status, jurisdiction: e.jurisdiction, legalForm: e.legalForm?.id || e.legalForm?.other, address: [...(adr.addressLines || []), adr.city, adr.region, adr.postalCode, adr.country].filter(Boolean).join(", "), registeredAs: e.registeredAs, nextRenewal: reg.nextRenewalDate, lou: reg.managingLou, fuzzy: !!rec._fuzzy, created: e.creationDate };
@@ -205,6 +212,7 @@ export const vendor = makeRoute({
     const text = input.text;
     if (!name) { const m = /(?:vendor|company|supplier|firm|entity)\s+(?:named\s+)?(.+?)\s*(?::|;|,\s*(?:give|and|with)|\.\s|\sgive\b|\s\(|\?|$)/i.exec(text); if (m) name = m[1].trim(); }
     if (!vat) { const m = /\b(?:VAT|tax)(?:\s*(?:number|no\.?|id))?\s*:?\s*([A-Z]{2}\s?[0-9A-Z]{8,13})\b/i.exec(text) || /\b((?:AT|BE|BG|CY|CZ|DE|DK|EE|EL|ES|FI|FR|HR|HU|IE|IT|LT|LU|LV|MT|NL|PL|PT|RO|SE|SI|SK)[0-9A-Z]{8,12})\b/.exec(text); if (m) vat = m[1].replace(/\s/g, "").toUpperCase(); }
+    if (vat && !/\d{5,}/.test(vat)) vat = "";   // a word such as "identifier" is not a VAT number
     if (!name && !vat) { const s = await extractSlots(text, '"vendor" (company name or null), "vat_number" (VAT id or null)', ctx); name = s?.vendor || ""; vat = (s?.vat_number || "").replace(/\s/g, "").toUpperCase(); }
     const [g, v] = await Promise.all([name ? gleifByName(name).catch(() => null) : null, vat && EU.test(vat.slice(0, 2)) ? vies(vat.slice(0, 2), vat.slice(2)).catch(() => null) : null]);
     const parts = []; let valid = false, regName = null, regAddr = null;

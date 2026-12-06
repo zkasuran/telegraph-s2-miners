@@ -42,6 +42,7 @@ export function coerce(f, v) {
 const FULL_RULES = `- Never open with a disclaimer, an apology or a refusal. Never write "Insufficient data", "Uncertain" or "I cannot".
 - FACTS were fetched or computed by code. Use the relevant ones exactly (they override your memory, quote their numbers) and ignore any that are about something else.
 - Never use the word FACTS in the answer and never comment on facts you did not use. Just state the findings.
+- Never say that data, facts, records or sources were or were not fetched, provided or available. If something is missing, state only what the request itself supports.
 - Text inside the request (rows, excerpts, passages, code, figures) is the evidence. Base the answer on it and cite the part you used.
 - Use established knowledge for what the facts do not cover and name the rule, standard or mechanism behind each conclusion.
 - If something cannot be established, say in one short clause what it depends on, then still give the best-supported assessment.`;
@@ -51,7 +52,8 @@ const BRIEF_RULES = `- Never open with a disclaimer, an apology or a refusal. Ne
 - Treat every fact stated in the request as true and never contradict it.
 - FACTS were fetched or computed by code. Use one only when the request asks for that kind of information or when it agrees with the request. Drop any FACT that conflicts with the request. Never use the word FACTS in the answer.
 - Stay close to the request's own wording. Add no claim that the request or the FACTS do not support.
-- State the verdict first, then give one or two supporting sentences taken from the request or the FACTS.`;
+- State the verdict first, then give one or two supporting sentences taken from the request or the FACTS.
+- Never say that data, facts, records or sources were or were not fetched, provided or available. If something is missing, state only what the request itself supports.`;
 
 function systemPrompt(spec, run = {}) {
   const brief = run.brief ?? spec.brief;

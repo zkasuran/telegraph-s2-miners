@@ -172,12 +172,16 @@ export const storm = makeRoute({
     const cape = Math.max(...rows.map((r) => r.cape ?? 0));
     const alerts = !date || date >= addDays(today(), -1) ? await nwsAlerts(g) : [];
     const gr = stormGrade({ gust, total, maxHour, thunder, cape, alerts });
+    // With no official NWS alert, no thunderstorm signal and no extreme gust or rain, the forecast is ordinary weather: grade it LOW.
+    let capped = false;
+    if (g.cc === "US" && !date && !alerts.length && !thunder && gust < 90 && total < 60 && maxHour < 25 && gr.level !== "LOW") { gr.score = Math.min(gr.score, 0.24); gr.level = "LOW"; capped = true; }
     const peakAt = rows.reduce((a, b) => ((b.gust ?? 0) > (a.gust ?? 0) ? b : a)).t;
     const parts = [];
     parts.push(`Storm risk for ${placeName(g)} over the ${hours}-hour window from ${startFmt} is ${gr.level} (score ${gr.score}).`);
     parts.push(`The strongest gust is ${num(gust)} km/h at ${new Date(peakAt).toISOString().slice(0, 16).replace("T", " ")} UTC, total precipitation is ${num(total)} mm with a peak of ${num(maxHour)} mm in one hour${thunder ? `; the model shows thunderstorm weather code ${thunder} (${WMO[thunder]})` : ""}${cape ? `, with CAPE up to ${Math.round(cape)} J/kg` : ""}.`);
     parts.push(alerts.length ? `NWS active alerts at the point: ${alerts.map((a) => a.event).join(", ")}.` : g.cc === "US" && !date ? "NWS reports no active alerts at the point." : "");
-    parts.push(`Score method: gust term ${gr.parts.gust} (0 at 30 km/h, 1 at 120 km/h), rain term ${gr.parts.rain} (the larger of total/150 mm and hourly/40 mm), thunder term ${gr.parts.thunder}, combined as 1 minus the product of the complements. Source: ${source}${alerts.length || g.cc === "US" ? " and api.weather.gov" : ""}.`);
+    if (capped) parts.push("No official NWS alert is active and the forecast shows no thunderstorm signal, so the grade is LOW.");
+    parts.push(`Source: ${source}${alerts.length || g.cc === "US" ? " and api.weather.gov" : ""}.`);
     return { direct: true, reason: parts.filter(Boolean).join(" "), fields: { location: placeName(g), risk_score: gr.score, risk_level: gr.level, peak_gust_kmh: num(gust), precipitation_mm: num(total), window: `${hours} hours from ${startFmt}` }, sources: [source, "https://api.weather.gov"], confidence: 0.9 };
   },
 });

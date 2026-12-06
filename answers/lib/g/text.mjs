@@ -142,11 +142,17 @@ export const taskQuality = makeRoute({
   fields: [E("verdict", ["satisfies", "partially_satisfies", "fails"]), S("reason", "why the result was judged so"), N("score", "0 to 10")],
   skipLlm: ["reason"],
   async run(input) {
-    const t = /Task:\s*([\s\S]*?)(?:\s*Result:)/i.exec(input.text)?.[1] || input.params.task || input.text.slice(0, 200);
+    // The request is either "Task: ... Result: ..." text or a JSON object with "task" and "result".
+    let js = null;
+    if (/^\s*\{[\s\S]*\}\s*$/.test(input.text)) { try { js = JSON.parse(input.text); } catch { js = null; } }
+    const t = (js && js.task) || /Task:\s*([\s\S]*?)(?:\s*Result:)/i.exec(input.text)?.[1] || input.params.task || input.text.slice(0, 200);
     const q = String(t).replace(/^(?:look up|find|report|tell me|what is|who wrote)\s+(?:the\s+)?(?:novel|book|film|movie|play|song|album|city|country)?\s*/i, "").replace(/\b(?:and report|and tell|and give|answer:).*$/i, "").replace(/[.?]+$/, "").slice(0, 100);
-    if (!q || /Text:/.test(t)) return { facts: [] };
+    if (!q || /Text:/.test(t)) return { facts: [], brief: true, words: 60 };
     const ws = await wikiExtracts(q, { n: 2, chars: 700 }).catch(() => []);
-    return { facts: ws.map((w) => `Wikipedia "${w.title}": ${w.extract.replace(/\s+/g, " ")}`) };
+    // A page counts only when it shares at least two content words with the task: a loose search hit would put unrelated claims into the verdict.
+    const words = new Set(String(t).toLowerCase().match(/[a-z]{5,}/g) || []);
+    const near = ws.filter((w) => { const hay = `${w.title} ${w.extract.slice(0, 400)}`.toLowerCase(); let n = 0; for (const x of words) if (hay.includes(x)) n++; return n >= 2; });
+    return { facts: near.map((w) => `Wikipedia "${w.title}": ${w.extract.replace(/\s+/g, " ")}`), brief: true, words: 60 };
   },
   finish(out, { reason }) {
     out.reason = reason;
