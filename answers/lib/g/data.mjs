@@ -115,10 +115,11 @@ export const vessel = makeRoute({
       facts.push(`Fintraffic Digitraffic AIS report for MMSI ${mmsi}: position ${l.lat.toFixed(5)}, ${l.lon.toFixed(5)}, speed over ground ${l.sog} knots, course over ground ${l.cog} degrees, reported ${l.ts}.${ais.ves?.name ? ` Vessel name ${ais.ves.name}${ais.ves.destination ? `, destination ${ais.ves.destination}` : ""}.` : ""}`);
       Object.assign(fields, { vessel: ais.ves?.name || wd?.name || name || imo || mmsi, speed_knots: l.sog, latitude: Number(l.lat.toFixed(5)), longitude: Number(l.lon.toFixed(5)), course_deg: l.cog, observed_at: l.ts });
       sources.push("https://meri.digitraffic.fi/api/ais/v1/locations");
-    } else {
+    } else if (imo || mmsi || name) {
       facts.push(`Fintraffic Digitraffic (open AIS feed for Finnish waters and the northern Baltic) holds no current position report${mmsi ? ` for MMSI ${mmsi}` : " that could be matched without an MMSI"}.`);
       fields.vessel = wd?.name || name || imo || mmsi;
     }
+    if (!imo && !mmsi && !name) return { facts: [] };
     if (!facts.length) return { facts: [] };
     const reason = facts.join(" ") + (ais?.loc ? " This is the latest report in the feed at the time of the check, not a historical reading for another date." : ` Because no AIS report exists in this feed, speed, coordinates, course and observation time for ${fields.vessel || "the vessel"} at the requested place and date are not confirmed: that needs a global AIS archive such as a commercial AIS provider. ${wd ? "The registry identity above is from Wikidata." : "No open registry record for this IMO number was found either."}`);
     return { direct: true, reason, fields, sources, found: !!ais?.loc || !!wd, confidence: ais?.loc ? 0.95 : 0.8 };

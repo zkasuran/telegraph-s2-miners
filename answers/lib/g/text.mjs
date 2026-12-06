@@ -59,16 +59,38 @@ export const summarize = makeRoute({
 });
 
 // ---------------- content extraction ----------------
+async function fredLatest(id, n = 1) {
+  const text = await cached(`fredx:${id}`, 900e3, async () => { const r = await fetch(`https://fred.stlouisfed.org/graph/fredgraph.csv?id=${id}&cosd=${new Date(Date.now() - 800 * 86400e3).toISOString().slice(0, 10)}`, { headers: { "user-agent": UA }, signal: AbortSignal.timeout(9000) }); if (!r.ok) throw new Error(`http ${r.status}`); return r.text(); });
+  return text.trim().split("\n").slice(1).map((l) => l.split(",")).filter(([, v]) => v !== undefined && v.trim() !== "" && v.trim() !== ".").map(([d, v]) => ({ d, v: Number(v) })).filter((r) => isFinite(r.v)).slice(-n);
+}
+async function macroFacts() {
+  const [un, cpi, ff, y10, gdp] = await Promise.all(["UNRATE", "CPIAUCSL", "DFF", "DGS10", "A191RL1Q225SBEA"].map((id) => fredLatest(id, id === "CPIAUCSL" ? 40 : 1).catch(() => null)));
+  const f = [];
+  if (gdp?.[0]) f.push(`US real GDP growth (BEA, annualised quarterly rate) was ${gdp[0].v}% for Q${Math.floor((Number(gdp[0].d.slice(5, 7)) - 1) / 3) + 1} ${gdp[0].d.slice(0, 4)} (the quarter starting ${gdp[0].d}; FRED A191RL1Q225SBEA).`);
+  if (cpi?.length) {
+    const last = cpi.at(-1); const target = Date.parse(last.d) - 365 * 86400e3;
+    const prev = cpi.filter((x) => Math.abs(Date.parse(x.d) - target) < 50 * 86400e3).sort((a, b) => Math.abs(Date.parse(a.d) - target) - Math.abs(Date.parse(b.d) - target))[0];
+    if (prev) { const months = Math.round((Date.parse(last.d) - Date.parse(prev.d)) / (30.44 * 86400e3)); f.push(`US consumer prices (CPI-U) rose ${((last.v / prev.v - 1) * 100).toFixed(1)}% over the ${months} months from ${prev.d.slice(0, 7)} to ${last.d.slice(0, 7)} (FRED CPIAUCSL).`); }
+  }
+  if (un?.[0]) f.push(`The US unemployment rate was ${un[0].v}% in ${un[0].d.slice(0, 7)} (FRED UNRATE).`);
+  if (ff?.[0]) f.push(`The effective federal funds rate was ${ff[0].v}% on ${ff[0].d} (FRED DFF).`);
+  if (y10?.[0]) f.push(`The 10-year Treasury yield was ${y10[0].v}% on ${y10[0].d} (FRED DGS10).`);
+  return f;
+}
 export const extract = makeRoute({
   intent: "CONTENT_EXTRACTION",
   params: ["content", "fields"],
   persona: "a data-extraction specialist who pulls requested fields out of text, pages and citations",
-  guide: `Do what the request asks. When it names fields (title, date, merchant, total, authors), extract exactly those from the content or the fetched page and put them in "brief" as name: value pairs separated by semicolons (at most 80 characters). When it asks a question without content, answer it directly and put the key points in "content". "title" is the title of the page or document. "entities" lists the named entities, dates and quantities found. "url" is the source URL if any. Copy values exactly as written.`,
+  guide: `Do what the request asks. When the request asks for the main points of a report that is not attached, answer with the main points of the economy from the FACTS (growth, inflation, labour market, policy rate, yields) stated as figures with their dates and name the source. When it names fields (title, date, merchant, total, authors), extract exactly those from the content or the fetched page and put them in "brief" as name: value pairs separated by semicolons (at most 80 characters). When it asks a question without content, answer it directly and put the key points in "content". "title" is the title of the page or document. "entities" lists the named entities, dates and quantities found. "url" is the source URL if any. Copy values exactly as written. When you answer from FACTS, state only what the FACTS show and add no interpretation they do not support.`,
   words: 120,
   fields: [S("title"), S("content", "the extracted readable text or the answer"), S("url"), L("entities"), S("brief", "name: value pairs, at most 80 characters")],
   async run(input) {
-    const urls = findUrls(input.text).filter((u) => !/api\.crossref\.org\/works\/.+/.test(u) || true);
+    const urls = findUrls(input.text);
     const facts = []; const sources = [];
+    if (!urls.length && /\b(?:latest|recent|current)\b[^.?]{0,40}\b(?:economic|economy|jobs|inflation|macro)[^.?]{0,20}\b(?:report|outlook|data|release)\b|\bmain points\b[^.?]{0,40}\beconomic report\b/i.test(input.text)) {
+      const mf = await macroFacts().catch(() => []);
+      if (mf.length) { facts.push(`No report text was attached to the request. Current US macro data from FRED, read just now, is the nearest published picture of the economy: ${mf.join(" ")}`); sources.push("https://fred.stlouisfed.org"); }
+    }
     for (const u of urls.slice(0, 1)) {
       try {
         const cr = /api\.crossref\.org\/works\/([^\s'")]+)/.exec(u);
@@ -148,20 +170,25 @@ async function nafdac(text) {
   const notice = /\b(\d{3,4}\/20\d{2})\b/.exec(text)?.[1];
   const prod = /(?:Verify|Check|Confirm)\s+(?:the\s+)?(.+?)\s+presentation/i.exec(text)?.[1]?.replace(/\s+\d+\s*(?:mg|g|ml)\b.*$/i, "").trim();
   const batch = /\bbatch\s+([A-Z0-9-]{4,})/i.exec(text)?.[1];
-  const queries = [...new Set([notice && `Public Alert No. ${notice}`, prod, notice].filter(Boolean))].slice(0, 3);
-  const out = [];
-  const results = await Promise.all(queries.map((q) => cached(`nafdac:${q}`, 6 * 3600e3, () => getJson(`https://nafdac.gov.ng/wp-json/wp/v2/posts?search=${encodeURIComponent(q)}&per_page=4&_fields=link,title,date,modified,content`, { timeout: 14000, retries: 0 })).catch(() => [])));
-  const posts = []; const seen = new Set();
-  for (const p of results.flat()) if (p?.link && !seen.has(p.link)) { seen.add(p.link); posts.push(p); }
+  const search = async (q, timeout) => { try { return { ok: true, posts: await cached(`nafdac:${q}`, 6 * 3600e3, () => getJson(`https://nafdac.gov.ng/wp-json/wp/v2/posts?search=${encodeURIComponent(q)}&per_page=4&_fields=link,title,date,modified,content`, { timeout, retries: 0 })) }; } catch (e) { return { ok: false, err: String(e.message || e).slice(0, 40) }; } };
   const wantId = notice ? notice.replace("/", "-") : null;
-  const pick = (posts.find((p) => wantId && (p.link.includes(wantId.replace(/^0+/, "")) || p.link.includes(wantId) || p.title.rendered.includes(notice))) || (prod && posts.find((p) => p.title.rendered.toLowerCase().includes(prod.split(" ")[0].toLowerCase()))) || null);
+  const choose = (posts) => posts.find((p) => wantId && (p.link.includes(wantId) || p.link.includes(wantId.replace(/^0+/, "")) || p.title.rendered.includes(notice))) || (prod && posts.find((p) => p.title.rendered.toLowerCase().includes(prod.split(" ")[0].toLowerCase()))) || null;
+  let pick = null; const errs = [];
+  for (const [q, t] of [[notice && `Public Alert No. ${notice}`, 12000], [prod, 8000]]) {
+    if (!q || pick) continue;
+    const r = await search(q, t);
+    if (!r.ok) { errs.push(r.err); continue; }
+    pick = choose(r.posts || []);
+  }
+  const out = [];
   if (pick) {
     const txt = htmlToText(pick.content.rendered).text;
     const bn = batch ? batch.toUpperCase() : null;
     const inAlert = bn ? txt.toUpperCase().replace(/[\s-]/g, "").includes(bn.replace(/[\s-]/g, "")) : null;
     out.push(`NAFDAC notice found: "${htmlToText(pick.title.rendered).text}" (${pick.link}, published ${pick.date.slice(0, 10)}, last modified ${pick.modified.slice(0, 10)}). Notice text: ${clip(txt, 2600)}`);
     if (bn) out.push(`Batch check: the batch "${bn}" ${inAlert ? "APPEARS" : "does NOT appear"} in the text of that notice.`);
-  } else out.push(`NAFDAC site search for ${queries.join(" / ")} returned no matching public alert.`);
+  } else if (errs.length) out.push(`The NAFDAC website did not answer in time (${errs[0]}), so the notice text could not be read. Do not conclude that the notice does not exist.`);
+  else out.push(`NAFDAC site search for ${[notice, prod].filter(Boolean).join(" / ")} returned no matching public alert.`);
   return out;
 }
 export const product = makeRoute({
@@ -172,6 +199,7 @@ export const product = makeRoute({
   words: 150,
   fields: [S("product"), E("verdict", ["Authentic", "Likely authentic", "Likely counterfeit", "Counterfeit", "Inconclusive"]), B("authentic"), L("evidence", "decisive observations")],
   defaults: { product: (i) => i.text.slice(0, 160) },
+  deadline: 26000,
   async run(input) {
     const facts = [];
     for (const m of input.text.matchAll(/\b\d{8,14}\b/g)) { const g = gtinCheck(m[0]); if (g) facts.push(g); }
@@ -228,7 +256,7 @@ export const plagiarism = makeRoute({
           const lines = src.split("\n").filter((l) => l.trim());
           const find = (frag) => lines.findIndex((l) => norm(l).includes(norm(frag).split(" ").slice(0, 3).join(" ")));
           const s = find(words.slice(0, 4).join(" ")), e = find(words.slice(-5).join(" "));
-          let b0 = s; while (b0 > 0 && /[,;:.!?'"\u2019]$/.test(lines[b0 - 1].trim()) && lines[b0 - 1].length < 100) b0--;
+          let b0 = s; while (b0 > 0 && /[,;:.!?'"\u2019]$/.test(lines[b0 - 1].trim()) && lines[b0 - 1].trim().length >= 14 && lines[b0 - 1].length < 100 && !/^[IVXLCDM]+\.?$/.test(lines[b0 - 1].trim())) b0--;
           facts.push(`Wikisource page "${best.title}" (${best.url}) contains the opening words of the passage. 4-word-sequence overlap between the passage and the page text: ${(cov * 100).toFixed(0)}%. ${s >= 0 ? `Counting verse or text lines from the start of the work's own text on that page, the passage starts at line ${s - b0 + 1}${e >= s ? ` and ends at line ${e - b0 + 1}` : ""}.` : ""} Page text: ${clip(lines.slice(0, 40).join(" / "), 1800)}`);
           sources.push(best.url);
           break;

@@ -36,7 +36,7 @@ export const regression = makeRoute({
     const text = input.text;
     const sha = /test262-fyi\/data@([0-9a-f]{7,40})/i.exec(text)?.[1];
     const eng = /\b([a-z][a-z0-9_]*)\s+v?[\d][\w.+-]*\s*(?:->|\u2192|to|vs\.?|versus)\s*([a-z][a-z0-9_]*)\s+v?[\d][\w.+-]*/i.exec(text);
-    const path = /\b((?:built-ins|language|annexB|intl402|staging|harness)(?:\/[\w.\-]+)*)/.exec(text)?.[1];
+    const path = /\b((?:built-ins|language|annexB|intl402|staging|harness)(?:\/[\w.\-]+)*)/.exec(text)?.[1]?.replace(/[.,;:)]+$/, "");
     if (!sha || !eng || !path) return { facts: [] };
     const base = eng[1].toLowerCase(), target = eng[2].toLowerCase();
     let full = sha;

@@ -31,7 +31,7 @@ async function fredObs(id, date) {
   const to = date || today();
   const from = addDays(to, -400);
   const text = await cached(`fredq:${id}:${from}:${to}`, 900e3, async () => { const r = await fetch(`https://fred.stlouisfed.org/graph/fredgraph.csv?id=${id}&cosd=${from}&coed=${to}`, { headers: { "user-agent": UA }, signal: AbortSignal.timeout(10000) }); if (!r.ok) throw new Error(`http ${r.status}`); return r.text(); });
-  const rows = text.trim().split("\n").slice(1).map((l) => l.split(",")).map(([d, v]) => ({ d, v: Number(v) })).filter((r) => isFinite(r.v) && r.d <= to);
+  const rows = text.trim().split("\n").slice(1).map((l) => l.split(",")).filter(([, v]) => v !== undefined && v.trim() !== "" && v.trim() !== ".").map(([d, v]) => ({ d, v: Number(v) })).filter((r) => isFinite(r.v) && r.d <= to);
   return rows.at(-1) || null;
 }
 const SEC = [["Treasury Bills", /\bbills?\b/i], ["Treasury Notes", /\bnotes?\b(?!.*floating)/i], ["Treasury Bonds", /\bbonds?\b/i], ["Treasury Inflation-Protected Securities (TIPS)", /\btips\b|inflation[- ]protected securities(?!.*government account)/i], ["Treasury Floating Rate Notes (FRN)", /floating rate|\bfrn\b/i], ["Federal Financing Bank", /federal financing bank/i], ["Total Marketable", /total marketable|marketable debt|\bmarketable\b(?!.*non)/i], ["Domestic Series", /domestic series/i], ["Special Purpose Vehicle", /special purpose vehicle/i], ["State and Local Government Series", /state and local/i], ["United States Savings Inflation Securities", /savings inflation/i], ["United States Savings Securities", /savings (?:securities|bonds)/i], ["Government Account Series Inflation Securities", /government account series inflation/i], ["Government Account Series", /government account series/i], ["Total Non-marketable", /total non-?marketable|non-?marketable/i], ["Total Interest-bearing Debt", /total interest[- ]bearing|interest[- ]bearing debt|total debt/i]];
@@ -214,8 +214,11 @@ const loose = (s) => lit(s).replace(/[^A-Z0-9 ]+/g, "").replace(/\bLIMITED\b/g, 
 
 export function parsePoRows(text) {
   const rows = [];
-  const re = /\b(?:Order|PO|P\.O\.|Purchase order)?\s*#?\s*([A-Z]{1,5}\d{4,9})\b\s*[;:|,-]?\s*(?:supplier|vendor)\s*[:=]?\s*([^;|\n]+?)(?=\s*(?:;|\||\n|\.\s+(?:Order|PO)\b|\.\s*$|,?\s*(?:dated?|document date|date)\b|$))(?:[;,]?\s*(?:dated?|document date|date)\s*[:=]?\s*(\d{1,2}\/\d{1,2}\/\d{4}|\d{4}-\d{2}-\d{2}))?(?:[;,]?\s*(?:amount|value|total)\s*[:=]?\s*([£$€]?\s*[\d,]+(?:\.\d+)?))?/gi;
-  for (const m of text.matchAll(re)) rows.push({ po: m[1].toUpperCase(), supplier: clean(m[2]).replace(/[.;]+$/, ""), date: m[3] || null, amount: m[4] ? Number(m[4].replace(/[^\d.]/g, "")) : null });
+  const add = (po, supplier, date, amount) => { po = String(po).toUpperCase(); const sup = clean(supplier).replace(/[.;]+$/, ""); if (sup && !rows.some((r) => r.po === po && r.supplier === sup)) rows.push({ po, supplier: sup, date: date || null, amount: amount ? Number(String(amount).replace(/[^\d.]/g, "")) : null }); };
+  const D = "(\\d{1,2}\\/\\d{1,2}\\/\\d{4}|\\d{4}-\\d{2}-\\d{2})";
+  for (const m of text.matchAll(new RegExp(`(?:Order|PO|P\\.O\\.)\\s+#?([A-Za-z]{1,5}\\d{4,9})\\s*[;:|,]\\s*(?:supplier|vendor)\\s*[:=]?\\s*([^;|\\n]+?)\\s*(?:[;,]\\s*(?:dated?|document date|date)\\s*[:=]?\\s*${D})?(?:[;,]\\s*(?:amount|value|total)\\s*[:=]?\\s*([£$€]?\\s*[\\d,]+(?:\\.\\d+)?))?(?=\\s*(?:[.;|\\n]|$)|\\s+(?:Order|PO)\\b)`, "gi"))) add(m[1], m[2], m[3], m[4]);
+  for (const m of text.matchAll(new RegExp(`${D}\\s*:\\s*([^\\n\\u2014\\u2013]+?)\\s*[\\u2014\\u2013]\\s*(?:PO|Order)\\s+([A-Za-z]{1,5}\\d{4,9})`, "gi"))) add(m[3], m[2], m[1]);
+  for (const m of text.matchAll(new RegExp(`\\bPO\\s+([A-Za-z]{0,5}\\d{4,9})\\s*;\\s*([^;]+?)\\s*;\\s*${D}`, "gi"))) add(m[1], m[2], m[3]);
   return rows;
 }
 
@@ -224,17 +227,21 @@ export const purchaseOrder = makeRoute({
   params: ["po_number", "vendor"],
   persona: "an accounts-payable auditor who matches a purchase order to its register entry and supplier",
   guide: "The request may contain register rows. Compare the PO number and the literal supplier string with those rows. verified is true only when the PO number appears and its supplier string equals the vendor named. Quote the matching row (order, supplier, date). Without rows to compare against, say that the order cannot be matched from the data supplied and set verified to false.",
-  fields: [S("po_number"), B("verified"), S("status", "for example matched, supplier mismatch, not found in the supplied rows"), N("amount", "order total when given, otherwise omit"), S("vendor", "the vendor on the purchase order record")],
+  fields: [S("po_number"), S("checked_vendor", "the vendor name submitted for checking, echoed exactly"), B("verified"), S("status", "for example matched, supplier mismatch, not found in the supplied rows"), N("amount", "order total when given, otherwise omit"), S("vendor", "the vendor on the purchase order record")],
   async run(input) {
     const text = input.text, p = input.params;
     const rows = parsePoRows(text);
     let po = String(p.po_number || "").trim().toUpperCase(), ven = String(p.vendor || "").trim();
     if (!po || !ven) {
-      const m = /\b([A-Z]{1,5}\d{4,9})\s*\/\s*([A-Z0-9][^.?\n]*?)(?=\.|\?|\s+Is\b|\s+Does\b|\s+Return\b|$)/.exec(text) || /(?:support|supplier|vendor)\s+([A-Z0-9][A-Z0-9 &.,'()-]+?)\s+(?:as the supplier\s+)?on\s+(?:PO|order|purchase order)\s+([A-Z]{1,5}\d{4,9})/i.exec(text);
-      if (m) { if (m.length >= 3 && /^[A-Z]{1,5}\d{4,9}$/.test(m[1])) { po = po || m[1]; ven = ven || clean(m[2]); } else { ven = ven || clean(m[1]); po = po || m[2].toUpperCase(); } }
+      const PO = "([A-Za-z]{1,5}\\d{4,9})";
+      let m = new RegExp(`\\b${PO}\\s*\\/\\s*([A-Z0-9][^.?\\n]*?)(?=\\.\\s|\\?|\\s+Is\\b|\\s+Does\\b|\\s+Return\\b|$)`).exec(text);
+      if (m) { po = po || m[1].toUpperCase(); ven = ven || clean(m[2]); }
+      else if ((m = new RegExp(`support\\s+(.+?)\\s+as the supplier on\\s+(?:PO|order|purchase order)\\s+${PO}`, "i").exec(text))) { ven = ven || clean(m[1]); po = po || m[2].toUpperCase(); }
+      else if ((m = new RegExp(`(?:supplier|vendor)\\s+(.+?)\\s+for\\s+(?:PO|order|purchase order)\\s+${PO}`, "i").exec(text))) { ven = ven || clean(m[1]); po = po || m[2].toUpperCase(); }
     }
     if (!po) { const m = /\b([A-Z]{2,5}\d{5,9})\b/.exec(text); if (m) po = m[1]; }
-    if (!po) return { facts: [] };
+    if (!po || (!rows.length && !ven)) return { facts: [] };
+    if (!rows.length) return { facts: [`Parsed claim: purchase order ${po}${ven ? ` and vendor "${ven}"` : ""}. Compare against any register rows written in the request.`], fields: { po_number: po } };
     const row = rows.find((r) => r.po === po);
     const exact = row && ven ? lit(row.supplier) === lit(ven) : null;
     const near = row && ven ? loose(row.supplier) === loose(ven) : null;
@@ -246,10 +253,18 @@ export const purchaseOrder = makeRoute({
       verified = true; status = "found in register";
       reason = `Purchase order ${po} is in the supplied register with supplier "${row.supplier}"${row.date ? `, dated ${row.date}` : ""}${row.amount ? `, amount ${row.amount}` : ""}. No vendor was named to compare, so the order is confirmed to exist with that supplier.`;
     } else {
-      verified = false; status = rows.length ? "not found in the supplied rows" : "no register data supplied";
-      reason = `${po} cannot be verified: it ${rows.length ? `does not appear among the ${rows.length} published register rows supplied in the request (${rows.slice(0, 4).map((r) => r.po).join(", ")}${rows.length > 4 ? ", ..." : ""})` : "comes without any register row, invoice or delivery note to compare against"}, so ${ven ? `the association with "${ven}" is not supported` : "no supplier can be confirmed"}.`;
+      verified = false; status = "not found in the supplied rows";
+      reason = `${po} cannot be verified: it does not appear among the ${rows.length} published register rows supplied in the request (${rows.slice(0, 4).map((r) => r.po).join(", ")}${rows.length > 4 ? ", ..." : ""}), so ${ven ? `the association with "${ven}" is not supported` : "no supplier can be confirmed"}.`;
     }
-    return { direct: true, reason, fields: { po_number: po, verified, status, amount: row?.amount ?? undefined, vendor: row?.supplier ?? (ven || undefined) }, sources: [], confidence: row ? 0.96 : 0.85 };
+    const poShown = (new RegExp(po.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"), "i").exec(text) || [po])[0];
+    const wantJson = /JSON object/i.test(text);
+    if (wantJson) {
+      const asked = (/(?:JSON object)[^:]*:\s*([a-z_, ]+)/i.exec(text)?.[1] || "po_number, checked_vendor, verified").split(",").map((x) => x.trim()).filter(Boolean);
+      const val = { po_number: poShown, checked_vendor: ven || undefined, verified, vendor: row?.supplier, status, amount: row?.amount ?? undefined };
+      const obj = Object.fromEntries(asked.filter((k) => val[k] !== undefined).map((k) => [k, val[k]]));
+      reason += ` Result: ${JSON.stringify(obj)}`;
+    }
+    return { direct: true, reason, fields: { po_number: po, checked_vendor: ven || undefined, verified, status, amount: row?.amount ?? undefined, vendor: row?.supplier ?? (ven || undefined) }, sources: [], confidence: row ? 0.96 : 0.85 };
   },
 });
 
