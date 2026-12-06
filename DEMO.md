@@ -1,6 +1,6 @@
 # Demo walkthrough
 
-Captured live on 2026-12-06 11:13 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
+Captured live on 2026-12-06 11:55 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
 
 This page is the written equivalent of a screen recording: the real input, the real result and how the Telegraph node sees the same miner.
 
@@ -14,7 +14,7 @@ This page is the written equivalent of a screen recording: the real input, the r
 
 ### GasWire EVM Fee Oracle (`gaswire-evm-fees`)
 
-Intent: GAS_PRICE: rank 4, score 0.0039, epoch 130.
+Intent: GAS_PRICE: rank 3, score 0.0035, epoch 131.
 
 Request:
 
@@ -22,34 +22,34 @@ Request:
 curl "https://telegraph-gas.margyn.workers.dev/gas?network=ethereum"
 ```
 
-Result: HTTP 200 in 0.9 s.
+Result: HTTP 200 in 0.8 s.
 
 <!-- voice-gate:off -->
 ```json
 {
- "answer": "Current gas price on Ethereum: 0.24608807 gwei (246088070 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-06T11:13:04.993Z.",
+ "answer": "Current gas price on Ethereum: 0.12979302 gwei (129793020 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-06T11:55:13.956Z.",
  "chain": "ethereum",
  "network": "ethereum",
  "chain_id": 1,
- "gas_price_gwei": 0.24608807,
- "gas_price_wei": "246088070",
- "as_of": "2026-12-06T11:13:04.993Z",
+ "gas_price_gwei": 0.12979302,
+ "gas_price_wei": "129793020",
+ "as_of": "2026-12-06T11:55:13.956Z",
  "source": "https://rpc.mevblocker.io",
- "head_block": 26570780,
- "head_hash": "0x20fddd2c5ab30422653c559b8b62de2274da06259e4abe17ccedd9466c759e0b",
- "head_as_of": "2026-12-06T11:12:59.000Z",
- "head_base_fee_gwei": 0.246082538,
- "base_fee_gwei": 0.246082538,
- "next_base_fee_gwei": 0.254184069,
- "priority_fee_gwei": 0.05,
- "priority_fee_method": "Median of per-block 50th-percent
+ "head_block": 26570991,
+ "head_hash": "0xf52872211d82a5fc550d7366a8d27ea7709c3df48e8d4e00cb0c50b2d2db99ed",
+ "head_as_of": "2026-12-06T11:55:11.000Z",
+ "head_base_fee_gwei": 0.129787488,
+ "base_fee_gwei": 0.129787488,
+ "next_base_fee_gwei": 0.135398351,
+ "priority_fee_gwei": 0.06279221,
+ "priority_fee_method": "Median of per-block 50th-p
  ... (shortened)
 ```
 <!-- voice-gate:on -->
 
 ### Sanctions Name Evidence (`zk-sanctions`)
 
-Intent: SANCTIONS_SCREENING_MATCH: rank 2, score 0.9636, epoch 130.
+Intent: SANCTIONS_SCREENING_MATCH: rank 10, score 0.9546, epoch 131.
 
 Request:
 
@@ -57,7 +57,7 @@ Request:
 curl "https://telegraph-s2-sanctions.margyn.workers.dev/screen?name=Rosneft"
 ```
 
-Result: HTTP 200 in 0.8 s.
+Result: HTTP 200 in 0.6 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -85,7 +85,7 @@ Request:
 curl "https://telegraph-chain.margyn.workers.dev/tx?tx_hash=0xb7e643e097101f2e7364c26f08dd8c5c642e2de47707596de348dd312cf0b1b6&chain=ethereum"
 ```
 
-Result: HTTP 200 in 4.6 s.
+Result: HTTP 200 in 5.5 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -112,7 +112,7 @@ Request:
 curl "https://telegraph-news.margyn.workers.dev/news?query=climate+change"
 ```
 
-Result: HTTP 200 in 7.2 s.
+Result: HTTP 200 in 6.9 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -134,7 +134,7 @@ Request:
 curl "https://telegraph-text.margyn.workers.dev/answer?question=What+is+the+capital+of+France%3F"
 ```
 
-Result: HTTP 200 in 0.5 s.
+Result: HTTP 200 in 0.6 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -157,7 +157,7 @@ Result: HTTP 200 in 0.5 s.
 
 ### GuardWire Source-Backed URL Safety (`zk-url-guard`)
 
-Intent: URL_SAFE: rank 7, score 0.9609, epoch 130.
+Intent: URL_SAFE: rank 3, score 0.7613, epoch 131.
 
 Request:
 
@@ -165,7 +165,7 @@ Request:
 curl "https://telegraph-guard.margyn.workers.dev/url-safe?url=https%3A%2F%2Fexample.com"
 ```
 
-Result: HTTP 200 in 2.7 s.
+Result: HTTP 200 in 2.8 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -181,7 +181,7 @@ Result: HTTP 200 in 2.7 s.
 
 ### ZK Public Document Provenance V4 (`zk-docref4`)
 
-Intent: DOCUMENT_AUTHENTICITY: rank 7, score 0.0017, epoch 130.
+Intent: DOCUMENT_AUTHENTICITY: rank 5, score 0.0015, epoch 131.
 
 Request:
 
@@ -189,7 +189,7 @@ Request:
 curl "https://telegraph-fact.margyn.workers.dev/document-authenticity?document=Invoice+1001+from+Acme+Ltd+for+250+USD+dated+2026-01-05."
 ```
 
-Result: HTTP 200 in 0.3 s.
+Result: HTTP 200 in 0.4 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -214,7 +214,7 @@ Request:
 curl "https://telegraph-s2-websources.margyn.workers.dev/web-search?query=climate+change"
 ```
 
-Result: HTTP 200 in 0.9 s.
+Result: HTTP 200 in 0.8 s.
 
 <!-- voice-gate:off -->
 ```json

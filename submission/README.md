@@ -1,11 +1,11 @@
 # Submission payloads
 
-The exact text for the Anjoman submission form for Telegraph Season II: 419 miners (track 1), 75 scorer items (track 2: 14 from phases 1 and 2 and 61 from phase 3) and 1 app (track 3). The optional Eval material section holds 101 more items, one per Intent ([eval-material](https://github.com/zkasuran/telegraph-s2-scorers/blob/main/eval-material/README.md)). Those rows were signed with a second wallet of the same owner, so they are sent from a sign-in with that wallet. Built 2026-12-06 11:13 UTC.
+The exact text for the Anjoman submission form for Telegraph Season II: 419 miners (track 1), 75 scorer items (track 2: 14 from phases 1 and 2, 57 from phase 3 and 4 from phase 4) and 1 app (track 3). The optional Eval material section holds 101 more items, one per Intent ([eval-material](https://github.com/zkasuran/telegraph-s2-scorers/blob/main/eval-material/README.md)). Those rows were signed with a second wallet of the same owner, so they are sent from a sign-in with that wallet. Built 2026-12-06 11:55 UTC.
 
 - `submit-bundle.json` holds every field of every item, as the form sends it.
 - `submit-console.js` sends them with the same calls the form makes, after the wallet owner has signed in. It sends nothing until the owner types the command.
 
-Every field is public text and every link is public. The scorers are in [telegraph-s2-scorers](https://github.com/zkasuran/telegraph-s2-scorers) (phase 3 in [PHASE3.md](https://github.com/zkasuran/telegraph-s2-scorers/blob/main/PHASE3.md)) and the app is [paydate](https://github.com/zkasuran/paydate).
+Every field is public text and every link is public. The scorers are in [telegraph-s2-scorers](https://github.com/zkasuran/telegraph-s2-scorers) (phase 3 in [PHASE3.md](https://github.com/zkasuran/telegraph-s2-scorers/blob/main/PHASE3.md) and phase 4 in [PHASE4.md](https://github.com/zkasuran/telegraph-s2-scorers/blob/main/PHASE4.md)) and the app is [paydate](https://github.com/zkasuran/paydate).
 
 ## How the owner sends it
 
