@@ -11,10 +11,11 @@ import * as code from "../lib/code.mjs";
 import * as filing from "../lib/filing.mjs";
 import * as audit from "../lib/audit.mjs";
 import { abstain } from "../lib/util.mjs";
+import { ROUTES33 } from "../lib/routes33.mjs";
 
 export const config = { maxDuration: 40 };
 
-const ROUTES = { hashprice, payment, macro, validator, cve, yield: yieldMod, finance, research, knowledge, code, filing, audit };
+const ROUTES = { hashprice, payment, macro, validator, cve, yield: yieldMod, finance, research, knowledge, code, filing, audit, ...ROUTES33 };
 const INFO = {
   service: "telegraph-answers",
   routes: Object.keys(ROUTES).map((r) => `/${r}`),
@@ -36,6 +37,10 @@ export default async function handler(req, res) {
     }
   } catch (e) {
     out = abstain("Internal error while reading the source.", "internal_error", { error: String(e?.message || e).slice(0, 160) });
+  }
+  if (out && typeof out === "object") {
+    if (out.answer && !out.reason) out.reason = out.answer;
+    if (!out.verdict) out.verdict = out.found === false ? "not_found" : "found";
   }
   res.statusCode = 200;
   res.setHeader("content-type", "application/json; charset=utf-8");

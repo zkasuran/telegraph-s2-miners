@@ -1,0 +1,97 @@
+version: '1'
+kind: miner
+slug: sportwire-game-result
+protocol: generic
+name: Final game scores
+description: Final scores of games between two named teams on a date, read from the ESPN scoreboards of the NFL, NBA, MLB,
+  NHL, WNBA, college leagues and the major soccer leagues and cups.
+base_url: https://telegraph-answers.vercel.app
+auth:
+  type: none
+rate_limit_per_sec: 5
+cache_ttl_sec: 0
+circuit_threshold: 5
+circuit_cooldown_seconds: 30
+docs:
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
+endpoints:
+- path: /game
+  external_path: /game
+  method: GET
+  description: Returns the final score of a game. Send the whole request as question with the two teams and the date. Returns
+    winner, home and away team, both scores, the date and a one-paragraph result.
+  intents:
+  - GAME_RESULT_GENERAL
+  params:
+    query:
+      optional:
+      - name: question
+        type: string
+        intents:
+        - '*'
+        description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the
+          other parameters are filled.
+      - name: query
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: prompt
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: game
+        type: string
+        intents:
+        - '*'
+        description: 'The finished game: teams and date.'
+input_schema:
+  type: object
+  properties:
+    question:
+      type: string
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the other
+        parameters are filled.
+    query:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    prompt:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    game:
+      type: string
+      description: 'The finished game: teams and date.'
+output_schema:
+  type: object
+  properties:
+    winner:
+      type: string
+    home_team:
+      type: string
+    away_team:
+      type: string
+    home_score:
+      type: number
+    away_score:
+      type: number
+    date:
+      type: string
+    verdict:
+      type: string
+    reason:
+      type: string
+    answer:
+      type: string
+    summary:
+      type: string
+    confidence:
+      type: number
+semantics:
+  signal_mapping:
+    label_field: verdict
+    reason_field: reason
+    confidence_field: confidence
+  supported_intents:
+  - GAME_RESULT_GENERAL

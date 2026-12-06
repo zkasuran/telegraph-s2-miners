@@ -1,0 +1,89 @@
+version: '1'
+kind: miner
+slug: zk-routeflex
+protocol: generic
+name: ETH to USDC execution route
+description: Prices selling ETH for USDC on Ethereum mainnet at the requested size from ParaSwap, KyberSwap and the Uniswap
+  V3 QuoterV2, names the best venue and reports the amount out and the price impact.
+base_url: https://telegraph-answers.vercel.app
+auth:
+  type: none
+rate_limit_per_sec: 5
+cache_ttl_sec: 0
+circuit_threshold: 5
+circuit_cooldown_seconds: 30
+docs:
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
+endpoints:
+- path: /route
+  external_path: /route
+  method: GET
+  description: Finds the best ETH to USDC route. Send the whole request as question. Returns amount_out in USDC base units
+    for selling 1 ETH plus the best venue and size quote.
+  intents:
+  - OPTIMAL_EXECUTION_ROUTE_GENERAL
+  params:
+    query:
+      optional:
+      - name: question
+        type: string
+        intents:
+        - '*'
+        description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the
+          other parameters are filled.
+      - name: query
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: prompt
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: pair
+        type: string
+        intents:
+        - '*'
+        description: Swap pair, ETH/USDC.
+input_schema:
+  type: object
+  properties:
+    question:
+      type: string
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the other
+        parameters are filled.
+    query:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    prompt:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    pair:
+      type: string
+      description: Swap pair, ETH/USDC.
+output_schema:
+  type: object
+  properties:
+    amount_out:
+      type: number
+    best_venue:
+      type: string
+    verdict:
+      type: string
+    reason:
+      type: string
+    answer:
+      type: string
+    summary:
+      type: string
+    confidence:
+      type: number
+semantics:
+  signal_mapping:
+    label_field: verdict
+    reason_field: reason
+    confidence_field: confidence
+  supported_intents:
+  - OPTIMAL_EXECUTION_ROUTE_GENERAL

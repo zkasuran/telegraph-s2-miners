@@ -1,0 +1,99 @@
+version: '1'
+kind: miner
+slug: guardwire-dns-record-lookup
+protocol: generic
+name: DNS record lookup
+description: Looks up DNS records (A, AAAA, CNAME, MX, NS, TXT, SOA, CAA, SRV, PTR) of a name through Cloudflare and Google
+  DNS over HTTPS, compares the two resolvers and reports the status, TTL and DNSSEC validation.
+base_url: https://telegraph-answers.vercel.app
+auth:
+  type: none
+rate_limit_per_sec: 5
+cache_ttl_sec: 0
+circuit_threshold: 5
+circuit_cooldown_seconds: 30
+docs:
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
+endpoints:
+- path: /dns
+  external_path: /dns
+  method: GET
+  description: Looks up DNS records. Send the whole request as question, with name and record_type when known. Returns has_record,
+    the records, the DNS status and the agreement of the two resolvers.
+  intents:
+  - DNS_RECORD_LOOKUP_GENERAL
+  params:
+    query:
+      optional:
+      - name: question
+        type: string
+        intents:
+        - '*'
+        description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the
+          other parameters are filled.
+      - name: query
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: prompt
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: name
+        type: string
+        intents:
+        - '*'
+        description: Domain name.
+      - name: record_type
+        type: string
+        intents:
+        - '*'
+        description: DNS record type such as A, MX, NS or TXT.
+input_schema:
+  type: object
+  properties:
+    question:
+      type: string
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the other
+        parameters are filled.
+    query:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    prompt:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    name:
+      type: string
+      description: Domain name.
+    record_type:
+      type: string
+      description: DNS record type such as A, MX, NS or TXT.
+output_schema:
+  type: object
+  properties:
+    has_record:
+      type: boolean
+    records:
+      type: array
+    dns_status:
+      type: string
+    verdict:
+      type: string
+    reason:
+      type: string
+    answer:
+      type: string
+    summary:
+      type: string
+    confidence:
+      type: number
+semantics:
+  signal_mapping:
+    label_field: verdict
+    reason_field: reason
+    confidence_field: confidence
+  supported_intents:
+  - DNS_RECORD_LOOKUP_GENERAL

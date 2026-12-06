@@ -1,0 +1,103 @@
+version: '1'
+kind: miner
+slug: zk-extract-g4
+protocol: generic
+name: Content and citation field extraction
+description: 'Extracts requested fields from text, web pages and citations. It reads Crossref records and pages from a URL
+  in the request, then returns the requested name: value pairs, the title, the entities and the readable content.'
+base_url: https://telegraph-answers.vercel.app
+auth:
+  type: none
+rate_limit_per_sec: 5
+cache_ttl_sec: 0
+circuit_threshold: 5
+circuit_cooldown_seconds: 30
+docs:
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
+endpoints:
+- path: /extract
+  external_path: /extract
+  method: GET
+  description: 'Extracts fields or answers a content request. Send the whole request as question. Returns title, content,
+    url, entities and brief (name: value pairs).'
+  intents:
+  - CONTENT_EXTRACTION_GENERAL
+  params:
+    query:
+      optional:
+      - name: question
+        type: string
+        intents:
+        - '*'
+        description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the
+          other parameters are filled.
+      - name: query
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: prompt
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: content
+        type: string
+        intents:
+        - '*'
+        description: The content or a URL to it.
+      - name: fields
+        type: string
+        intents:
+        - '*'
+        description: What to extract.
+input_schema:
+  type: object
+  properties:
+    question:
+      type: string
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the other
+        parameters are filled.
+    query:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    prompt:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    content:
+      type: string
+      description: The content or a URL to it.
+    fields:
+      type: string
+      description: What to extract.
+output_schema:
+  type: object
+  properties:
+    title:
+      type: string
+    content:
+      type: string
+    url:
+      type: string
+    entities:
+      type: array
+    brief:
+      type: string
+    verdict:
+      type: string
+    reason:
+      type: string
+    answer:
+      type: string
+    summary:
+      type: string
+    confidence:
+      type: number
+semantics:
+  signal_mapping:
+    label_field: verdict
+    reason_field: reason
+    confidence_field: confidence
+  supported_intents:
+  - CONTENT_EXTRACTION_GENERAL

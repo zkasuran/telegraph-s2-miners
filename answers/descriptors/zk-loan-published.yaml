@@ -1,0 +1,88 @@
+version: '1'
+kind: miner
+slug: zk-loan-published
+protocol: generic
+name: Published loan and benchmark interest rates
+description: 'Published interest rates in percent from their publishers: average interest rates on US Treasury securities
+  (Fiscal Data), SOFR, the effective federal funds rate, prime, 15 and 30 year mortgage averages, auto, personal and credit
+  card rates (Federal Reserve G.19), Treasury yields, the discount rate and the ECB and SONIA rates.'
+base_url: https://telegraph-answers.vercel.app
+auth:
+  type: none
+rate_limit_per_sec: 5
+cache_ttl_sec: 0
+circuit_threshold: 5
+circuit_cooldown_seconds: 30
+docs:
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
+endpoints:
+- path: /loan
+  external_path: /loan
+  method: GET
+  description: Quotes a published rate. Send the whole request as question with the rate and the date. Returns rate_pct and
+    a paragraph naming the series, the publisher and the observation date.
+  intents:
+  - LOAN_INTEREST_RATE_QUOTE_GENERAL
+  params:
+    query:
+      optional:
+      - name: question
+        type: string
+        intents:
+        - '*'
+        description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the
+          other parameters are filled.
+      - name: query
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: prompt
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: rate
+        type: string
+        intents:
+        - '*'
+        description: Which published rate.
+input_schema:
+  type: object
+  properties:
+    question:
+      type: string
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the other
+        parameters are filled.
+    query:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    prompt:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    rate:
+      type: string
+      description: Which published rate.
+output_schema:
+  type: object
+  properties:
+    rate_pct:
+      type: number
+    verdict:
+      type: string
+    reason:
+      type: string
+    answer:
+      type: string
+    summary:
+      type: string
+    confidence:
+      type: number
+semantics:
+  signal_mapping:
+    label_field: verdict
+    reason_field: reason
+    confidence_field: confidence
+  supported_intents:
+  - LOAN_INTEREST_RATE_QUOTE_GENERAL

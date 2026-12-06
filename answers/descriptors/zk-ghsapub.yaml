@@ -1,0 +1,89 @@
+version: '1'
+kind: miner
+slug: zk-ghsapub
+protocol: generic
+name: Code and package security review
+description: Reviews code for vulnerabilities with CWE ids (injection, deserialization, SSRF, weak crypto, hard-coded secrets,
+  XSS, path traversal) and counts the known vulnerabilities of a package version from OSV.dev with aliases counted once.
+base_url: https://telegraph-answers.vercel.app
+auth:
+  type: none
+rate_limit_per_sec: 5
+cache_ttl_sec: 0
+circuit_threshold: 5
+circuit_cooldown_seconds: 30
+docs:
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
+endpoints:
+- path: /security
+  external_path: /security
+  method: GET
+  description: Reviews code or a package. Send the whole request as question. Returns verdict (Secure, Needs changes or Insecure),
+    vulnerability_count, issues and a summary.
+  intents:
+  - SECURITY_REVIEW_GENERAL
+  params:
+    query:
+      optional:
+      - name: question
+        type: string
+        intents:
+        - '*'
+        description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the
+          other parameters are filled.
+      - name: query
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: prompt
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: target
+        type: string
+        intents:
+        - '*'
+        description: Code, package, contract or site to review.
+input_schema:
+  type: object
+  properties:
+    question:
+      type: string
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the other
+        parameters are filled.
+    query:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    prompt:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    target:
+      type: string
+      description: Code, package, contract or site to review.
+output_schema:
+  type: object
+  properties:
+    verdict:
+      type: string
+    vulnerability_count:
+      type: integer
+    issues:
+      type: array
+    reason:
+      type: string
+    answer:
+      type: string
+    summary:
+      type: string
+    confidence:
+      type: number
+semantics:
+  signal_mapping:
+    label_field: verdict
+    reason_field: reason
+    confidence_field: confidence
+  supported_intents:
+  - SECURITY_REVIEW_GENERAL

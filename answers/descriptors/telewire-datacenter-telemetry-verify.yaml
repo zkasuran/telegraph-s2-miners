@@ -1,0 +1,96 @@
+version: '1'
+kind: miner
+slug: telewire-datacenter-telemetry-verify
+protocol: generic
+name: Data centre telemetry from the WEDISTRICT dataset
+description: Reads hourly server telemetry from the Zenodo record 14163174 workbooks of the Luleå WEDISTRICT demonstration
+  data centre (power, CPU power and CPU temperatures per server sheet) and grades supplied PUE, temperature and humidity readings
+  against Uptime Institute and ASHRAE benchmarks.
+base_url: https://telegraph-answers.vercel.app
+auth:
+  type: none
+rate_limit_per_sec: 5
+cache_ttl_sec: 0
+circuit_threshold: 5
+circuit_cooldown_seconds: 30
+docs:
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
+endpoints:
+- path: /datacenter
+  external_path: /datacenter
+  method: GET
+  description: Verifies data centre telemetry. Send the whole request as question with the server sheet and the local date
+    and hour. Returns facility, power_kw, temperature_c, pue and observed_at.
+  intents:
+  - DATACENTER_TELEMETRY_VERIFY_GENERAL
+  params:
+    query:
+      optional:
+      - name: question
+        type: string
+        intents:
+        - '*'
+        description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the
+          other parameters are filled.
+      - name: query
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: prompt
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: facility
+        type: string
+        intents:
+        - '*'
+        description: Data centre, server sheet or device.
+input_schema:
+  type: object
+  properties:
+    question:
+      type: string
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the other
+        parameters are filled.
+    query:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    prompt:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    facility:
+      type: string
+      description: Data centre, server sheet or device.
+output_schema:
+  type: object
+  properties:
+    facility:
+      type: string
+    power_kw:
+      type: number
+    temperature_c:
+      type: number
+    pue:
+      type: number
+    observed_at:
+      type: string
+    verdict:
+      type: string
+    reason:
+      type: string
+    answer:
+      type: string
+    summary:
+      type: string
+    confidence:
+      type: number
+semantics:
+  signal_mapping:
+    label_field: verdict
+    reason_field: reason
+    confidence_field: confidence
+  supported_intents:
+  - DATACENTER_TELEMETRY_VERIFY_GENERAL

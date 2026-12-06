@@ -6,8 +6,8 @@ export const MODEL = process.env.LLM_MODEL || "Qwen/Qwen3.8-Flash";
 
 // A small guard so a public URL cannot burn the budget: calls per instance per hour and per client per hour.
 const hits = { total: [], byIp: new Map() };
-const HOURLY_TOTAL = Number(process.env.LLM_HOURLY_TOTAL || 150);
-const HOURLY_PER_IP = Number(process.env.LLM_HOURLY_PER_IP || 30);
+const HOURLY_TOTAL = Number(process.env.LLM_HOURLY_TOTAL || 1500);
+const HOURLY_PER_IP = Number(process.env.LLM_HOURLY_PER_IP || 900);
 export function allow(ip) {
   const now = Date.now(), cut = now - 3600e3;
   hits.total = hits.total.filter((t) => t > cut);

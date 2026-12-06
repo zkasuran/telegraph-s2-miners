@@ -1,0 +1,92 @@
+version: '1'
+kind: miner
+slug: factwire-product-authenticity
+protocol: generic
+name: Product authenticity assessment
+description: Judges whether a product is authentic from its identifiers, regulator notices and listing evidence. It reads
+  NAFDAC public alerts and checks the batch against the notice text. It validates GTIN and EAN barcode check digits and GS1
+  prefixes. For consumer goods it weighs price, seller, packaging and sales channel.
+base_url: https://telegraph-answers.vercel.app
+auth:
+  type: none
+rate_limit_per_sec: 5
+cache_ttl_sec: 0
+circuit_threshold: 5
+circuit_cooldown_seconds: 30
+docs:
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
+endpoints:
+- path: /product
+  external_path: /product
+  method: GET
+  description: Assesses a product, batch, serial number or listing. Send the whole request as question. Returns verdict (Authentic,
+    Likely authentic, Likely counterfeit, Counterfeit or Inconclusive), authentic, the evidence list and a reason.
+  intents:
+  - PRODUCT_AUTHENTICITY_GENERAL
+  params:
+    query:
+      optional:
+      - name: question
+        type: string
+        intents:
+        - '*'
+        description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the
+          other parameters are filled.
+      - name: query
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: prompt
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: product
+        type: string
+        intents:
+        - '*'
+        description: Product, serial number or listing description.
+input_schema:
+  type: object
+  properties:
+    question:
+      type: string
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the other
+        parameters are filled.
+    query:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    prompt:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    product:
+      type: string
+      description: Product, serial number or listing description.
+output_schema:
+  type: object
+  properties:
+    product:
+      type: string
+    verdict:
+      type: string
+    authentic:
+      type: boolean
+    evidence:
+      type: array
+    reason:
+      type: string
+    answer:
+      type: string
+    summary:
+      type: string
+    confidence:
+      type: number
+semantics:
+  signal_mapping:
+    label_field: verdict
+    reason_field: reason
+    confidence_field: confidence
+  supported_intents:
+  - PRODUCT_AUTHENTICITY_GENERAL

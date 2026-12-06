@@ -86,7 +86,7 @@ export async function handle(url, ctx = {}) {
   const { question, params } = readInput(url.searchParams);
   const text = question || [params.topic, params.query].filter(Boolean).join(" ");
   if (!text.trim()) return abstain("No question was given.", "no_input");
-  if (/life[- ]expectancy|longevity/i.test(text) && /\b(male|female|sex gap|gender)\b/i.test(text)) {
+  if (/life[- ]expectancy|longevity/i.test(text) && /\b(male|female|men|women|sex|sexes|gender)\b/i.test(text)) {
     const ys = parseYears(text);
     if (ys.length >= 2) { const r = await lifeExpectancyGap(text, ys); if (r) return r; }
   }

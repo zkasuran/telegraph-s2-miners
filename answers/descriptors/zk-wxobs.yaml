@@ -1,0 +1,106 @@
+version: '1'
+kind: miner
+slug: zk-wxobs
+protocol: generic
+name: Recorded weather and forecast verification
+description: Recorded high and low temperature, precipitation and conditions for a place and date from the Open-Meteo ERA5
+  archive and NOAA NCEI GHCN-Daily stations, with the forecast error when a forecast value is given. Future dates return the
+  climatological normal for that day.
+base_url: https://telegraph-answers.vercel.app
+auth:
+  type: none
+rate_limit_per_sec: 5
+cache_ttl_sec: 0
+circuit_threshold: 5
+circuit_cooldown_seconds: 30
+docs:
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
+endpoints:
+- path: /weather
+  external_path: /weather
+  method: GET
+  description: Returns recorded weather for a place and date and checks forecasts against it. Send the whole request as question.
+    Returns location, date, temp_max_c, temp_min_c, precipitation_mm and condition.
+  intents:
+  - WEATHER_FORECAST_VERIFY_GENERAL
+  params:
+    query:
+      optional:
+      - name: question
+        type: string
+        intents:
+        - '*'
+        description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the
+          other parameters are filled.
+      - name: query
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: prompt
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: location
+        type: string
+        intents:
+        - '*'
+        description: City, place or GHCN station id.
+      - name: date
+        type: string
+        intents:
+        - '*'
+        description: Date in YYYY-MM-DD form.
+input_schema:
+  type: object
+  properties:
+    question:
+      type: string
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the other
+        parameters are filled.
+    query:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    prompt:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    location:
+      type: string
+      description: City, place or GHCN station id.
+    date:
+      type: string
+      description: Date in YYYY-MM-DD form.
+output_schema:
+  type: object
+  properties:
+    location:
+      type: string
+    date:
+      type: string
+    temp_max_c:
+      type: number
+    temp_min_c:
+      type: number
+    precipitation_mm:
+      type: number
+    condition:
+      type: string
+    verdict:
+      type: string
+    reason:
+      type: string
+    answer:
+      type: string
+    summary:
+      type: string
+    confidence:
+      type: number
+semantics:
+  signal_mapping:
+    label_field: verdict
+    reason_field: reason
+    confidence_field: confidence
+  supported_intents:
+  - WEATHER_FORECAST_VERIFY_GENERAL

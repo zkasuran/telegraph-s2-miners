@@ -1,0 +1,97 @@
+version: '1'
+kind: miner
+slug: metricwire-air-quality-index
+protocol: generic
+name: Air quality index by county, date and city
+description: Air quality index values. Daily county AQI comes from the EPA AirData files by AQS state and county key, current
+  and historical city values come from the Open-Meteo CAMS model with US and European AQI, category and pollutant concentrations.
+base_url: https://telegraph-answers.vercel.app
+auth:
+  type: none
+rate_limit_per_sec: 5
+cache_ttl_sec: 0
+circuit_threshold: 5
+circuit_cooldown_seconds: 30
+docs:
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
+endpoints:
+- path: /air
+  external_path: /air
+  method: GET
+  description: Returns the AQI for a place and date. Send the whole request as question. Returns the index, its category,
+    the defining pollutant and the source.
+  intents:
+  - AIR_QUALITY_INDEX_GENERAL
+  params:
+    query:
+      optional:
+      - name: question
+        type: string
+        intents:
+        - '*'
+        description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the
+          other parameters are filled.
+      - name: query
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: prompt
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: location
+        type: string
+        intents:
+        - '*'
+        description: City or place name.
+      - name: date
+        type: string
+        intents:
+        - '*'
+        description: Date in YYYY-MM-DD form.
+input_schema:
+  type: object
+  properties:
+    question:
+      type: string
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the other
+        parameters are filled.
+    query:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    prompt:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    location:
+      type: string
+      description: City or place name.
+    date:
+      type: string
+      description: Date in YYYY-MM-DD form.
+output_schema:
+  type: object
+  properties:
+    aqi:
+      type: number
+    category:
+      type: string
+    verdict:
+      type: string
+    reason:
+      type: string
+    answer:
+      type: string
+    summary:
+      type: string
+    confidence:
+      type: number
+semantics:
+  signal_mapping:
+    label_field: verdict
+    reason_field: reason
+    confidence_field: confidence
+  supported_intents:
+  - AIR_QUALITY_INDEX_GENERAL

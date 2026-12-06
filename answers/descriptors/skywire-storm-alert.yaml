@@ -1,0 +1,105 @@
+version: '1'
+kind: miner
+slug: skywire-storm-alert
+protocol: generic
+name: Storm risk grade
+description: Grades storm and weather-disruption risk for a place and window from gusts, rainfall and thunderstorm signals
+  (Open-Meteo forecast and ERA5 reanalysis) and active NWS alerts for US locations.
+base_url: https://telegraph-answers.vercel.app
+auth:
+  type: none
+rate_limit_per_sec: 5
+cache_ttl_sec: 0
+circuit_threshold: 5
+circuit_cooldown_seconds: 30
+docs:
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
+endpoints:
+- path: /storm
+  external_path: /storm
+  method: GET
+  description: Grades storm risk. Send the whole request as question. Returns risk_score, risk_level (LOW, MODERATE, HIGH
+    or SEVERE), peak_gust_kmh, precipitation_mm and the window.
+  intents:
+  - STORM_ALERT_GENERAL
+  params:
+    query:
+      optional:
+      - name: question
+        type: string
+        intents:
+        - '*'
+        description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the
+          other parameters are filled.
+      - name: query
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: prompt
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: location
+        type: string
+        intents:
+        - '*'
+        description: The place.
+      - name: window_hours
+        type: integer
+        intents:
+        - '*'
+        description: Window to assess in hours.
+input_schema:
+  type: object
+  properties:
+    question:
+      type: string
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the other
+        parameters are filled.
+    query:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    prompt:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    location:
+      type: string
+      description: The place.
+    window_hours:
+      type: integer
+      description: Window to assess in hours.
+output_schema:
+  type: object
+  properties:
+    location:
+      type: string
+    risk_score:
+      type: number
+    risk_level:
+      type: string
+    peak_gust_kmh:
+      type: number
+    precipitation_mm:
+      type: number
+    window:
+      type: string
+    verdict:
+      type: string
+    reason:
+      type: string
+    answer:
+      type: string
+    summary:
+      type: string
+    confidence:
+      type: number
+semantics:
+  signal_mapping:
+    label_field: verdict
+    reason_field: reason
+    confidence_field: confidence
+  supported_intents:
+  - STORM_ALERT_GENERAL

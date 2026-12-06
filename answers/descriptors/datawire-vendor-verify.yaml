@@ -1,0 +1,103 @@
+version: '1'
+kind: miner
+slug: datawire-vendor-verify
+protocol: generic
+name: Vendor registration check
+description: Checks a vendor in primary registries. The GLEIF Global LEI Index supplies the LEI, legal name, jurisdiction,
+  status and address. EU VIES validates VAT numbers.
+base_url: https://telegraph-answers.vercel.app
+auth:
+  type: none
+rate_limit_per_sec: 5
+cache_ttl_sec: 0
+circuit_threshold: 5
+circuit_cooldown_seconds: 30
+docs:
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
+endpoints:
+- path: /vendor
+  external_path: /vendor
+  method: GET
+  description: Verifies a vendor. Send the whole request as question, with vendor and vat_number when known. Returns valid,
+    registered_name, registered_address, the LEI and the jurisdiction.
+  intents:
+  - VENDOR_VERIFY_GENERAL
+  params:
+    query:
+      optional:
+      - name: question
+        type: string
+        intents:
+        - '*'
+        description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the
+          other parameters are filled.
+      - name: query
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: prompt
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: vendor
+        type: string
+        intents:
+        - '*'
+        description: Vendor or company name.
+      - name: vat_number
+        type: string
+        intents:
+        - '*'
+        description: VAT or tax identifier.
+input_schema:
+  type: object
+  properties:
+    question:
+      type: string
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the other
+        parameters are filled.
+    query:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    prompt:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    vendor:
+      type: string
+      description: Vendor or company name.
+    vat_number:
+      type: string
+      description: VAT or tax identifier.
+output_schema:
+  type: object
+  properties:
+    vendor:
+      type: string
+    vat_number:
+      type: string
+    valid:
+      type: boolean
+    registered_name:
+      type: string
+    registered_address:
+      type: string
+    verdict:
+      type: string
+    reason:
+      type: string
+    answer:
+      type: string
+    summary:
+      type: string
+    confidence:
+      type: number
+semantics:
+  signal_mapping:
+    label_field: verdict
+    reason_field: reason
+    confidence_field: confidence
+  supported_intents:
+  - VENDOR_VERIFY_GENERAL

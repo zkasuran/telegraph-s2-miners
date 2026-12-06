@@ -1,0 +1,103 @@
+version: '1'
+kind: miner
+slug: tradewire-purchase-order-verify
+protocol: generic
+name: Purchase order and supplier match
+description: Matches a purchase order number and supplier against the register rows given in the request, comparing the literal
+  supplier strings and quoting the matching row.
+base_url: https://telegraph-answers.vercel.app
+auth:
+  type: none
+rate_limit_per_sec: 5
+cache_ttl_sec: 0
+circuit_threshold: 5
+circuit_cooldown_seconds: 30
+docs:
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
+endpoints:
+- path: /purchase-order
+  external_path: /purchase-order
+  method: GET
+  description: Verifies a purchase order against a supplier. Send the whole request as question including the register rows.
+    Returns po_number, verified, status, amount, vendor and the reason.
+  intents:
+  - PURCHASE_ORDER_VERIFY_GENERAL
+  params:
+    query:
+      optional:
+      - name: question
+        type: string
+        intents:
+        - '*'
+        description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the
+          other parameters are filled.
+      - name: query
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: prompt
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: po_number
+        type: string
+        intents:
+        - '*'
+        description: Purchase order number.
+      - name: vendor
+        type: string
+        intents:
+        - '*'
+        description: Vendor or supplier name.
+input_schema:
+  type: object
+  properties:
+    question:
+      type: string
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the other
+        parameters are filled.
+    query:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    prompt:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    po_number:
+      type: string
+      description: Purchase order number.
+    vendor:
+      type: string
+      description: Vendor or supplier name.
+output_schema:
+  type: object
+  properties:
+    po_number:
+      type: string
+    verified:
+      type: boolean
+    status:
+      type: string
+    amount:
+      type: number
+    vendor:
+      type: string
+    verdict:
+      type: string
+    reason:
+      type: string
+    answer:
+      type: string
+    summary:
+      type: string
+    confidence:
+      type: number
+semantics:
+  signal_mapping:
+    label_field: verdict
+    reason_field: reason
+    confidence_field: confidence
+  supported_intents:
+  - PURCHASE_ORDER_VERIFY_GENERAL

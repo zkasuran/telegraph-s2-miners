@@ -1,0 +1,89 @@
+version: '1'
+kind: miner
+slug: zkasuran-s2-chat
+protocol: generic
+name: General assistant replies
+description: Answers general questions and requests directly with concrete steps, examples and numbers. A will-it-happen question
+  opens with Likely, Unlikely or Uncertain.
+base_url: https://telegraph-answers.vercel.app
+auth:
+  type: none
+rate_limit_per_sec: 5
+cache_ttl_sec: 0
+circuit_threshold: 5
+circuit_cooldown_seconds: 30
+docs:
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
+endpoints:
+- path: /chat
+  external_path: /chat
+  method: GET
+  description: Replies to a message. Send the whole message as question. Returns reply, a verdict for will-it-happen questions
+    and a one-sentence brief.
+  intents:
+  - CHAT_COMPLETION_GENERAL
+  params:
+    query:
+      optional:
+      - name: question
+        type: string
+        intents:
+        - '*'
+        description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the
+          other parameters are filled.
+      - name: query
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: prompt
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: message
+        type: string
+        intents:
+        - '*'
+        description: The message or question.
+input_schema:
+  type: object
+  properties:
+    question:
+      type: string
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the other
+        parameters are filled.
+    query:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    prompt:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    message:
+      type: string
+      description: The message or question.
+output_schema:
+  type: object
+  properties:
+    reply:
+      type: string
+    brief:
+      type: string
+    verdict:
+      type: string
+    reason:
+      type: string
+    answer:
+      type: string
+    summary:
+      type: string
+    confidence:
+      type: number
+semantics:
+  signal_mapping:
+    label_field: verdict
+    reason_field: reason
+    confidence_field: confidence
+  supported_intents:
+  - CHAT_COMPLETION_GENERAL

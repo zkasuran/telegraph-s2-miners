@@ -1,0 +1,99 @@
+version: '1'
+kind: miner
+slug: guardwire-email-security
+protocol: generic
+name: Email security posture
+description: Audits a domain's SPF, DKIM, DMARC, MTA-STS and TLS-RPT records and its MX provider through Cloudflare DNS over
+  HTTPS and scores the posture out of 100.
+base_url: https://telegraph-answers.vercel.app
+auth:
+  type: none
+rate_limit_per_sec: 5
+cache_ttl_sec: 0
+circuit_threshold: 5
+circuit_cooldown_seconds: 30
+docs:
+  website: https://telegraph-answers.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
+endpoints:
+- path: /email
+  external_path: /email
+  method: GET
+  description: Audits email authentication of a domain. Send the whole request as question, with domain and record_type when
+    known. Returns lookup_ok, the score, SPF, DMARC and DKIM findings.
+  intents:
+  - EMAIL_SECURITY_GENERAL
+  params:
+    query:
+      optional:
+      - name: question
+        type: string
+        intents:
+        - '*'
+        description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the
+          other parameters are filled.
+      - name: query
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: prompt
+        type: string
+        intents:
+        - '*'
+        description: 'Alias of question: the complete request, verbatim.'
+      - name: domain
+        type: string
+        intents:
+        - '*'
+        description: Email domain.
+      - name: record_type
+        type: string
+        intents:
+        - '*'
+        description: DNS record type to look up, for example MX or TXT.
+input_schema:
+  type: object
+  properties:
+    question:
+      type: string
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even when the other
+        parameters are filled.
+    query:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    prompt:
+      type: string
+      description: 'Alias of question: the complete request, verbatim.'
+    domain:
+      type: string
+      description: Email domain.
+    record_type:
+      type: string
+      description: DNS record type to look up, for example MX or TXT.
+output_schema:
+  type: object
+  properties:
+    lookup_ok:
+      type: boolean
+    score:
+      type: number
+    level:
+      type: string
+    verdict:
+      type: string
+    reason:
+      type: string
+    answer:
+      type: string
+    summary:
+      type: string
+    confidence:
+      type: number
+semantics:
+  signal_mapping:
+    label_field: verdict
+    reason_field: reason
+    confidence_field: confidence
+  supported_intents:
+  - EMAIL_SECURITY_GENERAL
