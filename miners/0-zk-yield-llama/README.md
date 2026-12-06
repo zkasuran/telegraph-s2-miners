@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 6342 (0-zk-yield-llama) is active on the Telegraph devnode since 2026-12-05, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CRYPTO_YIELD_RATE: rank 4, score 0.0025, epoch 130. The node counts 23 requests served by this miner. Checked on 2026-12-06: the access link returns HTTP 200 with JSON fields answer, apy_base_percent, apy_mean_30d_percent, apy_percent, apy_reward_percent, as_of. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/0-zk-yield-llama.
+Registration 6342 (0-zk-yield-llama) is active on the Telegraph devnode since 2026-12-05, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CRYPTO_YIELD_RATE: rank 9, score 0.0017, epoch 131. The node counts 23 requests served by this miner. Checked on 2026-12-06: the access link returns HTTP 200 with JSON fields answer, apy_base_percent, apy_mean_30d_percent, apy_percent, apy_reward_percent, as_of. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/0-zk-yield-llama.
 
 ## Where the code is
 

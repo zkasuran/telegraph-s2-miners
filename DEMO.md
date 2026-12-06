@@ -1,6 +1,6 @@
 # Demo walkthrough
 
-Captured live on 2026-12-06 11:55 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
+Captured live on 2026-12-06 13:16 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
 
 This page is the written equivalent of a screen recording: the real input, the real result and how the Telegraph node sees the same miner.
 
@@ -27,22 +27,22 @@ Result: HTTP 200 in 0.8 s.
 <!-- voice-gate:off -->
 ```json
 {
- "answer": "Current gas price on Ethereum: 0.12979302 gwei (129793020 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-06T11:55:13.956Z.",
+ "answer": "Current gas price on Ethereum: 0.704619971 gwei (704619971 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-06T13:16:45.060Z.",
  "chain": "ethereum",
  "network": "ethereum",
  "chain_id": 1,
- "gas_price_gwei": 0.12979302,
- "gas_price_wei": "129793020",
- "as_of": "2026-12-06T11:55:13.956Z",
+ "gas_price_gwei": 0.704619971,
+ "gas_price_wei": "704619971",
+ "as_of": "2026-12-06T13:16:45.060Z",
  "source": "https://rpc.mevblocker.io",
- "head_block": 26570991,
- "head_hash": "0xf52872211d82a5fc550d7366a8d27ea7709c3df48e8d4e00cb0c50b2d2db99ed",
- "head_as_of": "2026-12-06T11:55:11.000Z",
- "head_base_fee_gwei": 0.129787488,
- "base_fee_gwei": 0.129787488,
- "next_base_fee_gwei": 0.135398351,
- "priority_fee_gwei": 0.06279221,
- "priority_fee_method": "Median of per-block 50th-p
+ "head_block": 26571395,
+ "head_hash": "0x7ca958c6e21cfcde7356a21088d8db4acce9e76510e154a31274dffb4965fc9b",
+ "head_as_of": "2026-12-06T13:16:35.000Z",
+ "head_base_fee_gwei": 0.704569786,
+ "base_fee_gwei": 0.704569786,
+ "next_base_fee_gwei": 0.658175481,
+ "priority_fee_gwei": 0.201056015,
+ "priority_fee_method": "Median of per-block 50t
  ... (shortened)
 ```
 <!-- voice-gate:on -->
@@ -57,7 +57,7 @@ Request:
 curl "https://telegraph-s2-sanctions.margyn.workers.dev/screen?name=Rosneft"
 ```
 
-Result: HTTP 200 in 0.6 s.
+Result: HTTP 200 in 0.5 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -85,7 +85,7 @@ Request:
 curl "https://telegraph-chain.margyn.workers.dev/tx?tx_hash=0xb7e643e097101f2e7364c26f08dd8c5c642e2de47707596de348dd312cf0b1b6&chain=ethereum"
 ```
 
-Result: HTTP 200 in 5.5 s.
+Result: HTTP 200 in 4.7 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -104,7 +104,7 @@ Result: HTTP 200 in 5.5 s.
 
 ### NewsWire News Search (`newswire-search`)
 
-Intent: NEWS_SEARCH: rank 10, score 0.0064, epoch 130.
+Intent: NEWS_SEARCH: rank 5, score 0.829, epoch 131.
 
 Request:
 
@@ -112,7 +112,7 @@ Request:
 curl "https://telegraph-news.margyn.workers.dev/news?query=climate+change"
 ```
 
-Result: HTTP 200 in 6.9 s.
+Result: HTTP 200 in 7.3 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -126,7 +126,7 @@ Result: HTTP 200 in 6.9 s.
 
 ### ZK Verbatim QA Proof Candidate (`zk-qa-proof`)
 
-Intent: QUESTION_ANSWERING: rank 11, score 0.0012, epoch 130.
+Intent: QUESTION_ANSWERING: rank 2, score 0.9969, epoch 131.
 
 Request:
 
@@ -165,7 +165,7 @@ Request:
 curl "https://telegraph-guard.margyn.workers.dev/url-safe?url=https%3A%2F%2Fexample.com"
 ```
 
-Result: HTTP 200 in 2.8 s.
+Result: HTTP 200 in 4.3 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -206,7 +206,7 @@ Result: HTTP 200 in 0.4 s.
 
 ### Wikipedia and NASA Public Source Discovery (`zk-sourceatlas`)
 
-Intent: WEB_SEARCH: rank 8, score 0.9923, epoch 130.
+Intent: WEB_SEARCH: rank 17, score 0.0014, epoch 131.
 
 Request:
 
@@ -214,7 +214,7 @@ Request:
 curl "https://telegraph-s2-websources.margyn.workers.dev/web-search?query=climate+change"
 ```
 
-Result: HTTP 200 in 0.8 s.
+Result: HTTP 200 in 0.9 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -223,7 +223,7 @@ Result: HTTP 200 in 0.8 s.
  "status": "ok",
  "query": "climate change",
  "search_query": "climate change",
- "answer": "[1] Climate change\nPresent-day climate change includes both global warming—the ongoing increase in global average temperature—and its wider effects on Earth's climate system. In a broader sense, climate change also includes previous long-term changes to Earth's climate.\nSource: https://en.wikipedia.org/wiki/Climate_change\nRevision: https://en.wikipedia.org/w/index.php?title=Climate%20change&oldid=1387329611\n\n[2] Climate change denial\nClimate change denial (also global warming denial) is a form of science denial characterized by rejecting, refusing to acknowledg
+ "answer": "[1] Climate change\nPresent-day climate change includes both global warming—the ongoing increase in global average temperature—and its wider effects on Earth's climate system. In a broader sense, climate change also includes previous long-term changes to Earth's climate.\nSource: https://en.wikipedia.org/wiki/Climate_change\nRevision: https://en.wikipedia.org/w/index.php?title=Climate%20change&oldid=1387329611\n\n[2] United Nations Climate Change Conference\nThe United Nations Climate Change Conferences are yearly conferences held as part of the United Nations Framew
  ... (shortened)
 ```
 <!-- voice-gate:on -->
@@ -237,5 +237,5 @@ Result: HTTP 200 in 0.8 s.
 ## Limits
 
 - Everything is on a testnet. No production or paying-customer claim is made.
-- 12 miners have a known issue, stated in their own README and in the status block of the main README. A few miner-intent pairs are offline or disqualified on the node today: the status block names them.
+- 13 miners have a known issue, stated in their own README and in the status block of the main README. A few miner-intent pairs are offline or disqualified on the node today: the status block names them.
 - The mission each miner serves is matched from the official mission list when the intent is listed. It is marked as a closest fit when it is not.

@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 6056 (truth-validator-chainsafe) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: VALIDATOR_PERFORMANCE_VERIFY: rank 5, score 0.9886, epoch 130. The node counts 16 requests served by this miner. Checked on 2026-12-06: the access link returns HTTP 200 with JSON fields data. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/truth-validator-chainsafe.
+Registration 6056 (truth-validator-chainsafe) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: VALIDATOR_PERFORMANCE_VERIFY: rank 8, score 0.9767, epoch 131. The node counts 16 requests served by this miner. Checked on 2026-12-06: the access link returns HTTP 200 with JSON fields data. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/truth-validator-chainsafe.
 
 ## Where the code is
 
