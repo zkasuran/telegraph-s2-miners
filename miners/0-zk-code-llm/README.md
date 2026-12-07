@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 6336 (0-zk-code-llm) is active on the Telegraph devnode since 2026-12-05, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CODE_GENERATION: rank 5, score 0.925, epoch 136. Checked on 2026-12-07: the access link returns HTTP 200 with JSON fields ai_generated, answer, as_of, code, confidence, found. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/0-zk-code-llm.
+Registration 6336 (0-zk-code-llm) is active on the Telegraph devnode since 2026-12-05, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CODE_GENERATION: rank 4, score 0.9806, epoch 138. Checked on 2026-12-07: the access link returns HTTP 200 with JSON fields ai_generated, answer, as_of, code, confidence, found. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/0-zk-code-llm.
 
 ## Where the code is
 

@@ -8,7 +8,7 @@ Writes sourced syntheses. World Bank WDI sex-specific life expectancy gaps are c
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-answers.vercel.app/synthesis?topic=technology" 2. Expect HTTP 200 and JSON with fields answer, as_of, attribution, brief, brief_complete, brief_extraction. 3. Through Telegraph the node routes RESEARCH_SYNTHESIS questions to this miner (registration 5390, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-answers.vercel.app/synthesis/technology" 2. Expect HTTP 200 and JSON with fields answer, as_of, attribution, brief, brief_complete, brief_extraction. 3. Through Telegraph the node routes RESEARCH_SYNTHESIS questions to this miner (registration 5390, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
 
 ## Evidence
 

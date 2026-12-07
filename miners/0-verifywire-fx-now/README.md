@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 6280 (0-verifywire-fx-now) is active on the Telegraph devnode since 2026-12-01, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: FX_NOW_SEK: rank 1, score 1, epoch 137; FX_NOW_CAD: rank 3, score 0.89, epoch 137; FX_NOW_EUR: rank 9, score 0.91, epoch 137. The node counts 13 requests served by this miner. Checked on 2026-12-07: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/0-verifywire-fx-now.
+Registration 6280 (0-verifywire-fx-now) is active on the Telegraph devnode since 2026-12-01, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: FX_NOW_EUR: rank 1, score 1, epoch 138; FX_NOW_SEK: rank 1, score 1, epoch 138; FX_NOW_CAD: rank 13, score 0.61, epoch 138. The node counts 13 requests served by this miner. Checked on 2026-12-07: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/0-verifywire-fx-now.
 
 ## Where the code is
 
