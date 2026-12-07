@@ -1,6 +1,6 @@
 # Demo walkthrough
 
-Captured live on 2026-12-07 08:12 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
+Captured live on 2026-12-07 10:45 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
 
 This page is the written equivalent of a screen recording: the real input, the real result and how the Telegraph node sees the same miner.
 
@@ -27,22 +27,22 @@ Result: HTTP 200 in 0.9 s.
 <!-- voice-gate:off -->
 ```json
 {
- "answer": "Current gas price on Ethereum: 0.114930465 gwei (114930465 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-07T08:12:46.799Z.",
+ "answer": "Current gas price on Ethereum: 0.219191309 gwei (219191309 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-07T10:45:15.581Z.",
  "chain": "ethereum",
  "network": "ethereum",
  "chain_id": 1,
- "gas_price_gwei": 0.114930465,
- "gas_price_wei": "114930465",
- "as_of": "2026-12-07T08:12:46.799Z",
+ "gas_price_gwei": 0.219191309,
+ "gas_price_wei": "219191309",
+ "as_of": "2026-12-07T10:45:15.581Z",
  "source": "https://rpc.mevblocker.io",
- "head_block": 26577065,
- "head_hash": "0x093a0918c565d913cb9b7ff3345cd5b4e4f3034151ebc8663d0e275f1882aa7b",
- "head_as_of": "2026-12-07T08:12:35.000Z",
- "head_base_fee_gwei": 0.114923221,
- "base_fee_gwei": 0.114923221,
- "next_base_fee_gwei": 0.11904539,
- "priority_fee_gwei": 0.051541214,
- "priority_fee_method": "Median of per-block 50th
+ "head_block": 26577824,
+ "head_hash": "0x9e8d8a3dc6e06d581181d30bbbfe8688c5aa1689a25c66bfb762ea7c3db92219",
+ "head_as_of": "2026-12-07T10:45:11.000Z",
+ "head_base_fee_gwei": 0.219190206,
+ "base_fee_gwei": 0.219190206,
+ "next_base_fee_gwei": 0.225262412,
+ "priority_fee_gwei": 0.042522033,
+ "priority_fee_method": "Median of per-block 50t
  ... (shortened)
 ```
 <!-- voice-gate:on -->
@@ -57,7 +57,7 @@ Request:
 curl "https://telegraph-s2-sanctions.margyn.workers.dev/screen?name=Rosneft"
 ```
 
-Result: HTTP 200 in 0.6 s.
+Result: HTTP 200 in 0.5 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -85,7 +85,7 @@ Request:
 curl "https://telegraph-chain.margyn.workers.dev/tx?tx_hash=0xb7e643e097101f2e7364c26f08dd8c5c642e2de47707596de348dd312cf0b1b6&chain=ethereum"
 ```
 
-Result: HTTP 200 in 4.5 s.
+Result: HTTP 200 in 5.0 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -112,14 +112,14 @@ Request:
 curl "https://telegraph-news.margyn.workers.dev/news?query=climate+change"
 ```
 
-Result: HTTP 200 in 5.7 s.
+Result: HTTP 200 in 6.8 s.
 
 <!-- voice-gate:off -->
 ```json
 {
  "intent": "NEWS_SEARCH_GENERAL",
  "query": "climate change",
- "answer": "Dated reports matching \"climate change\" from the checked publishers:\n[1] GOV.UK; published 2026-12-04T16:59:06.000Z: \"Joint Statement: UK and African Union Commission High-Level Dialogue 2026\". Background mention. Publisher excerpt: \"They reaffirmed their shared commitment to working together to address climate change and nature loss, strengthen climate resilience and adaptation, support sustainable agriculture, and improve access to climate finance.\"\n[2] Global Voices; published 2026-12-01T13:25:43.000Z: \"COP 31 was a flop — so where do Small Island Developing States go from here?\". Background mention. Pub
+ "answer": "Dated reports matching \"climate change\" from the checked publishers:\n[1] GOV.UK; published 2026-12-07T09:15:01.000Z: \"British AI hardware pioneers backed with over £140 million in further support for industries of the future\". Background mention. Publisher excerpt: \"It is already being used to discover new ways to tackle disease, develop new drugs, and to discover new tools to help tackle climate change – making it a vital source of support in harnessing AI to improve lives for people across the country.\"\n[2] GOV.UK; published 2026-12-04T16:59:06.000Z: \"Joint Statement: UK and African Union Commission High-L
  ... (shortened)
 ```
 <!-- voice-gate:on -->
@@ -134,7 +134,7 @@ Request:
 curl "https://telegraph-text.margyn.workers.dev/answer?question=What+is+the+capital+of+France%3F"
 ```
 
-Result: HTTP 200 in 0.9 s.
+Result: HTTP 200 in 0.8 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -165,7 +165,7 @@ Request:
 curl "https://telegraph-guard.margyn.workers.dev/url-safe?url=https%3A%2F%2Fexample.com"
 ```
 
-Result: HTTP 200 in 3.9 s.
+Result: HTTP 200 in 3.2 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -189,7 +189,7 @@ Request:
 curl "https://telegraph-fact.margyn.workers.dev/document-authenticity?document=Invoice+1001+from+Acme+Ltd+for+250+USD+dated+2026-01-05."
 ```
 
-Result: HTTP 200 in 0.6 s.
+Result: HTTP 200 in 0.3 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -214,7 +214,7 @@ Request:
 curl "https://telegraph-s2-websources.margyn.workers.dev/web-search?query=climate+change"
 ```
 
-Result: HTTP 200 in 0.9 s.
+Result: HTTP 200 in 1.2 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -223,7 +223,7 @@ Result: HTTP 200 in 0.9 s.
  "status": "ok",
  "query": "climate change",
  "search_query": "climate change",
- "answer": "[1] Climate change\nPresent-day climate change includes both global warming—the ongoing increase in global average temperature—and its wider effects on Earth's climate system. In a broader sense, climate change also includes previous long-term changes to Earth's climate.\nSource: https://en.wikipedia.org/wiki/Climate_change\nRevision: https://en.wikipedia.org/w/index.php?title=Climate%20change&oldid=1387329611\n\n[2] United Nations Climate Change Conference\nThe United Nations Climate Change Conferences are yearly conferences held as part of the United Nations Framew
+ "answer": "[1] Climate change\nPresent-day climate change includes both global warming—the ongoing increase in global average temperature—and its wider effects on Earth's climate system. In a broader sense, climate change also includes previous long-term changes to Earth's climate.\nSource: https://en.wikipedia.org/wiki/Climate_change\nRevision: https://en.wikipedia.org/w/index.php?title=Climate%20change&oldid=1387329611\n\n[2] Climate change denial\nClimate change denial (also global warming denial) is a form of science denial characterized by rejecting, refusing to acknowledg
  ... (shortened)
 ```
 <!-- voice-gate:on -->
@@ -237,5 +237,5 @@ Result: HTTP 200 in 0.9 s.
 ## Limits
 
 - Everything is on a testnet. No production or paying-customer claim is made.
-- 11 miners have a known issue, stated in their own README and in the status block of the main README. A few miner-intent pairs are offline or disqualified on the node today: the status block names them.
+- 12 miners have a known issue, stated in their own README and in the status block of the main README. A few miner-intent pairs are offline or disqualified on the node today: the status block names them.
 - The mission each miner serves is matched from the official mission list when the intent is listed. It is marked as a closest fit when it is not.
