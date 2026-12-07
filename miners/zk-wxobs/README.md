@@ -8,11 +8,11 @@ Recorded high and low temperature, precipitation and conditions for a place and 
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-answers.vercel.app/forecast-verify?location=London&date=2024-06-14" 2. Expect a JSON answer; the endpoint and parameters are in the descriptor. 3. Through Telegraph the node routes WEATHER_FORECAST_VERIFY questions to this miner (registration 4929, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-answers.vercel.app/forecast-verify?location=London&date=2024-06-14" 2. Expect HTTP 200 and JSON with fields as_of, attribution, condition, coordinate_source, cross_check, date. 3. Through Telegraph the node routes WEATHER_FORECAST_VERIFY questions to this miner (registration 4929, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
 
 ## Evidence
 
-Registration 4929 (zk-wxobs) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: WEATHER_FORECAST_VERIFY: rank 1, score 0.9854, epoch 137. The node counts 34 requests served by this miner. In the 24 hours to 2026-11-30 the node routed 5 calls to it and 2 succeeded. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-wxobs.
+Registration 4929 (zk-wxobs) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: WEATHER_FORECAST_VERIFY: rank 1, score 0.9854, epoch 137. The node counts 38 requests served by this miner. In the 24 hours to 2026-11-30 the node routed 5 calls to it and 2 succeeded. Checked on 2026-12-07: the access link returns HTTP 200 with JSON fields as_of, attribution, condition, coordinate_source, cross_check, date. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-wxobs.
 
 ## Where the code is
 
