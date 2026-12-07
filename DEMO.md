@@ -1,6 +1,6 @@
 # Demo walkthrough
 
-Captured live on 2026-12-07 10:45 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
+Captured live on 2026-12-07 10:58 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
 
 This page is the written equivalent of a screen recording: the real input, the real result and how the Telegraph node sees the same miner.
 
@@ -27,21 +27,21 @@ Result: HTTP 200 in 0.9 s.
 <!-- voice-gate:off -->
 ```json
 {
- "answer": "Current gas price on Ethereum: 0.219191309 gwei (219191309 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-07T10:45:15.581Z.",
+ "answer": "Current gas price on Ethereum: 0.272838237 gwei (272838237 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-07T10:58:59.956Z.",
  "chain": "ethereum",
  "network": "ethereum",
  "chain_id": 1,
- "gas_price_gwei": 0.219191309,
- "gas_price_wei": "219191309",
- "as_of": "2026-12-07T10:45:15.581Z",
+ "gas_price_gwei": 0.272838237,
+ "gas_price_wei": "272838237",
+ "as_of": "2026-12-07T10:58:59.956Z",
  "source": "https://rpc.mevblocker.io",
- "head_block": 26577824,
- "head_hash": "0x9e8d8a3dc6e06d581181d30bbbfe8688c5aa1689a25c66bfb762ea7c3db92219",
- "head_as_of": "2026-12-07T10:45:11.000Z",
- "head_base_fee_gwei": 0.219190206,
- "base_fee_gwei": 0.219190206,
- "next_base_fee_gwei": 0.225262412,
- "priority_fee_gwei": 0.042522033,
+ "head_block": 26577892,
+ "head_hash": "0xe94d1eb55ab62a7d26bc6f844551f5783c417fe4947a92169b0863b5f00d47b6",
+ "head_as_of": "2026-12-07T10:58:47.000Z",
+ "head_base_fee_gwei": 0.272837134,
+ "base_fee_gwei": 0.272837134,
+ "next_base_fee_gwei": 0.277877379,
+ "priority_fee_gwei": 0.088434127,
  "priority_fee_method": "Median of per-block 50t
  ... (shortened)
 ```
@@ -85,7 +85,7 @@ Request:
 curl "https://telegraph-chain.margyn.workers.dev/tx?tx_hash=0xb7e643e097101f2e7364c26f08dd8c5c642e2de47707596de348dd312cf0b1b6&chain=ethereum"
 ```
 
-Result: HTTP 200 in 5.0 s.
+Result: HTTP 200 in 4.5 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -112,7 +112,7 @@ Request:
 curl "https://telegraph-news.margyn.workers.dev/news?query=climate+change"
 ```
 
-Result: HTTP 200 in 6.8 s.
+Result: HTTP 200 in 6.5 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -134,7 +134,7 @@ Request:
 curl "https://telegraph-text.margyn.workers.dev/answer?question=What+is+the+capital+of+France%3F"
 ```
 
-Result: HTTP 200 in 0.8 s.
+Result: HTTP 200 in 0.5 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -165,7 +165,7 @@ Request:
 curl "https://telegraph-guard.margyn.workers.dev/url-safe?url=https%3A%2F%2Fexample.com"
 ```
 
-Result: HTTP 200 in 3.2 s.
+Result: HTTP 200 in 2.6 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -214,7 +214,7 @@ Request:
 curl "https://telegraph-s2-websources.margyn.workers.dev/web-search?query=climate+change"
 ```
 
-Result: HTTP 200 in 1.2 s.
+Result: HTTP 200 in 1.0 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -223,7 +223,7 @@ Result: HTTP 200 in 1.2 s.
  "status": "ok",
  "query": "climate change",
  "search_query": "climate change",
- "answer": "[1] Climate change\nPresent-day climate change includes both global warming—the ongoing increase in global average temperature—and its wider effects on Earth's climate system. In a broader sense, climate change also includes previous long-term changes to Earth's climate.\nSource: https://en.wikipedia.org/wiki/Climate_change\nRevision: https://en.wikipedia.org/w/index.php?title=Climate%20change&oldid=1387329611\n\n[2] Climate change denial\nClimate change denial (also global warming denial) is a form of science denial characterized by rejecting, refusing to acknowledg
+ "answer": "[1] Climate change\nPresent-day climate change includes both global warming—the ongoing increase in global average temperature—and its wider effects on Earth's climate system. In a broader sense, climate change also includes previous long-term changes to Earth's climate.\nSource: https://en.wikipedia.org/wiki/Climate_change\nRevision: https://en.wikipedia.org/w/index.php?title=Climate%20change&oldid=1387329611\n\n[2] United Nations Climate Change Conference\nThe United Nations Climate Change Conferences are yearly conferences held as part of the United Nations Framew
  ... (shortened)
 ```
 <!-- voice-gate:on -->
@@ -237,5 +237,5 @@ Result: HTTP 200 in 1.2 s.
 ## Limits
 
 - Everything is on a testnet. No production or paying-customer claim is made.
-- 12 miners have a known issue, stated in their own README and in the status block of the main README. A few miner-intent pairs are offline or disqualified on the node today: the status block names them.
+- 11 miners have a known issue, stated in their own README and in the status block of the main README. A few miner-intent pairs are offline or disqualified on the node today: the status block names them.
 - The mission each miner serves is matched from the official mission list when the intent is listed. It is marked as a closest fit when it is not.

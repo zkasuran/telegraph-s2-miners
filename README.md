@@ -22,7 +22,7 @@ Season II of the Telegraph hackathon, track Miners. One wallet (`0x8b22...5287`)
 All miners are registered on a testnet. No production or paying-customer claim is made.
 
 <!-- ready:stats -->
-Measured 2026-12-07 10:45 UTC from the node (devnode.telegraphprotocol.com: `/api/miners`, `/miner-status`):
+Measured 2026-12-07 10:58 UTC from the node (devnode.telegraphprotocol.com: `/api/miners`, `/miner-status`):
 
 - Registered and active under the wallet: 419 miners. 419 are in the index below and in the Track 1 submission.
 - 7 of them are tie-break aliases ([aliases/](aliases/README.md)) and 6 are single-source miners ([mix/](mix/README.md)). Their entries say so.
@@ -37,9 +37,8 @@ Pairs that are not online now:
 - `zk-shipatlas` on SHIP_RATE_ETA_GENERAL: offline (spot check: empty answer, 2 times in a row)
 - `preflight-ssl-verification` on WEATHER_FORECAST_GENERAL: disqualified (unresponsive in 2 consecutive epochs (up to epoch 69))
 
-Known issues (12 miners, each also in the miner's own README):
+Known issues (11 miners, each also in the miner's own README):
 
-- `0-netwire-ssl`: The node lists SSL_VERIFICATION_CERT as suspicious on 2026-12-07.
 - `preflight-ssl-verification`: The host (Vercel) has disabled this deployment (HTTP 402), so the miner does not answer until it is redeployed. The node lists WEATHER_FORECAST as disqualified on 2026-12-07. The owner calls requalifyMiner to lift a disqualification.
 - `zk-cve-triage`: Calls the NVD API without a key, which allows 5 requests per 30 seconds per address, so a burst of different CVE ids can return 429.
 - `zk-sanction`: The compiled sanctions data is older than the official list, so the miner refuses with source_changed until it is rebuilt. The refusal is sent as an HTTP 200 answer with status unavailable (the original status 503 is kept in the body).
