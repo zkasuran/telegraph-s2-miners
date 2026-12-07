@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 4418 (riskwire-credit-score-verify) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CREDIT_SCORE_VERIFY: rank 4, score 0.0037, epoch 134. The node counts 3 requests served by this miner. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/riskwire-credit-score-verify.
+Registration 4418 (riskwire-credit-score-verify) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CREDIT_SCORE_VERIFY: rank 1, score 0.9914, epoch 137. The node counts 3 requests served by this miner. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/riskwire-credit-score-verify.
 
 ## Where the code is
 

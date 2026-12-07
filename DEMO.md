@@ -1,6 +1,6 @@
 # Demo walkthrough
 
-Captured live on 2026-12-06 23:12 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
+Captured live on 2026-12-07 06:13 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
 
 This page is the written equivalent of a screen recording: the real input, the real result and how the Telegraph node sees the same miner.
 
@@ -14,7 +14,7 @@ This page is the written equivalent of a screen recording: the real input, the r
 
 ### GasWire EVM Fee Oracle (`gaswire-evm-fees`)
 
-Intent: GAS_PRICE: rank 5, score 0.0097, epoch 134.
+Intent: GAS_PRICE: rank 12, score 0.0017, epoch 136.
 
 Request:
 
@@ -22,34 +22,34 @@ Request:
 curl "https://telegraph-gas.margyn.workers.dev/gas?network=ethereum"
 ```
 
-Result: HTTP 200 in 0.9 s.
+Result: HTTP 200 in 0.8 s.
 
 <!-- voice-gate:off -->
 ```json
 {
- "answer": "Current gas price on Ethereum: 0.114452957 gwei (114452957 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-06T23:12:44.493Z.",
+ "answer": "Current gas price on Ethereum: 0.120575632 gwei (120575632 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-07T06:13:16.874Z.",
  "chain": "ethereum",
  "network": "ethereum",
  "chain_id": 1,
- "gas_price_gwei": 0.114452957,
- "gas_price_wei": "114452957",
- "as_of": "2026-12-06T23:12:44.493Z",
+ "gas_price_gwei": 0.120575632,
+ "gas_price_wei": "120575632",
+ "as_of": "2026-12-07T06:13:16.874Z",
  "source": "https://rpc.mevblocker.io",
- "head_block": 26574372,
- "head_hash": "0xbe85f8f0052b3a26225dfcef7e052d0425009bcacb1b2d913cd2fa8303aab4c6",
- "head_as_of": "2026-12-06T23:12:35.000Z",
- "head_base_fee_gwei": 0.114447847,
- "base_fee_gwei": 0.114447847,
- "next_base_fee_gwei": 0.112209669,
- "priority_fee_gwei": 0.01,
- "priority_fee_method": "Median of per-block 50th-perce
+ "head_block": 26576468,
+ "head_hash": "0x29c0ee9e9b1f8f7802e6e4d726242600bafd881b36b625c029e54653bcbeb2a9",
+ "head_as_of": "2026-12-07T06:13:11.000Z",
+ "head_base_fee_gwei": 0.120569046,
+ "base_fee_gwei": 0.120569046,
+ "next_base_fee_gwei": 0.116486192,
+ "priority_fee_gwei": 0.039132095,
+ "priority_fee_method": "Median of per-block 50t
  ... (shortened)
 ```
 <!-- voice-gate:on -->
 
 ### Sanctions Name Evidence (`zk-sanctions`)
 
-Intent: SANCTIONS_SCREENING_MATCH: rank 9, score 0.2617, epoch 134.
+Intent: SANCTIONS_SCREENING_MATCH: rank 6, score 0.9075, epoch 137.
 
 Request:
 
@@ -57,7 +57,7 @@ Request:
 curl "https://telegraph-s2-sanctions.margyn.workers.dev/screen?name=Rosneft"
 ```
 
-Result: HTTP 200 in 0.6 s.
+Result: HTTP 200 in 1.0 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -77,7 +77,7 @@ Result: HTTP 200 in 0.6 s.
 
 ### ChainWire Verified Transaction Read (`zk-txread`)
 
-Intent: ONCHAIN_TX_LOOKUP: rank 10, score 0.012, epoch 134.
+Intent: ONCHAIN_TX_LOOKUP: rank 10, score 0.1457, epoch 135.
 
 Request:
 
@@ -85,7 +85,7 @@ Request:
 curl "https://telegraph-chain.margyn.workers.dev/tx?tx_hash=0xb7e643e097101f2e7364c26f08dd8c5c642e2de47707596de348dd312cf0b1b6&chain=ethereum"
 ```
 
-Result: HTTP 200 in 0.9 s.
+Result: HTTP 200 in 4.7 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -104,7 +104,7 @@ Result: HTTP 200 in 0.9 s.
 
 ### NewsWire News Search (`newswire-search`)
 
-Intent: NEWS_SEARCH: rank 16, score 0.0031, epoch 134.
+Intent: NEWS_SEARCH: rank 13, score 0.0024, epoch 136.
 
 Request:
 
@@ -112,7 +112,7 @@ Request:
 curl "https://telegraph-news.margyn.workers.dev/news?query=climate+change"
 ```
 
-Result: HTTP 200 in 6.4 s.
+Result: HTTP 200 in 6.3 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -126,7 +126,7 @@ Result: HTTP 200 in 6.4 s.
 
 ### ZK Verbatim QA Proof Candidate (`zk-qa-proof`)
 
-Intent: QUESTION_ANSWERING: rank 12, score 0.0014, epoch 134.
+Intent: QUESTION_ANSWERING: rank 3, score 0.983, epoch 137.
 
 Request:
 
@@ -134,7 +134,7 @@ Request:
 curl "https://telegraph-text.margyn.workers.dev/answer?question=What+is+the+capital+of+France%3F"
 ```
 
-Result: HTTP 200 in 0.3 s.
+Result: HTTP 200 in 0.5 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -157,7 +157,7 @@ Result: HTTP 200 in 0.3 s.
 
 ### GuardWire Source-Backed URL Safety (`zk-url-guard`)
 
-Intent: URL_SAFE: rank 7, score 0.5718, epoch 134.
+Intent: URL_SAFE: rank 7, score 0.6125, epoch 137.
 
 Request:
 
@@ -165,7 +165,7 @@ Request:
 curl "https://telegraph-guard.margyn.workers.dev/url-safe?url=https%3A%2F%2Fexample.com"
 ```
 
-Result: HTTP 200 in 2.2 s.
+Result: HTTP 200 in 3.4 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -181,7 +181,7 @@ Result: HTTP 200 in 2.2 s.
 
 ### ZK Public Document Provenance V4 (`zk-docref4`)
 
-Intent: DOCUMENT_AUTHENTICITY: rank 3, score 0.0019, epoch 134.
+Intent: DOCUMENT_AUTHENTICITY: rank 8, score 0.0018, epoch 137.
 
 Request:
 
@@ -189,7 +189,7 @@ Request:
 curl "https://telegraph-fact.margyn.workers.dev/document-authenticity?document=Invoice+1001+from+Acme+Ltd+for+250+USD+dated+2026-01-05."
 ```
 
-Result: HTTP 200 in 0.3 s.
+Result: HTTP 200 in 0.4 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -206,7 +206,7 @@ Result: HTTP 200 in 0.3 s.
 
 ### Wikipedia and NASA Public Source Discovery (`zk-sourceatlas`)
 
-Intent: WEB_SEARCH: rank 15, score 0.4002, epoch 134.
+Intent: WEB_SEARCH: rank 2, score 0.9664, epoch 136.
 
 Request:
 

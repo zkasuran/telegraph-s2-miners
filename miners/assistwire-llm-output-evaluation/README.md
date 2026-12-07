@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 4424 (assistwire-llm-output-evaluation) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: LLM_OUTPUT_EVALUATION: rank 6, score 0.4233, epoch 134. The node counts 31 requests served by this miner. Checked on 2026-12-06: the access link returns HTTP 200 with JSON fields as_of, attribution, confidence, headline, intent, model. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/assistwire-llm-output-evaluation.
+Registration 4424 (assistwire-llm-output-evaluation) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: LLM_OUTPUT_EVALUATION: rank 3, score 0.737, epoch 137. The node counts 31 requests served by this miner. Checked on 2026-12-07: the access link returns HTTP 200 with JSON fields as_of, attribution, confidence, headline, intent, model. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/assistwire-llm-output-evaluation.
 
 ## Where the code is
 
