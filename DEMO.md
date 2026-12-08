@@ -1,6 +1,6 @@
 # Demo walkthrough
 
-Captured live on 2026-12-08 05:16 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
+Captured live on 2026-12-08 07:33 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
 
 This page is the written equivalent of a screen recording: the real input, the real result and how the Telegraph node sees the same miner.
 
@@ -14,7 +14,7 @@ This page is the written equivalent of a screen recording: the real input, the r
 
 ### GasWire EVM Fee Oracle (`gaswire-evm-fees`)
 
-Intent: GAS_PRICE: rank 12, score 0.0017, epoch 136.
+Intent: GAS_PRICE: rank 17, score 0.0019, epoch 141.
 
 Request:
 
@@ -22,34 +22,34 @@ Request:
 curl "https://telegraph-gas.margyn.workers.dev/gas?network=ethereum"
 ```
 
-Result: HTTP 200 in 0.8 s.
+Result: HTTP 200 in 1.0 s.
 
 <!-- voice-gate:off -->
 ```json
 {
- "answer": "Current gas price on Ethereum: 0.167306051 gwei (167306051 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-08T05:16:24.510Z.",
+ "answer": "Current gas price on Ethereum: 0.18777724 gwei (187777240 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-08T07:33:00.992Z.",
  "chain": "ethereum",
  "network": "ethereum",
  "chain_id": 1,
- "gas_price_gwei": 0.167306051,
- "gas_price_wei": "167306051",
- "as_of": "2026-12-08T05:16:24.510Z",
+ "gas_price_gwei": 0.18777724,
+ "gas_price_wei": "187777240",
+ "as_of": "2026-12-08T07:33:00.992Z",
  "source": "https://rpc.mevblocker.io",
- "head_block": 26583350,
- "head_hash": "0x80393441556ab328c5fa18a0df8a41880ec743d1582ebcab560a5ccb0a15fcc8",
- "head_as_of": "2026-12-08T05:16:11.000Z",
- "head_base_fee_gwei": 0.16730604,
- "base_fee_gwei": 0.16730604,
- "next_base_fee_gwei": 0.188210009,
- "priority_fee_gwei": 0.05,
- "priority_fee_method": "Median of per-block 50th-percent
+ "head_block": 26584026,
+ "head_hash": "0x85ab0976da3512e0bfd352927cf36af695d6d341fb024fac6f0f353bc9fe7013",
+ "head_as_of": "2026-12-08T07:32:59.000Z",
+ "head_base_fee_gwei": 0.187777227,
+ "base_fee_gwei": 0.187777227,
+ "next_base_fee_gwei": 0.190440179,
+ "priority_fee_gwei": 0.088328259,
+ "priority_fee_method": "Median of per-block 50th-
  ... (shortened)
 ```
 <!-- voice-gate:on -->
 
 ### Sanctions Name Evidence (`zk-sanctions`)
 
-Intent: SANCTIONS_SCREENING_MATCH: rank 8, score 0.9469, epoch 140.
+Intent: SANCTIONS_SCREENING_MATCH: rank 11, score 0.1426, epoch 141.
 
 Request:
 
@@ -57,7 +57,7 @@ Request:
 curl "https://telegraph-s2-sanctions.margyn.workers.dev/screen?name=Rosneft"
 ```
 
-Result: HTTP 200 in 1.0 s.
+Result: HTTP 200 in 0.7 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -77,7 +77,7 @@ Result: HTTP 200 in 1.0 s.
 
 ### ChainWire Verified Transaction Read (`zk-txread`)
 
-Intent: ONCHAIN_TX_LOOKUP: rank 9, score 0.7734, epoch 139.
+Intent: ONCHAIN_TX_LOOKUP: rank 10, score 0.0123, epoch 141.
 
 Request:
 
@@ -85,7 +85,7 @@ Request:
 curl "https://telegraph-chain.margyn.workers.dev/tx?tx_hash=0xb7e643e097101f2e7364c26f08dd8c5c642e2de47707596de348dd312cf0b1b6&chain=ethereum"
 ```
 
-Result: HTTP 200 in 3.2 s.
+Result: HTTP 200 in 4.5 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -104,7 +104,7 @@ Result: HTTP 200 in 3.2 s.
 
 ### NewsWire News Search (`newswire-search`)
 
-Intent: NEWS_SEARCH: rank 5, score 0.0611, epoch 140.
+Intent: NEWS_SEARCH: rank 3, score 0.0526, epoch 141.
 
 Request:
 
@@ -112,7 +112,7 @@ Request:
 curl "https://telegraph-news.margyn.workers.dev/news?query=climate+change"
 ```
 
-Result: HTTP 200 in 3.6 s.
+Result: HTTP 200 in 9.9 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -126,7 +126,7 @@ Result: HTTP 200 in 3.6 s.
 
 ### ZK Verbatim QA Proof Candidate (`zk-qa-proof`)
 
-Intent: QUESTION_ANSWERING: rank 8, score 0.0033, epoch 140.
+Intent: QUESTION_ANSWERING: rank 4, score 0.9926, epoch 141.
 
 Request:
 
@@ -134,7 +134,7 @@ Request:
 curl "https://telegraph-text.margyn.workers.dev/answer?question=What+is+the+capital+of+France%3F"
 ```
 
-Result: HTTP 200 in 0.3 s.
+Result: HTTP 200 in 0.8 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -157,7 +157,7 @@ Result: HTTP 200 in 0.3 s.
 
 ### GuardWire Source-Backed URL Safety (`zk-url-guard`)
 
-Intent: URL_SAFE: rank 8, score 0.2003, epoch 140.
+Intent: URL_SAFE: rank 1, score 0.8181, epoch 141.
 
 Request:
 
@@ -165,7 +165,7 @@ Request:
 curl "https://telegraph-guard.margyn.workers.dev/url-safe?url=https%3A%2F%2Fexample.com"
 ```
 
-Result: HTTP 200 in 0.9 s.
+Result: HTTP 200 in 3.1 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -189,7 +189,7 @@ Request:
 curl "https://telegraph-fact.margyn.workers.dev/document-authenticity?document=Invoice+1001+from+Acme+Ltd+for+250+USD+dated+2026-01-05."
 ```
 
-Result: HTTP 200 in 0.4 s.
+Result: HTTP 200 in 0.3 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -206,7 +206,7 @@ Result: HTTP 200 in 0.4 s.
 
 ### Wikipedia and NASA Public Source Discovery (`zk-sourceatlas`)
 
-Intent: WEB_SEARCH: rank 6, score 0.7042, epoch 138.
+Intent: WEB_SEARCH: rank 1, score 0.943, epoch 141.
 
 Request:
 
@@ -237,5 +237,5 @@ Result: HTTP 200 in 0.8 s.
 ## Limits
 
 - Everything is on a testnet. No production or paying-customer claim is made.
-- 12 miners have a known issue, stated in their own README and in the status block of the main README. A few miner-intent pairs are offline or disqualified on the node today: the status block names them.
+- 11 miners have a known issue, stated in their own README and in the status block of the main README. A few miner-intent pairs are offline or disqualified on the node today: the status block names them.
 - The mission each miner serves is matched from the official mission list when the intent is listed. It is marked as a closest fit when it is not.

@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 6285 (0-fxmix-fawaz) is active on the Telegraph devnode since 2026-12-01, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: FX_NOW_CAD: rank 10, score 0.96, epoch 140; FX_NOW_EUR: rank 20, score 0.68, epoch 140; FX_NOW_SEK: rank 20, score 0.53, epoch 140. The node counts 1 requests served by this miner. Checked on 2026-12-08: the access link returns HTTP 200 with JSON fields as_of, base, confidence, currency, intent, method. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/0-fxmix-fawaz.
+Registration 6285 (0-fxmix-fawaz) is active on the Telegraph devnode since 2026-12-01, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: FX_NOW_CAD: rank 11, score 0.96, epoch 141; FX_NOW_EUR: rank 21, score 0.69, epoch 141; FX_NOW_SEK: rank 21, score 0.54, epoch 141. The node counts 1 requests served by this miner. Checked on 2026-12-08: the access link returns HTTP 200 with JSON fields as_of, base, confidence, currency, intent, method. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/0-fxmix-fawaz.
 
 ## Where the code is
 
