@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 4463 (vesselwire-vessel-telemetry-verify) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: VESSEL_TELEMETRY_VERIFY: rank 8, score 0.0037, epoch 141. The node counts 77 requests served by this miner. In the 24 hours to 2026-11-30 the node routed 11 calls to it and 10 succeeded. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/vesselwire-vessel-telemetry-verify.
+Registration 4463 (vesselwire-vessel-telemetry-verify) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: VESSEL_TELEMETRY_VERIFY: rank 4, score 0.7911, epoch 142. The node counts 77 requests served by this miner. In the 24 hours to 2026-11-30 the node routed 11 calls to it and 10 succeeded. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/vesselwire-vessel-telemetry-verify.
 
 ## Where the code is
 

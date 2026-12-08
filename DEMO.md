@@ -1,6 +1,6 @@
 # Demo walkthrough
 
-Captured live on 2026-12-08 07:33 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
+Captured live on 2026-12-08 13:45 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
 
 This page is the written equivalent of a screen recording: the real input, the real result and how the Telegraph node sees the same miner.
 
@@ -14,7 +14,7 @@ This page is the written equivalent of a screen recording: the real input, the r
 
 ### GasWire EVM Fee Oracle (`gaswire-evm-fees`)
 
-Intent: GAS_PRICE: rank 17, score 0.0019, epoch 141.
+Intent: GAS_PRICE: rank 17, score 0.0017, epoch 142.
 
 Request:
 
@@ -22,34 +22,34 @@ Request:
 curl "https://telegraph-gas.margyn.workers.dev/gas?network=ethereum"
 ```
 
-Result: HTTP 200 in 1.0 s.
+Result: HTTP 200 in 0.8 s.
 
 <!-- voice-gate:off -->
 ```json
 {
- "answer": "Current gas price on Ethereum: 0.18777724 gwei (187777240 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-08T07:33:00.992Z.",
+ "answer": "Current gas price on Ethereum: 0.241489374 gwei (241489374 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-08T13:45:54.081Z.",
  "chain": "ethereum",
  "network": "ethereum",
  "chain_id": 1,
- "gas_price_gwei": 0.18777724,
- "gas_price_wei": "187777240",
- "as_of": "2026-12-08T07:33:00.992Z",
+ "gas_price_gwei": 0.241489374,
+ "gas_price_wei": "241489374",
+ "as_of": "2026-12-08T13:45:54.081Z",
  "source": "https://rpc.mevblocker.io",
- "head_block": 26584026,
- "head_hash": "0x85ab0976da3512e0bfd352927cf36af695d6d341fb024fac6f0f353bc9fe7013",
- "head_as_of": "2026-12-08T07:32:59.000Z",
- "head_base_fee_gwei": 0.187777227,
- "base_fee_gwei": 0.187777227,
- "next_base_fee_gwei": 0.190440179,
- "priority_fee_gwei": 0.088328259,
- "priority_fee_method": "Median of per-block 50th-
+ "head_block": 26585866,
+ "head_hash": "0x0b807ec52556a06152307399c9b5b3342dfd83105465afe2c171feb5134b800c",
+ "head_as_of": "2026-12-08T13:45:47.000Z",
+ "head_base_fee_gwei": 0.241489361,
+ "base_fee_gwei": 0.241489361,
+ "next_base_fee_gwei": 0.246643089,
+ "priority_fee_gwei": 0.06,
+ "priority_fee_method": "Median of per-block 50th-perce
  ... (shortened)
 ```
 <!-- voice-gate:on -->
 
 ### Sanctions Name Evidence (`zk-sanctions`)
 
-Intent: SANCTIONS_SCREENING_MATCH: rank 11, score 0.1426, epoch 141.
+Intent: SANCTIONS_SCREENING_MATCH: rank 14, score 0.0215, epoch 142.
 
 Request:
 
@@ -57,7 +57,7 @@ Request:
 curl "https://telegraph-s2-sanctions.margyn.workers.dev/screen?name=Rosneft"
 ```
 
-Result: HTTP 200 in 0.7 s.
+Result: HTTP 200 in 0.5 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -77,7 +77,7 @@ Result: HTTP 200 in 0.7 s.
 
 ### ChainWire Verified Transaction Read (`zk-txread`)
 
-Intent: ONCHAIN_TX_LOOKUP: rank 10, score 0.0123, epoch 141.
+Intent: ONCHAIN_TX_LOOKUP: rank 10, score 0.0234, epoch 142.
 
 Request:
 
@@ -85,7 +85,7 @@ Request:
 curl "https://telegraph-chain.margyn.workers.dev/tx?tx_hash=0xb7e643e097101f2e7364c26f08dd8c5c642e2de47707596de348dd312cf0b1b6&chain=ethereum"
 ```
 
-Result: HTTP 200 in 4.5 s.
+Result: HTTP 200 in 3.3 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -104,7 +104,7 @@ Result: HTTP 200 in 4.5 s.
 
 ### NewsWire News Search (`newswire-search`)
 
-Intent: NEWS_SEARCH: rank 3, score 0.0526, epoch 141.
+Intent: NEWS_SEARCH: rank 3, score 0.1042, epoch 142.
 
 Request:
 
@@ -112,21 +112,21 @@ Request:
 curl "https://telegraph-news.margyn.workers.dev/news?query=climate+change"
 ```
 
-Result: HTTP 200 in 9.9 s.
+Result: HTTP 200 in 2.9 s.
 
 <!-- voice-gate:off -->
 ```json
 {
  "intent": "NEWS_SEARCH_GENERAL",
  "query": "climate change",
- "answer": "Dated reports matching \"climate change\" from the checked publishers:\n[1] GOV.UK; published 2026-12-07T09:15:01.000Z: \"British AI hardware pioneers backed with over £140 million in further support for industries of the future\". Background mention. Publisher excerpt: \"It is already being used to discover new ways to tackle disease, develop new drugs, and to discover new tools to help tackle climate change – making it a vital source of support in harnessing AI to improve lives for people across the country.\"\n[2] Global Voices; published 2026-12-01T13:25:43.000Z: \"COP 31 was a flop — so where do Small Island Dev
+ "answer": "Dated reports matching \"climate change\" from the checked publishers:\n[1] GOV.UK; published 2026-12-08T12:01:15.000Z: \"Two reappointments to the Board of the Royal Botanic Gardens, Kew\". Background mention. Publisher excerpt: \"He has worked within the horticultural discipline for the CWGC for over 30 years and leads initiatives on climate change and adaptation of these historic landscapes.\"\n[2] Global Voices; published 2026-12-01T13:25:43.000Z: \"COP 31 was a flop — so where do Small Island Developing States go from here?\". Background mention. Publisher excerpt: \"With these words, uttered at 7:33 p.m. on Nov
  ... (shortened)
 ```
 <!-- voice-gate:on -->
 
 ### ZK Verbatim QA Proof Candidate (`zk-qa-proof`)
 
-Intent: QUESTION_ANSWERING: rank 4, score 0.9926, epoch 141.
+Intent: QUESTION_ANSWERING: rank 13, score 0.0013, epoch 142.
 
 Request:
 
@@ -134,7 +134,7 @@ Request:
 curl "https://telegraph-text.margyn.workers.dev/answer?question=What+is+the+capital+of+France%3F"
 ```
 
-Result: HTTP 200 in 0.8 s.
+Result: HTTP 200 in 0.3 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -157,7 +157,7 @@ Result: HTTP 200 in 0.8 s.
 
 ### GuardWire Source-Backed URL Safety (`zk-url-guard`)
 
-Intent: URL_SAFE: rank 1, score 0.8181, epoch 141.
+Intent: URL_SAFE: rank 9, score 0.7727, epoch 142.
 
 Request:
 
@@ -165,7 +165,7 @@ Request:
 curl "https://telegraph-guard.margyn.workers.dev/url-safe?url=https%3A%2F%2Fexample.com"
 ```
 
-Result: HTTP 200 in 3.1 s.
+Result: HTTP 200 in 0.9 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -181,7 +181,7 @@ Result: HTTP 200 in 3.1 s.
 
 ### ZK Public Document Provenance V4 (`zk-docref4`)
 
-Intent: DOCUMENT_AUTHENTICITY: rank 6, score 0.0017, epoch 139.
+Intent: DOCUMENT_AUTHENTICITY: rank 8, score 0.0018, epoch 142.
 
 Request:
 
@@ -206,7 +206,7 @@ Result: HTTP 200 in 0.3 s.
 
 ### Wikipedia and NASA Public Source Discovery (`zk-sourceatlas`)
 
-Intent: WEB_SEARCH: rank 1, score 0.943, epoch 141.
+Intent: WEB_SEARCH: rank 2, score 0.9627, epoch 142.
 
 Request:
 
@@ -214,7 +214,7 @@ Request:
 curl "https://telegraph-s2-websources.margyn.workers.dev/web-search?query=climate+change"
 ```
 
-Result: HTTP 200 in 0.8 s.
+Result: HTTP 200 in 1.0 s.
 
 <!-- voice-gate:off -->
 ```json
