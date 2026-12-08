@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 5057 (zk-airtemp) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: WEATHER_CHECK_TEMPERATURE: rank 2, score 1, epoch 139. The node counts 18 requests served by this miner. Checked on 2026-12-07: the access link returns HTTP 200 with JSON fields as_of, attribution, coordinate_source, country, intent, latitude. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-airtemp.
+Registration 5057 (zk-airtemp) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: WEATHER_CHECK_TEMPERATURE: rank 4, score 0.875, epoch 140. The node counts 18 requests served by this miner. Checked on 2026-12-08: the access link returns HTTP 200 with JSON fields as_of, attribution, coordinate_source, country, intent, latitude. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-airtemp.
 
 ## Where the code is
 

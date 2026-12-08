@@ -1,6 +1,6 @@
 # Demo walkthrough
 
-Captured live on 2026-12-07 22:55 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
+Captured live on 2026-12-08 05:16 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
 
 This page is the written equivalent of a screen recording: the real input, the real result and how the Telegraph node sees the same miner.
 
@@ -22,34 +22,34 @@ Request:
 curl "https://telegraph-gas.margyn.workers.dev/gas?network=ethereum"
 ```
 
-Result: HTTP 200 in 0.9 s.
+Result: HTTP 200 in 0.8 s.
 
 <!-- voice-gate:off -->
 ```json
 {
- "answer": "Current gas price on Ethereum: 0.178647661 gwei (178647661 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-07T22:55:25.108Z.",
+ "answer": "Current gas price on Ethereum: 0.167306051 gwei (167306051 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-08T05:16:24.510Z.",
  "chain": "ethereum",
  "network": "ethereum",
  "chain_id": 1,
- "gas_price_gwei": 0.178647661,
- "gas_price_wei": "178647661",
- "as_of": "2026-12-07T22:55:25.108Z",
+ "gas_price_gwei": 0.167306051,
+ "gas_price_wei": "167306051",
+ "as_of": "2026-12-08T05:16:24.510Z",
  "source": "https://rpc.mevblocker.io",
- "head_block": 26581469,
- "head_hash": "0x04e196c6d15fdbc310b9a59f5b94f510c0159a954b234804cf0fef434de2779f",
- "head_as_of": "2026-12-07T22:55:23.000Z",
- "head_base_fee_gwei": 0.17864765,
- "base_fee_gwei": 0.17864765,
- "next_base_fee_gwei": 0.182022569,
- "priority_fee_gwei": 0.006802752,
- "priority_fee_method": "Median of per-block 50th-
+ "head_block": 26583350,
+ "head_hash": "0x80393441556ab328c5fa18a0df8a41880ec743d1582ebcab560a5ccb0a15fcc8",
+ "head_as_of": "2026-12-08T05:16:11.000Z",
+ "head_base_fee_gwei": 0.16730604,
+ "base_fee_gwei": 0.16730604,
+ "next_base_fee_gwei": 0.188210009,
+ "priority_fee_gwei": 0.05,
+ "priority_fee_method": "Median of per-block 50th-percent
  ... (shortened)
 ```
 <!-- voice-gate:on -->
 
 ### Sanctions Name Evidence (`zk-sanctions`)
 
-Intent: SANCTIONS_SCREENING_MATCH: rank 6, score 0.9075, epoch 137.
+Intent: SANCTIONS_SCREENING_MATCH: rank 8, score 0.9469, epoch 140.
 
 Request:
 
@@ -57,7 +57,7 @@ Request:
 curl "https://telegraph-s2-sanctions.margyn.workers.dev/screen?name=Rosneft"
 ```
 
-Result: HTTP 200 in 0.5 s.
+Result: HTTP 200 in 1.0 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -85,7 +85,7 @@ Request:
 curl "https://telegraph-chain.margyn.workers.dev/tx?tx_hash=0xb7e643e097101f2e7364c26f08dd8c5c642e2de47707596de348dd312cf0b1b6&chain=ethereum"
 ```
 
-Result: HTTP 200 in 4.5 s.
+Result: HTTP 200 in 3.2 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -104,7 +104,7 @@ Result: HTTP 200 in 4.5 s.
 
 ### NewsWire News Search (`newswire-search`)
 
-Intent: NEWS_SEARCH: rank 3, score 0.9463, epoch 139.
+Intent: NEWS_SEARCH: rank 5, score 0.0611, epoch 140.
 
 Request:
 
@@ -112,21 +112,21 @@ Request:
 curl "https://telegraph-news.margyn.workers.dev/news?query=climate+change"
 ```
 
-Result: HTTP 200 in 7.8 s.
+Result: HTTP 200 in 3.6 s.
 
 <!-- voice-gate:off -->
 ```json
 {
  "intent": "NEWS_SEARCH_GENERAL",
  "query": "climate change",
- "answer": "Dated reports matching \"climate change\" from the checked publishers:\n[1] GOV.UK; published 2026-12-07T09:15:01.000Z: \"British AI hardware pioneers backed with over £140 million in further support for industries of the future\". Background mention. Publisher excerpt: \"It is already being used to discover new ways to tackle disease, develop new drugs, and to discover new tools to help tackle climate change – making it a vital source of support in harnessing AI to improve lives for people across the country.\"\n[2] GOV.UK; published 2026-12-04T16:59:06.000Z: \"Joint Statement: UK and African Union Commission High-L
+ "answer": "Dated reports matching \"climate change\" from the checked publishers:\n[1] GOV.UK; published 2026-12-07T09:15:01.000Z: \"British AI hardware pioneers backed with over £140 million in further support for industries of the future\". Background mention. Publisher excerpt: \"It is already being used to discover new ways to tackle disease, develop new drugs, and to discover new tools to help tackle climate change – making it a vital source of support in harnessing AI to improve lives for people across the country.\"\n[2] Global Voices; published 2026-12-01T13:25:43.000Z: \"COP 31 was a flop — so where do Small Island Dev
  ... (shortened)
 ```
 <!-- voice-gate:on -->
 
 ### ZK Verbatim QA Proof Candidate (`zk-qa-proof`)
 
-Intent: QUESTION_ANSWERING: rank 3, score 0.983, epoch 137.
+Intent: QUESTION_ANSWERING: rank 8, score 0.0033, epoch 140.
 
 Request:
 
@@ -134,7 +134,7 @@ Request:
 curl "https://telegraph-text.margyn.workers.dev/answer?question=What+is+the+capital+of+France%3F"
 ```
 
-Result: HTTP 200 in 0.6 s.
+Result: HTTP 200 in 0.3 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -157,7 +157,7 @@ Result: HTTP 200 in 0.6 s.
 
 ### GuardWire Source-Backed URL Safety (`zk-url-guard`)
 
-Intent: URL_SAFE: rank 7, score 0.6125, epoch 137.
+Intent: URL_SAFE: rank 8, score 0.2003, epoch 140.
 
 Request:
 
@@ -165,7 +165,7 @@ Request:
 curl "https://telegraph-guard.margyn.workers.dev/url-safe?url=https%3A%2F%2Fexample.com"
 ```
 
-Result: HTTP 200 in 2.7 s.
+Result: HTTP 200 in 0.9 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -189,7 +189,7 @@ Request:
 curl "https://telegraph-fact.margyn.workers.dev/document-authenticity?document=Invoice+1001+from+Acme+Ltd+for+250+USD+dated+2026-01-05."
 ```
 
-Result: HTTP 200 in 0.2 s.
+Result: HTTP 200 in 0.4 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -214,7 +214,7 @@ Request:
 curl "https://telegraph-s2-websources.margyn.workers.dev/web-search?query=climate+change"
 ```
 
-Result: HTTP 200 in 0.7 s.
+Result: HTTP 200 in 0.8 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -223,7 +223,7 @@ Result: HTTP 200 in 0.7 s.
  "status": "ok",
  "query": "climate change",
  "search_query": "climate change",
- "answer": "[1] Climate change\nPresent-day climate change includes both global warming—the ongoing increase in global average temperature—and its wider effects on Earth's climate system. In a broader sense, climate change also includes previous long-term changes to Earth's climate.\nSource: https://en.wikipedia.org/wiki/Climate_change\nRevision: https://en.wikipedia.org/w/index.php?title=Climate%20change&oldid=1387329611\n\n[2] United Nations Climate Change Conference\nThe United Nations Climate Change Conferences are yearly conferences held as part of the United Nations Framew
+ "answer": "[1] Climate change\nPresent-day climate change includes both global warming—the ongoing increase in global average temperature—and its wider effects on Earth's climate system. In a broader sense, climate change also includes previous long-term changes to Earth's climate.\nSource: https://en.wikipedia.org/wiki/Climate_change\nRevision: https://en.wikipedia.org/w/index.php?title=Climate%20change&oldid=1390209480\n\n[2] United Nations Climate Change Conference\nThe United Nations Climate Change Conferences are yearly conferences held as part of the United Nations Framew
  ... (shortened)
 ```
 <!-- voice-gate:on -->

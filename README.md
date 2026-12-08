@@ -22,13 +22,13 @@ Season II of the Telegraph hackathon, track Miners. One wallet (`0x8b22...5287`)
 All miners are registered on a testnet. No production or paying-customer claim is made.
 
 <!-- ready:stats -->
-Measured 2026-12-07 22:55 UTC from the node (devnode.telegraphprotocol.com: `/api/miners`, `/miner-status`):
+Measured 2026-12-08 05:16 UTC from the node (devnode.telegraphprotocol.com: `/api/miners`, `/miner-status`):
 
 - Registered and active under the wallet: 419 miners. 419 are in the index below and in the Track 1 submission.
 - 7 of them are tie-break aliases ([aliases/](aliases/README.md)) and 6 are single-source miners ([mix/](mix/README.md)). Their entries say so.
 - Scored by the node: 412 of 419.
 - Miner-intent pairs: 440. 436 online, 3 offline, 1 disqualified.
-- Rank 1 on 8 intents in epoch 138 (ties count).
+- Rank 1 on 16 intents in epoch 140 (ties count).
 - Registration numbers in the index and in each descriptor are the node's current registration ids.
 
 Pairs that are not online now:
@@ -40,8 +40,8 @@ Pairs that are not online now:
 
 Known issues (12 miners, each also in the miner's own README):
 
-- `preflight-ssl-verification`: The host (Vercel) has disabled this deployment (HTTP 402), so the miner does not answer until it is redeployed. The node lists WEATHER_FORECAST as disqualified on 2026-12-07. The owner calls requalifyMiner to lift a disqualification.
-- `zk-caption-epic`: The node lists IMAGE_CAPTIONING as offline on 2026-12-07.
+- `preflight-ssl-verification`: The host (Vercel) has disabled this deployment (HTTP 402), so the miner does not answer until it is redeployed. The node lists WEATHER_FORECAST as disqualified on 2026-12-08. The owner calls requalifyMiner to lift a disqualification.
+- `zk-caption-epic`: The node lists IMAGE_CAPTIONING as offline on 2026-12-08.
 - `zk-cve-triage`: Calls the NVD API without a key, which allows 5 requests per 30 seconds per address, so a burst of different CVE ids can return 429.
 - `zk-sanction`: The compiled sanctions data is older than the official list, so the miner refuses with source_changed until it is rebuilt. The refusal is sent as an HTTP 200 answer with status unavailable (the original status 503 is kept in the body).
 - `zk-sanctionsglobal`: The compiled sanctions data is older than an official list, so the miner refuses with source_changed until it is rebuilt. The refusal is sent as an HTTP 200 answer with status unavailable (the original status 503 is kept in the body).
@@ -49,8 +49,8 @@ Known issues (12 miners, each also in the miner's own README):
 - `zk-sanctionsplus`: The compiled sanctions data is older than an official list, so the miner refuses with source_changed until it is rebuilt. The refusal is sent as an HTTP 200 answer with status unavailable (the original status 503 is kept in the body).
 - `zk-sanctionswide`: The compiled sanctions data is older than an official list, so the miner refuses with source_changed until it is rebuilt. The refusal is sent as an HTTP 200 answer with status unavailable (the original status 503 is kept in the body).
 - `zk-sanmatch`: The compiled sanctions data is older than the official list, so the miner refuses with source_changed until it is rebuilt. The refusal is sent as an HTTP 200 answer with status unavailable (the original status 503 is kept in the body).
-- `zk-shipatlas`: The node lists SHIP_RATE_ETA as offline on 2026-12-07.
-- `zk-shipclock`: The node lists SHIP_RATE_ETA as offline on 2026-12-07.
+- `zk-shipatlas`: The node lists SHIP_RATE_ETA as offline on 2026-12-08.
+- `zk-shipclock`: The node lists SHIP_RATE_ETA as offline on 2026-12-08.
 - `zkasuran-s2-chat`: In epochs 98 and 100 the node recorded miner error 502 invalid_model_brief: the chat handler refused a model brief over 80 characters instead of shortening it and it stopped at its daily budget of 20 calls. On 2026-12-02 the Worker was changed to cut an over-long brief at a word boundary, to store replies for 6 hours and to allow 48 calls a day.
 <!-- /ready:stats -->
 

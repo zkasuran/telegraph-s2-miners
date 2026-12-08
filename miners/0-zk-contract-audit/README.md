@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 6338 (0-zk-contract-audit) is active on the Telegraph devnode since 2026-12-05, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: SMART_CONTRACT_AUDIT: rank 4, score 0.8183, epoch 137. Checked on 2026-12-07: the access link returns HTTP 200 with JSON fields ai_generated, answer, as_of, confidence, found, model. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/0-zk-contract-audit.
+Registration 6338 (0-zk-contract-audit) is active on the Telegraph devnode since 2026-12-05, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: SMART_CONTRACT_AUDIT: rank 4, score 0.8183, epoch 137. Checked on 2026-12-08: the access link returns HTTP 200 with JSON fields ai_generated, answer, as_of, confidence, found, model. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/0-zk-contract-audit.
 
 ## Where the code is
 
