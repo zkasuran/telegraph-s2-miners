@@ -8,11 +8,11 @@ Writes a working function for the task in the question. It uses the name and sig
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-answers.vercel.app/code?prompt=Write+one+short+sentence+about+rain.&query=climate+change" 2. Expect HTTP 200 and JSON with fields answer, as_of, confidence, found, reason, reason_code. 3. Through Telegraph the node routes CODE_GENERATION questions to this miner (registration 6336, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-answers.vercel.app/code?prompt=Write+one+short+sentence+about+rain.&query=climate+change" 2. Expect HTTP 200 and JSON with fields ai_generated, answer, as_of, code, confidence, found. 3. Through Telegraph the node routes CODE_GENERATION questions to this miner (registration 6336, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
 
 ## Evidence
 
-Registration 6336 (0-zk-code-llm) is active on the Telegraph devnode since 2026-12-05, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CODE_GENERATION: rank 2, score 0.9849, epoch 142. Checked on 2026-12-08: the access link returns HTTP 200 with JSON fields answer, as_of, confidence, found, reason, reason_code. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/0-zk-code-llm.
+Registration 6336 (0-zk-code-llm) is active on the Telegraph devnode since 2026-12-05, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: CODE_GENERATION: rank 3, score 0.9888, epoch 199. Checked on 2026-12-16: the access link returns HTTP 200 with JSON fields ai_generated, answer, as_of, code, confidence, found. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/0-zk-code-llm.
 
 ## Where the code is
 

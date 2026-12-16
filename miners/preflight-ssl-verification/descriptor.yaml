@@ -1,23 +1,87 @@
-# The node's record of this miner, exported on 2026-12-08.
-# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/39d17e073d379f8aec41b0168e458b658508f503/s2/preflight-ssl-verification.yaml
+# The node's record of this miner, exported on 2026-12-16.
+# The descriptor file the node registered: https://telegraph-descriptors.vercel.app/s2/preflight-ssl-verification.yaml
 version: '1'
 kind: miner
 id: 5106
 slug: preflight-ssl-verification
 protocol: generic
-name: PREFLIGHT Infrastructure Signals
-description: Intent-scoped evidence excerpt from the fetched leader registration; not a new miner configuration.
-base_url: https://preflight-ssl-verification.vercel.app
+name: SkyWire Source Window Forecast (alias)
+description: Exact 1–240-hour point-model forecast windows from MET Norway and NOAA GFS. NWS and ECCC supply independent
+  national forecasts and published precipitation probabilities where available. Temperature extrema are source-sample
+  extrema; peak precipitation chance retains its source periods or timestamps, coverage and disagreement, and is
+  not a whole-window event probability. No inferred odds.
+base_url: https://telegraph-sky.margyn.workers.dev
 endpoints:
-- path: /weather
+- path: /forecast
   method: GET
-  description: 'Current air temperature for a named place, plus the forecast high, low, rain chance, gusts, precipitation
-    and a graded storm risk over the asked window. The temperature is the median of Open-Meteo, MET Norway and the
-    nearest fresh NOAA METAR; the forecast is Open-Meteo.
-
-    '
+  description: Forecast for a named city or decimal latitude,longitude reference point over window_hours from request
+    time. Full question or when may specify a local calendar window if window_hours is absent; source-backed known
+    city timezones or caller-supplied IANA timezone are required. Missing probabilities stay null.
+input_schema:
+  properties:
+    days:
+      maximum: 10
+      minimum: 1
+      type: integer
+    focus:
+      type: string
+    location:
+      maxLength: 256
+      minLength: 1
+      type: string
+    question:
+      type: string
+    timezone:
+      type: string
+    when:
+      type: string
+    window_hours:
+      maximum: 240
+      minimum: 1
+      type: integer
+  required:
+  - location
+  type: object
+output_schema:
+  properties:
+    condition:
+      type:
+      - string
+      - 'null'
+    coverage:
+      type: object
+    location:
+      type: string
+    precipitation_probability_pct:
+      type:
+      - number
+      - 'null'
+    sources:
+      type: array
+    summary:
+      type: string
+    temp_max_c:
+      type: number
+    temp_min_c:
+      type: number
+    when:
+      type: string
+  required:
+  - location
+  - when
+  - temp_max_c
+  - temp_min_c
+  - summary
+  - sources
+  - coverage
+  type: object
+signal_mapping:
+  label_field: summary
+  reason_field: summary
 supported_intents:
 - WEATHER_FORECAST_GENERAL
+docs:
+  documentation: https://telegraph-sky.margyn.workers.dev/
 min_price_usdc: 10000
 wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
 fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

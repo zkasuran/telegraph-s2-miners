@@ -22,24 +22,25 @@ Season II of the Telegraph hackathon, track Miners. One wallet (`0x8b22...5287`)
 All miners are registered on a testnet. No production or paying-customer claim is made.
 
 <!-- ready:stats -->
-Measured 2026-12-08 13:45 UTC from the node (devnode.telegraphprotocol.com: `/api/miners`, `/miner-status`):
+Measured 2026-12-16 06:02 UTC from the node (devnode.telegraphprotocol.com: `/api/miners`, `/miner-status`):
 
 - Registered and active under the wallet: 419 miners. 419 are in the index below and in the Track 1 submission.
 - 7 of them are tie-break aliases ([aliases/](aliases/README.md)) and 6 are single-source miners ([mix/](mix/README.md)). Their entries say so.
 - Scored by the node: 412 of 419.
-- Miner-intent pairs: 440. 437 online, 2 offline, 1 disqualified.
-- Rank 1 on 28 intents in epoch 142 (ties count).
+- Miner-intent pairs: 440. 437 online, 2 offline, 1 suspicious.
+- Rank 1 on 14 intents in epoch 200 (ties count).
 - Registration numbers in the index and in each descriptor are the node's current registration ids.
 
 Pairs that are not online now:
 
-- `zk-shipclock` on SHIP_RATE_ETA_GENERAL: offline (spot check: empty answer, 2 times in a row)
+- `datawire-threat-intelligence` on THREAT_INTELLIGENCE_INDICATOR: suspicious (spot check: empty answer)
+- `zk-shiptariff` on SHIP_RATE_ETA_GENERAL: offline (spot check: empty answer, 2 times in a row)
 - `zk-shipatlas` on SHIP_RATE_ETA_GENERAL: offline (spot check: empty answer, 2 times in a row)
-- `preflight-ssl-verification` on WEATHER_FORECAST_GENERAL: disqualified (unresponsive in 2 consecutive epochs (up to epoch 69))
 
-Known issues (11 miners, each also in the miner's own README):
+Known issues (12 miners, each also in the miner's own README):
 
-- `preflight-ssl-verification`: The host (Vercel) has disabled this deployment (HTTP 402), so the miner does not answer until it is redeployed. The node lists WEATHER_FORECAST as disqualified on 2026-12-08. The owner calls requalifyMiner to lift a disqualification.
+- `datawire-threat-intelligence`: The node lists THREAT_INTELLIGENCE_INDICATOR as suspicious on 2026-12-16.
+- `preflight-ssl-verification`: The host (Vercel) has disabled this deployment (HTTP 402), so the miner does not answer until it is redeployed.
 - `zk-cve-triage`: Calls the NVD API without a key, which allows 5 requests per 30 seconds per address, so a burst of different CVE ids can return 429.
 - `zk-sanction`: The compiled sanctions data is older than the official list, so the miner refuses with source_changed until it is rebuilt. The refusal is sent as an HTTP 200 answer with status unavailable (the original status 503 is kept in the body).
 - `zk-sanctionsglobal`: The compiled sanctions data is older than an official list, so the miner refuses with source_changed until it is rebuilt. The refusal is sent as an HTTP 200 answer with status unavailable (the original status 503 is kept in the body).
@@ -47,8 +48,8 @@ Known issues (11 miners, each also in the miner's own README):
 - `zk-sanctionsplus`: The compiled sanctions data is older than an official list, so the miner refuses with source_changed until it is rebuilt. The refusal is sent as an HTTP 200 answer with status unavailable (the original status 503 is kept in the body).
 - `zk-sanctionswide`: The compiled sanctions data is older than an official list, so the miner refuses with source_changed until it is rebuilt. The refusal is sent as an HTTP 200 answer with status unavailable (the original status 503 is kept in the body).
 - `zk-sanmatch`: The compiled sanctions data is older than the official list, so the miner refuses with source_changed until it is rebuilt. The refusal is sent as an HTTP 200 answer with status unavailable (the original status 503 is kept in the body).
-- `zk-shipatlas`: The node lists SHIP_RATE_ETA as offline on 2026-12-08.
-- `zk-shipclock`: The node lists SHIP_RATE_ETA as offline on 2026-12-08.
+- `zk-shipatlas`: The node lists SHIP_RATE_ETA as offline on 2026-12-16.
+- `zk-shiptariff`: The node lists SHIP_RATE_ETA as offline on 2026-12-16.
 - `zkasuran-s2-chat`: In epochs 98 and 100 the node recorded miner error 502 invalid_model_brief: the chat handler refused a model brief over 80 characters instead of shortening it and it stopped at its daily budget of 20 calls. On 2026-12-02 the Worker was changed to cut an over-long brief at a word boundary, to store replies for 6 hours and to allow 48 calls a day.
 <!-- /ready:stats -->
 
@@ -142,7 +143,7 @@ Known issues (11 miners, each also in the miner's own README):
 | [`newswire-headlines`](miners/newswire-headlines) | 5398 | NewsWire Top Headlines | Personal Agent | `telegraph-news` |
 | [`newswire-search`](miners/newswire-search) | 5399 | NewsWire News Search | Personal Agent | `telegraph-news` |
 | [`paydate-solana-pool-depth`](miners/paydate-solana-pool-depth) | 6301 | Paydate Treasury Intelligence | Asset Management, Exchange | `paydate` |
-| [`preflight-ssl-verification`](miners/preflight-ssl-verification) | 5106 | PREFLIGHT Infrastructure Signals | Resources and Agriculture | `preflight-ssl-verification` |
+| [`preflight-ssl-verification`](miners/preflight-ssl-verification) | 5106 | SkyWire Source Window Forecast (alias) | Resources and Agriculture | `telegraph-sky` |
 | [`riskwire-credit-score-verify`](miners/riskwire-credit-score-verify) | 4418 | Credit profile grading | Personal Agent | `telegraph-answers` |
 | [`riskwire-fraud-detection`](miners/riskwire-fraud-detection) | 4415 | RiskWire Fraud Detection | Stablecoin | `telegraph-risk` |
 | [`riskwire-fraud-risk`](miners/riskwire-fraud-risk) | 4416 | Fraud risk scoring | Consumer Platform, Stablecoin | `telegraph-answers` |

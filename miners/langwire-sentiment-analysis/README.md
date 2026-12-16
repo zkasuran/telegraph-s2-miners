@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 4410 (langwire-sentiment-analysis) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: SENTIMENT_ANALYSIS: rank 16, score 0.0019, epoch 142. The node counts 17 requests served by this miner. Checked on 2026-12-08: the access link returns HTTP 200 with JSON fields as_of, attribution, confidence, intent, model, reason. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/langwire-sentiment-analysis.
+Registration 4410 (langwire-sentiment-analysis) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: SENTIMENT_ANALYSIS: rank 2, score 0.9897, epoch 199. The node counts 57 requests served by this miner. Checked on 2026-12-16: the access link returns HTTP 200 with JSON fields as_of, attribution, confidence, intent, model, reason. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/langwire-sentiment-analysis.
 
 ## Where the code is
 

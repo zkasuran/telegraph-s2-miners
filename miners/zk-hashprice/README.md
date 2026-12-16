@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 4859 (zk-hashprice) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: MINING_HASHPRICE_VERIFY: rank 7, score 0.8667, epoch 142. The node counts 371 requests served by this miner. In the 24 hours to 2026-11-30 the node routed 7 calls to it and 6 succeeded. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-hashprice.
+Registration 4859 (zk-hashprice) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: MINING_HASHPRICE_VERIFY: rank 10, score 0.006, epoch 200. The node counts 402 requests served by this miner. In the 24 hours to 2026-11-30 the node routed 7 calls to it and 6 succeeded. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-hashprice.
 
 ## Where the code is
 

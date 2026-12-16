@@ -1,5 +1,5 @@
-# The node's record of this miner, exported on 2026-12-08.
-# The descriptor file the node registered: https://raw.githubusercontent.com/zkasuran/telegraph-catalog-miners/ec39373b4532a8b80dc8df93a97c04575e8ec13f/s2/zk-caption-epic.yaml
+# The node's record of this miner, exported on 2026-12-16.
+# The descriptor file the node registered: https://telegraph-descriptors.vercel.app/s2/zk-caption-epic.yaml
 version: '1'
 kind: miner
 id: 4897
@@ -48,6 +48,7 @@ output_schema:
       enum:
       - published_caption
       - unverified
+      - ok
       type: string
     summary:
       description: Published source text or explicit abstention.
