@@ -22,24 +22,21 @@ Season II of the Telegraph hackathon, track Miners. One wallet (`0x8b22...5287`)
 All miners are registered on a testnet. No production or paying-customer claim is made.
 
 <!-- ready:stats -->
-Measured 2026-12-16 06:02 UTC from the node (devnode.telegraphprotocol.com: `/api/miners`, `/miner-status`):
+Measured 2026-12-17 07:18 UTC from the node (devnode.telegraphprotocol.com: `/api/miners`, `/miner-status`):
 
-- Registered and active under the wallet: 419 miners. 419 are in the index below and in the Track 1 submission.
+- Registered and active under the wallet: 430 miners. 430 are in the index below and in the Track 1 submission.
 - 7 of them are tie-break aliases ([aliases/](aliases/README.md)) and 6 are single-source miners ([mix/](mix/README.md)). Their entries say so.
-- Scored by the node: 412 of 419.
-- Miner-intent pairs: 440. 437 online, 2 offline, 1 suspicious.
-- Rank 1 on 14 intents in epoch 200 (ties count).
+- Scored by the node: 428 of 430.
+- Miner-intent pairs: 452. 451 online, 1 offline.
+- Rank 1 on 24 intents in epoch 208 (ties count).
 - Registration numbers in the index and in each descriptor are the node's current registration ids.
 
 Pairs that are not online now:
 
-- `datawire-threat-intelligence` on THREAT_INTELLIGENCE_INDICATOR: suspicious (spot check: empty answer)
-- `zk-shiptariff` on SHIP_RATE_ETA_GENERAL: offline (spot check: empty answer, 2 times in a row)
 - `zk-shipatlas` on SHIP_RATE_ETA_GENERAL: offline (spot check: empty answer, 2 times in a row)
 
-Known issues (12 miners, each also in the miner's own README):
+Known issues (10 miners, each also in the miner's own README):
 
-- `datawire-threat-intelligence`: The node lists THREAT_INTELLIGENCE_INDICATOR as suspicious on 2026-12-16.
 - `preflight-ssl-verification`: The host (Vercel) has disabled this deployment (HTTP 402), so the miner does not answer until it is redeployed.
 - `zk-cve-triage`: Calls the NVD API without a key, which allows 5 requests per 30 seconds per address, so a burst of different CVE ids can return 429.
 - `zk-sanction`: The compiled sanctions data is older than the official list, so the miner refuses with source_changed until it is rebuilt. The refusal is sent as an HTTP 200 answer with status unavailable (the original status 503 is kept in the body).
@@ -48,8 +45,7 @@ Known issues (12 miners, each also in the miner's own README):
 - `zk-sanctionsplus`: The compiled sanctions data is older than an official list, so the miner refuses with source_changed until it is rebuilt. The refusal is sent as an HTTP 200 answer with status unavailable (the original status 503 is kept in the body).
 - `zk-sanctionswide`: The compiled sanctions data is older than an official list, so the miner refuses with source_changed until it is rebuilt. The refusal is sent as an HTTP 200 answer with status unavailable (the original status 503 is kept in the body).
 - `zk-sanmatch`: The compiled sanctions data is older than the official list, so the miner refuses with source_changed until it is rebuilt. The refusal is sent as an HTTP 200 answer with status unavailable (the original status 503 is kept in the body).
-- `zk-shipatlas`: The node lists SHIP_RATE_ETA as offline on 2026-12-16.
-- `zk-shiptariff`: The node lists SHIP_RATE_ETA as offline on 2026-12-16.
+- `zk-shipatlas`: The node lists SHIP_RATE_ETA as offline on 2026-12-17.
 - `zkasuran-s2-chat`: In epochs 98 and 100 the node recorded miner error 502 invalid_model_brief: the chat handler refused a model brief over 80 characters instead of shortening it and it stopped at its daily budget of 20 calls. On 2026-12-02 the Worker was changed to cut an over-long brief at a word boundary, to store replies for 6 hours and to allow 48 calls a day.
 <!-- /ready:stats -->
 
@@ -83,6 +79,7 @@ Known issues (12 miners, each also in the miner's own README):
 | [`aiwire-language-generation`](miners/aiwire-language-generation) | 2952 | AIWire Language Generation | Personal Agent | `telegraph-ai` |
 | [`aiwire-sentiment-analysis`](miners/aiwire-sentiment-analysis) | 2950 | AIWire Sentiment Analysis | Conflict Intelligence, Legal | `telegraph-ai` |
 | [`aiwire-text-classification`](miners/aiwire-text-classification) | 2951 | AIWire Text Classification | Autonomous Systems, Consumer Platform | `telegraph-ai` |
+| [`arxiv-preprint-search`](miners/arxiv-preprint-search) | 6364 | arXiv preprint search | Personal Agent | `telegraph-answers-p2` |
 | [`assistwire-chatbot-conversation`](miners/assistwire-chatbot-conversation) | 4422 | AssistWire Chatbot Conversation | Model Economy | `telegraph-assist` |
 | [`assistwire-customer-ticket-resolution`](miners/assistwire-customer-ticket-resolution) | 4423 | AssistWire Customer Ticket Resolution | Consumer Automation | `telegraph-assist` |
 | [`assistwire-llm-output-evaluation`](miners/assistwire-llm-output-evaluation) | 4424 | AssistWire LLM Output Evaluation | Consumer Platform, Model Economy | `telegraph-assist` |
@@ -93,6 +90,8 @@ Known issues (12 miners, each also in the miner's own README):
 | [`chainwire-holder-count`](miners/chainwire-holder-count) | 5375 | ChainWire Token Holder Count | Web3 Native and DeFi | `telegraph-chain` |
 | [`chainwire-tx-lookup`](miners/chainwire-tx-lookup) | 5404 | ChainWire Transaction Lookup | Web3 Native and DeFi | `telegraph-chain` |
 | [`chainwire-wallet-balance`](miners/chainwire-wallet-balance) | 5405 | ChainWire Wallet Balance | Web3 Native and DeFi | `telegraph-chain` |
+| [`clinical-trials-research`](miners/clinical-trials-research) | 6365 | Clinical trial research answers | Model Economy | `telegraph-answers-p2` |
+| [`code-review-static-scan`](miners/code-review-static-scan) | 6374 | Code review with a static scan | Exchange, Model Economy | `telegraph-answers-p2` |
 | [`codewire-code-generation`](miners/codewire-code-generation) | 6048 | CodeWire Code Generation | Autonomous Systems, Model Economy | `telegraph-code` |
 | [`codewire-code-patch-verify`](miners/codewire-code-patch-verify) | 6049 | CodeWire Patch Verify | Model Economy, Web3 Native and DeFi | `telegraph-code` |
 | [`codewire-code-review`](miners/codewire-code-review) | 4980 | CodeWire Code Review | Exchange, Model Economy | `telegraph-code` |
@@ -105,6 +104,7 @@ Known issues (12 miners, each also in the miner's own README):
 | [`datawire-macro-economic-indicator`](miners/datawire-macro-economic-indicator) | 4472 | DataWire Macro Economic Indicator | Asset Management, Commodities | `telegraph-data` |
 | [`datawire-threat-intelligence`](miners/datawire-threat-intelligence) | 4473 | DataWire Threat Intelligence | Model Economy | `telegraph-data` |
 | [`datawire-vendor-verify`](miners/datawire-vendor-verify) | 4474 | Vendor registration check | Personal Agent | `telegraph-answers` |
+| [`european-company-registers`](miners/european-company-registers) | 6370 | Company register lookup | Asset Management, Commodities | `telegraph-answers-p2` |
 | [`factwire-ai-text-detection`](miners/factwire-ai-text-detection) | 4409 | FactWire AI Text Detection | Personal Agent | `telegraph-fact` |
 | [`factwire-content-verification`](miners/factwire-content-verification) | 4408 | FactWire Content Verification | Consumer Platform | `telegraph-fact` |
 | [`factwire-contract-obligation-audit`](miners/factwire-contract-obligation-audit) | 4421 | FactWire Contract Obligation Audit | Asset Management, Consumer Automation | `telegraph-fact` |
@@ -112,6 +112,7 @@ Known issues (12 miners, each also in the miner's own README):
 | [`factwire-fact-check`](miners/factwire-fact-check) | 4406 | FactWire Fact Check | Asset Management, Conflict Intelligence | `telegraph-fact` |
 | [`factwire-product-authenticity`](miners/factwire-product-authenticity) | 4420 | Product authenticity assessment | Consumer Automation, Consumer Platform | `telegraph-answers` |
 | [`factwire-text-authenticity`](miners/factwire-text-authenticity) | 4407 | Quote and text authenticity check | Consumer Platform | `telegraph-answers` |
+| [`fda-drug-research`](miners/fda-drug-research) | 6366 | FDA drug information answers | Model Economy | `telegraph-answers-p2` |
 | [`finwire-crypto-price`](miners/finwire-crypto-price) | 5406 | FinWire Crypto Price | Web3 Native and DeFi | `telegraph-fin` |
 | [`finwire-currency-exchange`](miners/finwire-currency-exchange) | 5407 | FinWire Currency Exchange | Stablecoin | `telegraph-fin` |
 | [`finwire-financial-data`](miners/finwire-financial-data) | 5408 | FinWire Financial Data | Institutional Markets, Mining and Power | `telegraph-fin` |
@@ -119,6 +120,7 @@ Known issues (12 miners, each also in the miner's own README):
 | [`finwire-tvl`](miners/finwire-tvl) | 5410 | FinWire TVL Lookup | Web3 Native and DeFi | `telegraph-fin` |
 | [`flightwire-flight-availability`](miners/flightwire-flight-availability) | 4451 | FlightWire Flight Availability | Consumer Automation | `telegraph-flight` |
 | [`gaswire-evm-fees`](miners/gaswire-evm-fees) | 5372 | GasWire EVM Fee Oracle | Stablecoin | `telegraph-gas` |
+| [`google-news-headlines`](miners/google-news-headlines) | 6372 | News search from Google News | Personal Agent | `telegraph-answers-p2` |
 | [`guardwire-api-health-check`](miners/guardwire-api-health-check) | 4443 | GuardWire API Health Check | Model Economy | `telegraph-guard` |
 | [`guardwire-dns-record-lookup`](miners/guardwire-dns-record-lookup) | 4444 | DNS record lookup | Model Economy | `telegraph-answers` |
 | [`guardwire-email-security`](miners/guardwire-email-security) | 4445 | Email security posture | Model Economy | `telegraph-answers` |
@@ -144,6 +146,8 @@ Known issues (12 miners, each also in the miner's own README):
 | [`newswire-search`](miners/newswire-search) | 5399 | NewsWire News Search | Personal Agent | `telegraph-news` |
 | [`paydate-solana-pool-depth`](miners/paydate-solana-pool-depth) | 6301 | Paydate Treasury Intelligence | Asset Management, Exchange | `paydate` |
 | [`preflight-ssl-verification`](miners/preflight-ssl-verification) | 5106 | SkyWire Source Window Forecast (alias) | Resources and Agriculture | `telegraph-sky` |
+| [`pubmed-fact-check`](miners/pubmed-fact-check) | 6368 | Fact check against the medical literature | Asset Management, Conflict Intelligence | `telegraph-answers-p2` |
+| [`pubmed-paper-search`](miners/pubmed-paper-search) | 6363 | PubMed paper search | Personal Agent | `telegraph-answers-p2` |
 | [`riskwire-credit-score-verify`](miners/riskwire-credit-score-verify) | 4418 | Credit profile grading | Personal Agent | `telegraph-answers` |
 | [`riskwire-fraud-detection`](miners/riskwire-fraud-detection) | 4415 | RiskWire Fraud Detection | Stablecoin | `telegraph-risk` |
 | [`riskwire-fraud-risk`](miners/riskwire-fraud-risk) | 4416 | Fraud risk scoring | Consumer Platform, Stablecoin | `telegraph-answers` |
@@ -205,6 +209,9 @@ Known issues (12 miners, each also in the miner's own README):
 | [`visionwire-kyc-liveness`](miners/visionwire-kyc-liveness) | 4440 | VisionWire KYC Biometric Liveness | Personal Agent | `telegraph-vision` |
 | [`visionwire-media-forensic`](miners/visionwire-media-forensic) | 4977 | VisionWire Media Forensic Verify | Conflict Intelligence, Consumer Platform | `telegraph-vision` |
 | [`visionwire-satellite-imagery`](miners/visionwire-satellite-imagery) | 4442 | VisionWire Satellite Imagery Analysis | Autonomous Systems, Conflict Intelligence | `telegraph-vision` |
+| [`who-health-statistics-research`](miners/who-health-statistics-research) | 6373 | WHO health statistics answers | Model Economy | `telegraph-answers-p2` |
+| [`wikipedia-fact-check`](miners/wikipedia-fact-check) | 6367 | Fact check against Wikipedia | Asset Management, Conflict Intelligence | `telegraph-answers-p2` |
+| [`wikipedia-question-answering`](miners/wikipedia-question-answering) | 6369 | Question answering from Wikipedia | Autonomous Systems, Consumer Platform | `telegraph-answers-p2` |
 | [`zk-agentatlas`](miners/zk-agentatlas) | 5198 | AgentAtlas First-Party Agent Documentation | Personal Agent | `telegraph-s2-agentatlas` |
 | [`zk-agentgraph`](miners/zk-agentgraph) | 5201 | AgentGraph Source-Backed Agent Behavior | Personal Agent | `telegraph-s2-agentgraph` |
 | [`zk-agentref`](miners/zk-agentref) | 5193 | AgentRef Sourced Agent Behavior | Personal Agent | `telegraph-s2-agentref` |

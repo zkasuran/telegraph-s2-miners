@@ -1,0 +1,61 @@
+# The node's record of this miner, exported on 2026-12-17.
+# The descriptor file the node registered: https://telegraph-answers-p2.vercel.app/d/fda-drug-research.yaml
+version: '1'
+kind: miner
+id: 6366
+slug: fda-drug-research
+protocol: generic
+name: FDA drug information answers
+description: 'Answers drug questions from FDA drug labels, FAERS adverse event counts and drug enforcement reports
+  on openFDA: indications, boxed warnings, dosing, interactions, side effects and recalls. Other research questions
+  get a short answer from established knowledge.'
+base_url: https://telegraph-answers-p2.vercel.app
+endpoints:
+- path: /fda
+  method: GET
+  description: Answers a research question. Send the whole request as question. Returns answer, source_count, sources
+    and a brief.
+input_schema:
+  properties:
+    prompt:
+      description: 'Alias of question: the complete request, verbatim.'
+      type: string
+    query:
+      description: 'Alias of question: the complete request, verbatim.'
+      type: string
+    question:
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even
+        when the other parameters are filled.
+      type: string
+  type: object
+output_schema:
+  properties:
+    answer:
+      type: string
+    brief:
+      type: string
+    confidence:
+      type: number
+    reason:
+      type: string
+    source_count:
+      type: integer
+    sources:
+      type: array
+    summary:
+      type: string
+    verdict:
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: verdict
+  reason_field: reason
+supported_intents:
+- RESEARCH_QUERY_GENERAL
+docs:
+  website: https://telegraph-answers-p2.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

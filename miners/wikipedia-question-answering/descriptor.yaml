@@ -1,0 +1,57 @@
+# The node's record of this miner, exported on 2026-12-17.
+# The descriptor file the node registered: https://telegraph-answers-p2.vercel.app/d/wikipedia-question-answering.yaml
+version: '1'
+kind: miner
+id: 6369
+slug: wikipedia-question-answering
+protocol: generic
+name: Question answering from Wikipedia
+description: Answers factual questions from the introductions of the matching English Wikipedia articles and established
+  knowledge. The first sentence gives the answer and the next ones name the source.
+base_url: https://telegraph-answers-p2.vercel.app
+endpoints:
+- path: /qa-wiki
+  method: GET
+  description: Answers a question. Send the whole request as question. Returns answer, brief and sources.
+input_schema:
+  properties:
+    prompt:
+      description: 'Alias of question: the complete request, verbatim.'
+      type: string
+    query:
+      description: 'Alias of question: the complete request, verbatim.'
+      type: string
+    question:
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even
+        when the other parameters are filled.
+      type: string
+  type: object
+output_schema:
+  properties:
+    answer:
+      type: string
+    brief:
+      type: string
+    confidence:
+      type: number
+    reason:
+      type: string
+    sources:
+      type: array
+    summary:
+      type: string
+    verdict:
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: verdict
+  reason_field: reason
+supported_intents:
+- QUESTION_ANSWERING_GENERAL
+docs:
+  website: https://telegraph-answers-p2.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

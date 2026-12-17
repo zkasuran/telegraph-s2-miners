@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 5375 (chainwire-holder-count) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: TOKEN_HOLDER_COUNT: rank 7, score 0.4108, epoch 200. The node counts 351 requests served by this miner. Checked on 2026-12-16: the access link returns HTTP 200 with JSON fields as_of, attribution, chain, chain_id, confidence, contract_address. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/chainwire-holder-count.
+Registration 5375 (chainwire-holder-count) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: TOKEN_HOLDER_COUNT: rank 7, score 0.0945, epoch 208. The node counts 351 requests served by this miner. Checked on 2026-12-17: the access link returns HTTP 200 with JSON fields as_of, attribution, chain, chain_id, confidence, contract_address. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/chainwire-holder-count.
 
 ## Where the code is
 

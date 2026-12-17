@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 5207 (zk-storm-prose) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: STORM_ALERT: rank 2, score 0.8256, epoch 200. The node counts 1 requests served by this miner. Checked on 2026-12-16: the access link returns HTTP 200 with JSON fields as_of, attribution, available_peak_gust_kmh, available_peak_gust_sample_forecast, available_peak_gust_sample_kmh, available_peak_gust_valid_at. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-storm-prose.
+Registration 5207 (zk-storm-prose) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: STORM_ALERT: rank 6, score 0.3511, epoch 208. The node counts 1 requests served by this miner. Checked on 2026-12-17: the access link returns HTTP 200 with JSON fields as_of, attribution, available_peak_gust_kmh, available_peak_gust_sample_forecast, available_peak_gust_sample_kmh, available_peak_gust_valid_at. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-storm-prose.
 
 ## Where the code is
 

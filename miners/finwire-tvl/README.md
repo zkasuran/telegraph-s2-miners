@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 5410 (finwire-tvl) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: TVL_LOOKUP: rank 5, score 0.2128, epoch 200. The node counts 20 requests served by this miner. Checked on 2026-12-16: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/finwire-tvl.
+Registration 5410 (finwire-tvl) is active on the Telegraph devnode since 2026-11-18, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: TVL_LOOKUP: rank 4, score 0.1741, epoch 208. The node counts 20 requests served by this miner. Checked on 2026-12-17: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/finwire-tvl.
 
 ## Where the code is
 

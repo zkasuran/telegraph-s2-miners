@@ -1,0 +1,62 @@
+# The node's record of this miner, exported on 2026-12-17.
+# The descriptor file the node registered: https://telegraph-answers-p2.vercel.app/d/arxiv-preprint-search.yaml
+version: '1'
+kind: miner
+id: 6364
+slug: arxiv-preprint-search
+protocol: generic
+name: arXiv preprint search
+description: Searches arXiv preprints in physics, mathematics, computer science, quantitative biology and economics
+  by topic or arXiv identifier. Each paper comes with its arXiv DOI and category.
+base_url: https://telegraph-answers-p2.vercel.app
+endpoints:
+- path: /arxiv
+  method: GET
+  description: Searches preprints. Send the whole request as question. Returns answer, paper_titles, dois, total_matches
+    and a brief.
+input_schema:
+  properties:
+    prompt:
+      description: 'Alias of question: the complete request, verbatim.'
+      type: string
+    query:
+      description: 'Alias of question: the complete request, verbatim.'
+      type: string
+    question:
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even
+        when the other parameters are filled.
+      type: string
+  type: object
+output_schema:
+  properties:
+    answer:
+      type: string
+    brief:
+      type: string
+    confidence:
+      type: number
+    dois:
+      type: array
+    paper_titles:
+      type: array
+    reason:
+      type: string
+    summary:
+      type: string
+    total_matches:
+      type: integer
+    verdict:
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: verdict
+  reason_field: reason
+supported_intents:
+- ACADEMIC_SEARCH_GENERAL
+docs:
+  website: https://telegraph-answers-p2.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

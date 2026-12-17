@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 5060 (zk-secpub) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: SECURITY_REVIEW: rank 6, score 0.4272, epoch 197. The node counts 145 requests served by this miner. Checked on 2026-12-16: the access link returns HTTP 200 with JSON fields as_of, attribution, confidence, coverage, cross_check, finding_validation. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-secpub.
+Registration 5060 (zk-secpub) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: SECURITY_REVIEW: rank 4, score 0.2786, epoch 208. The node counts 145 requests served by this miner. Checked on 2026-12-17: the access link returns HTTP 200 with JSON fields as_of, attribution, confidence, coverage, cross_check, finding_validation. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-secpub.
 
 ## Where the code is
 

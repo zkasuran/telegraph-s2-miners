@@ -1,0 +1,73 @@
+# The node's record of this miner, exported on 2026-12-17.
+# The descriptor file the node registered: https://telegraph-answers-p2.vercel.app/d/european-company-registers.yaml
+version: '1'
+kind: miner
+id: 6370
+slug: european-company-registers
+protocol: generic
+name: Company register lookup
+description: Looks up a company in the Norwegian Brønnøysund register, the French SIRENE directory, the Finnish
+  Trade Register or the Czech ARES register. Other jurisdictions are read from the GLEIF Global LEI Index. It returns
+  the legal name, registration number, active status, registered address and incorporation date.
+base_url: https://telegraph-answers-p2.vercel.app
+endpoints:
+- path: /registry
+  method: GET
+  description: Looks up a company. Send the whole request as question, with company and jurisdiction when known.
+    Returns legal_name, registration_id, active, jurisdiction, registered_address and incorporated.
+input_schema:
+  properties:
+    company:
+      description: Company name or registry identifier.
+      type: string
+    jurisdiction:
+      description: Country or jurisdiction of registration.
+      type: string
+    prompt:
+      description: 'Alias of question: the complete request, verbatim.'
+      type: string
+    query:
+      description: 'Alias of question: the complete request, verbatim.'
+      type: string
+    question:
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even
+        when the other parameters are filled.
+      type: string
+  type: object
+output_schema:
+  properties:
+    active:
+      type: boolean
+    answer:
+      type: string
+    confidence:
+      type: number
+    incorporated:
+      type: string
+    jurisdiction:
+      type: string
+    legal_name:
+      type: string
+    reason:
+      type: string
+    registered_address:
+      type: string
+    registration_id:
+      type: string
+    summary:
+      type: string
+    verdict:
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: verdict
+  reason_field: reason
+supported_intents:
+- CORPORATE_REGISTRY_LOOKUP_GENERAL
+docs:
+  website: https://telegraph-answers-p2.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

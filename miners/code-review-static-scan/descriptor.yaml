@@ -1,0 +1,60 @@
+# The node's record of this miner, exported on 2026-12-17.
+# The descriptor file the node registered: https://telegraph-answers-p2.vercel.app/d/code-review-static-scan.yaml
+version: '1'
+kind: miner
+id: 6374
+slug: code-review-static-scan
+protocol: generic
+name: Code review with a static scan
+description: Reviews code for correctness, security and maintainability. A scan for risky patterns such as SQL built
+  from strings, dynamic execution, hard-coded credentials, swallowed errors and unchecked divisors feeds a model
+  review that names each defect with the line, the failing input and the fix.
+base_url: https://telegraph-answers-p2.vercel.app
+endpoints:
+- path: /review
+  method: GET
+  description: Reviews code. Send the code as code or the whole request as question. Returns verdict, findings and
+    summary.
+input_schema:
+  properties:
+    code:
+      description: The code to review.
+      type: string
+    prompt:
+      description: 'Alias of question: the complete request, verbatim.'
+      type: string
+    query:
+      description: 'Alias of question: the complete request, verbatim.'
+      type: string
+    question:
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even
+        when the other parameters are filled.
+      type: string
+  type: object
+output_schema:
+  properties:
+    answer:
+      type: string
+    confidence:
+      type: number
+    findings:
+      type: array
+    reason:
+      type: string
+    summary:
+      type: string
+    verdict:
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: verdict
+  reason_field: reason
+supported_intents:
+- CODE_REVIEW_GENERAL
+docs:
+  website: https://telegraph-answers-p2.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

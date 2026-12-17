@@ -1,0 +1,59 @@
+# The node's record of this miner, exported on 2026-12-17.
+# The descriptor file the node registered: https://telegraph-answers-p2.vercel.app/d/google-news-headlines.yaml
+version: '1'
+kind: miner
+id: 6372
+slug: google-news-headlines
+protocol: generic
+name: News search from Google News
+description: Finds the latest news on a topic, entity or event from Google News RSS and summarises the headlines
+  with their outlets and dates without adding claims of its own.
+base_url: https://telegraph-answers-p2.vercel.app
+endpoints:
+- path: /news
+  method: GET
+  description: Searches news. Send the whole request as question. Returns answer, result_count, sources and a brief.
+input_schema:
+  properties:
+    prompt:
+      description: 'Alias of question: the complete request, verbatim.'
+      type: string
+    query:
+      description: 'Alias of question: the complete request, verbatim.'
+      type: string
+    question:
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even
+        when the other parameters are filled.
+      type: string
+  type: object
+output_schema:
+  properties:
+    answer:
+      type: string
+    brief:
+      type: string
+    confidence:
+      type: number
+    reason:
+      type: string
+    result_count:
+      type: integer
+    sources:
+      type: array
+    summary:
+      type: string
+    verdict:
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: verdict
+  reason_field: reason
+supported_intents:
+- NEWS_SEARCH_GENERAL
+docs:
+  website: https://telegraph-answers-p2.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
