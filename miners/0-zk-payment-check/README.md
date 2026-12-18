@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 6340 (0-zk-payment-check) is active on the Telegraph devnode since 2026-12-05, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: PAYMENT_METHOD_VERIFY: rank 3, score 0.3613, epoch 208. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/0-zk-payment-check.
+Registration 6340 (0-zk-payment-check) is active on the Telegraph devnode since 2026-12-05, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: PAYMENT_METHOD_VERIFY: rank 4, score 0.9946, epoch 214. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/0-zk-payment-check.
 
 ## Where the code is
 

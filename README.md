@@ -22,13 +22,13 @@ Season II of the Telegraph hackathon, track Miners. One wallet (`0x8b22...5287`)
 All miners are registered on a testnet. No production or paying-customer claim is made.
 
 <!-- ready:stats -->
-Measured 2026-12-17 07:18 UTC from the node (devnode.telegraphprotocol.com: `/api/miners`, `/miner-status`):
+Measured 2026-12-18 01:12 UTC from the node (devnode.telegraphprotocol.com: `/api/miners`, `/miner-status`):
 
-- Registered and active under the wallet: 430 miners. 430 are in the index below and in the Track 1 submission.
+- Registered and active under the wallet: 431 miners. 431 are in the index below and in the Track 1 submission.
 - 7 of them are tie-break aliases ([aliases/](aliases/README.md)) and 6 are single-source miners ([mix/](mix/README.md)). Their entries say so.
-- Scored by the node: 428 of 430.
+- Scored by the node: 428 of 431.
 - Miner-intent pairs: 452. 451 online, 1 offline.
-- Rank 1 on 24 intents in epoch 208 (ties count).
+- Rank 1 on 28 intents in epoch 214 (ties count).
 - Registration numbers in the index and in each descriptor are the node's current registration ids.
 
 Pairs that are not online now:
@@ -45,7 +45,7 @@ Known issues (10 miners, each also in the miner's own README):
 - `zk-sanctionsplus`: The compiled sanctions data is older than an official list, so the miner refuses with source_changed until it is rebuilt. The refusal is sent as an HTTP 200 answer with status unavailable (the original status 503 is kept in the body).
 - `zk-sanctionswide`: The compiled sanctions data is older than an official list, so the miner refuses with source_changed until it is rebuilt. The refusal is sent as an HTTP 200 answer with status unavailable (the original status 503 is kept in the body).
 - `zk-sanmatch`: The compiled sanctions data is older than the official list, so the miner refuses with source_changed until it is rebuilt. The refusal is sent as an HTTP 200 answer with status unavailable (the original status 503 is kept in the body).
-- `zk-shipatlas`: The node lists SHIP_RATE_ETA as offline on 2026-12-17.
+- `zk-shipatlas`: The node lists SHIP_RATE_ETA as offline on 2026-12-18.
 - `zkasuran-s2-chat`: In epochs 98 and 100 the node recorded miner error 502 invalid_model_brief: the chat handler refused a model brief over 80 characters instead of shortening it and it stopped at its daily budget of 20 calls. On 2026-12-02 the Worker was changed to cut an over-long brief at a word boundary, to store replies for 6 hours and to allow 48 calls a day.
 <!-- /ready:stats -->
 
@@ -210,6 +210,7 @@ Known issues (10 miners, each also in the miner's own README):
 | [`visionwire-media-forensic`](miners/visionwire-media-forensic) | 4977 | VisionWire Media Forensic Verify | Conflict Intelligence, Consumer Platform | `telegraph-vision` |
 | [`visionwire-satellite-imagery`](miners/visionwire-satellite-imagery) | 4442 | VisionWire Satellite Imagery Analysis | Autonomous Systems, Conflict Intelligence | `telegraph-vision` |
 | [`who-health-statistics-research`](miners/who-health-statistics-research) | 6373 | WHO health statistics answers | Model Economy | `telegraph-answers-p2` |
+| [`wikidata-company-profile`](miners/wikidata-company-profile) | 6371 | Company identity from SEC EDGAR, GLEIF and Wikidata | Institutional Markets, Personal Agent | `telegraph-answers-p2` |
 | [`wikipedia-fact-check`](miners/wikipedia-fact-check) | 6367 | Fact check against Wikipedia | Asset Management, Conflict Intelligence | `telegraph-answers-p2` |
 | [`wikipedia-question-answering`](miners/wikipedia-question-answering) | 6369 | Question answering from Wikipedia | Autonomous Systems, Consumer Platform | `telegraph-answers-p2` |
 | [`zk-agentatlas`](miners/zk-agentatlas) | 5198 | AgentAtlas First-Party Agent Documentation | Personal Agent | `telegraph-s2-agentatlas` |

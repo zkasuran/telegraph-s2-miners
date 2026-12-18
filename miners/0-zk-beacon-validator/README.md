@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 6330 (0-zk-beacon-validator) is active on the Telegraph devnode since 2026-12-05, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: VALIDATOR_PERFORMANCE_VERIFY: rank 1, score 1, epoch 208. The node counts 5 requests served by this miner. Checked on 2026-12-17: the access link returns HTTP 200 with JSON fields activation_epoch, active, answer, as_of, balance_gwei, confidence. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/0-zk-beacon-validator.
+Registration 6330 (0-zk-beacon-validator) is active on the Telegraph devnode since 2026-12-05, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: VALIDATOR_PERFORMANCE_VERIFY: rank 1, score 1, epoch 214. The node counts 6 requests served by this miner. Checked on 2026-12-18: the access link returns HTTP 200 with JSON fields activation_epoch, active, answer, as_of, balance_gwei, confidence. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/0-zk-beacon-validator.
 
 ## Where the code is
 

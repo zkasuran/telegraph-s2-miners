@@ -1,0 +1,89 @@
+# The node's record of this miner, exported on 2026-12-18.
+# The descriptor file the node registered: https://telegraph-answers-p2.vercel.app/d/wikidata-company-profile.yaml
+version: '1'
+kind: miner
+id: 6371
+slug: wikidata-company-profile
+protocol: generic
+name: Company identity from SEC EDGAR, GLEIF and Wikidata
+description: 'Fills out a partial business record (a web domain, brand, ticker or company name) with its registered
+  identity: legal entity name, federal EIN, state of incorporation, SIC industry and business address from the SEC
+  EDGAR company record, and for companies that do not file with the SEC the legal name, jurisdiction, registration
+  number, status and registered address from the GLEIF Global LEI Index, found by name inside the country the request
+  gives. A foreign company that reaches the SEC only through a depositary receipt programme is described from GLEIF
+  and Wikidata, never with the depositary bank''s address. Headcount and chief executive come from Wikidata. Monthly
+  employment of the Class I railroads and Amtrak comes from the Surface Transportation Board''s report under 49
+  CFR Part 1246, as average employees at mid-month in the job groups 100 to 600, from January 2015. A request that
+  carries its own register extracts is answered from the record it names.'
+base_url: https://telegraph-answers-p2.vercel.app
+endpoints:
+- path: /company
+  method: GET
+  description: Enriches a business identity. Send the whole request as question, with company when known. Returns
+    company, legal_name, ein, jurisdiction, industry, sic, headquarters, cik, lei, employee_count and ceo, and states
+    the source.
+input_schema:
+  properties:
+    company:
+      description: Company name, web domain or ticker.
+      type: string
+    prompt:
+      description: 'Alias of question: the complete request, verbatim.'
+      type: string
+    query:
+      description: 'Alias of question: the complete request, verbatim.'
+      type: string
+    question:
+      description: The user's complete request in plain language, copied verbatim. Put the whole text here even
+        when the other parameters are filled.
+      type: string
+  type: object
+output_schema:
+  properties:
+    answer:
+      type: string
+    ceo:
+      type: string
+    cik:
+      type: string
+    company:
+      type: string
+    confidence:
+      type: number
+    domain:
+      type: string
+    ein:
+      type: string
+    employee_count:
+      type: number
+    headquarters:
+      type: string
+    industry:
+      type: string
+    jurisdiction:
+      type: string
+    legal_name:
+      type: string
+    lei:
+      type: string
+    reason:
+      type: string
+    sic:
+      type: string
+    summary:
+      type: string
+    verdict:
+      type: string
+  type: object
+signal_mapping:
+  confidence_field: confidence
+  label_field: verdict
+  reason_field: reason
+supported_intents:
+- B2B_IDENTITY_ENRICHMENT_GENERAL
+docs:
+  website: https://telegraph-answers-p2.vercel.app/
+  repository: https://github.com/zkasuran/telegraph-s2-miners
+min_price_usdc: 10000
+wallet_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'
+fee_address: '0x8b224783fe5b3c52b7db0cb9b1754f8812b75287'

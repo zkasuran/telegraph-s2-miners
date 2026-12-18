@@ -8,11 +8,11 @@ Language generation for a request, answered by a language model at request time.
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-ai.margyn.workers.dev/language-generation?prompt=Write+one+short+sentence+about+rain." 2. Expect HTTP 200 and JSON with fields as_of, attribution, confidence, intent, model, source. 3. Through Telegraph the node routes LANGUAGE_GENERATION questions to this miner (registration 2952, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: prompt is the request or the whole question. A single request, not a batch.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-ai.margyn.workers.dev/" 2. Expect a JSON answer; the endpoint and parameters are in the descriptor. 3. Through Telegraph the node routes LANGUAGE_GENERATION questions to this miner (registration 2952, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: prompt is the request or the whole question. A single request, not a batch.
 
 ## Evidence
 
-Registration 2952 (aiwire-language-generation) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: LANGUAGE_GENERATION: rank 1, score 0.9961, epoch 207. The node counts 154 requests served by this miner. In the 24 hours to 2026-11-30 the node routed 1 calls to it and 1 succeeded. Checked on 2026-12-17: the access link returns HTTP 200 with JSON fields as_of, attribution, confidence, intent, model, source. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/aiwire-language-generation.
+Registration 2952 (aiwire-language-generation) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: LANGUAGE_GENERATION: rank 9, score 0.0015, epoch 214. The node counts 157 requests served by this miner. In the 24 hours to 2026-11-30 the node routed 1 calls to it and 1 succeeded. Checked on 2026-12-18: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/aiwire-language-generation.
 
 ## Where the code is
 

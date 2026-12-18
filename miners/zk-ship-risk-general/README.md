@@ -8,11 +8,11 @@ SHIPMENT_DELAY_RISK_GENERAL routing configuration for the existing ShipWire work
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-ship.margyn.workers.dev/shipment-delay-risk?shipment=Parcel+2+kg+from+Taipei+to+Kaohsiung" 2. Expect HTTP 200 and JSON with fields as_of, attribution, intent, model, source, summary. 3. Through Telegraph the node routes SHIPMENT_DELAY_RISK questions to this miner (registration 5274, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-ship.margyn.workers.dev/" 2. Expect a JSON answer; the endpoint and parameters are in the descriptor. 3. Through Telegraph the node routes SHIPMENT_DELAY_RISK questions to this miner (registration 5274, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: testnet only, no production claims.
 
 ## Evidence
 
-Registration 5274 (zk-ship-risk-general) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: SHIPMENT_DELAY_RISK: rank 2, score 0.9968, epoch 208. The node counts 1 requests served by this miner. Checked on 2026-12-17: the access link returns HTTP 200 with JSON fields as_of, attribution, intent, model, source, summary. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-ship-risk-general.
+Registration 5274 (zk-ship-risk-general) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: SHIPMENT_DELAY_RISK: rank 7, score 0.0016, epoch 214. The node counts 1 requests served by this miner. Checked on 2026-12-18: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-ship-risk-general.
 
 ## Where the code is
 

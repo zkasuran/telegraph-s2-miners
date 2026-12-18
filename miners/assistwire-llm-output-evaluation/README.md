@@ -8,11 +8,11 @@ LLM_OUTPUT_EVALUATION answers for queries that supply a generative model's outpu
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-assist.margyn.workers.dev/evaluate-output?output=The+capital+of+France+is+Paris.&text=The+quick+brown+fox+jumps+over+the+lazy+dog.+It+then+ran+across+the+field+and+rested+under+a+tree." 2. Expect HTTP 200 and JSON with fields as_of, attribution, confidence, headline, intent, model. 3. Through Telegraph the node routes LLM_OUTPUT_EVALUATION questions to this miner (registration 4424, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: text is the model output and the question about it. A single output, not a batch.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-assist.margyn.workers.dev/" 2. Expect a JSON answer; the endpoint and parameters are in the descriptor. 3. Through Telegraph the node routes LLM_OUTPUT_EVALUATION questions to this miner (registration 4424, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: text is the model output and the question about it. A single output, not a batch.
 
 ## Evidence
 
-Registration 4424 (assistwire-llm-output-evaluation) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: LLM_OUTPUT_EVALUATION: rank 2, score 0.9268, epoch 208. The node counts 31 requests served by this miner. Checked on 2026-12-17: the access link returns HTTP 200 with JSON fields as_of, attribution, confidence, headline, intent, model. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/assistwire-llm-output-evaluation.
+Registration 4424 (assistwire-llm-output-evaluation) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: LLM_OUTPUT_EVALUATION: rank 9, score 0.0199, epoch 214. The node counts 31 requests served by this miner. Checked on 2026-12-18: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/assistwire-llm-output-evaluation.
 
 ## Where the code is
 

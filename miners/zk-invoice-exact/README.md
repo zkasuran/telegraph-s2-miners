@@ -12,7 +12,7 @@ Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: cu
 
 ## Evidence
 
-Registration 5214 (zk-invoice-exact) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: INVOICE_LEDGER_RECONCILE: rank 6, score 0.8528, epoch 208. The node counts 1 requests served by this miner. Checked on 2026-12-17: the access link returns HTTP 200 with JSON fields answered_from, as_of, attribution, checks_passed, comparison_rule, confidence. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-invoice-exact.
+Registration 5214 (zk-invoice-exact) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: INVOICE_LEDGER_RECONCILE: rank 7, score 0.0522, epoch 214. The node counts 1 requests served by this miner. Checked on 2026-12-18: the access link returns HTTP 200 with JSON fields answered_from, as_of, attribution, checks_passed, comparison_rule, confidence. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/zk-invoice-exact.
 
 ## Where the code is
 

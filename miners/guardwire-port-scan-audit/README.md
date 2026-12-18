@@ -8,11 +8,11 @@ Which common service ports accept a TCP connection on the host the caller names,
 
 ## How to run it
 
-Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-guard.margyn.workers.dev/" 2. Expect a JSON answer; the endpoint and parameters are in the descriptor. 3. Through Telegraph the node routes PORT_SCAN_AUDIT questions to this miner (registration 4447, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: host is a hostname or IP such as example.com. A full URL or a whole question is accepted too, the host is read from it.
+Prerequisites: none. The miner is a keyless public HTTPS service. 1. Call it: curl "https://telegraph-guard.margyn.workers.dev/port-audit?host=example.com" 2. Expect HTTP 200 and JSON with fields as_of, attribution, checked_count, closed_ports, confidence, host. 3. Through Telegraph the node routes PORT_SCAN_AUDIT questions to this miner (registration 4447, minimum price 0.01 test USDC per request). Network: Ethereum Sepolia testnet. Cost: a direct call is free. Known limits: host is a hostname or IP such as example.com. A full URL or a whole question is accepted too, the host is read from it.
 
 ## Evidence
 
-Registration 4447 (guardwire-port-scan-audit) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: PORT_SCAN_AUDIT: rank 2, score 0.2515, epoch 208. The node counts 4 requests served by this miner. Checked on 2026-12-17: the access link is the service index and returns HTTP 200. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/guardwire-port-scan-audit.
+Registration 4447 (guardwire-port-scan-audit) is active on the Telegraph devnode since 2026-11-17, wallet 0x8b22...5287, Ethereum Sepolia testnet. Node scoring record: PORT_SCAN_AUDIT: rank 3, score 0.0053, epoch 214. The node counts 4 requests served by this miner. Checked on 2026-12-18: the access link returns HTTP 200 with JSON fields as_of, attribution, checked_count, closed_ports, confidence, host. Descriptor and Worker code: https://github.com/zkasuran/telegraph-s2-miners/tree/main/miners/guardwire-port-scan-audit.
 
 ## Where the code is
 

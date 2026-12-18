@@ -1,20 +1,20 @@
 # Demo walkthrough
 
-Captured live on 2026-12-17 07:18 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
+Captured live on 2026-12-18 01:12 UTC. Each call below was made against the public miner endpoint with plain curl. No key or account is needed.
 
 This page is the written equivalent of a screen recording: the real input, the real result and how the Telegraph node sees the same miner.
 
 ## How the miners fit together
 
-- 430 miners are registered on the Telegraph devnode (Ethereum Sepolia testnet) from one wallet, `0x8b22...5287`. All of them are listed in `miners/` and submitted. 19 of them are tie-break aliases and single-source miners, described in `aliases/` and `mix/`.
-- 371 of the listed miners run as Cloudflare Workers (88 Workers). The Worker bundles are in `workers/`. The other 59 use public beacon APIs or a Vercel app.
+- 431 miners are registered on the Telegraph devnode (Ethereum Sepolia testnet) from one wallet, `0x8b22...5287`. All of them are listed in `miners/` and submitted. 19 of them are tie-break aliases and single-source miners, described in `aliases/` and `mix/`.
+- 371 of the listed miners run as Cloudflare Workers (88 Workers). The Worker bundles are in `workers/`. The other 60 use public beacon APIs or a Vercel app.
 - The node routes a question to the best-ranked miner for the intent and records its score. Each miner folder in `miners/` carries the descriptor and a short README.
 
 ## Calls
 
 ### GasWire EVM Fee Oracle (`gaswire-evm-fees`)
 
-Intent: GAS_PRICE: rank 3, score 0.93, epoch 208.
+Intent: GAS_PRICE: rank 16, score 0.0015, epoch 214.
 
 Request:
 
@@ -22,34 +22,34 @@ Request:
 curl "https://telegraph-gas.margyn.workers.dev/gas?network=ethereum"
 ```
 
-Result: HTTP 200 in 0.9 s.
+Result: HTTP 200 in 0.8 s.
 
 <!-- voice-gate:off -->
 ```json
 {
- "answer": "Current gas price on Ethereum: 0.067155014 gwei (67155014 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-17T07:18:59.074Z.",
+ "answer": "Current gas price on Ethereum: 0.05625051 gwei (56250510 wei per gas). Source: https://rpc.mevblocker.io; observed 2026-12-18T01:12:14.252Z.",
  "chain": "ethereum",
  "network": "ethereum",
  "chain_id": 1,
- "gas_price_gwei": 0.067155014,
- "gas_price_wei": "67155014",
- "as_of": "2026-12-17T07:18:59.074Z",
+ "gas_price_gwei": 0.05625051,
+ "gas_price_wei": "56250510",
+ "as_of": "2026-12-18T01:12:14.252Z",
  "source": "https://rpc.mevblocker.io",
- "head_block": 26648517,
- "head_hash": "0x6b67a025a0633718c4816ed17e6a3da42b39681983f8804ca37eb8cd65ada2f8",
- "head_as_of": "2026-12-17T07:18:47.000Z",
- "head_base_fee_gwei": 0.067155004,
- "base_fee_gwei": 0.067155004,
- "next_base_fee_gwei": 0.067577551,
- "priority_fee_gwei": 0.01,
- "priority_fee_method": "Median of per-block 50th-percent
+ "head_block": 26653868,
+ "head_hash": "0x7364006def45674b2b24b269f551cea20bd71eda62912defad2ae6f4e32ce581",
+ "head_as_of": "2026-12-18T01:12:11.000Z",
+ "head_base_fee_gwei": 0.056245261,
+ "base_fee_gwei": 0.056245261,
+ "next_base_fee_gwei": 0.056585053,
+ "priority_fee_gwei": 0.006,
+ "priority_fee_method": "Median of per-block 50th-percenti
  ... (shortened)
 ```
 <!-- voice-gate:on -->
 
 ### Sanctions Name Evidence (`zk-sanctions`)
 
-Intent: SANCTIONS_SCREENING_MATCH: rank 11, score 0.5211, epoch 208.
+Intent: SANCTIONS_SCREENING_MATCH: rank 11, score 0.0337, epoch 214.
 
 Request:
 
@@ -77,7 +77,7 @@ Result: HTTP 200 in 0.7 s.
 
 ### ChainWire Verified Transaction Read (`zk-txread`)
 
-Intent: ONCHAIN_TX_LOOKUP: rank 17, score 0.8638, epoch 208.
+Intent: ONCHAIN_TX_LOOKUP: rank 16, score 0.8578, epoch 214.
 
 Request:
 
@@ -85,7 +85,7 @@ Request:
 curl "https://telegraph-chain.margyn.workers.dev/tx?tx_hash=0xb7e643e097101f2e7364c26f08dd8c5c642e2de47707596de348dd312cf0b1b6&chain=ethereum"
 ```
 
-Result: HTTP 200 in 4.5 s.
+Result: HTTP 200 in 3.2 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -104,7 +104,7 @@ Result: HTTP 200 in 4.5 s.
 
 ### NewsWire News Search (`newswire-search`)
 
-Intent: NEWS_SEARCH: rank 7, score 0.0485, epoch 208.
+Intent: NEWS_SEARCH: rank 6, score 0.0112, epoch 214.
 
 Request:
 
@@ -112,21 +112,21 @@ Request:
 curl "https://telegraph-news.margyn.workers.dev/news?query=climate+change"
 ```
 
-Result: HTTP 200 in 13.2 s.
+Result: HTTP 200 in 5.9 s.
 
 <!-- voice-gate:off -->
 ```json
 {
  "intent": "NEWS_SEARCH_GENERAL",
  "query": "climate change",
- "answer": "Dated reports matching \"climate change\" from the checked publishers:\n[1] NASA; published 2026-12-16T18:53:01.000Z: \"EIC: BioSCape – Tracking Biodiversity Using NASA Satellites\". Background mention. Publisher excerpt: \"Wildland fires, which are natural and essential for many ecosystems, have increased in frequency and size due to longer fire seasons, climate change, and the expanding interface between communities and wild vegetation.\"\n[2] Global Voices; published 2026-12-14T06:00:48.000Z: \"How corporate control of seeds threatens farmers’ autonomy in Bolivia\". Background mention. Publisher excerpt: \"People
+ "answer": "Dated reports matching \"climate change\" from the checked publishers:\n[1] GOV.UK; published 2026-12-17T12:26:43.000Z: \"Prime Minister launches Hope for Britain: A ten-year plan to put people and places back in control\". Background mention. Publisher excerpt: \"UK food self-sufficiency has fallen significantly since the 1980s and our food system faces a growing range of threats, including climate change, global instability, and supply chain shocks.\"\n[2] NASA; published 2026-12-16T18:53:01.000Z: \"EIC: BioSCape – Tracking Biodiversity Using NASA Satellites\". Background mention. Publisher excerpt: \"Wildland fire
  ... (shortened)
 ```
 <!-- voice-gate:on -->
 
 ### ZK Verbatim QA Proof Candidate (`zk-qa-proof`)
 
-Intent: QUESTION_ANSWERING: rank 2, score 0.9985, epoch 208.
+Intent: QUESTION_ANSWERING: rank 8, score 0.0733, epoch 214.
 
 Request:
 
@@ -134,7 +134,7 @@ Request:
 curl "https://telegraph-text.margyn.workers.dev/answer?question=What+is+the+capital+of+France%3F"
 ```
 
-Result: HTTP 200 in 0.6 s.
+Result: HTTP 200 in 0.3 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -157,7 +157,7 @@ Result: HTTP 200 in 0.6 s.
 
 ### GuardWire Source-Backed URL Safety (`zk-url-guard`)
 
-Intent: URL_SAFE: rank 3, score 0.859, epoch 208.
+Intent: URL_SAFE: rank 10, score 0.4514, epoch 213.
 
 Request:
 
@@ -165,7 +165,7 @@ Request:
 curl "https://telegraph-guard.margyn.workers.dev/url-safe?url=https%3A%2F%2Fexample.com"
 ```
 
-Result: HTTP 200 in 2.9 s.
+Result: HTTP 200 in 2.7 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -181,7 +181,7 @@ Result: HTTP 200 in 2.9 s.
 
 ### ZK Public Document Provenance V4 (`zk-docref4`)
 
-Intent: DOCUMENT_AUTHENTICITY: rank 9, score 0.0015, epoch 208.
+Intent: DOCUMENT_AUTHENTICITY: rank 9, score 0.0016, epoch 214.
 
 Request:
 
@@ -206,7 +206,7 @@ Result: HTTP 200 in 0.3 s.
 
 ### Wikipedia and NASA Public Source Discovery (`zk-sourceatlas`)
 
-Intent: WEB_SEARCH: rank 5, score 0.8058, epoch 208.
+Intent: WEB_SEARCH: rank 2, score 0.7653, epoch 214.
 
 Request:
 
@@ -214,7 +214,7 @@ Request:
 curl "https://telegraph-s2-websources.margyn.workers.dev/web-search?query=climate+change"
 ```
 
-Result: HTTP 200 in 0.9 s.
+Result: HTTP 200 in 0.7 s.
 
 <!-- voice-gate:off -->
 ```json
@@ -223,7 +223,7 @@ Result: HTTP 200 in 0.9 s.
  "status": "ok",
  "query": "climate change",
  "search_query": "climate change",
- "answer": "[1] Climate change\nPresent-day climate change includes both global warming—the ongoing increase in global average temperature—and its wider effects on Earth's climate system. In a broader sense, climate change also includes previous long-term changes to Earth's climate.\nSource: https://en.wikipedia.org/wiki/Climate_change\nRevision: https://en.wikipedia.org/w/index.php?title=Climate%20change&oldid=1391401593\n\n[2] Climate change denial\nClimate change denial (also global warming denial) is a form of science denial characterized by rejecting, refusing to acknowledg
+ "answer": "[1] Climate change\nPresent-day climate change includes both global warming—the ongoing increase in global average temperature—and its wider effects on Earth's climate system. In a broader sense, climate change also includes previous long-term changes to Earth's climate.\nSource: https://en.wikipedia.org/wiki/Climate_change\nRevision: https://en.wikipedia.org/w/index.php?title=Climate%20change&oldid=1391401593\n\n[2] United Nations Climate Change Conference\nThe United Nations Climate Change Conferences are yearly conferences held as part of the United Nations Framew
  ... (shortened)
 ```
 <!-- voice-gate:on -->
